@@ -89,6 +89,13 @@ function checkTest(t) {
       need(l && (l.g === "m" || l.g === "f"), `${where} line ${i + 1}: g must be "m" or "f"`);
       need(l && isStr(l.t), `${where} line ${i + 1}: text "t" missing`);
     });
+    // The app gives each speaker name an own voice, chosen by gender: one name, one gender.
+    const gOf = new Map();
+    script.forEach((l) => {
+      if (!l || !isStr(l.s)) return;
+      if (gOf.has(l.s) && gOf.get(l.s) !== l.g) err(`${where}: speaker "${l.s}" has both g "m" and "f"`);
+      gOf.set(l.s, l.g);
+    });
   }
 
   function checkDoc(doc, where) {
@@ -155,11 +162,11 @@ function checkTest(t) {
     t1.persons.forEach((p, i) => {
       need(p.nr === i + 1, `lesen.teil1.persons[${i}] nr must be ${i + 1}`);
       need(isStr(p.text), `lesen.teil1.persons[${i}] text missing`);
-      len(`lesen.teil1 person ${i + 1}`, words(p.text), 12, 25);
+      len(`lesen.teil1 person ${i + 1}`, words(p.text), 8, 14);
     });
   }
   checkKeyed(t1.texts, L.slice(0, 8), "lesen.teil1.texts");
-  (t1.texts || []).forEach((x) => { need(isStr(x.title), `lesen.teil1.texts ${x.key}: title missing`); len(`lesen.teil1 text ${x.key}`, words(x.text), 40, 70); });
+  (t1.texts || []).forEach((x) => { need(isStr(x.title), `lesen.teil1.texts ${x.key}: title missing`); len(`lesen.teil1 text ${x.key}`, words(x.text), 35, 50); });
   checkMatch(t1.answers, t1.explain, [1, 2, 3, 4, 5], L.slice(0, 8), "lesen.teil1", false);
 
   const t2 = le.teil2 || {};
@@ -167,11 +174,15 @@ function checkTest(t) {
   if (need(Array.isArray(t2.texts) && t2.texts.length === 2, "lesen.teil2.texts: need 2")) {
     t2.texts.forEach((x, i) => {
       checkDoc(x.doc, `lesen.teil2.texts[${i}]`);
-      len(`lesen.teil2 text ${i + 1}`, docWords(x.doc), 200, 280);
+      // Real exam: one continuous text under one topic heading, no subheadings.
+      const secs = (x.doc && x.doc.sections) || [];
+      need(secs.length === 1 && isStr(secs[0].heading), `lesen.teil2.texts[${i}]: need exactly 1 section with a heading (no subheadings)`);
+      len(`lesen.teil2 text ${i + 1}`, docWords(x.doc), 180, 250);
       const base = 6 + i * 2;
       if (need(Array.isArray(x.tasks) && x.tasks.length === 2, `lesen.teil2.texts[${i}].tasks: need 2`)) {
         checkTask(x.tasks[0], base, "rf", "lesen.teil2");
         checkTask(x.tasks[1], base + 1, "mc", "lesen.teil2");
+        need(!/\?\s*$/.test((x.tasks[1] && x.tasks[1].text) || ""), `lesen.teil2 nr ${base + 1}: the stem must be a sentence beginning, not a question`);
       }
     });
   }
@@ -183,17 +194,17 @@ function checkTest(t) {
     t3.questions.forEach((q, i) => {
       need(q.nr === 10 + i, `lesen.teil3.questions[${i}] nr must be ${10 + i}`);
       need(isStr(q.author) && isStr(q.text), `lesen.teil3.questions[${i}] author/text missing`);
-      len(`lesen.teil3 question ${10 + i}`, words(q.text), 40, 70);
+      len(`lesen.teil3 question ${10 + i}`, words(q.text), 30, 45);
     });
   }
   checkKeyed(t3.posts, L.slice(0, 6), "lesen.teil3.posts");
-  (t3.posts || []).forEach((p) => { need(isStr(p.author), `lesen.teil3.posts ${p.key}: author missing`); len(`lesen.teil3 post ${p.key}`, words(p.text), 40, 70); });
+  (t3.posts || []).forEach((p) => { need(isStr(p.author), `lesen.teil3.posts ${p.key}: author missing`); len(`lesen.teil3 post ${p.key}`, words(p.text), 30, 50); });
   checkMatch(t3.answers, t3.explain, [10, 11, 12, 13], L.slice(0, 6), "lesen.teil3", true);
 
   const t4 = le.teil4 || {};
   need(isStr(t4.situation), "lesen.teil4.situation missing");
   checkDoc(t4.doc, "lesen.teil4");
-  len("lesen.teil4 doc", docWords(t4.doc), 380, 480);
+  len("lesen.teil4 doc", docWords(t4.doc), 460, 540);
   if (need(Array.isArray(t4.tasks) && t4.tasks.length === 5, "lesen.teil4.tasks: need 5")) {
     t4.tasks.forEach((x, i) => checkTask(x, 14 + i, "mc", "lesen.teil4"));
   }
@@ -203,7 +214,7 @@ function checkTest(t) {
   need(isStr(ls.situation), "lesenSchreiben.situation missing");
   for (const k of ["from", "subject", "body"]) need(ls.forward && isStr(ls.forward[k]), `lesenSchreiben.forward.${k} missing`);
   for (const k of ["from", "to", "subject", "body"]) need(ls.original && isStr(ls.original[k]), `lesenSchreiben.original.${k} missing`);
-  len("lesenSchreiben.original", words(ls.original && ls.original.body), 150, 220);
+  len("lesenSchreiben.original", words(ls.original && ls.original.body), 110, 160);
   if (need(Array.isArray(ls.tasks) && ls.tasks.length === 2, "lesenSchreiben.tasks: need 2")) {
     ls.tasks.forEach((x, i) => checkTask(x, 19 + i, "mc", "lesenSchreiben"));
   }
@@ -214,7 +225,7 @@ function checkTest(t) {
   need(Array.isArray(w.points) && w.points.length >= 2, "lesenSchreiben.writing.points: need >= 2");
   need(Array.isArray(w.checklist) && w.checklist.length >= 3, "lesenSchreiben.writing.checklist: need >= 3");
   need(isStr(w.modelAnswer), "lesenSchreiben.writing.modelAnswer missing");
-  len("lesenSchreiben modelAnswer", words(w.modelAnswer), 150, 220);
+  len("lesenSchreiben modelAnswer", words(w.modelAnswer), 130, 180);
 
   // ---- Hoeren
   const h = t.hoeren || {};
@@ -238,7 +249,7 @@ function checkTest(t) {
     h2.dialogues.forEach((d, i) => {
       need(d.nr === 28 + i, `hoeren.teil2.dialogues[${i}].nr must be ${28 + i}`);
       checkScript(d.script, `hoeren.teil2.dialogues[${i}]`, 4);
-      len(`hoeren.teil2 dialogue ${28 + i}`, scriptWords(d.script), 100, 170);
+      len(`hoeren.teil2 dialogue ${28 + i}`, scriptWords(d.script), 120, 190);
     });
   }
   checkMatch(h2.answers, h2.explain, [28, 29, 30, 31], L.slice(0, 6), "hoeren.teil2", false);
@@ -247,7 +258,7 @@ function checkTest(t) {
   need(isStr(h3.title), "hoeren.teil3.title missing");
   need(Array.isArray(h3.slides) && h3.slides.length >= 3, "hoeren.teil3.slides: need >= 3");
   checkScript(h3.script, "hoeren.teil3", 8);
-  len("hoeren.teil3 presentation", scriptWords(h3.script), 550, 750);
+  len("hoeren.teil3 presentation", scriptWords(h3.script), 620, 750);
   if (need(Array.isArray(h3.tasks) && h3.tasks.length === 4, "hoeren.teil3.tasks: need 4")) {
     h3.tasks.forEach((x, i) => checkTask(x, 32 + i, "mc", "hoeren.teil3"));
   }
@@ -266,7 +277,7 @@ function checkTest(t) {
   const hs = t.hoerenSchreiben || {};
   need(isStr(hs.situation), "hoerenSchreiben.situation missing");
   checkScript(hs.script, "hoerenSchreiben", 1);
-  len("hoerenSchreiben message", scriptWords(hs.script), 70, 110);
+  len("hoerenSchreiben message", scriptWords(hs.script), 60, 130);
   const t41 = hs.task41 || {};
   need(t41.nr === 41, "hoerenSchreiben.task41.nr must be 41");
   markNr(41, "hoerenSchreiben");
@@ -279,9 +290,17 @@ function checkTest(t) {
   const kw = hs.keywords || {};
   for (const k of ["name", "telefon", "infos", "todo"]) {
     if (need(Array.isArray(kw[k]) && kw[k].length > 0, `hoerenSchreiben.keywords.${k}: need >= 1`)) {
-      kw[k].forEach((s) => need(isStr(s) && s === s.toLowerCase(), `hoerenSchreiben.keywords.${k}: "${s}" must be lower case`));
+      // keywords.infos: one entry per fact; an entry is a keyword or a list of alternatives
+      const flat = k === "infos" ? kw[k].flatMap((f) => (Array.isArray(f) && f.length ? f : [f])) : kw[k];
+      flat.forEach((s) => need(isStr(s) && s === s.toLowerCase(), `hoerenSchreiben.keywords.${k}: "${s}" must be lower case`));
     }
   }
+  // item 44 gives part points per fact, so there is one keyword group per fact of the note
+  if (Array.isArray(kw.infos) && Array.isArray(note.infos) && kw.infos.length !== note.infos.length) {
+    warn(`hoerenSchreiben.keywords.infos: ${kw.infos.length} facts, but note.infos has ${note.infos.length}`);
+  }
+  // the to-do keyword "zurückruf" does not match "Rückruf"; "rückruf" matches both
+  (kw.todo || []).forEach((s) => need(!/zur(ü|ue)ckruf/.test(String(s)), `hoerenSchreiben.keywords.todo: use "rückruf", not "${s}"`));
   (kw.telefon || []).forEach((s) => need(/^\d+$/.test(s), `hoerenSchreiben.keywords.telefon: "${s}" must be digits only`));
   for (let nr = 42; nr <= 45; nr++) markNr(nr, "hoerenSchreiben");
 
@@ -295,13 +314,13 @@ function checkTest(t) {
     need(new Set(vals).size === 10, "sprachbausteine.teil1.words: words must be different");
   }
   checkGapText(s1.text, [46, 47, 48, 49, 50, 51], "sprachbausteine.teil1");
-  len("sprachbausteine.teil1 text", words(s1.text), 150, 220);
+  len("sprachbausteine.teil1 text", words(s1.text), 120, 160);
   checkMatch(s1.answers, s1.explain, [46, 47, 48, 49, 50, 51], L, "sprachbausteine.teil1", false);
 
   const s2 = sb.teil2 || {};
   need(isStr(s2.situation), "sprachbausteine.teil2.situation missing");
   checkGapText(s2.text, [52, 53, 54, 55, 56, 57], "sprachbausteine.teil2");
-  len("sprachbausteine.teil2 text", words(s2.text), 160, 240);
+  len("sprachbausteine.teil2 text", words(s2.text), 120, 160);
   if (need(Array.isArray(s2.gaps) && s2.gaps.length === 6, "sprachbausteine.teil2.gaps: need 6")) {
     s2.gaps.forEach((g, i) => {
       const nr = 52 + i;
@@ -328,19 +347,38 @@ function checkTest(t) {
   need(Array.isArray(sc.checklist) && sc.checklist.length >= 3, "schreiben.checklist: need >= 3");
   for (const k of ["A", "B"]) {
     need(sc.modelAnswers && isStr(sc.modelAnswers[k]), `schreiben.modelAnswers.${k} missing`);
-    len(`schreiben modelAnswer ${k}`, words(sc.modelAnswers && sc.modelAnswers[k]), 150, 220);
+    len(`schreiben modelAnswer ${k}`, words(sc.modelAnswers && sc.modelAnswers[k]), 140, 180);
   }
 
   // ---- Sprechen
   const sp = t.sprechen || {};
   const p1 = sp.teil1 || {};
   if (need(Array.isArray(p1.topics) && p1.topics.length === 4, "sprechen.teil1.topics: need 4")) {
-    p1.topics.forEach((tp, i) => need(isStr(tp.title) && isStr(tp.hints), `sprechen.teil1.topics[${i}] title/hints missing`));
+    p1.topics.forEach((tp, i) => {
+      const w = `sprechen.teil1.topics[${i}]`;
+      need(isStr(tp.title) && isStr(tp.hints), `${w} title/hints missing`);
+      need(Array.isArray(tp.questions) && tp.questions.length === 3 && tp.questions.every(isStr), `${w}.questions: need 3 examiner questions`);
+      need(isStr(tp.modelMonologue), `${w}.modelMonologue missing`);
+      len(`${w}.modelMonologue`, words(tp.modelMonologue), 200, 260);
+    });
   }
-  need(Array.isArray(p1.examinerQuestions) && p1.examinerQuestions.length >= 4, "sprechen.teil1.examinerQuestions: need >= 4");
   need(Array.isArray(p1.usefulPhrases) && p1.usefulPhrases.length >= 5, "sprechen.teil1.usefulPhrases: need >= 5");
+  // Teil 1C: the partner's talk (audio), one question about an aspect of it, a model answer
+  const pa = p1.partner || {};
+  need(isStr(pa.topic), "sprechen.teil1.partner.topic missing");
+  checkScript(pa.script, "sprechen.teil1.partner.script", 3);
+  if (Array.isArray(pa.script)) {
+    need(new Set(pa.script.map((l) => l && l.s)).size === 1, "sprechen.teil1.partner.script: one speaker only");
+    len("sprechen.teil1.partner.script", scriptWords(pa.script), 150, 220);
+  }
+  need(isStr(pa.question), "sprechen.teil1.partner.question missing");
+  need(isStr(pa.modelAnswer), "sprechen.teil1.partner.modelAnswer missing");
+  len("sprechen.teil1.partner.modelAnswer", words(pa.modelAnswer), 40, 70);
   const p2 = sp.teil2 || {};
   need(Array.isArray(p2.prompts) && p2.prompts.length === 2, "sprechen.teil2.prompts: need 2");
+  need(Array.isArray(p2.modelReplies) && p2.modelReplies.length === (p2.prompts || []).length && p2.modelReplies.every(isStr),
+    "sprechen.teil2.modelReplies: need one model reply per prompt");
+  (p2.modelReplies || []).forEach((r, i) => len(`sprechen.teil2.modelReplies[${i}]`, words(r), 60, 100));
   need(Array.isArray(p2.usefulPhrases) && p2.usefulPhrases.length >= 5, "sprechen.teil2.usefulPhrases: need >= 5");
   const p3 = sp.teil3 || {};
   need(isStr(p3.situation) && isStr(p3.task), "sprechen.teil3 situation/task missing");

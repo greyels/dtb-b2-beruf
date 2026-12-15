@@ -3,72 +3,72 @@ window.DTB_TESTS.push({
   "id": "mt02",
   "title": "Modelltest 2",
   "sector": "Pflege und Gesundheit",
-  "summary": "Dieser Test spielt in Kliniken, Pflegediensten und Arztpraxen und behandelt Hygiene, Dienstpläne, Krankmeldung, Weiterbildung und Work-Life-Balance.",
+  "summary": "Ein Modelltest aus Pflege und Gesundheit: digitale Pflegedokumentation, Hygiene auf der Station, Krankmeldung und Wiedereingliederung, Kinderbetreuung im Schichtdienst, Dienstplan-App und Work-Life-Balance.",
   "lesen": {
     "teil1": {
-      "situation": "Sie lesen auf einem Online-Portal für Gesundheitsberufe kurze Artikel und möchten sie Kolleginnen und Kollegen empfehlen. Entscheiden Sie, welcher Text a-h zu welcher Person 1-5 passt.",
+      "situation": "Sie lesen im Newsletter eines Berufsverbands für Gesundheitsberufe kurze Texte und möchten sie Kolleginnen und Kollegen empfehlen. Entscheiden Sie, welcher Text a-h zu welcher Person 1-5 passt.",
       "persons": [
         {
           "nr": 1,
-          "text": "Dragana ist Pflegefachfrau auf einer Intensivstation. Sie möchte Auszubildende anleiten und sucht eine Weiterbildung, die sie neben ihrer Arbeit machen kann."
+          "text": "Dragana hat in Serbien Krankenpflege gelernt und möchte hier offiziell anerkannt werden."
         },
         {
           "nr": 2,
-          "text": "Kemal arbeitet allein in der ambulanten Pflege. Er hat oft Rückenschmerzen und möchte Patienten bewegen, ohne sich dabei zu überlasten."
+          "text": "Kemal arbeitet in Teilzeit und möchte wieder auf volle Stunden aufstocken."
         },
         {
           "nr": 3,
-          "text": "Svetlana arbeitet seit Kurzem nur noch nachts. Tagsüber findet sie kaum Ruhe und sucht Tipps für einen besseren Schlaf."
+          "text": "Svetlana pflegt ihren kranken Vater und braucht dafür eine Weile frei."
         },
         {
           "nr": 4,
-          "text": "Tobias leitet ein Pflegeteam. Bei der Verteilung der freien Tage gibt es oft Streit, und er sucht eine gerechtere Lösung."
+          "text": "Tobias fragt, ob das Umziehen vor dem Dienst bezahlt werden muss."
         },
         {
           "nr": 5,
-          "text": "Ines arbeitet am Empfang einer Hausarztpraxis. Sie möchte lernen, besser mit unfreundlichen und wütenden Patienten umzugehen."
+          "text": "Ines will sich mit einem ambulanten Pflegedienst selbstständig machen."
         }
       ],
       "texts": [
         {
           "key": "a",
-          "title": "Rückenschule am Schreibtisch",
-          "text": "Auch in der Klinikverwaltung klagen viele Beschäftigte über Rückenschmerzen. Schuld ist meistens das lange Sitzen am Bildschirm. Wir zeigen, wie Sie Stuhl und Monitor richtig einstellen, und stellen fünf einfache Übungen vor, die Sie in jeder Pause am Arbeitsplatz machen können. Dazu: Welche Kurse bezahlt die Krankenkasse?"
+          "title": "Fortbildung: Was wirklich zählt",
+          "text": "Praxisanleiterinnen müssen jedes Jahr 24 Stunden Fortbildung nachweisen. Doch nicht jedes Seminar wird offiziell anerkannt, auch wenn der Arbeitgeber es bezahlt hat. Entscheidend ist, dass es um Pädagogik geht. Wir zeigen, welche Angebote zählen und welche Bescheinigung Sie der Pflegedienstleitung vorlegen sollten."
         },
         {
           "key": "b",
-          "title": "Praxisanleitung: Weiterbildung neben dem Job",
-          "text": "Praxisanleiterinnen und Praxisanleiter begleiten Auszubildende im Stationsalltag und sind in jeder Einrichtung gefragt. Die Weiterbildung umfasst 300 Stunden und lässt sich berufsbegleitend absolvieren: Der Unterricht findet an zwei Tagen im Monat sowie online statt. Unsere Übersicht zeigt aktuelle Kurse in allen Bundesländern, die Kosten und mögliche Förderungen."
+          "title": "Der Weg zur deutschen Berufsurkunde",
+          "text": "Wer seine Qualifikation im Ausland erworben hat, braucht für die Tätigkeit als Pflegefachkraft eine Erlaubnis der zuständigen Landesbehörde. Oft fehlen einzelne Inhalte. Dann helfen eine Kenntnisprüfung oder ein Anpassungslehrgang. Welche Unterlagen müssen übersetzt werden, und wie lange dauert das Verfahren?"
         },
         {
           "key": "c",
-          "title": "Gut schlafen nach dem Nachtdienst",
-          "text": "Wer regelmäßig nachts arbeitet, kennt das Problem: Der Körper ist müde, aber am Tag kommt kein richtiger Schlaf. Eine Schlafmedizinerin erklärt, warum ein abgedunkeltes Zimmer, feste Schlafzeiten und ein leichtes Frühstück nach der Schicht helfen. Außerdem erfahren Sie, was Kaffee am Ende des Dienstes bewirkt und wann ein kurzer Mittagsschlaf sinnvoll ist."
+          "title": "Wenn Eltern Unterstützung benötigen",
+          "text": "Wer Mutter, Partner oder Kind zu Hause versorgt, kann sich bis zu sechs Monate ganz oder teilweise von der Arbeit freistellen lassen. Für kurze Notfälle gibt es zehn Tage mit Lohnersatz. Was gilt in kleinen Betrieben, und wie früh muss man es ankündigen?"
         },
         {
           "key": "d",
-          "title": "Studium Pflegemanagement: Der Weg in die Leitung",
-          "text": "Sie möchten eine Station oder einen ganzen Pflegedienst leiten? Der Bachelorstudiengang Pflegemanagement bereitet in sechs Semestern auf Führungsaufgaben vor: Personalplanung, Budget, Qualitätsmanagement. Das Studium findet in Vollzeit statt; ein Teil der Studierenden erhält ein Stipendium. Wir stellen drei Hochschulen vor und sagen, welche Voraussetzungen Bewerberinnen und Bewerber mitbringen müssen."
+          "title": "Pflegekräfte aus dem Ausland gewinnen",
+          "text": "Immer mehr Kliniken und ambulante Dienste stellen Fachkräfte aus Serbien, Indien oder den Philippinen ein. Bis ihr Abschluss offiziell anerkannt ist, arbeiten sie als Assistenzkräfte. Was müssen Arbeitgeber organisieren, damit die neuen Kolleginnen bleiben und sich schnell zurechtfinden?"
         },
         {
           "key": "e",
-          "title": "Bewegen statt heben",
-          "text": "Pflegekräfte im ambulanten Dienst arbeiten oft allein und ohne Hilfsmittel wie einen Patientenlifter. Das belastet den Rücken. Ein Kinästhetik-Trainer zeigt in kurzen Videos, wie man Patientinnen und Patienten im Bett oder beim Aufstehen unterstützt, ohne sie zu heben, und wie diese dabei selbst aktiv mithelfen. Die Techniken sind leicht zu lernen."
+          "title": "Zurück zum alten Umfang?",
+          "text": "Sie haben vor Jahren reduziert und möchten nun mehr Schichten übernehmen? Ob das klappt, hängt davon ab, ob die Reduzierung von Anfang an befristet war. Sonst muss der Betrieb Sie bei freien Vollzeitstellen nur bevorzugt berücksichtigen. Eine Juristin erklärt die Regeln."
         },
         {
           "key": "f",
-          "title": "Ruhig bleiben, wenn es laut wird",
-          "text": "Lange Wartezeiten, Sorgen um die eigene Gesundheit: Am Empfang von Arztpraxen treffen medizinische Fachangestellte immer öfter auf gereizte Patientinnen und Patienten. In unserem eintägigen Deeskalationstraining üben Sie, Konflikte früh zu erkennen, mit klarer Sprache zu reagieren und sich selbst zu schützen. Das Seminar wird in sechs Städten angeboten, auch als Schulung direkt in Ihrer Praxis."
+          "title": "Der eigene Betrieb: Gut vorbereitet starten",
+          "text": "Sie träumen von einer Firma, in der Sie die Regeln bestimmen? Bevor die ersten Patientinnen versorgt werden, brauchen Sie einen Businessplan, eine Zulassung der Kassen und genug Startkapital. Unser Gründungsseminar begleitet Sie Schritt für Schritt. Welche Förderung gibt es?"
         },
         {
           "key": "g",
-          "title": "Nachtzuschläge: Was steht Ihnen zu?",
-          "text": "Wer zwischen 20 und 6 Uhr arbeitet, bekommt nach vielen Tarifverträgen einen Zuschlag. Doch wie hoch ist er, und muss man darauf Steuern zahlen? Ein Fachanwalt für Arbeitsrecht erklärt die Regeln für Pflegekräfte in Kliniken und Heimen und zeigt, wie man die eigene Gehaltsabrechnung richtig liest und prüft."
+          "title": "Teilzeit in der Pflege: Chance für Arbeitgeber",
+          "text": "Viele Pflegekräfte arbeiten in Teilzeit, im ambulanten Pflegedienst ist es fast die Hälfte. Wer flexible Stunden und kurze Dienste anbietet, findet leichter Personal. Doch Vorsicht: Teilzeitkräfte erfahren wichtige Neuigkeiten oft zuletzt. So machen Sie es besser."
         },
         {
           "key": "h",
-          "title": "Dienstpläne ohne Ärger",
-          "text": "Wer arbeitet an Weihnachten, wer bekommt das freie Wochenende? In vielen Pflegeteams sorgt der Dienstplan immer wieder für Konflikte. Eine Stationsleitung aus Kassel berichtet, wie ihr Team gemeinsame Regeln aufgestellt hat: Wünsche werden nach einem Punktesystem verteilt, und alle können nachvollziehen, warum jemand frei bekommt. Mit Vorlagen zum Herunterladen."
+          "title": "Kittel an, Uhr läuft?",
+          "text": "Wer im Krankenhaus vorgeschriebene Schutzkleidung tragen muss, braucht dafür jeden Tag einige Minuten. Nach mehreren Gerichtsurteilen zählt diese Zeit in vielen Fällen zur Arbeitszeit und muss vergütet werden. Wie lange darf der Wechsel der Kleidung dauern, und was steht in Ihrem Tarifvertrag?"
         }
       ],
       "answers": {
@@ -79,11 +79,11 @@ window.DTB_TESTS.push({
         "5": "f"
       },
       "explain": {
-        "1": "Text b beschreibt eine Weiterbildung zur Praxisanleitung, die man „berufsbegleitend“ machen kann. Text d ist ein Vollzeitstudium für Leitungsaufgaben.",
-        "2": "Text e richtet sich an Pflegekräfte im ambulanten Dienst und zeigt, wie man Patienten bewegt, „ohne sie zu heben“. Text a ist für Büroarbeit am Bildschirm.",
-        "3": "Text c gibt Tipps für den Schlaf am Tag nach dem Nachtdienst. Text g geht nur um Geld (Nachtzuschläge).",
-        "4": "Text h zeigt, wie ein Team mit festen Regeln freie Tage fair verteilt („Dienstpläne ohne Ärger“).",
-        "5": "Text f ist ein Deeskalationstraining für medizinische Fachangestellte am Empfang mit „gereizten Patientinnen und Patienten“."
+        "1": "Dragana hat ihren Abschluss im Ausland gemacht. Text b erklärt, wie man dafür eine Erlaubnis als Pflegefachkraft bekommt. Text d richtet sich an Arbeitgeber.",
+        "2": "Kemal will von Teilzeit zurück zu mehr Stunden. Text e erklärt, wann man nach einer Reduzierung wieder mehr arbeiten darf.",
+        "3": "Svetlana betreut einen Angehörigen. Text c erklärt, dass man sich dafür bis zu sechs Monate freistellen lassen kann.",
+        "4": "Tobias fragt nach der Zeit für das Umziehen. Text h sagt, dass das Anziehen der Schutzkleidung oft Arbeitszeit ist und bezahlt werden muss.",
+        "5": "Ines will einen eigenen Pflegedienst gründen. Text f ist ein Seminar für die Gründung einer eigenen Firma. Text g ist für Arbeitgeber, die Personal suchen."
       }
     },
     "teil2": {
@@ -91,24 +91,12 @@ window.DTB_TESTS.push({
       "texts": [
         {
           "doc": {
-            "title": "Fort- und Weiterbildung im Kreisklinikum Talbach",
+            "title": "Aus dem Mitarbeiterhandbuch",
             "meta": [],
             "sections": [
               {
-                "heading": "Pflichtschulungen",
-                "text": "Für alle Beschäftigten in der Pflege gibt es jedes Jahr Pflichtschulungen, zum Beispiel zu Hygiene, Brandschutz und Reanimation. Die Termine finden Sie im Fortbildungskalender im Intranet. Bitte melden Sie sich über Ihre Stationsleitung an, damit die Teilnahme im Dienstplan berücksichtigt werden kann. Die Zeit für Pflichtschulungen gilt als Arbeitszeit. Findet eine Schulung an einem freien Tag statt, werden die Stunden Ihrem Arbeitszeitkonto gutgeschrieben."
-              },
-              {
-                "heading": "Interne Fortbildungen",
-                "text": "Darüber hinaus bietet unsere hauseigene Akademie zahlreiche freiwillige Kurse an, etwa zu Wundversorgung, Gesprächen mit Angehörigen oder Palliativpflege. Das aktuelle Programm erscheint zweimal im Jahr und liegt auch auf allen Stationen aus. Diese Kurse sind für Mitarbeitende kostenlos. Pro Jahr stehen jeder Vollzeitkraft fünf Fortbildungstage zur Verfügung; bei Teilzeit gilt ein entsprechender Anteil."
-              },
-              {
-                "heading": "Externe Fortbildungen",
-                "text": "Möchten Sie eine Veranstaltung außerhalb des Klinikums besuchen, stellen Sie bitte mindestens sechs Wochen vorher einen Antrag. Das Formular geben Sie bei Ihrer Stationsleitung ab. Sie leitet es mit ihrer Stellungnahme an die Pflegedirektion weiter. Ob und in welcher Höhe sich das Klinikum an den Kosten beteiligt, wird im Einzelfall entschieden. Bei teuren Weiterbildungen kann eine Rückzahlungsvereinbarung nötig sein: Wenn Sie das Klinikum kurz nach dem Abschluss verlassen, zahlen Sie einen Teil der Kosten zurück."
-              },
-              {
-                "heading": "Nachweis",
-                "text": "Bitte reichen Sie nach jeder Fortbildung die Teilnahmebescheinigung bei der Akademie ein. Nur so können wir Ihre Fortbildungsstunden vollständig erfassen und bei Bedarf bestätigen."
+                "heading": "Fortbildungen im Kreisklinikum",
+                "text": "Für alle Beschäftigten im Pflegedienst sind jährlich Pflichtschulungen zu Hygiene, Brandschutz und Reanimation vorgesehen. Die Termine werden im Fortbildungskalender im Intranet veröffentlicht. Die Anmeldung erfolgt über die Stationsleitung, damit die Teilnahme bei der Dienstplanung berücksichtigt werden kann. Fällt ein Termin auf einen dienstfreien Tag, werden die Stunden dem Arbeitszeitkonto gutgeschrieben.\n\nDarüber hinaus bietet die hauseigene Akademie freiwillige Kurse an, etwa zur Wundversorgung, zur Palliativpflege oder zu Gesprächen mit Angehörigen. Diese Kurse sind für Mitarbeitende kostenlos. Pro Kalenderjahr stehen Vollzeitbeschäftigten fünf Fortbildungstage zur Verfügung; für Teilzeitkräfte gilt ein entsprechender Anteil.\n\nFür Veranstaltungen außerhalb des Hauses ist ein schriftlicher Antrag erforderlich. Das Formular ist bei der Stationsleitung abzugeben, die es mit ihrer Stellungnahme an die Pflegedirektion weiterleitet. Anträge für das zweite Halbjahr müssen bis zum 31. März vorliegen, Anträge für das erste Halbjahr bis zum 30. September des Vorjahres. Ob und in welcher Höhe sich das Klinikum an den Kosten beteiligt, wird im Einzelfall entschieden. Bei kostenintensiven Weiterbildungen kann eine Rückzahlungsvereinbarung erforderlich sein.\n\nNach jeder Fortbildung, ob intern oder extern, ist die Teilnahmebescheinigung bei der Akademie einzureichen. Nur so können die Fortbildungsstunden vollständig erfasst und bei Bedarf, zum Beispiel für die Praxisanleitung, bestätigt werden."
               }
             ]
           },
@@ -116,44 +104,32 @@ window.DTB_TESTS.push({
             {
               "nr": 6,
               "type": "rf",
-              "text": "Wer an einem freien Tag an einer Pflichtschulung teilnimmt, bekommt die Stunden gutgeschrieben.",
+              "text": "Auch eine Pflichtschulung an einem dienstfreien Tag zählt als Arbeitszeit.",
               "answer": true,
-              "explain": "Im Text steht: „Findet eine Schulung an einem freien Tag statt, werden die Stunden Ihrem Arbeitszeitkonto gutgeschrieben.“ Die Aussage ist richtig."
+              "explain": "Im Text steht: Fällt ein Termin auf einen dienstfreien Tag, werden die Stunden dem Arbeitszeitkonto gutgeschrieben. Die Aussage ist also richtig."
             },
             {
               "nr": 7,
               "type": "mc",
-              "text": "Für eine externe Fortbildung ...",
+              "text": "Ein Antrag auf eine externe Fortbildung",
               "options": {
-                "a": "meldet man sich direkt bei der Akademie an.",
-                "b": "muss man den Antrag rechtzeitig über die Stationsleitung stellen.",
-                "c": "übernimmt das Klinikum immer die gesamten Kosten."
+                "a": "ist direkt bei der hauseigenen Akademie einzureichen.",
+                "b": "geht zuerst an die Leitung der eigenen Station.",
+                "c": "führt immer dazu, dass das Klinikum die Kosten übernimmt."
               },
               "answer": "b",
-              "explain": "Der Antrag muss „mindestens sechs Wochen vorher“ gestellt und bei der Stationsleitung abgegeben werden. Über die Kosten wird „im Einzelfall“ entschieden, also ist c falsch."
+              "explain": "Im Text steht: Das Formular ist bei der Stationsleitung abzugeben, die es an die Pflegedirektion weiterleitet. Bei der Akademie reicht man nur die Teilnahmebescheinigung ein, und über die Kosten wird im Einzelfall entschieden. Deshalb ist b richtig."
             }
           ]
         },
         {
           "doc": {
-            "title": "Krankmeldung - so gehen Sie vor",
+            "title": "Intranet: Personal und Organisation",
             "meta": [],
             "sections": [
               {
-                "heading": "Wenn Sie krank sind",
-                "text": "Sind Sie krank und können nicht zum Dienst kommen, rufen Sie bitte so früh wie möglich, spätestens aber eine Stunde vor Dienstbeginn, auf Ihrer Station an. Wenn niemand abnimmt, versuchen Sie es bitte nach einigen Minuten noch einmal. Nachts und am Wochenende erreichen Sie die diensthabende Pflegekoordination unter der Nummer 2200. Eine Nachricht per SMS oder Messenger reicht nicht aus, denn die Station muss sofort reagieren und eine Vertretung finden können. Sagen Sie bitte auch, wie lange Sie voraussichtlich fehlen werden. Über Ihre Diagnose müssen Sie keine Auskunft geben."
-              },
-              {
-                "heading": "Ärztliche Bescheinigung",
-                "text": "Dauert die Arbeitsunfähigkeit länger als drei Kalendertage, müssen Sie spätestens am vierten Tag eine Ärztin oder einen Arzt aufsuchen. Die Krankschreibung wird elektronisch an Ihre Krankenkasse übermittelt, und die Personalabteilung ruft sie dort ab. Einen Papierausdruck müssen Sie deshalb nicht mehr abgeben. Wird die Krankschreibung verlängert, informieren Sie Ihre Station bitte selbst über das neue voraussichtliche Ende."
-              },
-              {
-                "heading": "Krank während des Dienstes",
-                "text": "Fühlen Sie sich während der Arbeit krank, sprechen Sie zuerst mit der Schichtleitung. Sie organisiert eine Vertretung und trägt Ihre Abmeldung in das Zeiterfassungssystem ein. Bitte gehen Sie nicht ohne Absprache nach Hause."
-              },
-              {
-                "heading": "Nach der Rückkehr",
-                "text": "Waren Sie innerhalb von zwölf Monaten länger als sechs Wochen arbeitsunfähig, bietet Ihnen das Klinikum ein Gespräch zum betrieblichen Eingliederungsmanagement an. Darin überlegen wir gemeinsam mit Ihnen, wie wir Ihren Arbeitsplatz so gestalten können, dass Sie gesund bleiben. Die Teilnahme ist freiwillig."
+                "heading": "Krankmeldung und Arbeitsunfähigkeit",
+                "text": "Im Falle einer Erkrankung ist die eigene Station so früh wie möglich, spätestens jedoch eine Stunde vor Dienstbeginn, telefonisch zu informieren. Nachts sowie an Wochenenden und Feiertagen ist die diensthabende Pflegekoordination unter der Durchwahl 2200 zu erreichen. Meldungen per SMS oder über Messenger-Dienste werden nicht akzeptiert, da die Station kurzfristig für Ersatz sorgen muss. Anzugeben ist die voraussichtliche Dauer der Abwesenheit; Angaben zur Diagnose sind nicht erforderlich.\n\nDauert die Arbeitsunfähigkeit länger als drei Kalendertage, ist sie spätestens am darauffolgenden Arbeitstag ärztlich feststellen zu lassen. Bei gesetzlich Versicherten übermittelt die Praxis die Daten elektronisch an die Krankenkasse, wo sie von der Personalabteilung abgerufen werden. Die Abgabe eines Papierausdrucks ist in diesem Fall nicht mehr notwendig. Wird die Krankschreibung verlängert, ist die Station über das neue voraussichtliche Ende zu informieren.\n\nWer während des Dienstes erkrankt, hat sich vor dem Verlassen der Station bei der Schichtleitung abzumelden. Diese organisiert eine Vertretung und trägt die Abmeldung in das Zeiterfassungssystem ein.\n\nWaren Beschäftigte innerhalb von zwölf Monaten insgesamt länger als sechs Wochen arbeitsunfähig, wird ihnen ein Gespräch zum betrieblichen Eingliederungsmanagement angeboten. Ziel ist es, gemeinsam Wege zu finden, wie der Arbeitsplatz gesundheitsgerecht gestaltet werden kann. Die Teilnahme ist freiwillig."
               }
             ]
           },
@@ -161,81 +137,81 @@ window.DTB_TESTS.push({
             {
               "nr": 8,
               "type": "rf",
-              "text": "Eine Krankmeldung per SMS an die Station ist ausreichend.",
+              "text": "Man kann sich auch mit einer kurzen Textnachricht an die Station krankmelden.",
               "answer": false,
-              "explain": "Im Text steht: „Eine Nachricht per SMS oder Messenger reicht nicht aus.“ Man muss anrufen. Die Aussage ist falsch."
+              "explain": "Im Text steht: Meldungen per SMS oder über Messenger-Dienste werden nicht akzeptiert. Man muss die Station anrufen. Die Aussage ist falsch."
             },
             {
               "nr": 9,
               "type": "mc",
-              "text": "Wer sich während des Dienstes krank fühlt, ...",
+              "text": "Beschäftigte, die sich im Laufe einer Schicht krank fühlen,",
               "options": {
-                "a": "spricht zuerst mit der Schichtleitung.",
-                "b": "meldet sich in der Personalabteilung ab.",
-                "c": "darf sofort nach Hause gehen."
+                "a": "dürfen erst gehen, wenn die verantwortliche Person ihrer Schicht Bescheid weiß.",
+                "b": "tragen ihre Abmeldung selbst in das Zeiterfassungssystem ein.",
+                "c": "rufen die Pflegekoordination unter der Durchwahl 2200 an."
               },
               "answer": "a",
-              "explain": "Im Text steht: „sprechen Sie zuerst mit der Schichtleitung“. Man soll „nicht ohne Absprache nach Hause“ gehen, also ist c falsch."
+              "explain": "Im Text steht: Wer während des Dienstes erkrankt, hat sich vor dem Verlassen der Station bei der Schichtleitung abzumelden. Die Schichtleitung trägt die Abmeldung ein, und die Nummer 2200 gilt nachts und am Wochenende. Deshalb ist a richtig."
             }
           ]
         }
       ]
     },
     "teil3": {
-      "situation": "Sie lesen in einem Forum für Pflegekräfte Fragen und Antworten. Welche Antwort a-f passt zu welcher Frage 10-13? Für eine Frage gibt es keine passende Antwort. Markieren Sie dann „x“.",
-      "forumTitle": "Forum: Pflegealltag - Kolleginnen und Kollegen helfen sich",
+      "situation": "Sie lesen in einem Forum für Pflegekräfte zum Thema Krankheit Fragen und Antworten. Welche Antwort a-f passt zu welcher Frage 10-13? Für eine Frage gibt es keine passende Antwort. Markieren Sie dann x.",
+      "forumTitle": "Forum: Krank im Job - was gilt?",
       "questions": [
         {
           "nr": 10,
           "author": "Martina",
-          "text": "Ich arbeite in Teilzeit mit 25 Stunden auf einer chirurgischen Station. Fast jede Woche ruft meine Stationsleitung an meinem freien Tag an und fragt, ob ich einspringen kann. Ich sage meistens Ja, weil ich das Team nicht allein lassen will. Aber ich bin inzwischen ziemlich erschöpft. Muss ich eigentlich jedes Mal kommen?"
+          "text": "Mein Sohn hat seit heute Nacht hohes Fieber und darf nicht in die Kita. Mein Mann ist die ganze Woche auf Dienstreise, und ich habe morgen Frühdienst auf der Station. Muss ich jetzt Urlaub nehmen, damit ich zu Hause bleiben kann?"
         },
         {
           "nr": 11,
-          "author": "Paul",
-          "text": "Ich bin Gesundheits- und Krankenpfleger in Vollzeit an einer Uniklinik. Ein Bekannter hat mir angeboten, an zwei Samstagen im Monat in seiner Physiotherapiepraxis am Empfang auszuhelfen. Das Geld könnte ich gut gebrauchen. Muss ich meinen Arbeitgeber vorher um Erlaubnis fragen, oder ist das meine Privatsache?"
+          "author": "Jannik",
+          "text": "Ich habe vor sechs Wochen in einem neuen Pflegeheim angefangen und bin noch in der Probezeit. Jetzt habe ich mir beim Umlagern einer Bewohnerin den Rücken verletzt und bin zwei Wochen krankgeschrieben. Darf man mir deswegen kündigen?"
         },
         {
           "nr": 12,
-          "author": "Aylin",
-          "text": "Ich bin seit drei Jahren Pflegefachfrau in einem Pflegeheim. Besonders interessiert mich die Versorgung von chronischen Wunden. Deshalb überlege ich, eine Weiterbildung zur Wundexpertin zu machen. Hat jemand Erfahrung damit? Wie lange dauert so ein Kurs, und muss ich ihn selbst bezahlen?"
+          "author": "Lennart",
+          "text": "Nach meiner Knieoperation war ich zehn Wochen krankgeschrieben. Meine Ärztin schlägt vor, dass ich nicht sofort wieder voll arbeite, sondern erst einmal mit vier Stunden am Tag anfange. Ist so etwas überhaupt möglich, und wer bezahlt mich in dieser Zeit?"
         },
         {
           "nr": 13,
-          "author": "Lukas",
-          "text": "In unserem Team wird viel über andere geredet, vor allem über eine neue Kollegin aus den Philippinen. Man sagt, sie arbeite zu langsam. Ich finde das unfair, denn sie arbeitet sehr sorgfältig. Ich möchte ihr helfen, aber keinen Streit mit dem ganzen Team anfangen. Was würdet ihr tun?"
+          "author": "Hauke",
+          "text": "Ich bin diese Woche mit einer Bronchitis krankgeschrieben. Am Samstag heiratet meine Schwester, und ich würde gern wenigstens zur Trauung und zum Essen gehen. Eine Kollegin sagt, dann riskiere ich meinen Job. Muss ich wirklich die ganze Zeit zu Hause bleiben?"
         }
       ],
       "posts": [
         {
           "key": "a",
-          "author": "Claudia",
-          "text": "Ich würde zuerst mit der neuen Kollegin selbst sprechen und sie fragen, wie es ihr geht. Oft hilft es schon, wenn jemand im Team zeigt, dass er auf ihrer Seite steht. Wenn wieder schlecht über sie geredet wird, kannst du ruhig sagen, dass du sie anders erlebst, ohne andere anzugreifen. Wird es schlimmer, sollte die Stationsleitung davon erfahren."
+          "author": "Tamara",
+          "text": "Arbeitsunfähig heißt nicht, dass man im Bett liegen muss. Erlaubt ist alles, was die Genesung nicht verzögert. Ein paar Stunden auf einer Familienfeier sind meistens kein Problem. Tanzen bis drei Uhr nachts würde ich aber lassen, sonst wird es schwierig, das zu erklären."
         },
         {
           "key": "b",
-          "author": "Sabine",
-          "text": "Grundsätzlich bist du nicht verpflichtet, an deinem freien Tag einzuspringen, außer in einem echten Notfall. Bei Teilzeit gilt das besonders, denn du hast ja bewusst weniger Stunden vereinbart. Du darfst also auch mal Nein sagen. Sprich am besten offen mit deiner Leitung und sag ihr, wie oft du realistisch helfen kannst. Wenn das nichts ändert, kennt der Betriebsrat die Regeln in eurem Haus."
+          "author": "Ursula",
+          "text": "Nein, dafür sind deine freien Tage nicht gedacht. Lass dir in der Praxis eine Bescheinigung für dein Kind geben. Gesetzlich Versicherte haben pro Elternteil mehrere Tage im Jahr Anspruch auf Kinderkrankengeld. Das zahlt die Krankenkasse, nicht der Arbeitgeber. Melde dich aber sofort im Dienstplanbüro ab."
         },
         {
           "key": "c",
           "author": "Renate",
-          "text": "Ich habe den Basiskurs zur Wundexpertin vor zwei Jahren gemacht. Er dauert etwa 56 Unterrichtsstunden, dazu kommen ein Praktikum und eine Prüfung. Danach musst du jedes Jahr acht Stunden Fortbildung nachweisen, sonst verliert das Zertifikat seine Gültigkeit. Bei mir hat der Arbeitgeber die Kosten übernommen, weil das Heim eine Fachkraft für Wunden brauchte. Sprich einfach mit deiner Pflegedienstleitung."
+          "text": "Das nennt sich stufenweise Wiedereingliederung. Ich habe das nach meiner Bandscheiben-OP gemacht: zuerst halbe Tage, später sechs Stunden, am Ende volle Dienste. Den Plan dafür sprechen Praxis, Betrieb und du gemeinsam ab. Gehalt gibt es in der Phase nicht, aber die Kasse zahlt weiter Krankengeld."
         },
         {
           "key": "d",
           "author": "Mehmet",
-          "text": "Ich bin noch in der Probezeit und habe gemerkt, dass die Stelle nicht zu mir passt. Zum Glück beträgt die Kündigungsfrist in der Probezeit nur zwei Wochen. Trotzdem habe ich zuerst mit meiner Stationsleitung gesprochen, bevor ich die Kündigung abgegeben habe. Das Gespräch war fair, und wir haben uns freundlich getrennt. Mein Rat: Immer erst reden, dann schriftlich kündigen."
+          "text": "In Betrieben mit mehr als zehn Beschäftigten ist man nach einem halben Jahr gut geschützt. Dann darf man wegen einer Krankheit nur kündigen, wenn jemand sehr oft oder sehr lange fehlt und keine Besserung zu erwarten ist. Bei uns wurde einer Kollegin nach zwölf Jahren gekündigt, weil sie drei Jahre lang immer wieder monatelang gefehlt hat."
         },
         {
           "key": "e",
           "author": "Dirk",
-          "text": "Ich arbeite seit einem Jahr neben meiner Teilzeitstelle für eine Zeitarbeitsfirma in der Pflege. Die Bezahlung ist deutlich besser, und ich kann selbst bestimmen, an welchen Tagen ich arbeite. Allerdings bin ich jedes Mal in einem anderen Haus und muss mich immer wieder neu einarbeiten. Das ist anstrengend. Ob sich das lohnt, muss jede und jeder selbst entscheiden."
+          "text": "Wer krankgeschrieben ist, muss den gelben Schein nicht mehr selbst abgeben. Die Praxis meldet die Krankschreibung elektronisch an die Krankenkasse, und der Arbeitgeber ruft sie dort ab. Krank melden musst du dich aber trotzdem am ersten Tag vor Dienstbeginn, am besten telefonisch."
         },
         {
           "key": "f",
-          "author": "Jens",
-          "text": "Ein Tipp für alle, die kündigen wollen: Lasst euch unbedingt ein qualifiziertes Arbeitszeugnis ausstellen und lest es genau. Formulierungen wie „Sie hat sich bemüht“ sind in Wahrheit keine gute Bewertung. Wenn euch etwas seltsam vorkommt, fragt beim Betriebsrat oder bei der Gewerkschaft nach. Dort kann man das Zeugnis prüfen und sagen, ob ihr eine Korrektur verlangen solltet."
+          "author": "Sönke",
+          "text": "Bei Fieber darf mein Sohn auch nie in die Kita, und mein Mann ist oft auf Dienstreise. Deshalb habe ich mit der Station vereinbart, dass ich nur noch Spätdienste mache. Dann kann meine Mutter vormittags aufpassen. Fragt doch mal, ob so ein fester Dienstplan bei euch auch geht."
         }
       ],
       "answers": {
@@ -245,62 +221,58 @@ window.DTB_TESTS.push({
         "13": "a"
       },
       "explain": {
-        "10": "Sabine (b) erklärt, dass man an freien Tagen nur in einem echten Notfall einspringen muss und auch „Nein sagen“ darf.",
-        "11": "Keine Antwort sagt, ob man für einen Nebenjob den Arbeitgeber fragen muss. Dirk (e) beschreibt nur seine Erfahrungen mit Zeitarbeit, nicht die Erlaubnis. Deshalb x.",
-        "12": "Renate (c) nennt die Dauer des Kurses (56 Unterrichtsstunden) und sagt, dass der Arbeitgeber die Kosten übernehmen kann.",
-        "13": "Claudia (a) rät, mit der neuen Kollegin zu sprechen, sie im Team zu unterstützen und bei Bedarf die Stationsleitung zu informieren."
+        "10": "Ursula schreibt: Mit einer Bescheinigung aus der Praxis gibt es Kinderkrankengeld von der Krankenkasse, Urlaub ist dafür nicht gedacht. Deshalb passt b.",
+        "11": "Keine Antwort passt. Mehmet (d) schreibt auch über Kündigung wegen Krankheit, aber nur für Beschäftigte, die schon länger als ein halbes Jahr in einem größeren Betrieb arbeiten. Jannik ist noch in der Probezeit. Deshalb x.",
+        "12": "Renate beschreibt die stufenweise Wiedereingliederung: erst halbe Tage, dann mehr. In dieser Zeit zahlt die Kasse Krankengeld. Das beantwortet beide Fragen von Lennart. Deshalb passt c.",
+        "13": "Tamara schreibt: Arbeitsunfähig heißt nicht, dass man im Bett liegen muss, ein paar Stunden auf einer Familienfeier sind meistens kein Problem. Deshalb passt a."
       }
     },
     "teil4": {
-      "situation": "Sie haben eine Stelle bei einem ambulanten Pflegedienst angetreten. Lesen Sie die Dienstanweisung zur Hygiene und lösen Sie die Aufgaben 14-18. Welche Antwort (a, b oder c) passt am besten?",
+      "situation": "Sie arbeiten als Pflegefachkraft auf Station 4B. Sie lesen das Protokoll der letzten Stationsbesprechung. Welche Lösung (a, b oder c) ist richtig?",
       "doc": {
-        "title": "Dienstanweisung: Hygiene im ambulanten Einsatz",
+        "title": "Protokoll der Stationsbesprechung Station 4B (Innere Medizin)",
         "meta": [
           [
-            "Einrichtung",
-            "Ambulanter Pflegedienst Haselbach GmbH"
+            "Datum",
+            "12. Februar, 14:00-15:15 Uhr"
           ],
           [
-            "Gültig ab",
-            "1. Januar"
+            "Ort",
+            "Aufenthaltsraum Station 4B"
           ],
           [
-            "Erstellt von",
-            "Ewa Kowalczyk, hygienebeauftragte Pflegefachkraft"
+            "Protokoll",
+            "AF"
           ],
           [
-            "Freigegeben von",
-            "Rüdiger Hamann, Pflegedienstleitung"
+            "Anwesend",
+            "Claudia Behrens (CB, Stationsleitung), Andreas Fuchs (AF, stellvertretende Stationsleitung), Dr. Miriam Sahin (MS, Oberärztin), Ewa Kowalczyk (EK, Praxisanleiterin), Lukas Hartmann (LH, Pflegefachkraft), Ingrid Seifert (IS, Pflegefachkraft), Yusuf Aydın (YA, Pflegeexperte Wundmanagement)"
           ]
         ],
         "sections": [
           {
-            "heading": "1. Ziel und Geltungsbereich",
-            "text": "Diese Dienstanweisung soll unsere Klientinnen und Klienten sowie alle Mitarbeitenden vor Infektionen schützen. Sie ergänzt den allgemeinen Hygieneplan und ist für alle Pflege- und Betreuungskräfte verbindlich. Neue Mitarbeitende bestätigen in ihrer ersten Arbeitswoche mit ihrer Unterschrift, dass sie die Anweisung gelesen haben. Bei Fragen wenden Sie sich an die Hygienebeauftragte."
+            "heading": "TOP 1: Begrüßung und Genehmigung des letzten Protokolls",
+            "text": "CB begrüßt die Anwesenden, besonders YA, der seit Februar als Pflegeexperte für Wundmanagement im Haus arbeitet und künftig regelmäßig an den Besprechungen teilnimmt. Das Protokoll der letzten Besprechung wird mit einer Korrektur genehmigt: Die Reanimationsübung findet am 4. März statt, nicht am 4. April. Da MS um 14:40 Uhr zu einer Visite muss, wird TOP 3 vor TOP 2 besprochen."
           },
           {
-            "heading": "2. Händedesinfektion",
-            "text": "Die Händedesinfektion ist die wichtigste Maßnahme gegen die Übertragung von Keimen. Desinfizieren Sie Ihre Hände vor und nach jedem direkten Kontakt mit Klientinnen und Klienten, vor dem Richten von Medikamenten, vor dem Anziehen und nach dem Ausziehen von Handschuhen sowie nach jedem Kontakt mit Körperflüssigkeiten. Das Mittel muss mindestens 30 Sekunden einwirken. Hände waschen mit Seife ist nur nötig, wenn die Hände sichtbar verschmutzt sind."
+            "heading": "TOP 2: Dienstplan-App",
+            "text": "AF stellt die neue Dienstplan-App vor, die ab April im ganzen Haus eingesetzt wird. Alle Pflegekräfte können dort bis zum 10. des Vormonats ihre Wunschdienste und freien Tage eintragen. Die Wünsche werden nach Möglichkeit berücksichtigt, eine Garantie gibt es aber nicht. Auch kurzfristige Tauschwünsche werden über die App gestellt. Ein Tausch gilt erst, wenn die Stationsleitung ihn bestätigt hat. LH fragt, ob man die App auf dem privaten Handy installieren muss. Das ist freiwillig; im Stationszimmer steht dafür ein Tablet zur Verfügung. Die Schulungen übernimmt AF im März in kleinen Gruppen."
           },
           {
-            "heading": "3. Schmuck, Fingernägel und Dienstkleidung",
-            "text": "Während des Dienstes dürfen an Händen und Unterarmen keine Ringe, Uhren oder Armbänder getragen werden. Fingernägel sind kurz und unlackiert, künstliche Nägel sind nicht erlaubt. Die Dienstkleidung stellt der Pflegedienst. Sie wird von einer Vertragswäscherei gewaschen und darf nicht zu Hause gewaschen werden. Getragene Kleidung geben Sie im Wäschesack in der Zentrale ab. Zwischen den Einsätzen tragen Sie Dienstkleidung. Den Weg von Ihrer Wohnung zur Zentrale legen Sie jedoch in privater Kleidung zurück."
+            "heading": "TOP 3: Sturzprävention",
+            "text": "MS berichtet, dass die Zahl der Stürze auf der Station im letzten Halbjahr gestiegen ist, vor allem nachts und bei Patientinnen und Patienten über 80 Jahre. Ab dem 1. März wird deshalb bei jeder Aufnahme das Sturzrisiko mit einem einheitlichen Bogen eingeschätzt. Bei hohem Risiko werden ein Niedrigbett und eine Sensormatte eingesetzt, die beim Aufstehen ein Signal gibt. Die Station erhält zunächst vier Sensormatten; weitere werden bestellt, wenn sich die Matten bewähren. Beschluss: Die Einschätzung übernimmt die aufnehmende Pflegekraft, nicht der ärztliche Dienst. Die Sturzprotokolle wertet IS einmal im Quartal aus."
           },
           {
-            "heading": "4. Handschuhe und Schutzkittel",
-            "text": "Einmalhandschuhe tragen Sie bei jedem möglichen Kontakt mit Körperflüssigkeiten, Wunden oder Schleimhäuten. Handschuhe werden nach jeder Tätigkeit gewechselt und dürfen nicht desinfiziert und weiterverwendet werden. Bei Klientinnen und Klienten mit multiresistenten Erregern, zum Beispiel MRSA, tragen Sie zusätzlich einen Einmal-Schutzkittel. Dieser wird direkt nach dem Einsatz im Haushalt in einem verschlossenen Müllbeutel entsorgt. Eine erneute Verwendung, auch beim nächsten Besuch derselben Person, ist nicht erlaubt."
+            "heading": "TOP 4: Praxisanleitung der Auszubildenden",
+            "text": "EK berichtet, dass im April drei neue Auszubildende auf die Station kommen. Jede und jeder Auszubildende bekommt eine feste Ansprechperson aus dem Team. Die vorgeschriebene Praxisanleitung von zehn Prozent der Einsatzzeit wurde im letzten Jahr nicht immer erreicht, weil Anleitungen bei Personalmangel ausgefallen sind. Deshalb werden die Anleitungszeiten ab sofort fest im Dienstplan eingetragen. Sie dürfen nur in Notfällen verschoben werden. EK erstellt bis Ende März einen Einarbeitungsplan für die ersten zwei Wochen. Wer gern Ansprechperson werden möchte, meldet sich bei EK."
           },
           {
-            "heading": "5. Pflegetasche",
-            "text": "Stellen Sie die Pflegetasche nie auf den Boden oder auf das Bett, sondern auf eine saubere, abwischbare Fläche oder auf eine Einmalunterlage. Nehmen Sie Material erst nach der Händedesinfektion heraus. Jede Pflegekraft reinigt ihre Tasche einmal pro Woche innen und außen mit Desinfektionstüchern und trägt dies in die Checkliste ein. Die Hygienebeauftragte kontrolliert die Checklisten einmal im Quartal."
+            "heading": "TOP 5: Informationsnachmittag für Angehörige",
+            "text": "CB schlägt vor, zweimal im Jahr einen Informationsnachmittag für Angehörige anzubieten, zum Beispiel zu den Themen Entlassung nach Hause und Antrag auf einen Pflegegrad. Der Sozialdienst hat bereits Unterstützung zugesagt. Da noch unklar ist, welcher Raum genutzt werden kann und wer die Einladungen verschickt, wird die Planung auf die nächste Besprechung vertagt. Als möglicher Zeitraum wird der Mai genannt. MS bietet an, bei der ersten Veranstaltung einen kurzen Vortrag über Medikamente nach der Entlassung zu halten. LH sammelt bis dahin Themenwünsche von Patientinnen, Patienten und Angehörigen."
           },
           {
-            "heading": "6. Stich- und Schnittverletzungen",
-            "text": "Haben Sie sich an einer benutzten Kanüle oder Lanzette verletzt, lassen Sie die Wunde kurz bluten und desinfizieren Sie sie gründlich. Informieren Sie sofort die Pflegedienstleitung, außerhalb der Bürozeiten über das Bereitschaftshandy. Weil es sich um einen Arbeitsunfall handelt, müssen Sie sich noch am selben Tag bei einer Durchgangsärztin oder einem Durchgangsarzt vorstellen. Ein Besuch in Ihrer Hausarztpraxis reicht nicht aus."
-          },
-          {
-            "heading": "7. Schulungen",
-            "text": "Alle Mitarbeitenden nehmen einmal im Jahr an einer Hygieneschulung teil. Die Termine werden zusammen mit dem Dienstplan bekannt gegeben. Wer an der Schulung nicht teilnehmen kann, holt sie innerhalb von drei Monaten nach. Die Teilnahme wird in der Personalakte vermerkt."
+            "heading": "TOP 6: Sonstiges",
+            "text": "IS weist darauf hin, dass der Medikamentenkühlschrank im Stationszimmer seit Tagen zu warm ist. Die Haustechnik ist informiert. Bis zur Reparatur werden die Medikamente auf der Nachbarstation 4A gelagert. Die Temperatur wird weiterhin zweimal täglich dokumentiert. AF erinnert daran, dass Fortbildungsanträge für das zweite Halbjahr bis zum 31. März bei der Stationsleitung abgegeben werden müssen. YA bietet an, neue Kolleginnen und Kollegen in die Dokumentation von Wunden einzuführen. Die nächste Besprechung findet am 12. März statt."
           }
         ]
       },
@@ -308,379 +280,394 @@ window.DTB_TESTS.push({
         {
           "nr": 14,
           "type": "mc",
-          "text": "Die Hände müssen desinfiziert werden, ...",
+          "text": "Die Dienstplan-App ...",
           "options": {
-            "a": "auch bevor man Handschuhe anzieht.",
-            "b": "nur wenn sie sichtbar schmutzig sind.",
-            "c": "immer zusätzlich zum Waschen mit Seife."
+            "a": "muss von allen Pflegekräften auf dem privaten Handy installiert werden.",
+            "b": "ermöglicht Dienstwechsel unter Kolleginnen und Kollegen, wenn die Leitung zustimmt.",
+            "c": "sorgt dafür, dass alle Wünsche der Pflegekräfte erfüllt werden."
           },
-          "answer": "a",
-          "explain": "In Punkt 2 steht: „vor dem Anziehen und nach dem Ausziehen von Handschuhen“. Waschen mit Seife ist nur bei sichtbarem Schmutz nötig, also sind b und c falsch."
+          "answer": "b",
+          "explain": "Unter TOP 2 steht: „Auch kurzfristige Tauschwünsche werden über die App gestellt. Ein Tausch gilt erst, wenn die Stationsleitung ihn bestätigt hat.“ Das private Handy ist freiwillig, und es gibt keine Garantie für Wünsche. Deshalb ist b richtig."
         },
         {
           "nr": 15,
           "type": "mc",
-          "text": "Was gilt für die Dienstkleidung?",
+          "text": "Frau Dr. Sahin ...",
           "options": {
-            "a": "Man darf sie auch auf dem Weg von der Wohnung zur Zentrale tragen.",
-            "b": "Die Mitarbeitenden waschen sie selbst zu Hause.",
-            "c": "Sie wird von einer externen Wäscherei gewaschen."
+            "a": "hat vier Sensormatten für die Station bestellt.",
+            "b": "schätzt bei jeder Aufnahme das Sturzrisiko ein.",
+            "c": "hat festgestellt, dass in letzter Zeit mehr Patienten gefallen sind."
           },
           "answer": "c",
-          "explain": "In Punkt 3 steht: „Sie wird von einer Vertragswäscherei gewaschen und darf nicht zu Hause gewaschen werden.“ Den Weg zur Zentrale macht man in privater Kleidung."
+          "explain": "Frau Dr. Sahin ist laut Teilnehmerliste MS. Unter TOP 3 steht: „MS berichtet, dass die Zahl der Stürze ... gestiegen ist.“ Die Einschätzung macht die Pflegekraft. Deshalb ist c richtig."
         },
         {
           "nr": 16,
           "type": "mc",
-          "text": "Bei Klientinnen und Klienten mit MRSA ...",
+          "text": "Die Anleitung der Auszubildenden ...",
           "options": {
-            "a": "trägt man einen Schutzkittel statt Handschuhen.",
-            "b": "bleibt der Schutzkittel bis zum nächsten Besuch in der Wohnung.",
-            "c": "wird der Schutzkittel nach dem Einsatz im Haushalt entsorgt."
+            "a": "bekommt in Zukunft feste Zeiten in der Schichtplanung.",
+            "b": "hat im letzten Jahr immer zehn Prozent der Einsatzzeit umfasst.",
+            "c": "darf ausfallen, wenn zu wenig Personal da ist."
           },
-          "answer": "c",
-          "explain": "In Punkt 4 steht: Der Kittel „wird direkt nach dem Einsatz im Haushalt in einem verschlossenen Müllbeutel entsorgt“. Man trägt ihn „zusätzlich“ zu den Handschuhen."
+          "answer": "a",
+          "explain": "Unter TOP 4 steht: „Deshalb werden die Anleitungszeiten ab sofort fest im Dienstplan eingetragen.“ Verschoben werden dürfen sie nur in Notfällen. Deshalb ist a richtig."
         },
         {
           "nr": 17,
           "type": "mc",
-          "text": "Die Pflegetasche ...",
+          "text": "Der Informationsnachmittag für Angehörige ...",
           "options": {
-            "a": "darf nicht auf das Bett gestellt werden.",
-            "b": "wird jede Woche von der Hygienebeauftragten gereinigt.",
-            "c": "muss nach jedem Einsatz desinfiziert werden."
+            "a": "findet ab sofort zweimal im Jahr statt.",
+            "b": "wird vom Sozialdienst organisiert.",
+            "c": "ist noch nicht fertig geplant."
           },
-          "answer": "a",
-          "explain": "In Punkt 5 steht: „Stellen Sie die Pflegetasche nie auf den Boden oder auf das Bett“. Die Pflegekraft reinigt sie selbst einmal pro Woche."
+          "answer": "c",
+          "explain": "Unter TOP 5 steht: „... wird die Planung auf die nächste Besprechung vertagt.“ Der Sozialdienst hat nur Unterstützung zugesagt. Deshalb ist c richtig."
         },
         {
           "nr": 18,
           "type": "mc",
-          "text": "Wer sich an einer benutzten Kanüle verletzt hat, ...",
+          "text": "Herr Fuchs ...",
           "options": {
-            "a": "informiert die Pflegedienstleitung am nächsten Arbeitstag.",
-            "b": "muss am selben Tag zu einem Durchgangsarzt gehen.",
-            "c": "geht in den nächsten Tagen zur Hausärztin oder zum Hausarzt."
+            "a": "hat den Medikamentenkühlschrank reparieren lassen.",
+            "b": "bittet darum, Wünsche für Weiterbildungen rechtzeitig einzureichen.",
+            "c": "führt neue Kollegen in die Dokumentation von Wunden ein."
           },
           "answer": "b",
-          "explain": "In Punkt 6 steht: Man muss sich „noch am selben Tag bei einer Durchgangsärztin oder einem Durchgangsarzt vorstellen“. Die Hausarztpraxis „reicht nicht aus“, und die Leitung informiert man „sofort“."
+          "explain": "Herr Fuchs ist laut Teilnehmerliste AF. Unter TOP 6 steht: „AF erinnert daran, dass Fortbildungsanträge ... bis zum 31. März ... abgegeben werden müssen.“ Die Wunddokumentation bietet YA an. Deshalb ist b richtig."
         }
       ]
     }
   },
   "lesenSchreiben": {
-    "situation": "Sie arbeiten in der Verwaltung der Sozialstation Am Kirchberg, einem ambulanten Pflegedienst. Ihre Pflegedienstleitung leitet Ihnen diese E-Mail weiter und bittet Sie zu antworten.",
+    "situation": "Sie arbeiten in der Verwaltung der Sozialstation Am Kirchberg, einem ambulanten Pflegedienst. Ihre Pflegedienstleiterin leitet Ihnen eine Beschwerde weiter und bittet Sie, der Kundin zu antworten.",
     "forward": {
       "from": "Tanja Brehm (Pflegedienstleitung)",
-      "subject": "FW: Ihre Bestellung Nr. 48213 - Lieferverzögerung",
-      "body": "Hallo,\n\nbitte antworten Sie Herrn Lindqvist heute noch:\n- Die Teillieferung nehmen wir an.\n- Das Ersatz-Desinfektionsmittel nehmen wir nur, wenn es VAH-gelistet ist. Bitte das Datenblatt anfordern.\n- Wir brauchen das Händedesinfektionsmittel spätestens am Freitag, unser Vorrat reicht nur bis dahin.\n- Für die Einführung in das Bestellportal schlagen Sie bitte einen Termin nächste Woche vor, am besten Dienstag oder Mittwoch ab 13 Uhr.\n\nDanke!\nTanja Brehm"
+      "subject": "FW: Unzuverlässige Einsatzzeiten in der Wohnanlage Lindengarten",
+      "body": "Hallo,\n\nbitte entschuldigen Sie sich in meinem Namen bei Frau Hartwig und erklären Sie ihr, wie es zu den späten Einsätzen gekommen ist. Teilen Sie ihr mit, dass ab dem 1. März wieder ein festes Team von drei Pflegekräften zwischen 7 und 8 Uhr in die Wohnanlage kommt. Für das Gespräch biete ich ihr den 26. Februar um 14 Uhr bei uns im Büro an.\n\nVielen Dank!\nTanja Brehm"
     },
     "original": {
-      "from": "Marco Lindqvist, Lindqvist Medizinbedarf GmbH",
+      "from": "Gisela Hartwig, Seniorenwohnanlage Lindengarten",
       "to": "Tanja Brehm, Sozialstation Am Kirchberg",
-      "subject": "Ihre Bestellung Nr. 48213 - Lieferverzögerung",
-      "body": "Sehr geehrte Frau Brehm,\n\nvielen Dank für Ihre Bestellung vom 3. November. Leider muss ich Ihnen mitteilen, dass wir nicht alle Artikel zum vereinbarten Termin liefern können. Die Einmalhandschuhe, die Inkontinenzartikel und das Verbandsmaterial haben wir auf Lager. Diese Artikel können wie geplant am Mittwoch geliefert werden. Beim Händedesinfektionsmittel „SeptoMed Gel“ hat der Hersteller jedoch Lieferschwierigkeiten. Nach unseren Informationen ist das Produkt erst in drei bis vier Wochen wieder verfügbar.\n\nWir können Ihnen stattdessen ein vergleichbares Händedesinfektionsmittel eines anderen Herstellers anbieten, das sofort lieferbar ist. Der Preis ist gleich. Bitte teilen Sie mir mit, ob Sie mit dem Ersatzprodukt einverstanden sind und ob wir die übrigen Artikel schon vorab als Teillieferung schicken sollen. Für die Teillieferung entstehen Ihnen keine zusätzlichen Versandkosten. Eine Lieferung am Samstag ist bei uns leider nicht möglich.\n\nAußerdem möchte ich Sie auf unser neues Bestellportal hinweisen. Ab Januar können Sie dort rund um die Uhr bestellen und den Lieferstatus verfolgen. Für Bestellungen über das Portal erhalten Sie 3 % Rabatt. Gern zeige ich Ihrem Team in einer kurzen Online-Einführung, wie das Portal funktioniert.\n\nMit freundlichen Grüßen\nMarco Lindqvist\nKundenbetreuung Pflegeeinrichtungen\nLindqvist Medizinbedarf GmbH"
+      "subject": "Unzuverlässige Einsatzzeiten in der Wohnanlage Lindengarten",
+      "body": "Sehr geehrte Frau Brehm,\n\nseit vielen Jahren betreut Ihr Pflegedienst zwölf Bewohnerinnen und Bewohner unserer Wohnanlage. Leider muss ich mich heute über die letzten drei Wochen beschweren.\n\nVereinbart ist, dass Ihre Pflegekräfte morgens zwischen 7 und 8 Uhr kommen. In letzter Zeit kamen sie aber oft erst gegen halb elf. Die älteren Menschen mussten so lange im Bett warten und konnten erst spät frühstücken. Niemand hat uns vorher angerufen. Außerdem kommt fast jeden Tag eine andere Pflegekraft, die die Bewohner nicht kennt. Das verunsichert besonders die Menschen mit Demenz.\n\nIch bitte Sie, die vereinbarten Zeiten wieder einzuhalten. Außerdem möchte ich die Situation gern in einem persönlichen Gespräch mit Ihnen klären.\n\nMit freundlichen Grüßen\nGisela Hartwig\nLeitung Seniorenwohnanlage Lindengarten"
     },
     "tasks": [
       {
         "nr": 19,
         "type": "mc",
-        "text": "Herr Lindqvist schreibt, weil ...",
+        "text": "Frau Hartwig ärgert sich vor allem darüber, dass …",
         "options": {
-          "a": "die ganze Lieferung am Mittwoch ausfallen muss.",
-          "b": "ein Produkt nicht rechtzeitig geliefert werden kann.",
-          "c": "die Bestellung der Sozialstation unvollständig war."
+          "a": "die Pflegekräfte zu früh am Morgen in die Wohnanlage kommen.",
+          "b": "die Bewohner morgens lange auf Hilfe warten müssen.",
+          "c": "die Bewohner mit Demenz nicht frühstücken wollen."
         },
         "answer": "b",
-        "explain": "Herr Lindqvist schreibt, dass das Händedesinfektionsmittel „erst in drei bis vier Wochen wieder verfügbar“ ist. Die anderen Artikel kommen wie geplant am Mittwoch."
+        "explain": "In der E-Mail steht: Die Pflegekräfte kamen oft erst gegen halb elf, und die älteren Menschen mussten so lange im Bett warten. Deshalb ist b richtig."
       },
       {
         "nr": 20,
         "type": "mc",
-        "text": "Was bietet Herr Lindqvist an?",
+        "text": "Frau Hartwig möchte, dass …",
         "options": {
-          "a": "eine Lieferung am Samstag",
-          "b": "3 % Rabatt auf die aktuelle Bestellung",
-          "c": "ein anderes Desinfektionsmittel zum gleichen Preis"
+          "a": "jeden Tag eine andere Pflegekraft in die Wohnanlage kommt.",
+          "b": "die Pflegekräfte vor jedem Besuch anrufen.",
+          "c": "sie mit der Leiterin des Pflegedienstes persönlich sprechen kann."
         },
         "answer": "c",
-        "explain": "Er bietet „ein vergleichbares Händedesinfektionsmittel eines anderen Herstellers“ an, und „der Preis ist gleich“. Den Rabatt gibt es nur für Bestellungen über das Portal ab Januar, und am Samstag liefert die Firma nicht."
+        "explain": "Frau Hartwig schreibt an Frau Brehm, die Pflegedienstleiterin: „Außerdem möchte ich die Situation gern in einem persönlichen Gespräch mit Ihnen klären.“ Dass niemand angerufen hat, kritisiert sie nur."
       }
     ],
     "writing": {
       "nr": 21,
-      "task": "Schreiben Sie eine E-Mail an Herrn Lindqvist. Setzen Sie alle Punkte Ihrer Pflegedienstleitung um. Achten Sie auf angemessene Sprache (Anrede, Höflichkeit, formelle Sprache).",
+      "task": "Schreiben Sie eine E-Mail an Frau Hartwig. Setzen Sie alle Punkte Ihrer Pflegedienstleiterin um. Achten Sie auf angemessene Sprache (Anrede, Höflichkeit, formelle Sprache).",
       "points": [
-        "Teillieferung annehmen",
-        "Ersatzprodukt nur mit VAH-Listung: Datenblatt anfordern",
-        "Händedesinfektionsmittel spätestens am Freitag nötig",
-        "Termin für die Einführung in das Bestellportal vorschlagen (Dienstag oder Mittwoch ab 13 Uhr)"
+        "sich im Namen der Pflegedienstleitung entschuldigen",
+        "erklären, wie es zu den späten Einsätzen gekommen ist (Grund selbst finden)",
+        "ab 1. März: festes Team von drei Pflegekräften, Einsatz zwischen 7 und 8 Uhr",
+        "Gesprächstermin anbieten: 26. Februar, 14 Uhr, im Büro der Sozialstation"
       ],
       "checklist": [
         "Betreff und passende Anrede",
-        "Dank für die Information",
-        "Teillieferung bestätigt",
-        "Bedingung für das Ersatzprodukt und Bitte um das Datenblatt",
-        "Frist Freitag mit Begründung",
-        "Terminvorschlag für die Portal-Einführung",
+        "Entschuldigung im Namen der Pflegedienstleitung",
+        "ein passender Grund für die späten Einsätze",
+        "festes Team ab 1. März, Einsatz zwischen 7 und 8 Uhr",
+        "Gesprächstermin am 26. Februar um 14 Uhr",
+        "Nur die Punkte der Teamleitung umsetzen, nichts dazu erfinden (zum Beispiel keinen Rabatt, wenn er nicht genannt ist)",
         "Grußformel"
       ],
-      "modelAnswer": "Betreff: AW: Ihre Bestellung Nr. 48213 - Lieferverzögerung\n\nSehr geehrter Herr Lindqvist,\n\nvielen Dank für Ihre schnelle Information über die Lieferverzögerung.\n\nGern nehmen wir die Teillieferung an. Bitte schicken Sie uns die Einmalhandschuhe, die Inkontinenzartikel und das Verbandsmaterial wie geplant am Mittwoch.\n\nIhr Angebot für das Ersatzprodukt interessiert uns grundsätzlich. In unserem Pflegedienst dürfen wir allerdings nur Händedesinfektionsmittel verwenden, die VAH-gelistet sind. Könnten Sie uns deshalb bitte das Datenblatt des Produkts zusenden? Wenn die Listung bestätigt ist, bestellen wir das Mittel sofort.\n\nDabei ist die Zeit leider knapp: Unser Vorrat reicht nur noch bis Ende dieser Woche. Wir benötigen das Desinfektionsmittel daher spätestens am Freitag. Bitte teilen Sie mir mit, ob Sie diesen Termin zusagen können.\n\nAn Ihrem neuen Bestellportal sind wir ebenfalls interessiert. Für die Online-Einführung schlage ich nächsten Dienstag oder Mittwoch vor, jeweils ab 13 Uhr. Zu dieser Zeit sind die meisten Kolleginnen und Kollegen von ihren Touren zurück.\n\nFür Rückfragen erreichen Sie mich gern telefonisch.\n\nMit freundlichen Grüßen\n\nAlex Neumann\nVerwaltung, Sozialstation Am Kirchberg"
+      "modelAnswer": "Betreff: Ihre Beschwerde über unsere Einsatzzeiten\n\nSehr geehrte Frau Hartwig,\n\nvielen Dank für Ihre offene Nachricht. Im Namen unserer Pflegedienstleiterin, Frau Brehm, möchte ich mich bei Ihnen und Ihren Bewohnern entschuldigen. Es tut uns sehr leid, dass die Menschen so lange warten mussten.\n\nIn den letzten Wochen waren mehrere Pflegekräfte gleichzeitig krank. Deshalb mussten wir die Touren fast jeden Tag neu planen, und die Einsätze haben sich verschoben. Leider haben wir Sie darüber nicht informiert.\n\nAb dem 1. März kommt wieder ein festes Team von drei Pflegekräften zu Ihnen. Die Kolleginnen sind jeden Morgen zwischen 7 und 8 Uhr in der Wohnanlage. So sehen Ihre Bewohner wieder bekannte Gesichter.\n\nFrau Brehm möchte gern persönlich mit Ihnen sprechen. Sie schlägt Ihnen den 26. Februar um 14 Uhr in unserem Büro vor. Bitte geben Sie mir kurz Bescheid, ob Ihnen der Termin passt.\n\nMit freundlichen Grüßen\n\nJana Kortmann\nVerwaltung\nSozialstation Am Kirchberg"
     }
   },
   "hoeren": {
     "teil1": {
       "dialogues": [
         {
-          "title": "Gespräch 1: Urlaub im Oktober",
+          "title": "Gespräch 1",
           "script": [
             {
-              "s": "Mateo",
-              "g": "m",
-              "t": "Frau Brückner, haben Sie kurz einen Moment? Es geht um meinen Urlaub im Oktober."
-            },
-            {
               "s": "Frau Brückner",
               "g": "f",
-              "t": "Ja, klar, setzen Sie sich. Was gibt's denn?"
+              "t": "Mateo, haben Sie fünf Minuten? Frau Lorenz und ich hätten eine Frage an Sie, und Sie dürfen ruhig Nein sagen."
             },
             {
               "s": "Mateo",
               "g": "m",
-              "t": "Also, meine Schwester heiratet am achtzehnten Oktober in Porto. Und ich würde gern vom zwölften bis zum neunzehnten freinehmen. Ich weiß, das ist ziemlich kurzfristig."
+              "t": "Das klingt spannend. Worum geht's?"
             },
             {
               "s": "Frau Brückner",
               "g": "f",
-              "t": "Hm, Moment, ich schau mal in den Plan. Ja, das ist schwierig. In der Woche sind schon Frau Demir und Herr Lorenz im Urlaub. Wenn Sie auch noch fehlen, bekomme ich den Frühdienst nicht besetzt."
+              "t": "Frau Lorenz geht ja im Frühjahr in Rente. Sie ist seit Jahren unsere Hygienebeauftragte auf der Station. Ich suche jemanden, der das übernimmt. Und ich habe sofort an Sie gedacht."
             },
             {
               "s": "Mateo",
               "g": "m",
-              "t": "Das hab ich mir schon gedacht. Ich hab aber vorher mit Sabine gesprochen. Sie ist bereit, in der Woche meine Frühdienste zu übernehmen."
+              "t": "An mich? Oh. Ehrlich gesagt weiß ich gar nicht genau, was Sie da alles machen, Frau Lorenz."
             },
             {
-              "s": "Frau Brückner",
+              "s": "Frau Lorenz",
               "g": "f",
-              "t": "Ach, wirklich? Und was bekommt Sabine dafür?"
+              "t": "Also, Sie sind dann für das Team die erste Person bei allen Fragen zur Hygiene. Zum Beispiel, wenn ein Patient einen Keim hat und isoliert werden muss. Einmal im Monat beobachten Sie die Händedesinfektion und schreiben die Ergebnisse auf. Und alle drei Monate treffen Sie sich mit der Hygienefachkraft der Klinik."
             },
             {
               "s": "Mateo",
               "g": "m",
-              "t": "Na ja, sie möchte Ende September ein langes Wochenende frei haben. Ihre Nachtdienste vom sechsundzwanzigsten bis zum achtundzwanzigsten September würde ich dann machen."
+              "t": "Und dafür braucht man doch eine Ausbildung, oder?"
             },
             {
               "s": "Frau Brückner",
               "g": "f",
-              "t": "Gut, wenn das mit Sabine so abgesprochen ist, dann passt das für mich. Dann bekommen Sie Ihren Urlaub. Aber Sie arbeiten dann drei Nächte hintereinander, ist Ihnen das klar?"
+              "t": "Ja, einen Kurs, drei Tage im April, hier im Haus. Der zählt als Arbeitszeit, und die Klinik bezahlt ihn natürlich."
             },
             {
               "s": "Mateo",
               "g": "m",
-              "t": "Ja, das ist kein Problem. Soll ich den Urlaubsantrag noch schriftlich bei der Pflegedirektion abgeben?"
+              "t": "Und wann soll ich das alles machen? Hier ist ja jeden Tag schon genug los."
             },
             {
               "s": "Frau Brückner",
               "g": "f",
-              "t": "Nein, das ist nicht mehr nötig. Seit diesem Jahr trage ich den Urlaub selbst im Dienstplanprogramm ein. Ich schicke Ihnen heute noch eine Bestätigung per Mail. Und schreiben Sie bitte den Tausch mit Sabine ins Übergabebuch, damit das ganze Team Bescheid weiß."
+              "t": "Das weiß ich. Deshalb plane ich für Sie zwei Stunden pro Woche fest im Dienstplan ein. In der Zeit sind Sie nicht für Patienten eingeteilt."
             },
             {
               "s": "Mateo",
               "g": "m",
-              "t": "Mach ich. Vielen Dank, Frau Brückner!"
+              "t": "Hm. Zwei Stunden, das ist fair. Und wann würde ich anfangen?"
+            },
+            {
+              "s": "Frau Lorenz",
+              "g": "f",
+              "t": "Nach dem Kurs. Bis dahin mache ich noch alles. Aber Sie können mich vorher ein paarmal begleiten, dann sehen Sie, wie es läuft. Ich zeige Ihnen gern alles."
+            },
+            {
+              "s": "Mateo",
+              "g": "m",
+              "t": "Gut. Dann sage ich zu. Ich freue mich, ehrlich."
             },
             {
               "s": "Frau Brückner",
               "g": "f",
-              "t": "Gern. Und viel Spaß auf der Hochzeit!"
+              "t": "Wunderbar. Ich melde Sie heute noch für den Kurs an. Danke, Mateo."
             }
           ],
           "tasks": [
             {
               "nr": 22,
               "type": "rf",
-              "text": "Mateo bekommt den Urlaub, den er sich gewünscht hat.",
+              "text": "Frau Brückner bittet Mateo, eine zusätzliche Aufgabe auf der Station zu übernehmen.",
               "answer": true,
-              "explain": "Sabine ist bereit, Mateos Frühdienste zu übernehmen. Frau Brückner sagt: „Dann bekommen Sie Ihren Urlaub.“ Die Aussage ist richtig."
+              "explain": "Frau Brückner sucht jemanden, der nach Frau Lorenz Hygienebeauftragter wird, und fragt Mateo. Er sagt zu. Die Aussage ist richtig."
             },
             {
               "nr": 23,
               "type": "mc",
-              "text": "Was muss Mateo tun?",
+              "text": "Mateo ...",
               "options": {
-                "a": "im Oktober die Frühdienste von Sabine übernehmen",
-                "b": "Ende September Nachtdienste von Sabine übernehmen",
-                "c": "einen schriftlichen Antrag bei der Pflegedirektion abgeben"
+                "a": "macht den Hygienekurs in seiner Freizeit.",
+                "b": "wird für das Team die erste Adresse bei Fragen zur Sauberkeit und zu Keimen.",
+                "c": "kontrolliert ab sofort jeden Tag die Händedesinfektion."
               },
               "answer": "b",
-              "explain": "Mateo sagt: „Ihre Nachtdienste vom sechsundzwanzigsten bis zum achtundzwanzigsten September würde ich dann machen.“ Im Oktober übernimmt Sabine seine Frühdienste, nicht umgekehrt."
+              "explain": "Frau Lorenz sagt: Sie sind dann für das Team die erste Person bei allen Fragen zur Hygiene. Der Kurs zählt als Arbeitszeit, und die Kontrolle ist einmal im Monat. Deshalb ist b richtig."
             }
           ]
         },
         {
-          "title": "Gespräch 2: Schulung in der Arztpraxis",
+          "title": "Gespräch 2",
           "script": [
             {
               "s": "Herr Albrecht",
               "g": "m",
-              "t": "Carolin, hast du die Mail zur Schulung schon gesehen? Wegen der neuen Software für die Online-Termine?"
+              "t": "Pflegedienst Sonnenhof, Albrecht, guten Tag."
             },
             {
-              "s": "Carolin",
+              "s": "Frau Yilmaz",
               "g": "f",
-              "t": "Ich hab sie nur kurz gelesen. Die Schulung ist am Samstag, oder?"
+              "t": "Guten Tag, mein Name ist Derya Yilmaz. Ich habe Ihre Anzeige im Internet gesehen. Sie suchen Pflegefachkräfte für die Frühtour, richtig?"
             },
             {
               "s": "Herr Albrecht",
               "g": "m",
-              "t": "Nein, das war der erste Plan. Aber am Samstag hätten zu viele nicht gekonnt. Jetzt machen wir sie am Mittwochnachmittag, wenn die Praxis sowieso geschlossen ist. Von vierzehn bis siebzehn Uhr."
+              "t": "Ja, genau. Sind Sie Pflegefachfrau?"
             },
             {
-              "s": "Carolin",
+              "s": "Frau Yilmaz",
               "g": "f",
-              "t": "Ah, okay, das ist besser. Mittwochs hab ich eh Dienst bis eins. Kommt jemand von der Firma zu uns?"
+              "t": "Ja, seit acht Jahren. Im Moment arbeite ich noch im Krankenhaus in Hamburg, auf einer internistischen Station. Aber mein Mann und ich ziehen im Februar hierher, und ich suche eine neue Stelle."
             },
             {
               "s": "Herr Albrecht",
               "g": "m",
-              "t": "Ja, eine Trainerin vom Hersteller kommt in die Praxis. Wir machen das im Besprechungsraum, da ist ja der große Bildschirm."
+              "t": "Das klingt gut. Haben Sie schon mal in der ambulanten Pflege gearbeitet?"
             },
             {
-              "s": "Carolin",
+              "s": "Frau Yilmaz",
               "g": "f",
-              "t": "Und muss ich mich vorher irgendwie vorbereiten?"
+              "t": "Nein, noch nie. Genau deshalb rufe ich an. Ich weiß nicht, ob mir das liegt. Im Krankenhaus ist immer jemand in der Nähe, wenn es schwierig wird. Bei Ihnen ist man ja allein bei den Patienten."
             },
             {
               "s": "Herr Albrecht",
               "g": "m",
-              "t": "Ja, eine Sache. Jeder hat eine E-Mail mit seinen Zugangsdaten bekommen. Bitte probier vorher aus, ob du dich damit anmelden kannst. Wenn das am Mittwoch bei allen erst mal nicht klappt, verlieren wir gleich eine halbe Stunde."
+              "t": "Das stimmt. Wissen Sie was? Am besten fahren Sie einfach mal mit. Eine Kollegin nimmt Sie auf ihre Tour mit, von halb sieben bis mittags. Dann sehen Sie selbst, wie unsere Arbeit aussieht."
             },
             {
-              "s": "Carolin",
+              "s": "Frau Yilmaz",
               "g": "f",
-              "t": "Verstehe. Und sollen wir die Patienten schon über die Online-Termine informieren? Viele fragen ja am Telefon danach."
+              "t": "Oh, das wäre toll. Geht das, auch wenn ich mich noch gar nicht beworben habe?"
             },
             {
               "s": "Herr Albrecht",
               "g": "m",
-              "t": "Nein, noch nicht. Erst wenn alles richtig läuft. Ich denke, ab Januar. Dann hängen wir auch ein Plakat ins Wartezimmer."
+              "t": "Natürlich. Das machen wir öfter. Die Bewerbung können Sie danach schicken, wenn Sie Lust haben. Dann lernen Sie auch unsere Chefin kennen."
             },
             {
-              "s": "Carolin",
+              "s": "Frau Yilmaz",
               "g": "f",
-              "t": "Gut. Muss ich sonst noch was mitbringen? Die Terminliste ausgedruckt oder so?"
+              "t": "Und brauche ich ein Auto? Ich habe zwar einen Führerschein, aber hier noch kein Auto."
             },
             {
               "s": "Herr Albrecht",
               "g": "m",
-              "t": "Nee, ausdrucken musst du nichts, wir arbeiten direkt im System. Bring einfach gute Laune mit."
+              "t": "Nein, wir haben Dienstwagen. Die bekommen alle für die Tour."
             },
             {
-              "s": "Carolin",
+              "s": "Frau Yilmaz",
               "g": "f",
-              "t": "Mach ich. Danke dir!"
+              "t": "Prima. Ich bin Ende Januar für eine Woche in der Stadt, wegen der Wohnung. Ginge es da?"
+            },
+            {
+              "s": "Herr Albrecht",
+              "g": "m",
+              "t": "Ja, das bekommen wir hin. Schicken Sie mir einfach eine Mail mit den Tagen, dann melde ich mich."
+            },
+            {
+              "s": "Frau Yilmaz",
+              "g": "f",
+              "t": "Mach ich. Vielen Dank, Herr Albrecht."
             }
           ],
           "tasks": [
             {
               "nr": 24,
               "type": "rf",
-              "text": "Die Schulung findet am Samstag statt.",
+              "text": "Frau Yilmaz ruft an, weil sie für einen Angehörigen einen Pflegedienst sucht.",
               "answer": false,
-              "explain": "Herr Albrecht sagt: „Nein, das war der erste Plan.“ Die Schulung ist jetzt am Mittwochnachmittag. Die Aussage ist falsch."
+              "explain": "Frau Yilmaz ist selbst Pflegefachfrau. Sie hat die Stellenanzeige gesehen und sucht eine neue Stelle. Die Aussage ist falsch."
             },
             {
               "nr": 25,
               "type": "mc",
-              "text": "Was soll Carolin vor der Schulung machen?",
+              "text": "Herr Albrecht ...",
               "options": {
-                "a": "die Patienten über die Online-Termine informieren",
-                "b": "die Terminliste ausdrucken",
-                "c": "ihre Zugangsdaten ausprobieren"
+                "a": "lädt Frau Yilmaz gleich zu einem Gespräch mit der Chefin ein.",
+                "b": "bittet Frau Yilmaz, zuerst eine Bewerbung zu schicken.",
+                "c": "schlägt vor, dass Frau Yilmaz eine Kollegin einen Vormittag lang begleitet."
               },
               "answer": "c",
-              "explain": "Herr Albrecht sagt: „Bitte probier vorher aus, ob du dich damit anmelden kannst.“ Die Patienten informiert man erst später, und ausdrucken muss sie nichts."
+              "explain": "Herr Albrecht sagt: Eine Kollegin nimmt Sie auf ihre Tour mit, von halb sieben bis mittags. Die Bewerbung kann sie danach schicken. Deshalb ist c richtig."
             }
           ]
         },
         {
-          "title": "Gespräch 3: Rückkehr nach einer Krankheit",
+          "title": "Gespräch 3",
           "script": [
             {
               "s": "Frau Petersen",
               "g": "f",
-              "t": "Herr Okafor, schön, dass Sie da sind. Wie geht es Ihrem Rücken?"
+              "t": "Herr Okafor, kommen Sie rein. Sie hatten mir geschrieben, es geht um die Kita?"
             },
             {
               "s": "Herr Okafor",
               "g": "m",
-              "t": "Danke, viel besser. Die Operation ist gut verlaufen, und die Reha war auch hilfreich. Aber den ganzen Dienst schaffe ich noch nicht, ehrlich gesagt."
+              "t": "Ja, genau. Unsere Tochter wird im März ein Jahr alt, und meine Frau fängt dann wieder an zu arbeiten. Sie ist auch im Schichtdienst, bei der Polizei. Eine normale Kita macht um halb fünf zu. Das passt bei uns einfach nicht."
             },
             {
               "s": "Frau Petersen",
               "g": "f",
-              "t": "Das müssen Sie auch nicht. Ihr Arzt hat ja eine stufenweise Wiedereingliederung vorgeschlagen. Ich habe den Plan hier. In den ersten zwei Wochen arbeiten Sie vier Stunden pro Tag, danach zwei Wochen lang sechs Stunden, und ab der fünften Woche wieder voll."
+              "t": "Das verstehe ich gut. Deshalb hat die Klinik ja die eigene Kita. Die ist von sechs bis acht Uhr abends geöffnet, und am Wochenende gibt es eine Notgruppe."
             },
             {
               "s": "Herr Okafor",
               "g": "m",
-              "t": "Vier Stunden, das klingt gut. Aber wie ist das mit dem Geld? Bekomme ich dann nur die Hälfte von meinem Gehalt?"
+              "t": "Das wäre perfekt. Gibt es denn noch Plätze?"
             },
             {
               "s": "Frau Petersen",
               "g": "f",
-              "t": "Nein. Während der Wiedereingliederung sind Sie offiziell noch krankgeschrieben. Deshalb zahlt die Klinik in dieser Zeit kein Gehalt. Sie bekommen weiter Krankengeld von Ihrer Krankenkasse. Erst wenn Sie wieder voll arbeiten, bekommen Sie wieder Ihr normales Gehalt."
+              "t": "Ich will ehrlich sein: Bei den Kleinen unter drei Jahren sind im Moment alle Plätze belegt. Aber im April öffnet eine neue Gruppe mit zwölf Plätzen. Und Beschäftigte im Schichtdienst kommen zuerst dran. Bei Ihnen arbeiten ja sogar beide Eltern in Schichten."
             },
             {
               "s": "Herr Okafor",
               "g": "m",
-              "t": "Ach so, das wusste ich nicht. Und muss ich dann auch Nachtdienste machen?"
+              "t": "Also könnte es ab April klappen? Und bis dahin?"
             },
             {
               "s": "Frau Petersen",
               "g": "f",
-              "t": "Nein, auf keinen Fall. In der Wiedereingliederung arbeiten Sie nur im Frühdienst. Nachtdienste und schweres Heben sind erst mal ausgeschlossen. Ihre Stationsleitung weiß Bescheid."
+              "t": "Bis dahin müssten Sie eine andere Lösung finden, vielleicht eine Tagesmutter. Für einen Platz in der neuen Gruppe füllen Sie bitte den Anmeldebogen im Intranet aus. Den Rest erledige ich."
             },
             {
               "s": "Herr Okafor",
               "g": "m",
-              "t": "Gut. Und wann geht es los?"
+              "t": "Mach ich heute noch. Und was kostet das?"
             },
             {
               "s": "Frau Petersen",
               "g": "f",
-              "t": "Am ersten Dezember, wenn Sie einverstanden sind. Ich brauche nur noch Ihre Unterschrift hier auf dem Plan, dann schicke ich ihn an die Krankenkasse."
+              "t": "Sie zahlen den normalen Beitrag der Stadt. Der hängt vom Einkommen ab. Das Mittagessen übernimmt die Klinik. Und noch was: Wenn Sie den Bogen bis Ende Januar abgeben, sind Sie bei der ersten Verteilung dabei."
             },
             {
               "s": "Herr Okafor",
               "g": "m",
-              "t": "Ja, gern. Wo soll ich unterschreiben?"
+              "t": "Super. Dann haben wir ja gute Chancen."
             },
             {
               "s": "Frau Petersen",
               "g": "f",
-              "t": "Hier unten, bitte. Und wenn es Ihnen zu viel wird, sagen Sie bitte sofort Bescheid. Wir können den Plan jederzeit anpassen."
+              "t": "Ja, das denke ich auch. Melden Sie sich, wenn Sie noch Fragen haben."
             }
           ],
           "tasks": [
             {
               "nr": 26,
               "type": "rf",
-              "text": "Herr Okafor arbeitet am Anfang vier Stunden pro Tag.",
+              "text": "Herr Okafor sucht für seine Tochter eine Betreuung, die zu den Arbeitszeiten der Eltern passt.",
               "answer": true,
-              "explain": "Frau Petersen sagt: „In den ersten zwei Wochen arbeiten Sie vier Stunden pro Tag.“ Die Aussage ist richtig."
+              "explain": "Beide Eltern arbeiten im Schichtdienst, und eine normale Kita schließt um halb fünf. Deshalb fragt Herr Okafor nach einem Platz in der Kita der Klinik. Die Aussage ist richtig."
             },
             {
               "nr": 27,
               "type": "mc",
-              "text": "Was gilt während der Wiedereingliederung?",
+              "text": "Herr Okafor ...",
               "options": {
-                "a": "Herr Okafor bekommt die Hälfte seines Gehalts.",
-                "b": "Herr Okafor bekommt Krankengeld von der Krankenkasse.",
-                "c": "Herr Okafor arbeitet vor allem im Nachtdienst."
+                "a": "kann seine Tochter schon ab März in die Kita der Klinik bringen.",
+                "b": "hat gute Aussichten auf einen Platz in der neuen Gruppe im Frühjahr.",
+                "c": "muss das Mittagessen in der Kita selbst bezahlen."
               },
               "answer": "b",
-              "explain": "Frau Petersen sagt: „Sie bekommen weiter Krankengeld von Ihrer Krankenkasse.“ Die Klinik zahlt in dieser Zeit kein Gehalt, und er arbeitet nur im Frühdienst."
+              "explain": "Im April öffnet eine neue Gruppe, und Eltern im Schichtdienst kommen zuerst dran. Im März sind noch alle Plätze belegt, und das Essen zahlt die Klinik. Deshalb ist b richtig."
             }
           ]
         }
@@ -691,27 +678,27 @@ window.DTB_TESTS.push({
       "statements": [
         {
           "key": "a",
-          "text": "Die Person arbeitet weniger Stunden als früher und ist damit zufrieden."
+          "text": "Wer seine Arbeitszeit verkürzt, kann insgesamt zufriedener werden."
         },
         {
           "key": "b",
-          "text": "Die Person möchte von zu Hause arbeiten, aber ihr Arbeitgeber erlaubt es nicht."
+          "text": "Gemeinsamer Sport mit dem Team hilft, nach der Arbeit abzuschalten."
         },
         {
           "key": "c",
-          "text": "Die Person ist nach Feierabend für die Arbeit nicht mehr erreichbar."
+          "text": "Man muss auch einmal Nein sagen können, wenn man eigentlich nicht im Dienst ist."
         },
         {
           "key": "d",
-          "text": "Die Person ärgert sich, weil sie oft an freien Tagen arbeiten muss."
+          "text": "Für viele ist es wichtig, an der Planung der eigenen Dienste beteiligt zu werden."
         },
         {
           "key": "e",
-          "text": "Die Person treibt nach der Arbeit regelmäßig mit Kolleginnen und Kollegen Sport."
+          "text": "Wer Kinder hat, sollte bei der Urlaubsplanung Vorrang haben."
         },
         {
           "key": "f",
-          "text": "Die Person spart Überstunden, um später eine längere Pause zu machen."
+          "text": "Für manche lohnt es sich, eine Zeit lang mehr zu arbeiten, um später lange frei zu haben."
         }
       ],
       "dialogues": [
@@ -721,42 +708,42 @@ window.DTB_TESTS.push({
             {
               "s": "Tim",
               "g": "m",
-              "t": "Daniela, ich hab dir gestern Abend noch in der Stationsgruppe geschrieben. Hast du das nicht gesehen?"
+              "t": "Daniela, die Station hat gestern versucht, dich zu erreichen. Doris war krank, und für den Spätdienst hat jemand gefehlt."
             },
             {
               "s": "Daniela",
               "g": "f",
-              "t": "Nein, ehrlich gesagt nicht. Ich schalte das Diensthandy nach der Schicht aus. Das mache ich jetzt immer so."
+              "t": "Ich weiß. Ich hab den Anruf gesehen. Ich bin nicht rangegangen."
             },
             {
               "s": "Tim",
               "g": "m",
-              "t": "Echt? Früher hast du doch noch um elf Uhr nachts geantwortet."
+              "t": "Echt? Ich bin dann eingesprungen. Das war schon das dritte Mal in diesem Monat."
             },
             {
               "s": "Daniela",
               "g": "f",
-              "t": "Ja, genau, und deswegen hab ich auch so schlecht geschlafen. Ich hab ständig an die Station gedacht. Jetzt ist Schluss, wenn ich gehe. Dann bin ich weg."
+              "t": "Genau das meine ich. Früher bin ich auch immer gekommen. Und irgendwann haben die gar nicht mehr gefragt, ob es passt. Die haben es einfach erwartet."
             },
             {
               "s": "Tim",
               "g": "m",
-              "t": "Und wenn was Wichtiges ist?"
+              "t": "Aber irgendwer muss es ja machen. Die Patienten können nichts dafür."
             },
             {
               "s": "Daniela",
               "g": "f",
-              "t": "Dann ruft die Nachtschicht die Bereitschaft an, dafür gibt es die ja."
+              "t": "Das stimmt. Aber dafür muss die Leitung sorgen, mit einem Springerpool oder so. Ich hab zwei Kinder, und an meinen Tagen gehört meine Zeit der Familie. Seit ich das klar sage, bin ich viel entspannter."
             },
             {
               "s": "Tim",
               "g": "m",
-              "t": "Hm, stimmt eigentlich. Kommst du heute mit zum Laufen? Ein paar von uns treffen sich nach der Spätschicht im Park."
+              "t": "Hm. Ich weiß nicht. Ich hätte ein schlechtes Gewissen."
             },
             {
               "s": "Daniela",
               "g": "f",
-              "t": "Nee, lass mal. Sport nach dem Spätdienst ist nichts für mich. Ich lese lieber noch ein bisschen und gehe dann ins Bett."
+              "t": "Das hatte ich am Anfang auch. Aber wenn ich völlig erschöpft bin, hilft das auch keinem Patienten."
             }
           ]
         },
@@ -766,37 +753,37 @@ window.DTB_TESTS.push({
             {
               "s": "Petra",
               "g": "f",
-              "t": "Ralf, du siehst müde aus. Alles okay?"
+              "t": "Ralf, hast du schon deine Wünsche für den Dezember eingetragen? Das Wunschbuch liegt nur noch bis Freitag aus."
             },
             {
               "s": "Ralf",
               "g": "m",
-              "t": "Na ja, nicht wirklich. Gestern hätte ich eigentlich frei gehabt. Und dann ruft um sieben Uhr morgens die Leitung an, ob ich kommen kann. Schon wieder!"
+              "t": "Ach, das mach ich gar nicht mehr. Bringt doch eh nichts. Letztes Jahr hab ich mir drei Tage gewünscht, und keinen davon hab ich bekommen."
             },
             {
               "s": "Petra",
               "g": "f",
-              "t": "Das dritte Mal diesen Monat, oder?"
+              "t": "Das ist ärgerlich, klar. Aber dieses Jahr ist es anders. Frau Hausmann hat versprochen, dass jeder mindestens zwei Wünsche erfüllt bekommt. Und wenn es nicht geht, spricht sie vorher mit einem."
             },
             {
               "s": "Ralf",
               "g": "m",
-              "t": "Das vierte. Ich hatte meinem Sohn versprochen, mit ihm ins Schwimmbad zu gehen. Das musste ich wieder absagen. Langsam reicht es mir wirklich."
+              "t": "Das sagt sie jedes Jahr."
             },
             {
               "s": "Petra",
               "g": "f",
-              "t": "Hast du schon mal überlegt, die Stunden zu reduzieren?"
+              "t": "Nein, wirklich. Bei mir hat es im Oktober geklappt. Ich hatte den Geburtstag meiner Mutter eingetragen, und ich hatte frei. Für mich macht das einen großen Unterschied. Ich fühle mich ernst genommen, wenn meine Wünsche zählen."
             },
             {
               "s": "Ralf",
               "g": "m",
-              "t": "Weniger Stunden kann ich mir leider nicht leisten. Aber ich will auch nicht an jedem freien Tag Angst vor dem Telefon haben. Ich spreche das nächste Woche in der Teambesprechung an. Es kann nicht sein, dass immer dieselben einspringen."
+              "t": "Na ja. Ich glaub's, wenn ich's sehe."
             },
             {
               "s": "Petra",
               "g": "f",
-              "t": "Da hast du recht. Ich unterstütze dich dabei."
+              "t": "Dann trag wenigstens was ein. Sonst kannst du dich hinterher nicht beschweren."
             }
           ]
         },
@@ -806,32 +793,37 @@ window.DTB_TESTS.push({
             {
               "s": "Jürgen",
               "g": "m",
-              "t": "Anja, wie läuft es denn mit der Vier-Tage-Woche?"
+              "t": "Anja, stimmt es, dass du seit Oktober nur noch dreißig Stunden arbeitest?"
             },
             {
               "s": "Anja",
               "g": "f",
-              "t": "Super, ehrlich. Seit März arbeite ich nur noch dreißig statt achtunddreißig Stunden. Freitags hab ich jetzt immer frei."
+              "t": "Ja, vier Tage die Woche. Mittwochs hab ich immer frei."
             },
             {
               "s": "Jürgen",
               "g": "m",
-              "t": "Und das Geld? Fehlt dir das nicht?"
+              "t": "Also, für mich wäre das nichts. Das fehlt doch am Monatsende ganz schön. Und die Rente wird auch kleiner."
             },
             {
               "s": "Anja",
               "g": "f",
-              "t": "Klar, ich verdiene etwas weniger. Aber ich hab ausgerechnet, dass es reicht. Dafür hab ich endlich Zeit für meine Mutter, die braucht inzwischen viel Hilfe. Und am Wochenende bin ich nicht mehr total kaputt."
+              "t": "Klar, ich hab ungefähr vierhundert Euro weniger. Aber ich hab gemerkt: Ich brauch das Geld weniger, als ich dachte. Ich koche wieder selbst, statt ständig was zu bestellen. Und am Mittwoch geh ich schwimmen oder treffe meine Schwester."
             },
             {
               "s": "Jürgen",
               "g": "m",
-              "t": "Hätte die Praxis dir nicht auch Homeoffice anbieten können?"
+              "t": "Und das reicht dir? Ich hätte Angst, dass ich dann nie Stationsleitung werde."
             },
             {
               "s": "Anja",
               "g": "f",
-              "t": "Homeoffice? Bei uns am Empfang? Nee, das geht nicht, und das will ich auch gar nicht. Ich mag den Kontakt mit den Patienten. Nein, so wie es jetzt ist, ist es perfekt."
+              "t": "Vielleicht. Aber ich schlafe besser, ich bin nicht mehr so gereizt, und ich hab sogar wieder Lust auf die Arbeit. Das ist mir mehr wert."
+            },
+            {
+              "s": "Jürgen",
+              "g": "m",
+              "t": "Hm. Ich bleib trotzdem bei Vollzeit."
             }
           ]
         },
@@ -839,39 +831,39 @@ window.DTB_TESTS.push({
           "nr": 31,
           "script": [
             {
+              "s": "Bernd",
+              "g": "m",
+              "t": "Nina, du hast ja über zweihundert Überstunden auf dem Konto. Warum baust du die nicht mal ab?"
+            },
+            {
               "s": "Nina",
               "g": "f",
-              "t": "Bernd, stimmt das, dass du nächstes Jahr drei Monate weg bist?"
+              "t": "Weil ich sie sammle. Nächstes Jahr im Sommer bin ich drei Monate weg. Mit dem Rucksack durch Südamerika. Das plane ich schon lange."
             },
             {
               "s": "Bernd",
               "g": "m",
-              "t": "Ja, genau, von Mai bis Juli. Ich hab seit zwei Jahren alle Überstunden auf mein Langzeitkonto gelegt, statt sie mir auszahlen zu lassen. Jetzt reicht es für drei Monate Auszeit."
+              "t": "Drei Monate? Wow. Aber ganz ehrlich: Bis dahin bist du doch total erschöpft. Ich nehme meine Stunden lieber gleich, hier ein Tag, da ein Tag. Dann bin ich nie völlig fertig."
             },
             {
               "s": "Nina",
               "g": "f",
-              "t": "Wow. Und was machst du in der Zeit?"
+              "t": "Für dich passt das. Aber ein Tag hier und da bringt mir nicht viel. Ich will mal richtig raus, nicht nur ein langes Wochenende. Und die Klinik hat zugestimmt, das ist schriftlich geregelt."
             },
             {
               "s": "Bernd",
               "g": "m",
-              "t": "Meine Frau und ich wollen mit dem Wohnmobil nach Norwegen. Das planen wir schon seit Jahren."
+              "t": "Und wenn du vorher krank wirst?"
             },
             {
               "s": "Nina",
               "g": "f",
-              "t": "Und dein Gehalt?"
+              "t": "Ich pass auf mich auf. Die paar Monate halte ich durch. Ich freue mich jeden Tag auf die Reise."
             },
             {
               "s": "Bernd",
               "g": "m",
-              "t": "Das läuft ganz normal weiter, das wird ja vom Konto bezahlt. Teilzeit wäre für mich keine Lösung gewesen. Ich arbeite lieber jetzt voll und habe dann einmal richtig lange frei."
-            },
-            {
-              "s": "Nina",
-              "g": "f",
-              "t": "Klingt gut. Vielleicht mache ich das auch mal."
+              "t": "Na ja, ich wär da vorsichtiger."
             }
           ]
         }
@@ -883,165 +875,145 @@ window.DTB_TESTS.push({
         "31": "f"
       },
       "explain": {
-        "28": "Daniela sagt: „Ich schalte das Diensthandy nach der Schicht aus.“ Zum Laufen geht sie nicht mit, also passt e nicht.",
-        "29": "Ralf musste an seinem freien Tag arbeiten, „das vierte“ Mal in diesem Monat, und sagt: „Langsam reicht es mir.“ Weniger Stunden kann er sich nicht leisten.",
-        "30": "Anja arbeitet „nur noch dreißig statt achtunddreißig Stunden“ und findet es „perfekt“. Homeoffice will sie nicht, also passt b nicht.",
-        "31": "Bernd legt seine Überstunden auf ein Langzeitkonto und nimmt „drei Monate Auszeit“. Teilzeit wollte er nicht."
+        "28": "Daniela geht an freien Tagen nicht mehr ans Telefon, wenn die Station anruft. Sie sagt: Seit ich das klar sage, bin ich viel entspannter. Tim springt lieber ein.",
+        "29": "Petra findet das Wunschbuch wichtig: Ich fühle mich ernst genommen, wenn meine Wünsche zählen. Ralf glaubt nicht, dass es etwas bringt.",
+        "30": "Anja arbeitet nur noch dreißig Stunden. Sie hat weniger Geld, aber sie schläft besser und hat wieder Lust auf die Arbeit. Jürgen bleibt bei Vollzeit.",
+        "31": "Nina sammelt Überstunden, damit sie später drei Monate reisen kann. Bernd nimmt seine Stunden lieber gleich."
       }
     },
     "teil3": {
       "title": "Die digitale Pflegedokumentation kommt",
       "slides": [
-        "Warum digital?",
+        "Warum digital dokumentieren?",
         "Zeitplan: Station für Station",
-        "Schulungen und Superuser",
-        "Datenschutz und Systemausfall"
+        "E-Learning, Praxisschulung, Superuser",
+        "Was tun bei einem Systemausfall?"
       ],
       "script": [
         {
-          "s": "Frau Vogelsang",
+          "s": "Frau Hagedorn",
           "g": "f",
-          "t": "Guten Tag, liebe Kolleginnen und Kollegen. Schön, dass so viele von Ihnen gekommen sind. Mein Name ist Katrin Vogelsang, ich leite hier im Klinikum das Projekt „Digitale Pflegedokumentation“."
+          "t": "Guten Tag, liebe Kolleginnen und Kollegen. Ich bin Kerstin Hagedorn aus der Pflegedirektion. Viele von Ihnen haben schon gehört, dass wir die Pflegedokumentation auf digital umstellen. Heute möchte ich Ihnen erklären, warum wir das machen, wie der Zeitplan aussieht und was das für Ihren Alltag bedeutet. Wenn Sie Fragen haben, melden Sie sich einfach."
         },
         {
-          "s": "Frau Vogelsang",
+          "s": "Frau Hagedorn",
           "g": "f",
-          "t": "Ich möchte Ihnen heute in etwa zwanzig Minuten erklären, was auf Sie zukommt. Danach haben Sie natürlich Zeit für Fragen. Sie können mich aber auch gern zwischendurch unterbrechen."
+          "t": "Zuerst zum Warum. Wir alle kennen das: Man schreibt die Werte erst auf einen Zettel, dann in die Kurve und am Ende noch mal in den Bericht. Manche Einträge kann man kaum lesen, und bei der Übergabe fehlen oft Informationen. Eine Auswertung hat gezeigt, dass jede Pflegekraft pro Schicht fast eine Stunde mit Schreiben verbringt. Auf einer Station mit dreißig Betten ist das eine Menge Zeit."
         },
         {
-          "s": "Frau Vogelsang",
+          "s": "Frau Hagedorn",
           "g": "f",
-          "t": "Zuerst zur wichtigsten Frage: Warum machen wir das überhaupt? Ich höre oft: Das ist bestimmt wieder eine neue Vorschrift. Nein, es gibt kein Gesetz, das uns im nächsten Jahr dazu zwingt. Der Hauptgrund ist ein anderer."
+          "t": "Das wollen wir ändern. Sie sollen weniger im Stationszimmer sitzen und mehr bei den Patientinnen und Patienten sein. Und damit es klar ist: Es wird deswegen keine einzige Stelle gestrichen. Die Verwaltung freut sich natürlich auch, weil die Abrechnung einfacher wird. Aber das war nicht der Grund für das Projekt."
         },
         {
-          "s": "Frau Vogelsang",
+          "s": "Frau Hagedorn",
           "g": "f",
-          "t": "Im Moment schreiben wir vieles doppelt. Die Vitalwerte stehen in der Papierkurve, dann werden sie noch mal in den Computer übertragen, und bei der Entlassung schreibt jemand alles noch einmal ab. Und genau dabei passieren Fehler. Mit dem neuen System geben Sie jeden Wert nur einmal ein, und alle, die ihn brauchen, sehen ihn sofort."
+          "t": "Wie funktioniert das konkret? Auf jedem Pflegewagen liegt ein Tablet. Sie geben die Werte direkt am Bett ein, also Blutdruck, Puls, Medikamente und so weiter. Alle anderen sehen die Daten sofort, auch die Ärztinnen und Ärzte."
         },
         {
-          "s": "Frau Vogelsang",
+          "s": "Frau Hagedorn",
           "g": "f",
-          "t": "Natürlich sparen wir auch Papier, das ist gut für die Umwelt. Aber ehrlich gesagt ist das eher ein Nebeneffekt."
+          "t": "Jetzt zum Zeitplan. Die Station 4 arbeitet seit September als Pilotstation mit dem System. Die Erfahrungen sind gut, auch wenn die ersten Wochen anstrengend waren. Am Anfang haben die Kolleginnen und Kollegen dort über die kleinen Felder auf dem Bildschirm geschimpft. Das hat die Firma inzwischen geändert. Und nach etwa vier Wochen ging die Dokumentation schon schneller als auf Papier. Die Stationsleitung von Station 4, Frau Krause, beantwortet nach der Präsentation gern Ihre Fragen aus der Praxis. Im Januar folgen die Stationen 2 und 5, im März dann die übrigen Normalstationen."
         },
         {
-          "s": "Mitarbeiter",
+          "s": "Herr Osei (Intensivstation)",
           "g": "m",
-          "t": "Entschuldigung, eine kurze Frage: Heißt das, wir haben dann in jedem Patientenzimmer einen Computer?"
+          "t": "Entschuldigung, Osei von der Intensivstation. Und wann sind wir dran?"
         },
         {
-          "s": "Frau Vogelsang",
+          "s": "Frau Hagedorn",
           "g": "f",
-          "t": "Gute Frage. Nicht ganz. Jede Station bekommt Tablets, die Sie mit ins Zimmer nehmen können, und zusätzlich zwei mobile Computerwagen. Die Tablets werden im Stationszimmer geladen. So können Sie direkt am Bett dokumentieren und müssen sich nichts mehr auf einen Zettel schreiben."
+          "t": "Ja, Herr Osei, bei Ihnen ist das schwieriger. Auf der Intensivstation müssen die Monitore und die Beatmungsgeräte direkt mit dem System verbunden werden. Die Firma prüft gerade, ob das technisch mit allen Geräten geht. Einen Termin kann ich Ihnen deshalb heute noch nicht nennen. Ich hoffe, dass wir im Frühjahr mehr wissen."
         },
         {
-          "s": "Frau Vogelsang",
-          "g": "f",
-          "t": "Damit komme ich zum zweiten Punkt, dem Zeitplan. Wir führen das System nicht überall gleichzeitig ein, sondern Station für Station. Wir beginnen im Februar mit der Geriatrie. Das Team dort hat sich freiwillig gemeldet, und darüber freuen wir uns sehr."
-        },
-        {
-          "s": "Frau Vogelsang",
-          "g": "f",
-          "t": "Im April folgt dann die Kardiologie, im Sommer kommen die chirurgischen Stationen. Ganz zum Schluss, also im Herbst, ist die Intensivstation dran. Dort ist es am kompliziertesten, weil wir die Überwachungsgeräte direkt an das System anschließen müssen."
-        },
-        {
-          "s": "Frau Vogelsang",
-          "g": "f",
-          "t": "Der dritte Punkt sind die Schulungen. Jede und jeder von Ihnen macht zuerst ein E-Learning, das dauert ungefähr zwei Stunden. Danach gibt es eine Präsenzschulung von vier Stunden in unserem Schulungsraum im Haus C."
-        },
-        {
-          "s": "Frau Vogelsang",
-          "g": "f",
-          "t": "Außerdem bilden wir auf jeder Station zwei sogenannte Superuser aus. Das sind Kolleginnen oder Kollegen, die sich besonders gut mit dem System auskennen und in den ersten Wochen bei Problemen direkt helfen."
-        },
-        {
-          "s": "Mitarbeiterin",
-          "g": "f",
-          "t": "Und wann sollen wir das E-Learning machen? Im Dienst haben wir dafür ja eigentlich keine Zeit. Müssen wir das dann in unserer Freizeit machen?"
-        },
-        {
-          "s": "Frau Vogelsang",
-          "g": "f",
-          "t": "Nein, das müssen Sie nicht. Das E-Learning können Sie im Dienst machen, wenn es ruhig ist, oder auch von zu Hause aus. In beiden Fällen wird die Zeit als Arbeitszeit angerechnet. Sie tragen die zwei Stunden einfach in die Zeiterfassung ein."
-        },
-        {
-          "s": "Frau Vogelsang",
-          "g": "f",
-          "t": "Die Präsenzschulungen finden immer unter der Woche statt, nie am Wochenende, und Ihre Stationsleitung plant sie in den Dienstplan ein. Und das gilt für alle, nicht nur für die Leitungen."
-        },
-        {
-          "s": "Frau Vogelsang",
-          "g": "f",
-          "t": "Zum Schluss noch kurz zum Datenschutz. Jede Person bekommt eine eigene Anmeldung. Sie sehen nur die Patientinnen und Patienten Ihrer eigenen Station, und jeder Zugriff wird gespeichert. Also bitte: Geben Sie Ihr Passwort niemals weiter, auch nicht an Kolleginnen oder Kollegen."
-        },
-        {
-          "s": "Mitarbeiter",
+          "s": "Herr Osei (Intensivstation)",
           "g": "m",
-          "t": "Eine Frage hätte ich noch. Was ist, wenn das System mal ausfällt? Zum Beispiel nachts? Dann können wir ja gar nichts mehr eintragen."
+          "t": "Okay, danke. Dann warten wir mal ab."
         },
         {
-          "s": "Frau Vogelsang",
+          "s": "Frau Hagedorn",
           "g": "f",
-          "t": "Ja, das ist wichtig. Dafür gibt es auf jeder Station einen roten Notfallordner mit Papierformularen. Wenn das System ausfällt, dokumentieren Sie wie bisher auf Papier. Sobald das System wieder läuft, werden die Daten nachgetragen."
+          "t": "Dann zu den Schulungen. Jede und jeder macht zuerst ein E-Learning von ungefähr neunzig Minuten. Das können Sie im Dienst machen, die Zeit wird angerechnet. Danach gibt es eine Praxisschulung von vier Stunden. Die Termine dafür stehen ab nächster Woche im Intranet. Bitte melden Sie sich dort selbst an, und zwar spätestens vier Wochen bevor Ihre Station startet. Und noch ein Hinweis: Wer Urlaub hat, wenn seine Station geschult wird, kann einfach an einem Termin einer anderen Station teilnehmen."
         },
         {
-          "s": "Frau Vogelsang",
+          "s": "Frau Hagedorn",
           "g": "f",
-          "t": "Den Hersteller müssen Sie nicht anrufen, das macht unsere IT. Sie melden den Ausfall einfach bei der IT-Hotline. Die ist rund um die Uhr erreichbar, unter der Nummer vier null vier null."
+          "t": "Außerdem soll es auf jeder Station zwei Superuser geben. Das sind Kolleginnen und Kollegen, die das System besonders gut kennen und den anderen helfen. Bei zwölf Stationen brauchen wir also vierundzwanzig. Ausgebildet sind bis jetzt aber erst fünfzehn. Wer Interesse hat, spricht bitte mit seiner Stationsleitung. Die Stationen wählen ihre Superuser nämlich selbst aus."
         },
         {
-          "s": "Frau Vogelsang",
+          "s": "Herr Brandt (Nachtdienst)",
+          "g": "m",
+          "t": "Brandt, ich arbeite fast nur nachts. Was passiert denn, wenn das System um drei Uhr morgens ausfällt? Da ist ja keiner von der IT im Haus."
+        },
+        {
+          "s": "Frau Hagedorn",
           "g": "f",
-          "t": "Gut, das war's von meiner Seite. Die Folien schicke ich Ihnen per Mail. Gibt es noch Fragen?"
+          "t": "Gute Frage, Herr Brandt. Erstens gibt es eine IT-Bereitschaft, die rund um die Uhr telefonisch erreichbar ist. Die versucht, das Problem so schnell wie möglich zu lösen. Und zweitens gibt es auf jeder Station eine rote Mappe mit Papierbögen. Bis das System wieder läuft, tragen Sie alles dort ein."
+        },
+        {
+          "s": "Frau Hagedorn",
+          "g": "f",
+          "t": "Später überträgt dann die Pflegekraft, die die Werte aufgeschrieben hat, alles ins System. Das macht nicht die IT, denn nur Sie wissen, was genau gemeint ist."
+        },
+        {
+          "s": "Herr Brandt (Nachtdienst)",
+          "g": "m",
+          "t": "Okay, verstanden. Und die rote Mappe, ist die schon da?"
+        },
+        {
+          "s": "Frau Hagedorn",
+          "g": "f",
+          "t": "Auf Station 4 ja. Die anderen Stationen bekommen sie eine Woche vor dem Start. Gut, ich sehe, es gibt keine weiteren Fragen. Die Präsentation schicke ich heute noch an alle Stationsleitungen. Vielen Dank für Ihre Aufmerksamkeit!"
         }
       ],
       "tasks": [
         {
           "nr": 32,
           "type": "mc",
-          "text": "Warum führt das Klinikum die digitale Pflegedokumentation ein?",
+          "text": "Das wichtigste Ziel der digitalen Dokumentation ...",
           "options": {
-            "a": "Das Klinikum möchte vor allem Papier sparen.",
-            "b": "Ein neues Gesetz schreibt sie ab nächstem Jahr vor.",
-            "c": "Daten werden bisher mehrmals geschrieben, und dabei entstehen Fehler."
+            "a": "ist es, auf den Stationen Personal einzusparen.",
+            "b": "ist eine einfachere Abrechnung mit den Krankenkassen.",
+            "c": "ist, dass Pflegekräfte länger am Krankenbett sein können."
           },
           "answer": "c",
-          "explain": "Frau Vogelsang sagt: „Im Moment schreiben wir vieles doppelt ... Und genau dabei passieren Fehler.“ Ein Gesetz gibt es nicht, und Papier sparen ist nur „ein Nebeneffekt“."
+          "explain": "Frau Hagedorn sagt: Sie sollen weniger im Stationszimmer sitzen und mehr bei den Patientinnen und Patienten sein. Stellen werden nicht gestrichen, und die Abrechnung war nicht der Grund."
         },
         {
           "nr": 33,
           "type": "mc",
-          "text": "Welche Station arbeitet als erste mit dem neuen System?",
+          "text": "Die Superuser ...",
           "options": {
-            "a": "die Geriatrie",
-            "b": "die Kardiologie",
-            "c": "die Intensivstation"
+            "a": "sind noch nicht in ausreichender Zahl ausgebildet.",
+            "b": "übernehmen die Dokumentation, wenn das System ausfällt.",
+            "c": "werden von der IT-Abteilung ausgewählt."
           },
           "answer": "a",
-          "explain": "Sie sagt: „Wir beginnen im Februar mit der Geriatrie.“ Die Kardiologie folgt im April, die Intensivstation kommt zum Schluss."
+          "explain": "Man braucht vierundzwanzig Superuser, ausgebildet sind aber erst fünfzehn. Die Stationen wählen sie selbst aus, nicht die IT."
         },
         {
           "nr": 34,
           "type": "mc",
-          "text": "Was sagt Frau Vogelsang über das E-Learning?",
+          "text": "Bei einem Systemausfall in der Nacht ...",
           "options": {
-            "a": "Es zählt als Arbeitszeit, auch wenn man es zu Hause macht.",
-            "b": "Es findet am Wochenende im Haus C statt.",
-            "c": "Nur die Stationsleitungen müssen es machen."
+            "a": "wird vorübergehend von Hand dokumentiert.",
+            "b": "überträgt die IT-Bereitschaft die Einträge später ins System.",
+            "c": "kommt sofort jemand von der IT auf die Station."
           },
           "answer": "a",
-          "explain": "Sie sagt: Man kann es im Dienst oder von zu Hause machen, „in beiden Fällen wird die Zeit als Arbeitszeit angerechnet“. Die Schulungen sind „nie am Wochenende“ und für alle."
+          "explain": "Bis das System wieder läuft, trägt man alles in Papierbögen aus der roten Mappe ein. Ins System überträgt es später die Pflegekraft selbst, und die IT hilft nur telefonisch."
         },
         {
           "nr": 35,
           "type": "mc",
-          "text": "Was passiert, wenn das System ausfällt?",
+          "text": "Die Intensivstation ...",
           "options": {
-            "a": "Bis das System wieder läuft, wird nicht dokumentiert.",
-            "b": "Man dokumentiert auf Papier und trägt die Daten später nach.",
-            "c": "Die Pflegekräfte rufen den Hersteller an."
+            "a": "stellt im Januar auf das neue System um.",
+            "b": "wartet noch auf das Ergebnis einer technischen Prüfung.",
+            "c": "arbeitet schon seit dem Herbst digital."
           },
           "answer": "b",
-          "explain": "Sie sagt: „Wenn das System ausfällt, dokumentieren Sie wie bisher auf Papier. Sobald das System wieder läuft, werden die Daten nachgetragen.“ Den Hersteller ruft die IT an."
+          "explain": "Die Firma prüft gerade, ob die Geräte der Intensivstation mit dem System verbunden werden können. Deshalb gibt es noch keinen Termin. Im Januar starten die Stationen 2 und 5, seit September arbeitet nur Station 4 digital."
         }
       ]
     },
@@ -1051,32 +1023,32 @@ window.DTB_TESTS.push({
           "nr": 36,
           "script": [
             {
-              "s": "Frau Ahrens",
+              "s": "Frau Lindemann",
               "g": "f",
-              "t": "Guten Morgen, hier ist Ahrens aus dem Zentrallabor. Ich rufe wegen der Blutproben von Station vier an, die heute früh gekommen sind."
+              "t": "Guten Tag, hier ist Lindemann. Ich bin die Tochter von Gerda Lindemann, Zimmer 12. Meine Mutter wird ja am Samstag entlassen."
             },
             {
-              "s": "Frau Ahrens",
+              "s": "Frau Lindemann",
               "g": "f",
-              "t": "Die Probe von Herrn Kaminski, Zimmer zwölf, ist leider nicht brauchbar. Damit können wir den Kaliumwert nicht bestimmen."
+              "t": "Ich wollte sie eigentlich abholen, aber ich muss leider kurzfristig beruflich nach München. Mein Bruder, Thomas Lindemann, kommt stattdessen, so gegen elf. Ich hab schon mit ihm gesprochen, er weiß Bescheid."
             },
             {
-              "s": "Frau Ahrens",
+              "s": "Frau Lindemann",
               "g": "f",
-              "t": "Bitte nehmen Sie noch einmal Blut ab und schicken Sie die Probe bis spätestens elf Uhr. Sonst schaffen wir das Ergebnis nicht mehr vor der Visite. Die anderen Werte sind schon im System, die können Sie ganz normal abrufen. Danke schön."
+              "t": "Könnten Sie bitte den Medikamentenplan und den Arztbrief bereitlegen? Dann muss er nicht so lange warten. Vielen Dank, und bei Fragen bin ich auf dem Handy erreichbar."
             }
           ],
           "task": {
             "nr": 36,
             "type": "mc",
-            "text": "Was soll die Station tun?",
+            "text": "Frau Lindemann ...",
             "options": {
-              "a": "die Visite verschieben",
-              "b": "die Ergebnisse im Labor abholen",
-              "c": "bei Herrn Kaminski noch einmal Blut abnehmen"
+              "a": "holt ihre Mutter am Samstag wie geplant ab.",
+              "b": "bittet die Station, ihren Bruder zu informieren.",
+              "c": "teilt mit, dass ein anderes Familienmitglied zur Entlassung kommt."
             },
             "answer": "c",
-            "explain": "Frau Ahrens sagt: „Bitte nehmen Sie noch einmal Blut ab und schicken Sie die Probe bis spätestens elf Uhr.“ Die anderen Werte sind schon im System."
+            "explain": "Frau Lindemann muss nach München, deshalb holt ihr Bruder die Mutter ab. Mit ihm hat sie schon selbst gesprochen."
           }
         },
         {
@@ -1085,30 +1057,30 @@ window.DTB_TESTS.push({
             {
               "s": "Herr Wolter",
               "g": "m",
-              "t": "Ja, hallo, hier ist Wolter vom Fahrdienst Rhein-Mobil. Es geht um den Transport für Frau Ludwig zur Dialyse heute Nachmittag."
+              "t": "Ja, hallo, Wolter hier von der Medizintechnik. Bei Ihnen auf Station 3 sind vier Infusionspumpen fällig für die Sicherheitsprüfung. Die macht man ja alle zwei Jahre."
             },
             {
               "s": "Herr Wolter",
               "g": "m",
-              "t": "Wir haben leider einen Wagen weniger, weil ein Fahrzeug in der Werkstatt ist. Deshalb können wir Frau Ludwig nicht wie geplant um dreizehn Uhr abholen, sondern erst um halb drei."
+              "t": "Ich komme am Donnerstag gegen neun vorbei und nehme die Geräte mit in die Werkstatt. Bitte stellen Sie sie in den Geräteraum, mit einem Zettel dran. Bringen müssen Sie nichts, das mache ich."
             },
             {
               "s": "Herr Wolter",
               "g": "m",
-              "t": "Ich habe schon mit dem Dialysezentrum gesprochen, das ist dort kein Problem. Sie müssen also nichts weiter organisieren. Bitte sagen Sie nur Frau Ludwig Bescheid. Danke und tschüss."
+              "t": "Wenn Sie die Pumpen in der Zeit brauchen, bekommen Sie von mir Leihgeräte. Sagen Sie mir nur kurz Bescheid. Danke!"
             }
           ],
           "task": {
             "nr": 37,
             "type": "mc",
-            "text": "Was teilt der Fahrdienst mit?",
+            "text": "Herr Wolter ...",
             "options": {
-              "a": "Frau Ludwig wird später abgeholt.",
-              "b": "Die Station soll das Dialysezentrum anrufen.",
-              "c": "Der Transport fällt heute aus."
+              "a": "will Geräte der Station zur Kontrolle mitnehmen.",
+              "b": "bittet die Station, die Pumpen in die Werkstatt zu bringen.",
+              "c": "hat die Infusionspumpen schon geprüft."
             },
             "answer": "a",
-            "explain": "Herr Wolter sagt: „nicht wie geplant um dreizehn Uhr ..., sondern erst um halb drei“. Mit dem Dialysezentrum hat er schon selbst gesprochen."
+            "explain": "Herr Wolter sagt: Ich komme am Donnerstag vorbei und nehme die Geräte mit in die Werkstatt. Bringen muss die Station nichts, und die Prüfung kommt erst noch."
           }
         },
         {
@@ -1117,30 +1089,30 @@ window.DTB_TESTS.push({
             {
               "s": "Frau Schönfeld",
               "g": "f",
-              "t": "Guten Tag, Frau Ivanova, hier ist Schönfeld aus der Personalabteilung. Ich rufe wegen Ihres Antrags auf Bildungsurlaub an, für den Kurs „Gesprächsführung in der Pflege“ im März."
+              "t": "Hallo Ivana, hier ist Monika Schönfeld. Ich rufe an, weil Carina für Sonntag abgesagt hat. Ihr Kind ist krank."
             },
             {
               "s": "Frau Schönfeld",
               "g": "f",
-              "t": "Die gute Nachricht: Ihre Stationsleitung hat zugestimmt, und der Antrag ist genehmigt. Mir fehlt aber noch die Anmeldebestätigung vom Kursanbieter. Die brauche ich für Ihre Akte."
+              "t": "Ich wollte fragen, ob du ihre Frühtour übernehmen kannst. Ich weiß, du hättest eigentlich frei. Dafür könntest du nächsten Freitag freinehmen, wenn du magst. Die Tourenliste und die Schlüssel kannst du am Samstag im Büro abholen."
             },
             {
               "s": "Frau Schönfeld",
               "g": "f",
-              "t": "Können Sie mir die bitte bis Ende nächster Woche per Mail schicken? Einen neuen Antrag müssen Sie nicht stellen. Vielen Dank, auf Wiederhören."
+              "t": "Gib mir bitte bis heute Abend Bescheid. Sonst muss ich jemand anderen fragen. Danke dir!"
             }
           ],
           "task": {
             "nr": 38,
             "type": "mc",
-            "text": "Was soll Frau Ivanova tun?",
+            "text": "Frau Schönfeld ...",
             "options": {
-              "a": "die Anmeldebestätigung schicken",
-              "b": "einen neuen Antrag stellen",
-              "c": "mit ihrer Stationsleitung sprechen"
+              "a": "fragt, ob Ivana am Wochenende für eine Kollegin einspringt.",
+              "b": "kann am Sonntag wegen ihres kranken Kindes nicht arbeiten.",
+              "c": "hat für Ivana den Freitag schon als freien Tag eingetragen."
             },
             "answer": "a",
-            "explain": "Frau Schönfeld sagt: „Mir fehlt aber noch die Anmeldebestätigung ... Können Sie mir die bitte bis Ende nächster Woche per Mail schicken?“ Einen neuen Antrag braucht sie nicht."
+            "explain": "Frau Schönfeld möchte wissen, ob Ivana am Sonntag die Tour von Carina übernimmt. Das kranke Kind hat Carina, und den freien Freitag bietet Frau Schönfeld nur an."
           }
         },
         {
@@ -1149,30 +1121,30 @@ window.DTB_TESTS.push({
             {
               "s": "Herr Kessler",
               "g": "m",
-              "t": "Hallo, hier ist Kessler aus der Krankenhausapotheke, für Station zwei. Es geht um Ihre Bestellung von gestern."
+              "t": "Guten Tag, Kessler von der Krankenhausapotheke. Es geht um Ihre Bestellung von heute Morgen. Das Schmerzmittel, das Sie bestellt haben, ist zurzeit nicht lieferbar. Der Hersteller hat Probleme."
             },
             {
               "s": "Herr Kessler",
               "g": "m",
-              "t": "Das Schmerzmittel Novadol in Tropfenform ist zurzeit beim Hersteller nicht lieferbar. Wir haben aber ein Ersatzpräparat mit demselben Wirkstoff und derselben Dosierung. Ihre Stationsärztin muss den Austausch nur kurz bestätigen."
+              "t": "Wir haben aber ein anderes Präparat mit dem gleichen Wirkstoff. Das schicke ich Ihnen mit der Lieferung heute Nachmittag. Bitte sagen Sie der Stationsärztin Bescheid, damit sie die Verordnung ändert."
             },
             {
               "s": "Herr Kessler",
               "g": "m",
-              "t": "Der Rest der Bestellung kommt heute Nachmittag ganz normal mit dem Hol- und Bringdienst. Rufen Sie mich bitte zurück, Durchwahl drei eins sieben zwei. Danke."
+              "t": "Die Tabletten sehen auch anders aus, das sollten die Patienten wissen. Danke!"
             }
           ],
           "task": {
             "nr": 39,
             "type": "mc",
-            "text": "Warum ruft die Apotheke an?",
+            "text": "Herr Kessler ...",
             "options": {
-              "a": "Die Station hat das falsche Medikament bestellt.",
-              "b": "Ein Medikament fehlt, aber es gibt einen Ersatz.",
-              "c": "Die ganze Bestellung kommt erst morgen."
+              "a": "fragt, ob die Station ein anderes Präparat liefern kann.",
+              "b": "informiert über einen Ersatz für ein Mittel, das gerade fehlt.",
+              "c": "hat die Stationsärztin schon über die Änderung informiert."
             },
             "answer": "b",
-            "explain": "Herr Kessler sagt: Novadol ist „nicht lieferbar“, aber es gibt „ein Ersatzpräparat mit demselben Wirkstoff“. Der Rest der Bestellung kommt heute Nachmittag."
+            "explain": "Das bestellte Schmerzmittel ist nicht lieferbar, deshalb schickt die Apotheke ein Präparat mit dem gleichen Wirkstoff. Die Station soll die Stationsärztin selbst informieren."
           }
         },
         {
@@ -1181,93 +1153,113 @@ window.DTB_TESTS.push({
             {
               "s": "Frau Lange",
               "g": "f",
-              "t": "Guten Tag, Herr Novak, hier ist Lange vom betriebsärztlichen Dienst. Es geht um Ihren Termin für die Auffrischung der Hepatitis-B-Impfung am Dienstag. Leider ist unsere Ärztin an diesem Tag nicht da."
+              "t": "Guten Tag, hier ist Lange vom Ehrenamtsbüro der Stadt. Wir haben einen neuen Ehrenamtlichen für Ihren Besuchsdienst, Herrn Fink. Er ist pensionierter Lehrer und möchte einmal pro Woche vorbeikommen."
             },
             {
               "s": "Frau Lange",
               "g": "f",
-              "t": "Wir können Ihnen aber Donnerstag um halb neun anbieten. Wenn das nicht passt, rufen Sie bitte kurz an. Und denken Sie bitte daran, Ihren Impfpass mitzubringen."
+              "t": "Er würde gern mit einer Bewohnerin oder einem Bewohner spazieren gehen, vorlesen oder einfach reden. Können Sie mir sagen, wer sich bei Ihnen über regelmäßigen Besuch freuen würde?"
             },
             {
               "s": "Frau Lange",
               "g": "f",
-              "t": "Ihre Versichertenkarte brauchen wir nicht, das läuft über den Arbeitgeber. Und die Blutabnahme für die Kontrolle machen wir dann direkt bei uns. Bis Donnerstag!"
+              "t": "Dann bringe ich Herrn Fink nächste Woche mit, und wir stellen ihn vor. Vielen Dank!"
             }
           ],
           "task": {
             "nr": 40,
             "type": "mc",
-            "text": "Was soll Herr Novak zum Termin mitbringen?",
+            "text": "Frau Lange ...",
             "options": {
-              "a": "seinen Impfpass",
-              "b": "seine Versichertenkarte",
-              "c": "Blutwerte von seinem Hausarzt"
+              "a": "sucht Bewohner, die sich über regelmäßige Gesellschaft freuen würden.",
+              "b": "möchte selbst ehrenamtlich im Heim mitarbeiten.",
+              "c": "hat Herrn Fink schon einer Bewohnerin vorgestellt."
             },
             "answer": "a",
-            "explain": "Frau Lange sagt: „Denken Sie bitte daran, Ihren Impfpass mitzubringen.“ Die Versichertenkarte braucht er nicht, und Blut wird direkt beim Betriebsarzt abgenommen."
+            "explain": "Frau Lange möchte wissen, wer sich über Besuch von Herrn Fink freuen würde. Ehrenamtlich arbeitet Herr Fink, und vorgestellt wird er erst nächste Woche."
           }
         }
       ]
     }
   },
   "hoerenSchreiben": {
-    "situation": "Sie arbeiten im Büro eines ambulanten Pflegedienstes. Sie hören eine telefonische Mitteilung auf dem Anrufbeantworter. Informieren Sie Ihre Kollegin. Notieren Sie die Informationen.",
+    "situation": "Sie arbeiten in der Verwaltung eines Pflegeheims. Sie hören eine telefonische Mitteilung. Informieren Sie Ihre Kollegin. Notieren Sie die Informationen.",
     "script": [
       {
-        "s": "Herr Stratmann",
-        "g": "m",
-        "t": "Guten Tag, hier spricht Holger Stratmann von der Wohnanlage Lindenhof. Ich bin dort der Hausverwalter. Ich rufe wegen Frau Gehrke an, Wohnung vierzehn."
+        "s": "Frau Quandt",
+        "g": "f",
+        "t": "Guten Tag, hier spricht Sabine Quandt von Medivita Pflegebedarf in Bielefeld. Quandt, ich buchstabiere: Q, U, A, N, D, T."
       },
       {
-        "s": "Herr Stratmann",
-        "g": "m",
-        "t": "Also, Ihr Pflegedienst soll ja jeden Morgen um halb acht zu ihr kommen. Diese Woche kam die Pflegekraft aber schon dreimal erst nach halb zehn."
+        "s": "Frau Quandt",
+        "g": "f",
+        "t": "Sie hatten uns ja letzte Woche wegen neuer Pflegebetten angefragt. Also, für die acht elektrischen Betten, Modell Vita Comfort, kann ich Ihnen einen Preis von tausendvierhundertfünfzig Euro pro Bett anbieten."
       },
       {
-        "s": "Herr Stratmann",
-        "g": "m",
-        "t": "Das geht so nicht. Frau Gehrke braucht ihr Insulin vor dem Frühstück, und sie musste deshalb lange ohne Frühstück warten."
+        "s": "Frau Quandt",
+        "g": "f",
+        "t": "Lieferung und Aufbau sind da schon drin. Liefern könnten wir in der Woche ab dem zehnten März, und am selben Tag schulen wir auch Ihr Pflegepersonal."
       },
       {
-        "s": "Herr Stratmann",
-        "g": "m",
-        "t": "Bitte rufen Sie mich heute noch bis sechzehn Uhr zurück. Meine Nummer ist null sechs zwei eins, achtundvierzig, siebenunddreißig, neunzig. Ich wiederhole: null sechs zwei eins, vier acht, drei sieben, neun null. Danke."
+        "s": "Frau Quandt",
+        "g": "f",
+        "t": "Das Angebot gilt bis Ende Februar. Bitte rufen Sie mich bis Freitag zurück und sagen Sie mir, ob Sie es annehmen."
+      },
+      {
+        "s": "Frau Quandt",
+        "g": "f",
+        "t": "Meine Nummer ist null fünf zwei eins, sechs acht, vier vier, zwei sieben. Noch einmal: null fünf zwei eins, sechs acht, vier vier, zwei sieben. Vielen Dank!"
       }
     ],
     "task41": {
       "nr": 41,
-      "answer": "c",
-      "explain": "Herr Stratmann beschwert sich: Die Pflegekraft kam „dreimal erst nach halb zehn“, und er sagt: „Das geht so nicht.“ Es ist eine Beschwerde."
+      "answer": "a",
+      "explain": "Frau Quandt antwortet auf Ihre Anfrage und nennt Preis, Liefertermin und Gültigkeit („Das Angebot gilt bis Ende Februar“). Deshalb ist a richtig."
     },
     "note": {
-      "anrede": "Herr",
-      "name": "Stratmann",
-      "firma": "Wohnanlage Lindenhof",
-      "telefon": "0621 483790",
+      "anrede": "Frau",
+      "name": "Quandt",
+      "firma": "Medivita Pflegebedarf, Bielefeld",
+      "telefon": "0521 684427",
       "infos": [
-        "Frau Gehrke, Wohnung 14",
-        "Pflegedienst soll jeden Morgen um 7:30 Uhr kommen",
-        "diese Woche dreimal erst nach 9:30 Uhr gekommen",
-        "Frau Gehrke braucht Insulin vor dem Frühstück"
+        "8 elektrische Pflegebetten (Vita Comfort): 1.450 Euro pro Bett",
+        "Lieferung und Aufbau inklusive",
+        "Lieferung ab 10. März, am selben Tag Schulung für das Personal",
+        "Angebot gilt bis Ende Februar"
       ],
-      "todo": "Herrn Stratmann heute bis 16 Uhr zurückrufen."
+      "todo": "Bis Freitag zurückrufen und sagen, ob wir das Angebot annehmen."
     },
     "keywords": {
       "name": [
-        "stratmann"
+        "quandt"
       ],
       "telefon": [
-        "483790"
+        "684427"
       ],
       "infos": [
-        "gehrke",
-        "dreimal",
-        "insulin",
-        "frühstück"
+        [
+          "1450",
+          "pro bett"
+        ],
+        [
+          "aufbau",
+          "montage"
+        ],
+        [
+          "10. märz",
+          "10.03",
+          "10.3",
+          "schul"
+        ],
+        [
+          "ende feb",
+          "gültig",
+          "gilt bis"
+        ]
       ],
       "todo": [
         "rückruf",
-        "16"
+        "freitag"
       ]
     }
   },
@@ -1275,18 +1267,18 @@ window.DTB_TESTS.push({
     "teil1": {
       "situation": "Lesen Sie den Text. Welche Wörter a-j passen in die Lücken 46-51? Jedes Wort nur einmal. Nicht alle Wörter passen.",
       "words": {
-        "a": "ANSTATT",
-        "b": "AUFGRUND",
-        "c": "BEI",
-        "d": "DURCH",
-        "e": "GEGENÜBER",
-        "f": "INNERHALB",
-        "g": "OHNE",
-        "h": "SEIT",
-        "i": "TROTZ",
-        "j": "ZWISCHEN"
+        "a": "DARAUF",
+        "b": "DARÜBER",
+        "c": "IHNEN",
+        "d": "OB",
+        "e": "TROTZ",
+        "f": "WEIL",
+        "g": "WEGEN",
+        "h": "ALLERDINGS",
+        "i": "DENN",
+        "j": "SIE"
       },
-      "text": "Betreff: Dienstplan Dezember und Feiertage\n\nLiebes Team,\n\n{{46}} der vielen Krankmeldungen in den letzten Wochen müssen wir den Dienstplan für Dezember leider noch einmal ändern. {{47}} drei Wochen fehlen in unserem Wohnbereich fünf Kolleginnen und Kollegen, und die Grippewelle ist noch nicht vorbei.\n\nZuerst möchte ich mich ganz herzlich bei euch allen bedanken. {{48}} eure Bereitschaft, zusätzliche Dienste zu übernehmen, hätten wir die Versorgung unserer Bewohnerinnen und Bewohner nicht sichern können. Das ist nicht selbstverständlich.\n\nFür Dezember gibt es eine gute Nachricht: {{49}} einen Tausch mit dem Wohnbereich 3 können wir zwei zusätzliche Nachtdienste besetzen. Damit muss niemand mehr als fünf Nächte hintereinander arbeiten.\n\nWichtig ist jetzt die Planung der Feiertage. Bitte tragt eure Wünsche für Weihnachten und Silvester {{50}} der nächsten fünf Tage in die Liste im Dienstzimmer ein. Danach erstelle ich den endgültigen Plan und hänge ihn am Montag aus. Wer im letzten Jahr an Weihnachten gearbeitet hat, wird in diesem Jahr bevorzugt.\n\n{{51}} Fragen oder Problemen meldet euch bitte direkt bei mir, gern auch telefonisch.\n\nViele Grüße\nMonika Fritsch\nWohnbereichsleitung",
+      "text": "Betreff: Ihr Stellenangebot - Zusage und Frage zum Arbeitsbeginn\n\nSehr geehrte Frau Winterberg,\n\nich habe mich sehr {{46}} gefreut, dass Sie mir die Stelle als Pflegefachkraft im Seniorenresidenz Am Stadtpark anbieten. Ich nehme sie gern an. {{47}} gibt es noch ein Problem mit dem Arbeitsbeginn am 1. April.\n\nMeine jetzige Stelle habe ich gestern gekündigt. {{48}} der Kündigungsfrist von vier Wochen zum Monatsende kann ich dort erst am 30. April aufhören. Ich habe meine Stationsleitung gefragt, {{49}} sie mich früher gehen lässt. Das ist leider nicht möglich, {{50}} auf ihrer Station zurzeit zwei Stellen nicht besetzt sind.\n\nWäre es deshalb in Ordnung, wenn ich erst zum 1. Mai bei Ihnen anfange? Ich hoffe, die Verschiebung macht {{51}} keine großen Probleme. Meine Berufsurkunde und meine Zeugnisse bringe ich am ersten Arbeitstag mit.\n\nMit freundlichen Grüßen\nOlena Marčenko",
       "answers": {
         "46": "b",
         "47": "h",
@@ -1296,77 +1288,77 @@ window.DTB_TESTS.push({
         "51": "c"
       },
       "explain": {
-        "46": "„aufgrund“ + Genitiv nennt einen Grund: Die Krankmeldungen sind der Grund für die Änderung. „trotz“ passt inhaltlich nicht.",
-        "47": "„seit“ + Dativ: Die Situation hat vor drei Wochen begonnen und dauert noch an (Präsens „fehlen“).",
-        "48": "„ohne“ + Akkusativ: Ohne die Hilfe des Teams wäre es nicht gegangen (Konjunktiv „hätten ... nicht sichern können“).",
-        "49": "„durch“ + Akkusativ nennt das Mittel: Mit Hilfe des Tauschs können zwei Nachtdienste besetzt werden.",
-        "50": "„innerhalb“ + Genitiv nennt einen Zeitraum, in dem etwas passieren muss: in den nächsten fünf Tagen.",
-        "51": "„bei“ + Dativ bedeutet hier „wenn es Fragen gibt“. „Problemen“ steht im Dativ Plural."
+        "46": "„sich über etwas freuen“ steht für etwas, das schon passiert ist (das Angebot ist da): „mich darüber gefreut, dass ...“. „Darauf“ gilt nur für die Zukunft.",
+        "47": "„allerdings“ schränkt die gute Nachricht ein: Sie nimmt die Stelle an, aber es gibt ein Problem. Das Verb folgt direkt.",
+        "48": "„wegen“ + Genitiv nennt den Grund: „wegen der Kündigungsfrist“. „Trotz“ wäre ein Gegensatz.",
+        "49": "Nach „fragen“ folgt eine indirekte Ja/Nein-Frage: OB.",
+        "50": "Grund mit Verb am Ende (besetzt sind): WEIL. Nach „denn“ müsste die normale Wortstellung kommen.",
+        "51": "„jemandem Probleme machen“ braucht den Dativ: „macht Ihnen keine Probleme“. „Sie“ ist Akkusativ."
       }
     },
     "teil2": {
       "situation": "Lesen Sie den Text. Welcher Ausdruck (a, b oder c) passt in die Lücken 52-57?",
-      "text": "Betreff: Einladung zum Vorstellungsgespräch\n\nSehr geehrte Frau Haddad,\n\nvielen Dank für Ihre Bewerbung als Pflegefachfrau für unsere neurologische Station, {{52}} wir uns sehr gefreut haben. Ihre Unterlagen haben uns überzeugt, und wir möchten Sie gern {{53}} einem persönlichen Gespräch einladen.\n\nDas Gespräch findet am Dienstag, dem 9. Dezember, um 10 Uhr in der Pflegedirektion statt (Haus A, 2. Stock, Raum 214). Am Gespräch nehmen die Pflegedirektorin, Frau Gerlach, und die Stationsleitung, Herr Matuschek, teil. {{54}} Sie an diesem Tag verhindert sein, bitten wir Sie, uns {{55}} zu informieren, damit wir einen neuen Termin vereinbaren können.\n\nIm Anschluss an das Gespräch haben Sie die Möglichkeit, einige Stunden auf der Station {{56}}. So lernen Sie das Team und die Abläufe kennen und können besser entscheiden, ob die Stelle zu Ihnen passt. Bitte bringen Sie dafür bequeme Schuhe mit; Dienstkleidung stellen wir Ihnen zur Verfügung.\n\nAußerdem bitten wir Sie, Ihre Zeugnisse und Ihre Berufsurkunde im Original mitzubringen, {{57}} wir Kopien für unsere Unterlagen anfertigen können. Ihre Fahrtkosten erstatten wir Ihnen selbstverständlich.\n\nWir freuen uns darauf, Sie kennenzulernen.\n\nMit freundlichen Grüßen\nJasmin Köhler\nPersonalabteilung, Klinikum Sonnenfeld",
+      "text": "Betreff: Stornierung unserer Bestellung Nr. 4416 (Dienstkleidung)\n\nSehr geehrte Frau Seidel,\n\nam 2. September haben wir bei Ihnen eine Bestellung über 150 Kasacks und 150 Hosen mit unserem Logo {{52}}. Die Lieferung war für Anfang Dezember {{53}}.\n\nInzwischen hat sich unsere Situation geändert. Unser Haus gehört ab dem 1. Januar zur Diakonie Wesertal und bekommt einen neuen Namen. Der neue Träger hat für alle seine Einrichtungen bereits einen Vertrag mit einem anderen Lieferanten für Dienstkleidung {{54}}. Die Kleidung mit unserem alten Logo können wir deshalb nicht mehr verwenden. Wir müssen die Bestellung leider {{55}}.\n\nNach Ihren Allgemeinen Geschäftsbedingungen ist eine Stornierung bis acht Wochen vor dem Liefertermin kostenlos. Diese {{56}} haben wir eingehalten.\n\nBitte {{57}} Sie uns die Stornierung schriftlich. Wir bedauern diese Entwicklung sehr, denn mit Ihren Mustern und Ihrer Beratung waren wir sehr zufrieden.\n\nMit freundlichen Grüßen\nHolger Ziegler\nEinkauf, Seniorenzentrum Am Mühlbach",
       "gaps": [
         {
           "nr": 52,
           "options": {
-            "a": "die",
-            "b": "über die",
-            "c": "worüber"
+            "a": "übergeben",
+            "b": "aufgegeben",
+            "c": "gestellt"
           },
           "answer": "b",
-          "explain": "Es heißt „sich über etwas freuen“. Der Relativsatz bezieht sich auf „Bewerbung“ (feminin), also „über die“."
+          "explain": "Die feste Verbindung heißt „eine Bestellung aufgeben“. Einen Antrag „stellt“ man, und „eine Bestellung übergeben“ sagt man nicht."
         },
         {
           "nr": 53,
           "options": {
-            "a": "für",
-            "b": "auf",
-            "c": "zu"
+            "a": "vorgestellt",
+            "b": "vorgelegt",
+            "c": "vorgesehen"
           },
           "answer": "c",
-          "explain": "Es heißt „jemanden zu etwas einladen“: „zu einem persönlichen Gespräch einladen“."
+          "explain": "„Vorgesehen“ bedeutet „geplant“: Die Lieferung war für Anfang Dezember geplant. „Vorgestellt“ und „vorgelegt“ haben eine andere Bedeutung (präsentiert, gezeigt)."
         },
         {
           "nr": 54,
           "options": {
-            "a": "Wenn",
-            "b": "Ob",
-            "c": "Sollten"
+            "a": "angeschlossen",
+            "b": "aufgeschlossen",
+            "c": "abgeschlossen"
           },
           "answer": "c",
-          "explain": "Am Ende steht der Infinitiv „sein“. Das passt nur zu „Sollten Sie ... verhindert sein“ (Bedingung ohne „wenn“, Verb am Anfang)."
+          "explain": "Die feste Verbindung heißt „einen Vertrag abschließen“. „Angeschlossen“ sagt man von Geräten, „aufgeschlossen“ bedeutet „offen“ oder „geöffnet“."
         },
         {
           "nr": 55,
           "options": {
-            "a": "rechtzeitig",
-            "b": "gleichzeitig",
-            "c": "frühestens"
+            "a": "stornieren",
+            "b": "abschreiben",
+            "c": "abstellen"
           },
           "answer": "a",
-          "explain": "Man soll früh genug Bescheid geben, damit ein neuer Termin möglich ist: „rechtzeitig“."
+          "explain": "Eine Bestellung, die man nicht mehr will, „storniert“ man. Das steht auch im Betreff. „Abschreiben“ und „abstellen“ haben eine ganz andere Bedeutung."
         },
         {
           "nr": 56,
           "options": {
-            "a": "hospitieren",
-            "b": "zu hospitieren",
-            "c": "hospitiert"
+            "a": "Zeit",
+            "b": "Frist",
+            "c": "Dauer"
           },
           "answer": "b",
-          "explain": "Nach „die Möglichkeit haben“ folgt ein Infinitiv mit „zu“: „die Möglichkeit, ... zu hospitieren“."
+          "explain": "Es geht um die acht Wochen aus den Geschäftsbedingungen, also um eine „Frist“. Die feste Verbindung heißt „eine Frist einhalten“. Eine Zeit oder Dauer hält man nicht ein."
         },
         {
           "nr": 57,
           "options": {
-            "a": "weil",
-            "b": "obwohl",
-            "c": "damit"
+            "a": "bescheinigen",
+            "b": "beglaubigen",
+            "c": "bestätigen"
           },
           "answer": "c",
-          "explain": "Der Nebensatz nennt das Ziel: Die Originale sind nötig, „damit“ Kopien gemacht werden können."
+          "explain": "Der Kunde möchte eine Antwort, dass die Stornierung angekommen ist: „die Stornierung bestätigen“. Bescheinigen und beglaubigen benutzt man für Dokumente wie Zeugnisse oder Kopien."
         }
       ]
     }
@@ -1377,154 +1369,239 @@ window.DTB_TESTS.push({
     "themes": [
       {
         "key": "A",
-        "title": "Dienste tauschen per App",
-        "text": "Die Klinikleitung plant, dass Pflegekräfte ihre Dienste künftig selbst über eine App untereinander tauschen. Die Stationsleitung muss den Tausch nur noch bestätigen."
+        "title": "Du für alle im Haus",
+        "text": "Die Klinikleitung möchte, dass sich alle Beschäftigten duzen, von der Auszubildenden bis zur Chefärztin. Gegenüber Patientinnen, Patienten und Angehörigen bleibt es aber beim Sie."
       },
       {
         "key": "B",
-        "title": "Vier-Tage-Woche mit langen Diensten",
-        "text": "Der Pflegedienst überlegt, eine Vier-Tage-Woche einzuführen. Die Mitarbeitenden würden dann an vier Tagen je zehn Stunden arbeiten und hätten jede Woche drei Tage frei."
+        "title": "Parkplatz nur noch gegen Gebühr",
+        "text": "Der Parkplatz für Beschäftigte soll ab dem nächsten Jahr 30 Euro im Monat kosten. Dafür zahlt die Klinik allen, die mit Bus oder Bahn kommen, die Hälfte des Jobtickets."
       }
     ],
     "checklist": [
       "Einleitung mit Bezug zum Thema",
+      "Vorteile nennen",
+      "Nachteile nennen",
       "eigene Meinung mit Begründung",
-      "Vorteile und Nachteile",
-      "Beispiele aus dem Arbeitsalltag",
-      "Vorschlag oder Wunsch an die Leitung",
-      "Schluss"
+      "mindestens ein Beispiel aus dem Arbeitsalltag",
+      "Schluss (z. B. Vorschlag oder Frage an die Kolleginnen und Kollegen) und Gruß",
+      "eine Anredeform im ganzen Text (du/ihr oder Sie)"
     ],
     "modelAnswers": {
-      "A": "Liebe Kolleginnen und Kollegen,\n\ndie Idee, Dienste künftig über eine App zu tauschen, finde ich grundsätzlich sehr gut. Ich möchte kurz erklären, warum.\n\nBisher läuft ein Diensttausch bei uns meistens so: Man fragt im Pausenraum herum, schreibt Nachrichten an einzelne Kolleginnen und muss dann noch die Stationsleitung finden, die den Tausch im Plan ändert. Das kostet viel Zeit, und manchmal geht dabei auch etwas verloren. Mit einer App könnten alle sofort sehen, wer an welchem Tag Dienst hat und wer einen Tausch sucht. Das wäre schneller und auch fairer, weil alle dieselben Informationen haben.\n\nAllerdings sehe ich auch Risiken. Nicht alle Kolleginnen und Kollegen arbeiten gern mit dem Smartphone. Außerdem darf die App nicht dazu führen, dass wir auch in der Freizeit ständig Anfragen bekommen. Deshalb wünsche ich mir, dass man die Benachrichtigungen ausschalten kann. Wichtig ist auch, dass die Stationsleitung weiter darauf achtet, dass in jeder Schicht genug Fachkräfte arbeiten und niemand zu viele Dienste hintereinander macht.\n\nMein Vorschlag: Wir testen die App zuerst drei Monate auf einer Station und sammeln Erfahrungen. Für alle, die Hilfe brauchen, sollte es eine kurze Schulung geben.\n\nViele Grüße\nIhre Kollegin aus der Inneren Medizin",
-      "B": "Liebe Kolleginnen und Kollegen,\n\ndie Pläne für eine Vier-Tage-Woche werden bei uns im Team schon viel diskutiert. Ich möchte hier meine Meinung dazu sagen.\n\nAuf den ersten Blick klingt das Angebot sehr attraktiv. Drei freie Tage pro Woche bedeuten mehr Zeit für die Familie, für Hobbys und für Erholung. Gerade in der ambulanten Pflege, wo wir körperlich schwer arbeiten, wäre das ein großer Vorteil. Außerdem müssten wir seltener zur Zentrale fahren und würden so Zeit und Benzin sparen.\n\nTrotzdem habe ich Zweifel. Zehn Stunden am Tag sind in unserem Beruf sehr lang. Am Ende einer solchen Tour ist man müde und macht leichter Fehler, zum Beispiel bei den Medikamenten. Und was ist mit Kolleginnen und Kollegen, die kleine Kinder haben? Sie können ihre Kinder oft nicht bis zum Abend in der Kita lassen. Auch für unsere Klientinnen und Klienten ist es wichtig, dass sie nicht jeden Tag ein neues Gesicht sehen.\n\nDeshalb schlage ich vor, die Vier-Tage-Woche freiwillig anzubieten. Wer sie möchte, kann sie ausprobieren, alle anderen bleiben beim bisherigen Modell. Nach einem halben Jahr sollten wir gemeinsam besprechen, wie es gelaufen ist.\n\nViele Grüße\nIhr Kollege aus dem Team Nord"
+      "A": "Liebe Kolleginnen und Kollegen,\n\ndie Klinikleitung schlägt vor, dass wir uns im ganzen Haus duzen. Ich arbeite seit sechs Jahren in der Inneren Medizin und möchte dazu meine Meinung sagen.\n\nEin Vorteil ist sicher, dass die Hierarchien flacher wirken. Gerade neue Pflegekräfte trauen sich dann vielleicht eher, eine Ärztin anzusprechen, wenn ihnen bei einem Patienten etwas auffällt. Auf unserer Station duzen wir uns im Pflegeteam schon lange, und die Zusammenarbeit ist dadurch sehr entspannt.\n\nAndererseits kann man ein Du nicht anordnen. Manche Kolleginnen und Kollegen möchten bewusst Abstand halten, zum Beispiel weil in ihrem Heimatland das Du am Arbeitsplatz unhöflich wirkt. Außerdem fällt es manchen schwerer, deutlich Kritik zu äußern, wenn man sich duzt.\n\nIch bin deshalb für ein Angebot, aber gegen eine Pflicht. Wer das Du möchte, kann es anbieten. Wer lieber beim Sie bleibt, sollte das ohne Nachteile tun dürfen. So fühlt sich niemand unter Druck gesetzt.\n\nWie sehen Sie das? Ich freue mich auf Ihre Antworten.\n\nMit freundlichen Grüßen\nMarina Kovač, Station 3A",
+      "B": "Liebe Kolleginnen und Kollegen,\n\nich habe gelesen, dass unser Parkplatz bald Geld kosten soll. Dazu möchte ich gern etwas schreiben.\n\nZunächst verstehe ich die Idee der Klinikleitung. Der Parkplatz ist jeden Morgen voll, und wer um halb sieben kommt, sucht oft lange einen Platz. Wenn mehr Beschäftigte mit Bus oder Bahn fahren, wird es dort ruhiger. Der Zuschuss zum Jobticket ist außerdem ein echtes Angebot und gut für die Umwelt.\n\nAllerdings passt das Angebot nicht zu unseren Arbeitszeiten. Der Spätdienst endet um 21.30 Uhr, und danach fährt in meinen Ort nur noch ein Bus pro Stunde. Am Wochenende beginnt der Frühdienst, bevor der erste Bus fährt. Für viele von uns ist das Auto also keine freie Wahl. Dreißig Euro im Monat sind bei einem Pflegegehalt außerdem viel Geld.\n\nIch schlage deshalb vor, dass Beschäftigte im Schichtdienst weiter kostenlos parken dürfen. Für die Verwaltung finde ich die Gebühr in Ordnung.\n\nIch hoffe, die Klinikleitung denkt noch einmal darüber nach. Wie ist Ihre Meinung?\n\nFreundliche Grüße\nFlorian Mertens, Intensivstation"
     }
   },
   "sprechen": {
     "teil1": {
       "topics": [
         {
-          "title": "Beschreiben Sie Ihren beruflichen Werdegang.",
-          "hints": "(z. B. Ausbildung, bisherige Stellen, wichtige Erfahrungen)"
+          "title": "Erzählen Sie von einer Person, die für Sie beruflich ein Vorbild ist.",
+          "hints": "(z. B. wer die Person ist, ihre Eigenschaften, was Sie von ihr gelernt haben, Einfluss auf Ihren Weg)",
+          "questions": [
+            "Warum ist gerade diese Person ein Vorbild für Sie und nicht jemand anderes?",
+            "Gibt es auch etwas, das Sie anders machen würden als diese Person?",
+            "Haben junge Leute heute noch berufliche Vorbilder? Wie ist das in Ihrem Herkunftsland?"
+          ],
+          "modelMonologue": "Ich möchte über meine Tante sprechen. Sie ist Hebamme auf den Philippinen, und sie ist der Grund, warum ich heute in der Pflege arbeite.\n\nZuerst: Wer ist sie? Meine Tante hat fast dreißig Jahre in einem Krankenhaus in der Provinz gearbeitet. Dort gab es oft zu wenig Personal und zu wenig Material. Trotzdem hat sie nie aufgegeben. Als Kind habe ich sie manchmal am Wochenende begleitet und gesehen, wie sie mit den Frauen spricht.\n\nWelche Eigenschaften hat sie? Vor allem Ruhe. Auch in einer Notsituation ist sie nie laut geworden. Außerdem ist sie sehr ehrlich. Wenn etwas nicht gut aussah, hat sie das den Familien offen gesagt, aber immer freundlich.\n\nWas habe ich von ihr gelernt? Am wichtigsten: Man muss den Menschen zuhören, nicht nur die Werte messen. Ein Patient, der Angst hat, braucht manchmal zuerst zwei Minuten Gespräch und erst dann das Medikament. Das versuche ich jeden Tag auf meiner Station.\n\nUnd ihr Einfluss auf meinen Weg? Ohne sie hätte ich wahrscheinlich Betriebswirtschaft studiert, so wie mein Vater es wollte. Sie hat mir aber gesagt: Du kannst gut mit Menschen umgehen, mach etwas daraus. Später hat sie mich auch ermutigt, nach Deutschland zu gehen.\n\nAlso, kurz gesagt: Meine Tante hat mir gezeigt, dass Pflege viel mehr ist als eine Arbeit. Dafür bin ich ihr sehr dankbar."
         },
         {
-          "title": "Beschreiben Sie einen typischen Arbeitstag.",
-          "hints": "(z. B. Arbeitszeiten, Aufgaben, Kontakt mit Patienten oder Kunden)"
+          "title": "Beschreiben Sie, wie ein Vorstellungsgespräch in einem Land Ihrer Wahl abläuft.",
+          "hints": "(z. B. Vorbereitung, passende Kleidung, typische Fragen, Ablauf und Dauer)",
+          "questions": [
+            "Welche Frage finden Sie in einem Vorstellungsgespräch am schwierigsten? Warum?",
+            "Was ist in Deutschland anders als in diesem Land?",
+            "Was würden Sie einem Bewerber raten, der sehr nervös ist?"
+          ],
+          "modelMonologue": "Ich erzähle etwas über Vorstellungsgespräche in der Türkei, weil ich dort mehrere erlebt habe, zuletzt bei einer großen Privatklinik in Izmir.\n\nZuerst die Vorbereitung. Man informiert sich natürlich über die Firma, vor allem auf der Internetseite. Sehr wichtig ist aber auch, Leute zu fragen, die dort arbeiten. In der Türkei haben persönliche Kontakte einen großen Einfluss, und oft weiß man schon vorher, wer im Gespräch sitzt.\n\nDann die Kleidung. Man zieht sich eher formell an, auch für eine Stelle in der Pflege. Ein Anzug oder ein Blazer ist normal, Jeans eher nicht. Ich finde, in Deutschland ist das ein bisschen lockerer.\n\nWas fragt man typischerweise? Natürlich nach der Ausbildung und nach der Berufserfahrung. Manchmal kommen aber auch persönliche Fragen, zum Beispiel nach der Familie oder ob man heiraten möchte. In Deutschland sind solche Fragen eigentlich nicht erlaubt, in der Türkei passiert das noch ab und zu.\n\nZum Ablauf: Am Anfang gibt es meistens Tee und ein bisschen Small Talk. Danach stellt man sich vor, und dann kommen die Fragen. Ein Gespräch dauert ungefähr eine halbe Stunde. Über das Gehalt spricht man oft erst im zweiten Gespräch.\n\nMein Fazit also: gut vorbereiten, formell anziehen und mit persönlichen Fragen rechnen. Dann ist man auf der sicheren Seite."
         },
         {
-          "title": "Wie achten Sie bei der Arbeit auf Ihre Gesundheit?",
-          "hints": "(z. B. Pausen, Bewegung, Umgang mit Stress)"
+          "title": "Stellen Sie ein Produkt vor, mit dem Sie bei der Arbeit gute Erfahrungen gemacht haben.",
+          "hints": "(z. B. was es ist, wie es funktioniert, Nutzen im Alltag, Vor- und Nachteile)",
+          "questions": [
+            "Würden Sie dieses Produkt auch anderen Einrichtungen empfehlen? Warum (nicht)?",
+            "Wie hat man diese Arbeit gemacht, bevor es das Produkt gab?",
+            "Gibt es solche Hilfsmittel auch in Ihrem Herkunftsland? Was ist dort anders?"
+          ],
+          "modelMonologue": "Ich möchte ein Hilfsmittel vorstellen, das wir in unserem Pflegeheim seit zwei Jahren benutzen, nämlich einen mobilen Patientenlifter.\n\nWas ist das? Ein Lifter ist ein Gerät auf Rollen mit einem Arm und einem großen Tuch. Damit kann man Menschen, die nicht mehr selbst stehen können, aus dem Bett heben und zum Beispiel in den Rollstuhl setzen.\n\nWie funktioniert er? Man legt das Tuch unter die Person, hängt es an den Arm, und dann hebt ein Elektromotor sie langsam hoch. Man bedient alles mit einer kleinen Fernbedienung. Der Akku hält ungefähr eine Woche, dann muss er an die Ladestation.\n\nDer Nutzen ist für uns sehr groß. Früher haben wir die Bewohner zu zweit gehoben, und viele Kolleginnen hatten Rückenschmerzen. Heute kann man es oft allein machen, und es ist viel sicherer. Die Bewohner fühlen sich auch wohler, weil die Bewegung ruhiger ist.\n\nNatürlich gibt es auch Nachteile. Das Gerät ist ziemlich groß und passt nicht gut in kleine Badezimmer. Außerdem dauert es am Anfang länger, weil man das Tuch richtig anlegen muss. Und es ist teuer, ein Lifter kostet mehrere tausend Euro.\n\nTrotzdem würde ich sagen: Für unseren Rücken ist das die beste Anschaffung der letzten Jahre. Ich möchte nicht mehr ohne arbeiten."
         },
         {
-          "title": "Erzählen Sie von einer Fortbildung, die Sie gemacht haben oder gern machen möchten.",
-          "hints": "(z. B. Thema, Dauer, Nutzen für den Beruf)"
+          "title": "Stellen Sie eine eigene Geschäftsidee vor.",
+          "hints": "(z. B. Angebot, Zielgruppe, Kosten und Finanzierung, mögliche Risiken)",
+          "questions": [
+            "Warum glauben Sie, dass diese Idee Erfolg haben könnte?",
+            "Würde diese Idee auch in Ihrem Herkunftsland funktionieren? Warum (nicht)?",
+            "Was würden Sie tun, wenn die Firma im ersten Jahr kaum Geld verdient?"
+          ],
+          "modelMonologue": "Ich habe eine Geschäftsidee, über die ich schon lange nachdenke: eine mobile Fahrradwerkstatt.\n\nWas wäre das Angebot? Ich würde mit einem kleinen Transporter zu den Kunden fahren, also nach Hause oder zur Arbeit, und das Fahrrad direkt vor Ort reparieren. Platten, Bremsen, Licht, kleine Inspektionen, das alles kann man gut in einem Auto machen. Größere Reparaturen würde ich mitnehmen und das Rad am nächsten Tag zurückbringen.\n\nZur Zielgruppe: Ich denke vor allem an Berufstätige, die keine Zeit haben, in eine Werkstatt zu gehen. Viele Firmen bieten ja heute Diensträder an. Mit diesen Firmen könnte man Verträge machen, und ich komme dann zum Beispiel einmal im Monat auf den Firmenparkplatz.\n\nDann die Kosten. Der Transporter mit Werkzeug kostet gebraucht ungefähr 25.000 Euro. Einen Teil habe ich gespart, für den Rest würde ich einen Kredit aufnehmen. Es gibt auch Förderprogramme für Gründer, darüber möchte ich mich noch informieren.\n\nWelche Risiken gibt es? Im Winter fahren weniger Leute Rad, dann gibt es weniger Aufträge. Außerdem bin ich am Anfang allein. Wenn ich krank werde, verdiene ich nichts.\n\nAlso, insgesamt finde ich die Idee realistisch. Ich möchte sie zuerst nebenbei ausprobieren, an den Wochenenden, und dann sehen, wie es läuft. Wenn es nach einem Jahr genug Kunden gibt, mache ich mich ganz selbstständig."
         }
       ],
-      "examinerQuestions": [
-        "Was gefällt Ihnen an Ihrem Beruf besonders gut?",
-        "Was ist für Sie die größte Belastung bei der Arbeit?",
-        "Wie haben Sie Ihre jetzige Stelle gefunden?",
-        "Arbeiten Sie lieber allein oder im Team? Warum?",
-        "Welche Weiterbildung wäre für Ihre Zukunft wichtig?",
-        "Wie ist die Arbeit in Ihrem Beruf in Ihrem Heimatland organisiert?"
-      ],
       "usefulPhrases": [
-        "Ich arbeite seit ... als ...",
-        "Meine Ausbildung habe ich in ... gemacht.",
-        "Zu meinen Aufgaben gehört es, ...",
-        "Ein normaler Arbeitstag beginnt bei mir um ...",
-        "Besonders wichtig ist mir, dass ...",
-        "Damit ich nicht zu viel Stress habe, ...",
-        "Die Fortbildung hat mir sehr geholfen, weil ..."
-      ]
+        "Ich habe mich für dieses Thema entschieden, weil ...",
+        "Als Erstes möchte ich erklären, ...",
+        "Dazu ein Beispiel aus meinem Alltag: ...",
+        "Ein Vorteil ist ..., ein Nachteil dagegen ...",
+        "In meinem Herkunftsland ist das ganz ähnlich / ganz anders.",
+        "Kurz gesagt: ...",
+        "Darüber habe ich noch nie nachgedacht, aber ich würde sagen, ...",
+        "Meinen Sie mit Ihrer Frage ...?"
+      ],
+      "partner": {
+        "topic": "Die eigene Berufswahl und was sie beeinflusst hat",
+        "script": [
+          {
+            "s": "Frau Abara",
+            "g": "f",
+            "t": "Ich erzähle, wie ich zu meinem Beruf gekommen bin. Ich bin Physiotherapeutin, aber eigentlich wollte ich nach der Schule Medizin studieren."
+          },
+          {
+            "s": "Frau Abara",
+            "g": "f",
+            "t": "In Nigeria hatte ich gute Noten, aber das Studium dauert sechs Jahre und kostet viel Geld. Meine Eltern hätten das nicht bezahlen können, ich habe ja noch vier jüngere Geschwister."
+          },
+          {
+            "s": "Frau Abara",
+            "g": "f",
+            "t": "Dann hatte mein Onkel einen Unfall mit dem Motorrad. Er konnte monatelang nicht richtig laufen. Ich habe ihn oft zur Therapie begleitet und gesehen, wie die Physiotherapeutin mit ihm gearbeitet hat. Nach einem halben Jahr konnte er wieder ohne Stock gehen. Das hat mich sehr beeindruckt."
+          },
+          {
+            "s": "Frau Abara",
+            "g": "f",
+            "t": "Da habe ich gedacht: Das ist auch ein medizinischer Beruf, man hilft Menschen direkt, und die Ausbildung ist kürzer. Also habe ich mich beworben."
+          },
+          {
+            "s": "Frau Abara",
+            "g": "f",
+            "t": "Heute arbeite ich in einer Praxis in Deutschland. Natürlich denke ich manchmal noch an das Medizinstudium. Aber ehrlich gesagt gefällt mir an meinem Beruf, dass ich mit den Patienten viel Zeit habe, oft eine Stunde pro Woche über mehrere Monate. Eine Ärztin hat oft nur zehn Minuten."
+          },
+          {
+            "s": "Frau Abara",
+            "g": "f",
+            "t": "Deshalb bereue ich meine Entscheidung nicht."
+          }
+        ],
+        "question": "Ihre Partnerin hat über ihre Berufswahl gesprochen. Erklären Sie bitte, warum sie am Ende Physiotherapeutin geworden ist und nicht Ärztin.",
+        "modelAnswer": "Sie hat erzählt, dass sie eigentlich Medizin studieren wollte. Das Studium war aber zu lang und zu teuer, und ihre Eltern hatten noch vier andere Kinder. Dann hat sie bei ihrem Onkel nach einem Unfall gesehen, wie viel eine Physiotherapeutin erreichen kann. Das ist auch ein medizinischer Beruf, aber die Ausbildung ist kürzer."
+      }
     },
     "teil2": {
       "prompts": [
-        "Du arbeitest ja schon länger im Schichtdienst. Wie schaffst du es, nach einer Nachtschicht gut abzuschalten?",
-        "Ich überlege, nächstes Jahr in Teilzeit zu gehen. Was meinst du, ist das eine gute Idee?"
+        "Neu am Schwarzen Brett: Wer eine Pflegekraft für unsere Klinik wirbt, bekommt 1.500 Euro Prämie, wenn die neue Kollegin die Probezeit schafft. Was hältst du davon?",
+        "Am Samstag ist das Sommerfest im Klinikpark, mit Grill und Live-Musik. Ich habe leider Spätdienst. Gehst du hin?"
+      ],
+      "modelReplies": [
+        "Das finde ich eigentlich eine gute Idee. Wir sind auf der Station seit Monaten knapp besetzt, und jede neue Kollegin entlastet uns alle. Ich kenne zum Beispiel eine Freundin aus meiner Ausbildung, die in ihrem Pflegeheim gerade unzufrieden ist. Ich frage mich nur, ob das fair gegenüber den Leuten ist, die schon lange hier arbeiten. Die bekommen für ihre Treue nichts extra. Kennst du jemanden, den du fragen könntest?",
+        "Ja, ich habe zum Glück frei und gehe mit meinem Mann und den Kindern hin. Schade, dass du Dienst hast! Ich finde solche Feste wichtig, weil man die Kolleginnen und Kollegen mal ganz entspannt erlebt, ohne Stress und ohne Patientenklingel. Letztes Jahr habe ich dort zum Beispiel die Leute aus der Röntgenabteilung kennengelernt. Seitdem klappt die Zusammenarbeit viel besser, weil ich einfach anrufen kann. Vielleicht kannst du ja nach dem Dienst noch kurz vorbeikommen. Bis wann musst du denn arbeiten?"
       ],
       "usefulPhrases": [
-        "Also, bei mir ist das so: ...",
-        "Mir hilft es sehr, wenn ...",
-        "Das kann ich gut verstehen.",
-        "An deiner Stelle würde ich ...",
-        "Hast du schon mal daran gedacht, ...?",
-        "Einerseits ..., andererseits ...",
-        "Das kommt darauf an, ob ..."
+        "Das finde ich eigentlich eine gute Idee.",
+        "Ich frage mich nur, ob ...",
+        "Ich kann verstehen, dass ..., aber ...",
+        "Kennst du jemanden, der ...?",
+        "Schade, dass du ...!",
+        "Ich finde solche Feste wichtig, weil ...",
+        "Was meinst du?",
+        "Bis wann musst du denn ...?"
       ]
     },
     "teil3": {
-      "situation": "Sie arbeiten in einem Seniorenheim. In zwei Wochen kommt die Heimaufsicht zu einer Hygienekontrolle. Die Hygienebeauftragte Ihres Wohnbereichs ist aber für vier Wochen krank.",
-      "task": "Überlegen Sie gemeinsam, wie Sie sich auf die Kontrolle vorbereiten. Sprechen Sie darüber, was zu tun ist und wer was übernimmt.",
+      "situation": "Sie arbeiten in einem Pflegeheim im Wohnbereich 2 mit 28 Bewohnerinnen und Bewohnern. Seit Montag fällt die Rufanlage in den Zimmern immer wieder für einige Stunden aus. Die Bewohner können dann nicht klingeln, wenn sie Hilfe brauchen, und der Techniker der Herstellerfirma kommt erst am Donnerstag.",
+      "task": "Überlegen Sie gemeinsam, was Sie bis zur Reparatur tun können. Sprechen Sie über die Punkte unten und einigen Sie sich auf eine Lösung.",
       "points": [
-        "Hygieneplan und Checklisten prüfen",
-        "Desinfektionsmittelspender und Vorräte kontrollieren",
-        "neue Kolleginnen und Auszubildende kurz schulen",
-        "Dokumentation vervollständigen"
+        "Sicherheit der Bewohner: Was tun, solange die Anlage nicht funktioniert?",
+        "Techniker: Früher bekommen? Wer kümmert sich?",
+        "Angehörige: Informieren oder nicht? Wie?",
+        "Langfristig: Was tun, wenn die Anlage wieder ausfällt?"
       ],
       "usefulPhrases": [
-        "Ich schlage vor, dass wir zuerst ...",
-        "Was hältst du davon, wenn ...?",
-        "Das kann ich übernehmen.",
-        "Könntest du dich um ... kümmern?",
-        "Bis wann sollten wir das erledigt haben?",
-        "Gut, dann machen wir es so.",
-        "Wir sollten auch die Leitung informieren."
+        "Mein Vorschlag wäre, dass ...",
+        "Das ist wichtig, aber ...",
+        "Ich habe da Bedenken, weil ...",
+        "Ich sehe das anders: ...",
+        "Das überzeugt mich.",
+        "Könnten wir nicht auch ...?",
+        "Also noch einmal: ..."
       ],
       "modelDialogue": [
         {
           "s": "A",
-          "g": "f",
-          "t": "Hast du schon gehört? In zwei Wochen kommt die Heimaufsicht, und Frau Weber ist noch vier Wochen krank. Wir müssen uns selbst vorbereiten."
+          "g": "m",
+          "t": "Die Rufanlage ist heute Nacht schon wieder drei Stunden ausgefallen. Frau Lindner hat erzählt, dass sie lange geklingelt hat und niemand gekommen ist. So darf das nicht weitergehen."
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Ja, ich hab's gehört. Ich schlage vor, dass wir zuerst den Hygieneplan durchgehen. Ist der überhaupt noch aktuell?"
+          "g": "f",
+          "t": "Nein, auf keinen Fall. Bis Donnerstag sind es noch zwei Tage, wir brauchen also eine Lösung für die Zeit bis dahin. Mein Vorschlag wäre, dass wir öfter Rundgänge machen, zum Beispiel jede halbe Stunde durch alle Zimmer."
         },
         {
           "s": "A",
-          "g": "f",
-          "t": "Ich glaube, er wurde im Frühjahr geändert. Das kann ich übernehmen. Ich prüfe auch die Checklisten für die Reinigung, ob alle unterschrieben sind."
+          "g": "m",
+          "t": "Das ist wichtig, aber in der Nacht sind wir nur zu zweit. Jede halbe Stunde in 28 Zimmer, das schaffen wir nicht. Ich würde zuerst schauen, welche Bewohner besonders gefährdet sind."
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Gut. Dann kümmere ich mich um die Desinfektionsmittelspender auf den Fluren und in den Zimmern. Ich kontrolliere auch, ob wir genug Handschuhe und Schutzkittel im Lager haben."
+          "g": "f",
+          "t": "Stimmt, du hast recht. Bei Herrn Kaya und Frau Lindner besteht zum Beispiel Sturzgefahr. Bei ihnen könnten wir öfter vorbeischauen, und bei den anderen reicht es vielleicht jede Stunde."
         },
         {
           "s": "A",
-          "g": "f",
-          "t": "Super. Und was ist mit den neuen Kolleginnen und den Auszubildenden? Die hatten ihre Hygieneschulung noch nicht."
+          "g": "m",
+          "t": "Genau. Und wir haben doch noch die alten Funkklingeln im Lager, die wir früher bei Ausflügen benutzt haben. Die könnten wir den Bewohnern geben, die selbst klingeln können."
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Stimmt. Was hältst du davon, wenn wir nächste Woche eine kurze Schulung machen, zum Beispiel eine halbe Stunde nach der Übergabe am Mittag?"
+          "g": "f",
+          "t": "Gute Idee, die habe ich ganz vergessen. Ich prüfe heute, ob die Batterien noch funktionieren. Aber was ist mit dem Techniker? Donnerstag finde ich ehrlich gesagt zu spät."
         },
         {
           "s": "A",
-          "g": "f",
-          "t": "Gute Idee. Das kann ich am Dienstag machen. Könntest du die Teilnehmenden informieren und eine Liste zum Unterschreiben vorbereiten?"
+          "g": "m",
+          "t": "Finde ich auch. Ich könnte bei der Firma anrufen und fragen, ob es einen Notdienst gibt. Wir haben doch einen Wartungsvertrag, oder?"
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Ja, mach ich. Und die Dokumentation? Ich habe gesehen, dass bei einigen Bewohnern die Wundbögen nicht vollständig sind."
+          "g": "f",
+          "t": "Ja, ich glaube schon. Sprich aber vorher kurz mit der Heimleitung. Wenn die Leitung selbst anruft, passiert vielleicht schneller etwas."
         },
         {
           "s": "A",
-          "g": "f",
-          "t": "Das sollten wir im Team ansprechen. Jede Bezugspflegekraft prüft ihre Bewohnerinnen und Bewohner bis Ende nächster Woche."
+          "g": "m",
+          "t": "Da hast du recht. Und sollen wir die Angehörigen informieren? Ich habe da Bedenken, weil ich nicht möchte, dass sich alle unnötig Sorgen machen."
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Einverstanden. Wir sollten auch die Pflegedienstleitung informieren, damit sie weiß, wer was macht."
+          "g": "f",
+          "t": "Ich sehe das anders. Wenn sie es von den Bewohnern hören, sind sie bestimmt verärgert, weil wir nichts gesagt haben. Ehrlichkeit ist besser."
         },
         {
           "s": "A",
+          "g": "m",
+          "t": "Okay, das überzeugt mich. Aber dann bitte keinen langen Brief, sondern eine kurze Nachricht: Was ist passiert, was tun wir, und wann kommt der Techniker."
+        },
+        {
+          "s": "B",
           "g": "f",
-          "t": "Gut, dann schreibe ich heute noch eine kurze Mail an sie. Am Freitag treffen wir uns und schauen, was noch fehlt."
+          "t": "Einverstanden, die schreibe ich heute Nachmittag. Und langfristig? Die Anlage ist ja schon über fünfzehn Jahre alt."
+        },
+        {
+          "s": "A",
+          "g": "m",
+          "t": "Eben. Wir sollten einen Notfallplan schreiben, damit jede Schicht sofort weiß, was zu tun ist, wenn die Anlage ausfällt. Und die Leitung sollte prüfen, ob eine neue Anlage möglich ist."
+        },
+        {
+          "s": "B",
+          "g": "f",
+          "t": "Das finde ich gut. Könnten wir den Plan nicht in der Teambesprechung am Freitag zusammen mit allen besprechen? Dann wissen alle Bescheid."
+        },
+        {
+          "s": "A",
+          "g": "m",
+          "t": "Ja, gern. Also noch einmal: Ab heute machen wir mehr Rundgänge, besonders bei den gefährdeten Bewohnern. Du prüfst die Funkklingeln und schreibst den Angehörigen. Ich spreche mit der Heimleitung wegen des Technikers und bereite den Notfallplan vor."
+        },
+        {
+          "s": "B",
+          "g": "f",
+          "t": "Genau so machen wir es. Ich hole die Funkklingeln gleich aus dem Lager."
         }
       ]
     }

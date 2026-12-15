@@ -3,72 +3,72 @@ window.DTB_TESTS.push({
   "id": "mt04",
   "title": "Modelltest 4",
   "sector": "Hotel und Gastronomie",
-  "summary": "Ein Modelltest aus Hotel und Gastronomie mit Arbeitsvertrag und Zusatzvereinbarungen, Saisonarbeit, Dienstplan, Arbeitssicherheit, Bankettplanung und weniger Lebensmittelabfällen.",
+  "summary": "Ein Modelltest aus Hotel und Gastronomie: weniger Lebensmittelabfälle, Saisonarbeit, Urlaubsregeln, Hygiene im Kühlraum, Allergenkennzeichnung, eine Überbuchung an der Rezeption und Beschwerden über ein Seminar.",
   "lesen": {
     "teil1": {
-      "situation": "Sie lesen in einem Fachmagazin für Hotellerie und Gastronomie Anzeigen und Kursangebote. Sie suchen für Kolleginnen und Kollegen passende Angebote. Entscheiden Sie, welcher Text a-h zu welcher Person 1-5 passt. Drei Texte passen nicht.",
+      "situation": "Sie lesen in einem Online-Magazin für Hotellerie und Gastronomie kurze Artikel. Sie suchen für Kolleginnen und Kollegen passende Texte. Entscheiden Sie, welcher Text a-h zu welcher Person 1-5 passt. Drei Texte passen nicht.",
       "persons": [
         {
           "nr": 1,
-          "text": "Marta Kowalczyk arbeitet am Empfang eines Stadthotels. Sie will lernen, wie sie mit verärgerten Gästen besser umgehen kann."
+          "text": "Marta macht seit Monaten Überstunden, die ihr Hotel nie bezahlt."
         },
         {
           "nr": 2,
-          "text": "Dennis Hoffmann ist Koch und sucht für die kalten Monate eine befristete Stelle in den Bergen, am besten mit Unterkunft."
+          "text": "Dennis sucht für die Wintermonate einen Job in einem Skigebiet."
         },
         {
           "nr": 3,
-          "text": "Aylin Demir hat ein kleines Café eröffnet. Sie möchte sicher sein, dass auf ihrer Karte alle Allergene richtig angegeben sind."
+          "text": "Aylin hat gerade im Restaurant angefangen und fürchtet, schnell entlassen zu werden."
         },
         {
           "nr": 4,
-          "text": "Jakob Brenner ist Restaurantfachmann. Er möchte später ein Team leiten und sucht eine Weiterbildung, die nur am Wochenende stattfindet."
+          "text": "Jakob ist Koch in Vollzeit und möchte am Wochenende zusätzlich Geld verdienen."
         },
         {
           "nr": 5,
-          "text": "Sabine Lorenz ist Hausdame in einem Hotel mit 200 Zimmern. Sie sucht ein digitales Hilfsmittel, um die Arbeit ihres Reinigungsteams zu planen."
+          "text": "Sabine möchte, dass ihre ausländischen Zimmermädchen besser Deutsch lernen."
         }
       ],
       "texts": [
         {
           "key": "a",
-          "title": "RoomFlow - Ordnung im Housekeeping",
-          "text": "Welches Zimmer ist frei, welches muss gereinigt werden, wer ist heute im Dienst? Mit RoomFlow verteilen Sie die Reinigungsaufträge per Tablet an Ihr Team, sehen den Status jedes Zimmers in Echtzeit und erhalten Meldungen über Schäden sofort. Die App lässt sich mit gängigen Hotelprogrammen verbinden. Testen Sie 30 Tage kostenlos - wir richten alles für Sie ein."
+          "title": "Sprachkurse direkt im Betrieb",
+          "text": "Viele Beschäftigte im Housekeeping stammen aus Syrien, Rumänien oder Vietnam. Damit sie Anweisungen und Gäste schneller verstehen, fördert der Staat Berufssprachkurse, die auch im Hotel stattfinden können. Wer kann den Kurs beantragen, und wer zahlt den Lohnausfall?"
         },
         {
           "key": "b",
-          "title": "Wintersaison im Alpenhotel Gamsblick",
-          "text": "Das Alpenhotel Gamsblick in Obertauern sucht für die Saison von Dezember bis April eine Köchin oder einen Koch (m/w/d) für das À-la-carte-Restaurant. Wir bieten Kost und Logis im Personalhaus, einen Skipass für die ganze Saison und Bezahlung nach Kollektivvertrag. Interesse? Schicken Sie Ihre Unterlagen an jobs@gamsblick.at."
+          "title": "Saisonstelle in den Alpen",
+          "text": "Von Dezember bis Ostern Gäste auf 1800 Metern bewirten und in der Freizeit auf die Piste: Unser Berghaus stellt Köchinnen, Servicekräfte und Reinigungskräfte für die kalte Jahreszeit ein. Unterkunft und Verpflegung sind frei. Was sollten Sie beim befristeten Vertrag beachten?"
         },
         {
           "key": "c",
-          "title": "Wenn der Gast sich ärgert - Seminar für Front-Office-Teams",
-          "text": "Das Zimmer ist nicht fertig, die Rechnung stimmt nicht, das Frühstück war kalt: An der Rezeption kommt jede Kritik an. In unserem zweitägigen Praxisseminar trainieren Sie, ruhig zu bleiben, aktiv zuzuhören und Lösungen anzubieten - im persönlichen Gespräch und am Telefon. Mit vielen Rollenspielen und Videoanalyse. Für Mitarbeitende an Empfang und Rezeption."
+          "title": "Mehrarbeit: Geld oder Freizeit?",
+          "text": "Die Schicht dauert wieder zwei Stunden länger, und auf der Abrechnung taucht davon nichts auf? Ob zusätzliche Zeit vergütet oder durch freie Tage ausgeglichen wird, regeln Vertrag und Tarif. Wichtig ist, dass Sie Ihre Zeiten selbst notieren. Wie lange können Sie Ansprüche noch geltend machen?"
         },
         {
           "key": "d",
-          "title": "Der perfekte Espresso - Barista-Grundkurs",
-          "text": "Sie möchten Ihren Gästen Kaffee in bester Qualität servieren? In unserem eintägigen Kurs lernen Sie alles über Bohnen, Mahlgrad und Milchschaum. Sie üben an professionellen Siebträgermaschinen und bekommen Tipps für die Pflege der Geräte. Kleine Gruppen mit höchstens sechs Personen. Termine jeden zweiten Montag in unserer Kaffeerösterei in Bamberg."
+          "title": "Der erste Tag im Hotel",
+          "text": "Neue Kolleginnen und Kollegen, die gerade angefangen haben, fühlen sich oft verloren. Ein Pate zeigt Zimmer, Küche und Lager und erklärt die Abläufe. So lernen die Neuen schnell, und sie bleiben länger. Auch wer noch wenig Deutsch spricht, profitiert davon."
         },
         {
           "key": "e",
-          "title": "Geprüfte/r Fachwirt/in im Gastgewerbe (IHK)",
-          "text": "Sie haben eine Ausbildung im Gastgewerbe und wollen Verantwortung übernehmen? Unser berufsbegleitender Lehrgang bereitet Sie in 18 Monaten auf die IHK-Prüfung vor. Themen: Mitarbeiterführung, Kalkulation, Marketing und Recht. Unterricht jeden Samstag von 8 bis 15 Uhr in Nürnberg, dazu Lernphasen online. Eine Förderung über das Aufstiegs-BAföG ist möglich."
+          "title": "Zweitjob erlaubt?",
+          "text": "Ein paar Stunden nebenher im Catering oder im Winter an der Skihütte: Grundsätzlich ist eine Nebentätigkeit erlaubt, wenn sie die Hauptstelle nicht stört. Allerdings müssen Sie Ihren Arbeitgeber informieren, und die Ruhezeiten gelten auch hier. Was gilt bei Steuer und Sozialversicherung?"
         },
         {
           "key": "f",
-          "title": "Mehr Buchungen am Telefon",
-          "text": "Viele Anfragen gehen verloren, weil am Telefon niemand richtig verkauft. In unserem Webinar zeigen wir Reservierungsteams, wie sie Zimmer und Zusatzleistungen überzeugend anbieten, auf Fragen zum Preis reagieren und aus einer Anfrage eine feste Buchung machen. Drei Termine zu je 90 Minuten, jeweils dienstags. Mit Gesprächsleitfaden zum Herunterladen."
+          "title": "Ruhige Wintermonate: Was tun?",
+          "text": "In vielen Hotels an der Ostsee ist von November bis März wenig los. Manche Häuser schließen ganz, und das Personal baut Überstunden ab oder nimmt Urlaub. Andere nutzen die Zeit für Weiterbildungen im Haus. Welche Rechte haben Beschäftigte in dieser Zeit?"
         },
         {
           "key": "g",
-          "title": "Allergene sicher kennzeichnen - Online-Kurs für Gastronomiebetriebe",
-          "text": "Gäste müssen über die 14 Hauptallergene informiert werden. Doch wie schreibt man das richtig auf die Karte? In unserem Online-Kurs lernen Sie an vier Abenden, Rezepte zu prüfen, Allergene eindeutig zu kennzeichnen und Ihr Personal zu schulen. Mit Vorlagen für Speisekarten und Aushänge. Ideal für Cafés, Bistros und kleine Restaurants. Anbieter: GastroWissen Akademie."
+          "title": "Die ersten Monate im neuen Job",
+          "text": "In der Probezeit kann der Arbeitsvertrag mit kurzer Frist beendet werden, ohne dass der Betrieb einen Grund nennen muss. Die Kündigung muss aber schriftlich kommen. Was können Neue tun, um diese Phase gut zu überstehen, und wann ist ein Gespräch mit der Leitung sinnvoll?"
         },
         {
           "key": "h",
-          "title": "Sommer am See - Crew gesucht",
-          "text": "Für unsere Ausflugsschiffe auf dem Chiemsee suchen wir von Mai bis September Servicekräfte und Köche (m/w/d). Sie arbeiten in einem jungen Team, bekommen ein faires Gehalt und ein Zimmer in unserer Mitarbeiterunterkunft direkt am Hafen. Erfahrung in der Gastronomie ist erwünscht. Bewerbungen bitte mit kurzem Lebenslauf an die Schifffahrt Brandl."
+          "title": "Wenn das Restaurant schließt",
+          "text": "Wenn ein Restaurant für immer schließt, werden meist alle Beschäftigten entlassen. Gibt es dann eine Abfindung? Wer schnell einen neuen Job braucht, sollte sich sofort arbeitsuchend melden. Ausländische Köchinnen und Köche mit Visum müssen zusätzlich die Ausländerbehörde informieren."
         }
       ],
       "answers": {
@@ -79,11 +79,11 @@ window.DTB_TESTS.push({
         "5": "a"
       },
       "explain": {
-        "1": "Text c ist ein Seminar für Rezeptionsteams: „ruhig bleiben, aktiv zuhören und Lösungen anbieten“ bei Kritik von Gästen. Text f geht nur um Verkauf am Telefon.",
-        "2": "Text b: Saison „von Dezember bis April“ in den Alpen mit „Kost und Logis im Personalhaus“. Text h ist eine Stelle im Sommer.",
-        "3": "Text g: Online-Kurs, um „Allergene eindeutig zu kennzeichnen“, „ideal für Cafés“. Text d ist ein Kaffeekurs ohne Allergene.",
-        "4": "Text e: Lehrgang mit „Mitarbeiterführung“, Unterricht „jeden Samstag“.",
-        "5": "Text a: Mit der App RoomFlow verteilt man „die Reinigungsaufträge per Tablet an Ihr Team“."
+        "1": "Marta bekommt ihre Überstunden nicht bezahlt. Text c erklärt, ob Mehrarbeit mit Geld oder Freizeit ausgeglichen wird.",
+        "2": "Dennis sucht einen Winterjob in den Bergen. Text b bietet eine Saisonstelle in den Alpen „für die kalte Jahreszeit“ an.",
+        "3": "Aylin ist neu und hat Angst vor einer Kündigung. Text g erklärt die Regeln in der Probezeit. Text h ist über Entlassungen, wenn ein Restaurant schließt.",
+        "4": "Jakob will am Wochenende nebenher arbeiten. Text e erklärt, wann eine Nebentätigkeit erlaubt ist.",
+        "5": "Sabine will Sprachkurse für ihr Team. Text a sagt, dass der Staat Berufssprachkurse im Hotel fördert."
       }
     },
     "teil2": {
@@ -91,29 +91,12 @@ window.DTB_TESTS.push({
       "texts": [
         {
           "doc": {
-            "title": "Dienstplan, Schichttausch und Zeiterfassung",
-            "meta": [
-              [
-                "Für",
-                "alle neuen Mitarbeitenden"
-              ],
-              [
-                "Von",
-                "Personalabteilung"
-              ]
-            ],
+            "title": "Informationen der Personalabteilung",
+            "meta": [],
             "sections": [
               {
-                "heading": "Dienstplan",
-                "text": "Der Dienstplan für den kommenden Monat hängt spätestens am 20. des Vormonats im Personalraum aus. Sie finden ihn außerdem in der Mitarbeiter-App. Änderungen nach dem Aushang teilen wir Ihnen immer persönlich mit. Wünsche für freie Tage tragen Sie bitte bis zum 10. des Vormonats in das Wunschbuch Ihrer Abteilungsleitung ein. Wir versuchen, alle Wünsche zu berücksichtigen. Garantieren können wir es aber nicht - besonders nicht in den Messewochen im März und im Oktober."
-              },
-              {
-                "heading": "Schichttausch",
-                "text": "Sie möchten eine Schicht mit einer Kollegin oder einem Kollegen tauschen? Das ist grundsätzlich möglich. Beide müssen den Tausch aber in der App bestätigen, und die Abteilungsleitung muss ihn freigeben. Ein Tausch, der nur mündlich abgesprochen wurde, gilt nicht. Achten Sie außerdem darauf, dass zwischen zwei Schichten mindestens elf Stunden Ruhezeit liegen."
-              },
-              {
-                "heading": "Zeiterfassung",
-                "text": "Ihre Arbeitszeit erfassen Sie mit Ihrem Mitarbeiterausweis am Terminal neben dem Personaleingang. Bitte stempeln Sie erst ein, wenn Sie umgezogen sind, und stempeln Sie aus, bevor Sie sich umziehen. Die Zeit für das Umziehen bekommen Sie trotzdem bezahlt: Pro Schicht werden Ihnen pauschal zehn Minuten gutgeschrieben. Haben Sie vergessen zu stempeln, melden Sie das bitte noch am selben Tag Ihrer Abteilungsleitung. Überstunden werden auf Ihrem Arbeitszeitkonto gesammelt. In Absprache können Sie diese Stunden in ruhigeren Monaten als freie Tage nehmen. Eine Auszahlung ist nur in Ausnahmefällen möglich."
+                "heading": "Dienstplan, Schichttausch und Zeiterfassung",
+                "text": "Der Dienstplan für den kommenden Monat wird spätestens am 20. des Vormonats im Personalraum ausgehängt und ist zusätzlich in der Mitarbeiter-App einsehbar. Änderungen nach dem Aushang werden den Betroffenen persönlich mitgeteilt. Wünsche für freie Tage sind bis zum 10. des Vormonats in das Wunschbuch der jeweiligen Abteilungsleitung einzutragen. Sie werden nach Möglichkeit berücksichtigt. Ein Anspruch auf Erfüllung besteht jedoch nicht, insbesondere nicht während der Messewochen im März und im Oktober.\n\nEin Tausch von Schichten unter Kolleginnen und Kollegen ist grundsätzlich gestattet. Er ist von beiden Beteiligten in der App zu bestätigen und muss von der Abteilungsleitung freigegeben werden. Nur mündlich vereinbarte Tauschgeschäfte sind nicht gültig. Darüber hinaus ist die gesetzliche Ruhezeit zwischen zwei Schichten einzuhalten; in der Regel beträgt sie elf Stunden.\n\nDie Arbeitszeit wird mit dem Mitarbeiterausweis am Terminal neben dem Personaleingang erfasst. Eingestempelt wird erst nach dem Umkleiden, ausgestempelt vor dem Umkleiden. Für das An- und Ablegen der Dienstkleidung werden pro Schicht pauschal zehn Minuten auf dem Arbeitszeitkonto gutgeschrieben. Vergessene Buchungen sind noch am selben Tag der Abteilungsleitung zu melden. Überstunden werden auf dem Arbeitszeitkonto gesammelt und können in Absprache in ruhigeren Monaten als freie Tage genommen werden. Eine Auszahlung ist nur in Ausnahmefällen möglich."
               }
             ]
           },
@@ -121,49 +104,32 @@ window.DTB_TESTS.push({
             {
               "nr": 6,
               "type": "rf",
-              "text": "Wer seine Wünsche für freie Tage rechtzeitig einträgt, bekommt diese Tage garantiert frei.",
+              "text": "Freie Tage, die man bis zum 10. des Vormonats wünscht, bekommt man auf jeden Fall.",
               "answer": false,
-              "explain": "Im Text steht: „Wir versuchen, alle Wünsche zu berücksichtigen. Garantieren können wir es aber nicht.“ Deshalb ist die Aussage falsch."
+              "explain": "Im Text steht: Die Wünsche werden nach Möglichkeit berücksichtigt. Ein Anspruch auf Erfüllung besteht jedoch nicht. Die Aussage ist falsch."
             },
             {
               "nr": 7,
               "type": "mc",
-              "text": "Was gilt für die Zeiterfassung?",
+              "text": "Die Zeit zum Umziehen",
               "options": {
-                "a": "Man stempelt ein, bevor man sich umzieht.",
-                "b": "Überstunden werden in der Regel ausbezahlt.",
-                "c": "Die Zeit für das Umziehen wird pauschal angerechnet."
+                "a": "ist mit dem Mitarbeiterausweis am Terminal zu erfassen.",
+                "b": "wird nur in Ausnahmefällen bezahlt.",
+                "c": "wird für jede Schicht mit einer festen Minutenzahl angerechnet."
               },
               "answer": "c",
-              "explain": "Im Text steht: „Pro Schicht werden Ihnen pauschal zehn Minuten gutgeschrieben.“ Man stempelt erst nach dem Umziehen ein, und Überstunden werden nur in Ausnahmefällen ausbezahlt."
+              "explain": "Im Text steht: Für das An- und Ablegen der Dienstkleidung werden pro Schicht pauschal zehn Minuten gutgeschrieben. Man stempelt erst nach dem Umziehen ein, und nur die Auszahlung von Überstunden ist eine Ausnahme. Deshalb ist c richtig."
             }
           ]
         },
         {
           "doc": {
-            "title": "Sicher arbeiten in Küche und Service",
-            "meta": [
-              [
-                "Für",
-                "Küche, Restaurant, Bar"
-              ],
-              [
-                "Von",
-                "Sicherheitsbeauftragte"
-              ]
-            ],
+            "title": "Merkblatt Arbeitssicherheit",
+            "meta": [],
             "sections": [
               {
-                "heading": "Erste Hilfe",
-                "text": "Die meisten Unfälle in unserem Haus passieren in der Küche: Schnittwunden und Verbrennungen. In jeder Küche und an jeder Bar hängt ein Erste-Hilfe-Kasten. Darin finden Sie blaue Pflaster. Man sieht sie leichter, wenn sie in Lebensmittel fallen. Wer etwas aus einem Kasten benutzt hat, sagt bitte der Küchenchefin Bescheid, damit sie fehlendes Material nachbestellt. Bei Verbrennungen kühlen Sie die Stelle sofort etwa zehn Minuten lang mit lauwarmem, nicht eiskaltem Wasser."
-              },
-              {
-                "heading": "Ersthelfer",
-                "text": "In jeder Schicht ist mindestens eine ausgebildete Ersthelferin oder ein Ersthelfer im Dienst. Wer das ist, sehen Sie im Dienstplan an einem roten Kreuz neben dem Namen. Möchten Sie selbst Ersthelfer werden? Der Kurs dauert einen Tag und findet während der Arbeitszeit statt. Die Kosten übernimmt die Berufsgenossenschaft. Anmeldung bei der Personalabteilung."
-              },
-              {
-                "heading": "Unfälle melden",
-                "text": "Jeder Unfall muss im Verbandbuch eingetragen werden, auch wenn er klein erscheint. Das Verbandbuch liegt im Büro der Küchenchefin. Der Eintrag ist wichtig, weil sich manche Verletzungen erst später als ernst herausstellen. Nur wenn der Unfall dokumentiert ist, übernimmt die Berufsgenossenschaft die Kosten. Muss eine Verletzung ärztlich behandelt werden, gehen Sie bitte zu einem Durchgangsarzt. Die nächste Praxis ist in der Bahnhofstraße 12. Wer nach einem Unfall mehr als drei Tage nicht arbeiten kann, braucht eine Krankmeldung. Die Personalabteilung meldet den Unfall dann an die Berufsgenossenschaft."
+                "heading": "Erste Hilfe und Unfallmeldung in Küche und Service",
+                "text": "Die meisten Arbeitsunfälle in unserem Haus ereignen sich in der Küche, vor allem Schnittwunden und Verbrennungen. In jeder Küche und an jeder Bar befindet sich ein Erste-Hilfe-Kasten mit blauen Pflastern, die in Lebensmitteln leichter zu erkennen sind. Die Entnahme von Material ist der Küchenchefin mitzuteilen, damit fehlende Teile nachbestellt werden können. Verbrennungen sind sofort etwa zehn Minuten lang mit handwarmem, nicht mit eiskaltem Wasser zu kühlen.\n\nIn jeder Schicht ist mindestens eine ausgebildete Ersthelferin oder ein ausgebildeter Ersthelfer im Dienst. Diese Personen sind im Dienstplan mit einem roten Kreuz gekennzeichnet. Interessierte können sich ebenfalls zur Ersthelferin oder zum Ersthelfer ausbilden lassen. Der eintägige Lehrgang findet während der Arbeitszeit statt; die Kosten trägt die Berufsgenossenschaft. Anmeldungen nimmt die Personalabteilung entgegen.\n\nJede Verletzung ist im Verbandbuch im Büro der Küchenchefin festzuhalten, unabhängig davon, wie geringfügig sie zunächst erscheint. Manche Verletzungen stellen sich erst später als ernst heraus, und nur bei einem dokumentierten Unfall ist der Versicherungsschutz der Berufsgenossenschaft sicher nachzuweisen. Ist eine ärztliche Behandlung erforderlich, ist eine Durchgangsärztin oder ein Durchgangsarzt aufzusuchen; die nächste Praxis befindet sich in der Bahnhofstraße 12. Führt ein Unfall zu einer Arbeitsunfähigkeit von mehr als drei Tagen, wird er von der Personalabteilung an die Berufsgenossenschaft gemeldet."
               }
             ]
           },
@@ -171,81 +137,81 @@ window.DTB_TESTS.push({
             {
               "nr": 8,
               "type": "rf",
-              "text": "Kleine Verletzungen muss man nicht im Verbandbuch eintragen.",
+              "text": "Eine leichte Schnittwunde, die man selbst versorgt hat, braucht nicht dokumentiert zu werden.",
               "answer": false,
-              "explain": "Im Text steht: „Jeder Unfall muss im Verbandbuch eingetragen werden, auch wenn er klein erscheint.“ Die Aussage ist falsch."
+              "explain": "Im Text steht: Jede Verletzung ist im Verbandbuch festzuhalten, unabhängig davon, wie geringfügig sie zunächst erscheint. Die Aussage ist falsch."
             },
             {
               "nr": 9,
               "type": "mc",
-              "text": "Was erfährt man über die Ausbildung zum Ersthelfer?",
+              "text": "Beschäftigte, die Ersthelferin oder Ersthelfer werden möchten,",
               "options": {
-                "a": "Man muss den Kurs in der Freizeit machen.",
-                "b": "Die Mitarbeitenden zahlen einen Teil der Kosten.",
-                "c": "Man meldet sich bei der Personalabteilung an."
+                "a": "besuchen den Lehrgang an einem freien Tag.",
+                "b": "tragen einen Teil der Kosten für den Kurs selbst.",
+                "c": "wenden sich mit ihrem Wunsch an die Personalabteilung."
               },
               "answer": "c",
-              "explain": "Im Text steht: „Anmeldung bei der Personalabteilung.“ Der Kurs ist während der Arbeitszeit, und die Berufsgenossenschaft zahlt die Kosten."
+              "explain": "Im Text steht: Anmeldungen nimmt die Personalabteilung entgegen. Der Lehrgang findet während der Arbeitszeit statt, und die Kosten trägt die Berufsgenossenschaft. Deshalb ist c richtig."
             }
           ]
         }
       ]
     },
     "teil3": {
-      "situation": "Sie lesen in einem Forum für Beschäftigte in Hotellerie und Gastronomie. Welche Antwort a-f passt zu welcher Frage 10-13? Für eine Frage gibt es keine passende Antwort. Markieren Sie dann x.",
-      "forumTitle": "Forum: Arbeiten in Hotel und Gastronomie - Kolleginnen und Kollegen fragen",
+      "situation": "Sie lesen in einem Forum für Beschäftigte in Hotel und Gastronomie zum Thema Urlaub Fragen und Antworten. Welche Antwort a-f passt zu welcher Frage 10-13? Für eine Frage gibt es keine passende Antwort. Markieren Sie dann x.",
+      "forumTitle": "Forum: Urlaub in Hotel und Gastronomie",
       "questions": [
         {
           "nr": 10,
           "author": "Leyla",
-          "text": "Mein Hotel bezahlt mir gerade einen Englischkurs an der Volkshochschule, weil ich an der Rezeption viel mit internationalen Gästen zu tun habe. Jetzt habe ich aber ein gutes Angebot von einem anderen Hotel bekommen. Muss ich die Kursgebühren zurückzahlen, wenn ich kündige? In meinem Vertrag steht dazu nichts Genaues."
+          "text": "Ich habe zum Ende Juli gekündigt, weil ich in eine andere Stadt ziehe. Mir stehen noch zwölf Urlaubstage zu. Meine Chefin sagt, in der Hochsaison kann ich sie unmöglich nehmen. Verfallen die Tage dann einfach, oder bekomme ich dafür Geld?"
         },
         {
           "nr": 11,
-          "author": "Marco",
-          "text": "Ich bin Vollzeit als Koch in einem Hotel angestellt, von Montag bis Freitag. Ein Freund hat einen Catering-Service und fragt, ob ich ihm an manchen Samstagen bei Hochzeiten helfen kann. Das Geld könnte ich gut gebrauchen. Darf ich so einen Nebenjob einfach annehmen, oder muss ich vorher meinen Chef fragen?"
+          "author": "Piotr",
+          "text": "Ich habe im März als Koch angefangen, meine Probezeit läuft bis Ende August. Im Juli heiratet mein Bruder in Polen, und ich möchte eine Woche hinfahren. Darf ich so früh schon freie Tage beantragen, oder muss ich warten, bis die Probezeit vorbei ist?"
         },
         {
           "nr": 12,
           "author": "Tobias",
-          "text": "Ich arbeite seit zwei Monaten als Kellner in einem Restaurant. Das Trinkgeld behält bei uns jeder selbst. Die Kollegen in der Küche finden das unfair, weil sie ja auch zum Erfolg beitragen. Jetzt soll ich einen Vorschlag machen, wie wir das Trinkgeld besser aufteilen. Wie macht ihr das in euren Betrieben?"
+          "text": "Mein Urlaub im Oktober ist seit Februar genehmigt, und die Flüge nach Teneriffa sind gebucht. Jetzt hat das Hotel eine große Hochzeitsfeier für genau diese Woche angenommen. Mein Chef will, dass ich verschiebe. Kann er die Genehmigung einfach zurücknehmen?"
         },
         {
           "nr": 13,
-          "author": "Julia",
-          "text": "Ich arbeite im Bankettservice. Bei großen Feiern dauern unsere Schichten oft zehn oder elf Stunden, und eine richtige Pause gibt es fast nie - höchstens mal fünf Minuten für einen Kaffee. Mein Chef sagt, das sei in unserer Branche normal. Ist das wirklich erlaubt? Und was kann ich dagegen tun?"
+          "author": "Silke",
+          "text": "Ich möchte in diesem Jahr vier Wochen am Stück frei nehmen, weil ich nach Vietnam zu meiner Familie fliege. Meine Chefin sagt, im Hotel gibt es grundsätzlich nur zwei Wochen Urlaub am Stück. Darf sie das so festlegen?"
         }
       ],
       "posts": [
         {
           "key": "a",
-          "author": "Holger",
-          "text": "Nein, das ist nicht in Ordnung. Nach dem Arbeitszeitgesetz brauchst du nach sechs Stunden mindestens 30 Minuten Pause, nach neun Stunden 45 Minuten. Das gilt auch bei Banketten. Schreib dir am besten genau auf, wann du arbeitest und wann du Pause hattest. Dann sprich mit dem Betriebsrat. Wenn es keinen gibt, kannst du dich an die Gewerkschaft wenden."
+          "author": "Timo",
+          "text": "Laut Gesetz darf der Betrieb den Jahresurlaub aus dringenden Gründen aufteilen. Ein Teil muss dann aber mindestens zwölf Werktage lang sein. Viel Betrieb in der Saison kann so ein Grund sein. Versuch es mit einem Kompromiss, zum Beispiel drei Wochen Urlaub und dazu ein paar Tage Überstundenausgleich."
         },
         {
           "key": "b",
           "author": "Nadine",
-          "text": "Kennt ihr schon den Bildungsurlaub? In fast allen Bundesländern habt ihr pro Jahr fünf Tage bezahlte Freistellung für eine Weiterbildung, zum Beispiel für einen Sprachkurs. Der Kurs muss allerdings offiziell anerkannt sein. Den Antrag stellt man am besten sechs Wochen vorher beim Arbeitgeber. Ich habe so letztes Jahr eine Woche Spanisch in Málaga gemacht."
+          "text": "Bei uns im Hotel gibt es von Juni bis August eine Urlaubssperre, das ist die Hochsaison. Wer im Sommer frei nehmen möchte, hat Pech. Dafür kann man im Winter oft vier Wochen am Stück nehmen. Meine Chefin ist da sehr großzügig, wenn man früh fragt."
         },
         {
           "key": "c",
           "author": "Rainer",
-          "text": "Bei Banketten fallen bei uns auch viele Überstunden an. Wir haben deshalb ein Arbeitszeitkonto eingeführt: Jede Stunde, die über den Dienstplan hinausgeht, wird notiert und im Januar und Februar, wenn wenig los ist, mit freien Tagen ausgeglichen. Seitdem sind alle viel zufriedener. Fragt doch mal bei eurer Geschäftsführung nach, ob so ein Modell bei euch möglich ist."
+          "text": "Wer seinen Urlaub wegen der Hochsaison nicht nehmen konnte, darf die restlichen Tage ins nächste Jahr mitnehmen. Sie verfallen dann normalerweise erst Ende März. Bei uns im Hotel schreibt die Personalabteilung jeden Herbst an alle, die noch Resturlaub haben. Plant die Tage also rechtzeitig."
         },
         {
           "key": "d",
           "author": "Ivana",
-          "text": "Bei uns gibt es einen gemeinsamen Trinkgeldtopf. Am Ende jeder Woche wird das Geld nach den gearbeiteten Stunden verteilt - und zwar an alle, also auch an Küche und Spülküche. Wichtig ist, dass ihr die Regel zusammen im Team festlegt und aufschreibt. Dann gibt es später keinen Streit. Bei uns funktioniert das seit drei Jahren sehr gut."
+          "text": "Was einmal bewilligt ist, darf der Betrieb nur in echten Notlagen widerrufen. Eine Feier, die man lange im Voraus planen kann, gehört nicht dazu. Bei einer Kollegin von mir musste der Arbeitgeber sogar die Stornokosten für ihre Reise übernehmen. Bleib also freundlich, aber fest."
         },
         {
           "key": "e",
-          "author": "Stefan",
-          "text": "Ein Nebenjob ist grundsätzlich erlaubt. Du solltest aber in deinen Arbeitsvertrag schauen: Oft steht dort, dass man den Arbeitgeber vorher informieren muss. Für einen direkten Konkurrenten darfst du meistens nicht arbeiten. Und denk daran: Beide Jobs zusammen dürfen die gesetzliche Höchstarbeitszeit nicht überschreiten. Sechs Tage hintereinander zehn Stunden geht also nicht."
+          "author": "Henning",
+          "text": "Einen Anspruch auf den vollen Jahresurlaub hast du zwar erst nach sechs Monaten. Ein Verbot gibt es vorher aber nicht, und viele Betriebe geben auch neuen Leuten schon ein paar Tage, wenn es passt. Sprich mit der Küchenleitung und reich den Antrag am besten jetzt ein."
         },
         {
           "key": "f",
-          "author": "Petra",
-          "text": "Viele wissen es nicht: Trinkgeld, das Gäste freiwillig geben, ist für Angestellte steuerfrei. Das gilt aber nur, wenn das Geld direkt vom Gast an die Mitarbeitenden geht. Bonuszahlungen vom Arbeitgeber oder ein festes Bedienungsgeld auf der Rechnung muss man dagegen versteuern. Wer unsicher ist, fragt am besten bei einer Steuerberaterin nach."
+          "author": "Vesna",
+          "text": "Wer im Urlaub krank wird, sollte sofort zum Arzt gehen und die Bescheinigung an das Hotel schicken. Dann werden die Tage nicht als Urlaub gezählt. Bei mir hat die Personalabteilung das ohne Probleme gutgeschrieben, sogar mitten in der Hochsaison."
         }
       ],
       "answers": {
@@ -255,66 +221,58 @@ window.DTB_TESTS.push({
         "13": "a"
       },
       "explain": {
-        "10": "Keine Antwort sagt, ob man Kursgebühren nach einer Kündigung zurückzahlen muss. Nadine (b) spricht nur über Bildungsurlaub. Deshalb x.",
-        "11": "Stefan (e): „Ein Nebenjob ist grundsätzlich erlaubt“, aber oft muss man „den Arbeitgeber vorher informieren“.",
-        "12": "Ivana (d) beschreibt einen Trinkgeldtopf, der nach Stunden „an alle, also auch an Küche“ verteilt wird. Petra (f) spricht nur über Steuern.",
-        "13": "Holger (a) nennt die Pausenregeln: „nach sechs Stunden mindestens 30 Minuten Pause“, und rät, mit dem Betriebsrat zu sprechen. Rainer (c) spricht nur über Überstunden."
+        "10": "Keine Antwort passt. Rainer (c) schreibt auch über Resturlaub in der Hochsaison, aber nur über Beschäftigte, die im Betrieb bleiben und die Tage ins nächste Jahr mitnehmen. Leyla verlässt die Firma. Deshalb x.",
+        "11": "Henning schreibt: Den vollen Anspruch gibt es erst nach sechs Monaten, aber vorher ist Urlaub nicht verboten. Er rät, den Antrag jetzt zu stellen. Deshalb passt e.",
+        "12": "Ivana schreibt: Was bewilligt ist, darf der Betrieb nur in echten Notlagen widerrufen, eine geplante Feier gehört nicht dazu. Deshalb passt d.",
+        "13": "Timo schreibt: Der Betrieb darf den Urlaub aus dringenden Gründen aufteilen, ein Teil muss aber mindestens zwölf Werktage lang sein. Zwei Wochen sind also erlaubt. Deshalb passt a."
       }
     },
     "teil4": {
-      "situation": "Sie beginnen eine neue Stelle im Hotel Kranichhof. Lesen Sie den Auszug aus Ihrem Arbeitsvertrag mit den Zusatzvereinbarungen und die Aufgaben 14-18. Welche Antwort (a, b oder c) passt am besten?",
+      "situation": "Sie arbeiten im Seehotel Birkenau. Ihre Abteilungsleitung bittet Sie, das Protokoll der letzten Leitungssitzung zu lesen. Welche Lösung (a, b oder c) passt am besten?",
       "doc": {
-        "title": "Arbeitsvertrag (Auszug) mit Zusatzvereinbarungen",
+        "title": "Protokoll der Abteilungsleitersitzung",
         "meta": [
           [
-            "Arbeitgeber",
-            "Hotel Kranichhof GmbH, Am Sande 14, Lüneburg"
+            "Datum",
+            "3. März, 15:00-16:30 Uhr"
           ],
           [
-            "Arbeitnehmerin",
-            "Elena Marković"
+            "Ort",
+            "Konferenzraum „Ufer“"
           ],
           [
-            "Tätigkeit",
-            "Servicefachkraft Restaurant und Bankett"
+            "Protokoll",
+            "LS"
           ],
           [
-            "Beginn",
-            "1. März"
+            "Anwesend",
+            "Markus Engel (ME, Direktor), Laura Schuster (LS, Assistenz der Direktion), Henrik Voss (HV, Küchenchef), Svetlana Petrova (SP, Hausdame), Daniel Krämer (DK, Leitung Rezeption), Giulia Romano (GR, Restaurantleitung), Thomas Bergmann (TB, Haustechnik), Mia Lindner (ML, Bankett und Veranstaltungen)"
           ]
         ],
         "sections": [
           {
-            "heading": "§ 2 Probezeit und Kündigung",
-            "text": "Die ersten sechs Monate gelten als Probezeit. In dieser Zeit kann das Arbeitsverhältnis von beiden Seiten mit einer Frist von zwei Wochen gekündigt werden. Danach gelten die gesetzlichen Kündigungsfristen. Die Kündigung muss schriftlich erfolgen; eine Kündigung per E-Mail oder Messenger ist unwirksam."
+            "heading": "TOP 1: Begrüßung und Genehmigung des letzten Protokolls",
+            "text": "ME begrüßt alle Anwesenden. Das Protokoll der Sitzung vom 3. Februar wird ohne Änderungen genehmigt. TOP 4 wird vorgezogen und als erster Punkt behandelt, weil ML um 15:45 Uhr einen Termin mit einem Kunden hat."
           },
           {
-            "heading": "§ 3 Arbeitszeit",
-            "text": "Die regelmäßige wöchentliche Arbeitszeit beträgt 39 Stunden an fünf Tagen. Die Lage der Arbeitszeit richtet sich nach dem Dienstplan, der mindestens zwei Wochen im Voraus bekannt gegeben wird. Arbeit an Sonn- und Feiertagen gehört zu den üblichen Aufgaben im Hotel. Dafür hat die Arbeitnehmerin pro Monat Anspruch auf mindestens zwei freie Sonntage. Überstunden werden auf einem Arbeitszeitkonto erfasst. Es dürfen nicht mehr als 40 Plusstunden angesammelt werden; sie sind innerhalb von sechs Monaten durch Freizeit auszugleichen."
+            "heading": "TOP 2: Renovierung der Zimmer im zweiten Stock",
+            "text": "TB berichtet über den Stand der Planung. Die Arbeiten in den 16 Zimmern beginnen am 7. April und dauern etwa sechs Wochen. Gearbeitet wird nur werktags von 9 bis 17 Uhr, damit die Gäste in den anderen Etagen nicht gestört werden. Die Zimmer im zweiten Stock werden in dieser Zeit nicht verkauft. DK sorgt dafür, dass bereits gebuchte Gäste rechtzeitig informiert und in gleichwertige Zimmer umgebucht werden. SP weist darauf hin, dass die neuen Vorhänge erst Ende Mai geliefert werden. Beschluss: Die Zimmer werden trotzdem ab dem 19. Mai wieder vergeben, die Vorhänge werden nachträglich aufgehängt."
           },
           {
-            "heading": "§ 4 Vergütung",
-            "text": "Die Arbeitnehmerin erhält ein monatliches Bruttogehalt von 2.650 Euro. Für Arbeit zwischen 22 und 6 Uhr wird ein Zuschlag von 25 Prozent gezahlt, für Arbeit an Feiertagen ein Zuschlag von 100 Prozent. Trinkgelder stehen den Mitarbeitenden zu und werden nach der im Betrieb geltenden Regelung verteilt. Zuschläge werden mit dem Gehalt des folgenden Monats abgerechnet. Das Gehalt wird am letzten Werktag des Monats überwiesen."
+            "heading": "TOP 3: Frühlingskarte und Allergenkennzeichnung",
+            "text": "HV stellt die neue Frühlingskarte vor, die ab dem 1. April gilt. Sie enthält mehr vegetarische Gerichte und zwei vegane Hauptgerichte. Bei einer Kontrolle der Lebensmittelaufsicht im Januar wurde bemängelt, dass die Allergene auf der Tageskarte nicht vollständig angegeben waren. Künftig werden alle Allergene mit Buchstaben direkt hinter den Gerichten gekennzeichnet. Die Tageskarte wird nur noch von HV oder seiner Stellvertretung erstellt und nicht mehr vom Service. GR schult das Servicepersonal bis Ende März, damit es Fragen der Gäste zu Allergenen sicher beantworten kann. Die Weinkarte bleibt unverändert."
           },
           {
-            "heading": "§ 6 Urlaub",
-            "text": "Der Urlaubsanspruch beträgt 28 Arbeitstage pro Kalenderjahr. Der Urlaub für das laufende Jahr ist bis zum 31. Januar zu beantragen. In den Monaten Mai, September und Dezember wird Urlaub wegen der hohen Zahl an Gästen nur in Ausnahmefällen genehmigt."
+            "heading": "TOP 4: Firmenjubiläum am 17. Mai",
+            "text": "ML berichtet, dass die Firma Kranich Elektrotechnik am 17. Mai ihr 50-jähriges Jubiläum im Hotel feiert. Erwartet werden 180 Gäste. Der Saal reicht dafür nur, wenn die Terrasse dazugenommen wird. Damit bei schlechtem Wetter auch das Restaurant genutzt werden kann, wird es an diesem Abend auf jeden Fall für andere Gäste geschlossen. Der Kunde wünscht ein Buffet statt eines Menüs. Für die Gäste der Feier sind 40 Zimmer reserviert. ML klärt bis Ende März mit dem Kunden, wie viele Übernachtungen tatsächlich gebraucht werden. GR plant zusätzliches Aushilfspersonal für den Service ein."
           },
           {
-            "heading": "§ 8 Nebentätigkeit",
-            "text": "Eine Nebentätigkeit ist vor ihrem Beginn schriftlich anzuzeigen. Sie darf nur abgelehnt werden, wenn sie die Arbeitsleistung beeinträchtigt oder bei einem direkten Wettbewerber im Hotel- und Gastgewerbe in Lüneburg ausgeübt wird. Eine Ablehnung muss schriftlich begründet werden."
+            "heading": "TOP 5: Online-Bewertungen",
+            "text": "DK berichtet, dass die Zahl der Bewertungen auf Online-Portalen gestiegen ist. Die Durchschnittsnote ist leicht gesunken, vor allem wegen Kritik an langen Wartezeiten beim Check-in. Negative Bewertungen sollen innerhalb von 48 Stunden höflich beantwortet werden. Die Antworten schreibt ab sofort LS, bei Beschwerden über das Essen in Absprache mit HV. Außerdem wird geprüft, ob die Gäste ihre Daten schon vor der Anreise online eingeben können. Die Entscheidung darüber wird auf die Sitzung im April vertagt, weil noch ein Angebot des Softwareanbieters fehlt. GR schlägt vor, auch positive Bewertungen kurz zu beantworten. Dafür werden Mustertexte vorbereitet, die jeweils persönlich angepasst werden."
           },
           {
-            "heading": "Zusatzvereinbarung 1: Personalunterkunft",
-            "text": "Der Arbeitnehmerin wird für die ersten zwölf Monate ein möbliertes Zimmer im Personalhaus, Bardowicker Straße 3, zur Verfügung gestellt. Die Miete von 290 Euro einschließlich Nebenkosten wird direkt vom Nettogehalt abgezogen. Besuch darf höchstens drei Nächte hintereinander im Zimmer übernachten. Endet das Arbeitsverhältnis, ist das Zimmer innerhalb von zwei Wochen zu räumen."
-          },
-          {
-            "heading": "Zusatzvereinbarung 2: Dienstkleidung",
-            "text": "Das Hotel stellt drei Garnituren Dienstkleidung und lässt sie kostenlos reinigen. Schuhe sind nicht enthalten; dafür zahlt das Hotel einmal im Jahr einen Zuschuss von 60 Euro. Für normale Abnutzung muss die Arbeitnehmerin nicht aufkommen. Am Ende des Arbeitsverhältnisses ist die Dienstkleidung vollständig zurückzugeben."
-          },
-          {
-            "heading": "Zusatzvereinbarung 3: Weiterbildung",
-            "text": "Das Hotel übernimmt die Kosten für den Lehrgang „Barista und Getränkeservice“ in Höhe von 1.200 Euro. Die Kurstage gelten als Arbeitszeit. Kündigt die Arbeitnehmerin innerhalb von zwölf Monaten nach dem Ende des Lehrgangs selbst, zahlt sie die Kosten anteilig zurück: für jeden vollen Monat, der bis zum Ende der zwölf Monate fehlt, ein Zwölftel."
+            "heading": "TOP 6: Sonstiges",
+            "text": "TB informiert, dass die Sauna vom 10. bis 14. März wegen Wartungsarbeiten geschlossen ist. Die Gäste werden an der Rezeption und mit einem Aushang darauf hingewiesen. SP bittet darum, Fundsachen nicht mehr an der Rezeption, sondern im Büro der Hausdamen abzugeben, damit sie dort zentral erfasst werden können. DK erinnert daran, dass neue Beschäftigte an der Rezeption in der ersten Woche eine Brandschutzeinweisung bekommen müssen. ME bedankt sich beim Team für die gute Auslastung im Februar. Die nächste Sitzung ist am 7. April."
           }
         ]
       },
@@ -322,123 +280,124 @@ window.DTB_TESTS.push({
         {
           "nr": 14,
           "type": "mc",
-          "text": "Während der Probezeit ...",
+          "text": "Während der Renovierung ...",
           "options": {
-            "a": "gilt eine Kündigungsfrist von sechs Monaten.",
-            "b": "können beide Seiten mit kurzer Frist kündigen.",
-            "c": "kann Frau Marković auch per E-Mail kündigen."
+            "a": "wird auch am Wochenende gearbeitet.",
+            "b": "können für den zweiten Stock keine Buchungen angenommen werden.",
+            "c": "werden die gebuchten Gäste in ein anderes Hotel gebracht."
           },
           "answer": "b",
-          "explain": "In § 2 steht: In der Probezeit „kann das Arbeitsverhältnis von beiden Seiten mit einer Frist von zwei Wochen gekündigt werden“. Eine Kündigung per E-Mail ist unwirksam."
+          "explain": "Unter TOP 2 steht: „Die Zimmer im zweiten Stock werden in dieser Zeit nicht verkauft.“ Gearbeitet wird nur werktags, und die Gäste werden im Haus umgebucht. Deshalb ist b richtig."
         },
         {
           "nr": 15,
           "type": "mc",
-          "text": "Zur Arbeitszeit steht im Vertrag:",
+          "text": "Herr Voss ...",
           "options": {
-            "a": "Der Dienstplan wird jeweils eine Woche vorher veröffentlicht.",
-            "b": "Frau Marković hat jeden Monat Anspruch auf mindestens zwei freie Sonntage.",
-            "c": "Überstunden werden nach sechs Monaten ausgezahlt."
+            "a": "ist in Zukunft zusammen mit seiner Vertretung für das tägliche Angebot zuständig.",
+            "b": "schult das Servicepersonal zum Thema Allergene.",
+            "c": "hat im Januar die Allergene auf der Tageskarte kontrolliert."
           },
-          "answer": "b",
-          "explain": "In § 3 steht: „pro Monat Anspruch auf mindestens zwei freie Sonntage“. Der Dienstplan kommt zwei Wochen vorher, Überstunden werden durch Freizeit ausgeglichen."
+          "answer": "a",
+          "explain": "Herr Voss ist laut Teilnehmerliste HV. Unter TOP 3 steht: „Die Tageskarte wird nur noch von HV oder seiner Stellvertretung erstellt.“ Die Schulung macht GR. Deshalb ist a richtig."
         },
         {
           "nr": 16,
           "type": "mc",
-          "text": "Was regelt der Vertrag zum Urlaub?",
+          "text": "Am Abend des Firmenjubiläums ...",
           "options": {
-            "a": "Frau Marković hat 28 Kalendertage Urlaub.",
-            "b": "Im Dezember darf Frau Marković nie Urlaub nehmen.",
-            "c": "Der Urlaub für das ganze Jahr soll bis Ende Januar beantragt werden."
+            "a": "findet die Feier bei jedem Wetter auf der Terrasse statt.",
+            "b": "ist das Restaurant für die Hotelgäste wie gewohnt geöffnet.",
+            "c": "müssen andere Gäste des Hauses auf ein Abendessen im Restaurant verzichten."
           },
           "answer": "c",
-          "explain": "In § 6 steht: Der Urlaub „ist bis zum 31. Januar zu beantragen“. Im Dezember gibt es Urlaub nur in Ausnahmefällen, und es sind 28 Arbeitstage, nicht Kalendertage."
+          "explain": "Unter TOP 4 steht, dass das Restaurant „an diesem Abend auf jeden Fall für andere Gäste geschlossen“ wird. Deshalb ist c richtig."
         },
         {
           "nr": 17,
           "type": "mc",
-          "text": "Was gilt für das Zimmer im Personalhaus?",
+          "text": "Frau Schuster ...",
           "options": {
-            "a": "Die Miete wird vom Gehalt abgezogen.",
-            "b": "Frau Marković kann es so lange nutzen, wie sie im Hotel arbeitet.",
-            "c": "Besuch darf dort nicht übernachten."
+            "a": "entscheidet im April über einen Check-in im Internet.",
+            "b": "reagiert künftig auf die Kommentare der Gäste im Netz.",
+            "c": "beantwortet Beschwerden über das Essen ohne Rücksprache."
           },
-          "answer": "a",
-          "explain": "In Zusatzvereinbarung 1 steht: Die Miete „wird direkt vom Nettogehalt abgezogen“. Besuch darf bis zu drei Nächte bleiben, und das Zimmer gibt es nur für die ersten zwölf Monate."
+          "answer": "b",
+          "explain": "Frau Schuster ist laut Teilnehmerliste LS. Unter TOP 5 steht: „Die Antworten schreibt ab sofort LS“. Bei Beschwerden über das Essen spricht sie mit HV. Deshalb ist b richtig."
         },
         {
           "nr": 18,
           "type": "mc",
-          "text": "Frau Marković kündigt vier Monate nach dem Ende des Barista-Lehrgangs selbst. Was passiert?",
+          "text": "Gegenstände, die Gäste vergessen haben, ...",
           "options": {
-            "a": "Sie muss nichts zurückzahlen, weil die Kurstage Arbeitszeit waren.",
-            "b": "Sie muss die vollen 1.200 Euro zurückzahlen.",
-            "c": "Sie muss einen Teil der Kosten zurückzahlen."
+            "a": "werden ab sofort an der Rezeption gesammelt.",
+            "b": "werden mit einem Aushang bekannt gegeben.",
+            "c": "sollen in Zukunft zu den Hausdamen gebracht werden."
           },
           "answer": "c",
-          "explain": "In Zusatzvereinbarung 3 steht: Sie „zahlt die Kosten anteilig zurück“, also für jeden fehlenden Monat ein Zwölftel. Nach vier Monaten fehlen acht Monate, also nur ein Teil der Kosten."
+          "explain": "Unter TOP 6 steht: Fundsachen sollen „nicht mehr an der Rezeption, sondern im Büro der Hausdamen“ abgegeben werden. Deshalb ist c richtig."
         }
       ]
     }
   },
   "lesenSchreiben": {
-    "situation": "Sie arbeiten in der Bankettabteilung des Hotels Weserblick in Bremen. Ihr Teamleiter leitet Ihnen diese E-Mail weiter und bittet Sie zu antworten.",
+    "situation": "Sie arbeiten in der Bankettabteilung des Hotels Weserblick in Bremen. Ihr Teamleiter leitet Ihnen eine Beschwerde weiter und bittet Sie, der Kundin zu antworten.",
     "forward": {
-      "from": "Kai Römer (Leitung Bankett)",
-      "subject": "FW: Unsere Sommerfeier - Änderung des Termins",
-      "body": "Hallo,\n\nbitte antworten Sie Frau Albers heute noch. Der 13. Juni geht leider nicht, der Saal ist an diesem Tag belegt - bieten Sie ihr Samstag, den 14. Juni, an. Für 85 Personen ist der Saal „Hanse“ zu klein (höchstens 70 Personen). Wir können aber die Trennwand zum Saal „Weser“ öffnen, dann haben bis zu 110 Personen Platz. Vegane und glutenfreie Speisen sind kein Problem, wir kennzeichnen alles am Buffet. Zimmer: 15 Einzelzimmer zum Gruppenpreis von 89 Euro pro Nacht mit Frühstück, aber nur bei Buchung bis zum 15. Mai.\n\nDanke!\nKai"
+      "from": "Kai Römer (Teamleitung Bankett)",
+      "subject": "FW: Kundenseminar am 8. Oktober - Rechnung Nr. 2291",
+      "body": "Hallo,\n\nFrau Maibaum hat in beiden Punkten recht. Bitte entschuldigen Sie sich und erklären Sie ihr, dass an diesem Morgen die Heizung ausgefallen war und die Bestellung der vegetarischen Gerichte nicht in der Küche angekommen ist. Wir ziehen 20 % vom Rechnungsbetrag ab und schicken ihr bis zum 20. Oktober eine neue Rechnung. Bieten Sie ihr außerdem für ihr nächstes Seminar bei uns die Raummiete kostenlos an.\n\nGruß\nKai Römer"
     },
     "original": {
-      "from": "Doris Albers, Hensel Medizintechnik GmbH",
+      "from": "Kerstin Maibaum, Nordlicht Akustik GmbH",
       "to": "Bankettabteilung, Hotel Weserblick",
-      "subject": "Unsere Sommerfeier - Änderung des Termins",
-      "body": "Sehr geehrte Damen und Herren,\n\nim März haben wir bei Ihnen für unsere Sommerfeier am Freitag, 6. Juni, den Saal „Hanse“ mit Abendbuffet für 70 Personen reserviert. Leider müssen wir den Termin verschieben, weil an diesem Tag eine wichtige Fachmesse stattfindet, an der viele unserer Mitarbeitenden teilnehmen. Wäre es möglich, die Feier auf Freitag, den 13. Juni, zu legen? Ein Samstag käme notfalls auch infrage.\n\nAußerdem hat sich die Zahl der Gäste geändert: Da wir inzwischen auch die Kolleginnen und Kollegen aus unserer Niederlassung in Oldenburg einladen, rechnen wir jetzt mit etwa 85 Personen. Ist der Saal dafür groß genug?\n\nBeim Buffet bitten wir Sie, mindestens zwei vegane Gerichte einzuplanen. Einige Gäste vertragen außerdem kein Gluten. Können Sie die entsprechenden Speisen kennzeichnen?\n\nZuletzt noch eine organisatorische Frage: Für die Gäste aus Oldenburg bräuchten wir etwa 15 Einzelzimmer für die Nacht nach der Feier. Gibt es dafür einen Sonderpreis?\n\nFür eine baldige Antwort wäre ich Ihnen sehr dankbar, da wir die Einladungen nächste Woche verschicken möchten.\n\nMit freundlichen Grüßen\nDoris Albers\nAssistenz der Geschäftsführung\nHensel Medizintechnik GmbH"
+      "subject": "Kundenseminar am 8. Oktober - Rechnung Nr. 2291",
+      "body": "Sehr geehrte Damen und Herren,\n\nam 8. Oktober haben wir in Ihrem Haus ein Seminar für 40 Kunden durchgeführt. Leider war der Tag für uns eher peinlich.\n\nDer Seminarraum „Elbe“ war am Vormittag so kalt, dass viele Gäste ihre Jacken anbehalten haben. Beim Mittagessen fehlten außerdem die vegetarischen Gerichte, obwohl wir 15 Portionen schriftlich bestellt hatten. Ihre Mitarbeiter haben dann nach einer halben Stunde Nudeln mit Tomatensoße gebracht. Für ein Hotel Ihrer Klasse ist das zu wenig.\n\nGestern habe ich Ihre Rechnung über 3.850 Euro bekommen. Darin ist alles zum vollen Preis berechnet. Ich bitte Sie, die Rechnung zu prüfen und den Betrag angemessen zu reduzieren. Erst dann werden wir sie bezahlen.\n\nMit freundlichen Grüßen\nKerstin Maibaum\nMarketing\nNordlicht Akustik GmbH"
     },
     "tasks": [
       {
         "nr": 19,
         "type": "mc",
-        "text": "Warum möchte Frau Albers den Termin der Feier ändern?",
+        "text": "Frau Maibaum ist unzufrieden, weil …",
         "options": {
-          "a": "Weil viele Mitarbeitende an diesem Tag auf einer Messe sind.",
-          "b": "Weil die Gäste aus Oldenburg erst später kommen können.",
-          "c": "Weil der Saal am 6. Juni nicht frei ist."
+          "a": "ein Teil des bestellten Essens beim Seminar nicht da war.",
+          "b": "ihre Gäste ihre Jacken nicht abgeben konnten.",
+          "c": "das Seminar eine halbe Stunde später angefangen hat."
         },
         "answer": "a",
-        "explain": "Frau Albers schreibt: „an diesem Tag [findet] eine wichtige Fachmesse statt, an der viele unserer Mitarbeitenden teilnehmen“."
+        "explain": "In der E-Mail steht: Beim Mittagessen fehlten die vegetarischen Gerichte, obwohl 15 Portionen bestellt waren. Die Gäste haben die Jacken anbehalten, weil es kalt war, und nach einer halben Stunde kamen nur die Nudeln."
       },
       {
         "nr": 20,
         "type": "mc",
-        "text": "Was möchte Frau Albers außerdem wissen?",
+        "text": "Frau Maibaum möchte die Rechnung …",
         "options": {
-          "a": "Ob das Buffet ganz ohne Fleisch angeboten werden kann.",
-          "b": "Ob es für die Übernachtungen einen günstigeren Preis gibt.",
-          "c": "Ob das Hotel die Einladungen verschicken kann."
+          "a": "sofort in voller Höhe bezahlen.",
+          "b": "erst nach einer Korrektur begleichen.",
+          "c": "um genau 20 % kürzen lassen."
         },
         "answer": "b",
-        "explain": "Sie fragt nach 15 Einzelzimmern: „Gibt es dafür einen Sonderpreis?“ Die Einladungen verschickt die Firma selbst, und sie möchte nur zwei vegane Gerichte."
+        "explain": "Sie bittet darum, den Betrag zu reduzieren, und schreibt: „Erst dann werden wir sie bezahlen.“ Die 20 % schlägt erst der Teamleiter in seiner Notiz vor."
       }
     ],
     "writing": {
       "nr": 21,
-      "task": "Schreiben Sie eine E-Mail an Frau Albers. Setzen Sie alle Punkte Ihres Teamleiters um. Achten Sie auf angemessene Sprache (Anrede, Höflichkeit, formelle Sprache).",
+      "task": "Schreiben Sie eine E-Mail an Frau Maibaum. Setzen Sie alle Punkte Ihres Teamleiters um. Achten Sie auf angemessene Sprache (Anrede, Höflichkeit, formelle Sprache).",
       "points": [
-        "Termin: 13. Juni nicht möglich, Samstag, 14. Juni, anbieten",
-        "Saal: „Hanse“ zu klein, mit geöffneter Trennwand zum Saal „Weser“ bis 110 Personen",
-        "Buffet: vegane und glutenfreie Speisen möglich und gekennzeichnet",
-        "Zimmer: 15 Einzelzimmer für 89 Euro mit Frühstück bei Buchung bis 15. Mai"
+        "sich entschuldigen",
+        "Gründe erklären: Heizung am Morgen ausgefallen, Bestellung der vegetarischen Gerichte nicht in der Küche angekommen",
+        "20 % Abzug, neue Rechnung bis 20. Oktober",
+        "kostenlose Raummiete für das nächste Seminar anbieten"
       ],
       "checklist": [
         "Betreff und passende Anrede",
-        "Dank für die Anfrage und Bezug auf die E-Mail",
-        "alle vier Punkte des Teamleiters genannt",
-        "höfliche, formelle Sprache (Sie-Form, Konjunktiv bei Bitten)",
-        "Bitte um Rückmeldung oder Angebot weiterer Hilfe",
+        "Entschuldigung für die Probleme beim Seminar",
+        "beide Gründe (Heizung, vegetarische Bestellung)",
+        "20 % Abzug und neue Rechnung bis 20. Oktober",
+        "Angebot: Raummiete beim nächsten Seminar kostenlos",
+        "Nur die Punkte der Teamleitung umsetzen, nichts dazu erfinden (zum Beispiel keinen Rabatt, wenn er nicht genannt ist)",
         "Grußformel"
       ],
-      "modelAnswer": "Betreff: AW: Unsere Sommerfeier - Änderung des Termins\n\nSehr geehrte Frau Albers,\n\nvielen Dank für Ihre E-Mail. Gern helfen wir Ihnen, Ihre Sommerfeier neu zu planen.\n\nLeider ist unser Saal am Freitag, den 13. Juni, bereits belegt. Wir können Ihnen aber Samstag, den 14. Juni, anbieten. Bitte teilen Sie uns mit, ob dieser Termin für Sie passt.\n\nFür 85 Personen ist der Saal „Hanse“ leider zu klein, denn dort haben höchstens 70 Gäste Platz. Wir können jedoch die Trennwand zum Saal „Weser“ öffnen. Dann bietet der Raum Platz für bis zu 110 Personen, und Ihre Gäste können gemeinsam feiern.\n\nVegane und glutenfreie Speisen sind für unsere Küche kein Problem. Selbstverständlich kennzeichnen wir alle Gerichte am Buffet, damit Ihre Gäste sich gut orientieren können.\n\nFür Ihre Kolleginnen und Kollegen aus Oldenburg reservieren wir gern 15 Einzelzimmer zum Gruppenpreis von 89 Euro pro Nacht einschließlich Frühstück. Dieser Preis gilt allerdings nur, wenn Sie die Zimmer bis zum 15. Mai verbindlich buchen.\n\nWenn Sie noch Fragen haben, rufen Sie mich gern an. Ich freue mich auf Ihre Rückmeldung.\n\nMit freundlichen Grüßen\n\nAlex Neumann\nBankettabteilung\nHotel Weserblick"
+      "modelAnswer": "Betreff: Ihr Kundenseminar am 8. Oktober - Rechnung Nr. 2291\n\nSehr geehrte Frau Maibaum,\n\nvielen Dank für Ihre E-Mail. Es tut uns sehr leid, dass Ihr Seminar nicht so gelaufen ist, wie Sie es erwarten durften. Dafür möchte ich mich bei Ihnen entschuldigen.\n\nWir haben die Ursachen geprüft. An diesem Morgen ist leider die Heizung in unserem Tagungsbereich ausgefallen. Außerdem ist Ihre Bestellung der vegetarischen Gerichte nicht in unserer Küche angekommen.\n\nSelbstverständlich müssen Sie nicht den vollen Preis bezahlen. Wir ziehen 20 % vom Rechnungsbetrag ab und schicken Ihnen bis zum 20. Oktober eine neue Rechnung.\n\nAußerdem möchten wir Ihnen für Ihr nächstes Seminar in unserem Haus die Raummiete kostenlos anbieten.\n\nWir würden uns freuen, Sie und Ihre Kunden bald wieder bei uns begrüßen zu dürfen.\n\nMit freundlichen Grüßen\n\nLea Hoffmann\nBankettabteilung\nHotel Weserblick"
     }
   },
   "hoeren": {
@@ -448,85 +407,90 @@ window.DTB_TESTS.push({
           "title": "Gespräch 1",
           "script": [
             {
-              "s": "Frau Petersen",
+              "s": "Frau Weidner",
               "g": "f",
-              "t": "Lukas, hast du kurz Zeit? Ich möchte dir noch was zu den Kühlräumen erklären, bevor du morgen allein im Frühdienst bist."
+              "t": "Nils, hast du kurz Zeit? Morgen bist du ja zum ersten Mal allein im Frühdienst. Dario und ich möchten mit dir noch mal die Kühlräume durchgehen."
             },
             {
-              "s": "Lukas",
+              "s": "Nils",
               "g": "m",
-              "t": "Ja, klar. Geht's um die Liste an der Tür?"
+              "t": "Klar. Die Temperaturen schreibe ich morgens in die Liste an der Tür, oder?"
             },
             {
-              "s": "Frau Petersen",
+              "s": "Dario",
+              "g": "m",
+              "t": "Genau, gleich wenn du kommst, und dann noch mal um zwei. Im Kühlraum für Fleisch und Fisch dürfen es höchstens zwei Grad sein, im Raum für Gemüse und Milchprodukte sieben Grad."
+            },
+            {
+              "s": "Nils",
+              "g": "m",
+              "t": "Und wenn das Thermometer mal drei Grad zeigt? Soll ich dann trotzdem zwei schreiben, damit es keinen Ärger gibt?"
+            },
+            {
+              "s": "Frau Weidner",
               "g": "f",
-              "t": "Genau. Das ist das Temperaturprotokoll. Wer Frühdienst hat, liest morgens um sieben und mittags um zwölf die Temperatur in allen drei Kühlräumen ab und trägt sie ein. Mit Uhrzeit und Unterschrift."
+              "t": "Nein, auf keinen Fall. Du schreibst immer genau das, was du abliest. Wenn bei einer Kontrolle vom Amt etwas nicht stimmt, haben wir ein echtes Problem. Ein zu hoher Wert ist kein Drama, wenn wir richtig reagieren."
             },
             {
-              "s": "Lukas",
+              "s": "Nils",
               "g": "m",
-              "t": "Und was mache ich, wenn der Wert zu hoch ist? Im Kühlraum für Fleisch, zum Beispiel?"
+              "t": "Okay. Und wie reagiere ich richtig?"
             },
             {
-              "s": "Frau Petersen",
+              "s": "Dario",
+              "g": "m",
+              "t": "Zuerst schaust du, ob die Tür richtig zu ist. Das ist meistens der Grund. Nach einer halben Stunde misst du noch mal. Wenn es dann immer noch zu warm ist, bringst du das Fleisch und den Fisch in den Kühlraum zwei. Da ist immer Platz."
+            },
+            {
+              "s": "Nils",
+              "g": "m",
+              "t": "Und dann rufe ich dich an, Dario?"
+            },
+            {
+              "s": "Dario",
+              "g": "m",
+              "t": "Nein, ich hab morgen frei. Du rufst die Haustechnik an, die Nummer hängt neben der Liste."
+            },
+            {
+              "s": "Frau Weidner",
               "g": "f",
-              "t": "Da dürfen es höchstens vier Grad sein. Wenn du mehr siehst, schreibst du den Wert trotzdem ein. Also den echten Wert, nicht einen besseren. Dann schaust du, ob die Tür richtig zu war. Und nach einer halben Stunde misst du noch mal."
+              "t": "Und wegwerfen musst du nichts. Ob etwas in den Müll muss, entscheide ich, wenn ich um zehn komme."
             },
             {
-              "s": "Lukas",
+              "s": "Nils",
               "g": "m",
-              "t": "Und wenn es dann immer noch zu warm ist? Soll ich Sie dann anrufen?"
+              "t": "Alles klar. Und was ist mit den Lieferungen? Die kommen doch auch am Morgen."
             },
             {
-              "s": "Frau Petersen",
+              "s": "Frau Weidner",
               "g": "f",
-              "t": "Nein, nicht mich. Du rufst direkt den Haustechniker an, Herrn Yilmaz. Die Nummer steht unten auf der Liste. Ich bin morgen früh ja auf der Fortbildung in Hannover, da erreichst du mich sowieso schlecht."
+              "t": "Gut, dass du fragst. Bei Fleisch misst du bei der Annahme immer die Temperatur. Und wenn die Ware zu warm ist, nimmst du sie nicht an."
             },
             {
-              "s": "Lukas",
+              "s": "Nils",
               "g": "m",
-              "t": "Okay. Und das Fleisch? Muss ich das dann wegwerfen?"
-            },
-            {
-              "s": "Frau Petersen",
-              "g": "f",
-              "t": "Nein, nicht sofort. Du räumst das Fleisch in den Kühlraum zwei um, der ist meistens nicht so voll. Ob wir etwas wegwerfen, entscheide ich, wenn ich wieder da bin. Oder der Sous-Chef, der kommt ab elf."
-            },
-            {
-              "s": "Lukas",
-              "g": "m",
-              "t": "Alles klar. Ach, und noch was: Muss ich die Liste am Ende vom Monat irgendwo abgeben?"
-            },
-            {
-              "s": "Frau Petersen",
-              "g": "f",
-              "t": "Ja, die alten Listen kommen in den grünen Ordner in meinem Büro. Die müssen wir zwei Jahre aufbewahren. Die Lebensmittelkontrolle will sie manchmal sehen."
-            },
-            {
-              "s": "Lukas",
-              "g": "m",
-              "t": "Gut, dann weiß ich Bescheid. Danke!"
+              "t": "Verstanden. Danke, Frau Weidner. Und danke, Dario."
             }
           ],
           "tasks": [
             {
               "nr": 22,
               "type": "rf",
-              "text": "Lukas soll auch einen zu hohen Temperaturwert genau so in die Liste schreiben, wie er ihn abgelesen hat.",
+              "text": "Nils wird darauf vorbereitet, morgen früh ohne Kollegen in der Küche zu arbeiten.",
               "answer": true,
-              "explain": "Frau Petersen sagt: „Wenn du mehr siehst, schreibst du den Wert trotzdem ein. Also den echten Wert, nicht einen besseren.“ Deshalb ist die Aussage richtig."
+              "explain": "Frau Weidner sagt: Morgen bist du zum ersten Mal allein im Frühdienst. Sie und Dario erklären ihm die Kontrolle der Kühlräume und der Lieferungen. Die Aussage ist richtig."
             },
             {
               "nr": 23,
               "type": "mc",
-              "text": "Was soll Lukas mit dem Fleisch machen, wenn der Kühlraum zu warm bleibt?",
+              "text": "Wenn der Kühlraum zu warm bleibt, soll Nils ...",
               "options": {
-                "a": "Er soll es in einen anderen Kühlraum bringen.",
-                "b": "Er soll es sofort entsorgen.",
-                "c": "Er soll es dem Sous-Chef geben."
+                "a": "die Ware in einem anderen Raum lagern.",
+                "b": "das Fleisch sofort wegwerfen.",
+                "c": "einen niedrigeren Wert in die Liste schreiben."
               },
               "answer": "a",
-              "explain": "Frau Petersen sagt: „Du räumst das Fleisch in den Kühlraum zwei um.“ Wegwerfen soll er es nicht sofort."
+              "explain": "Dario sagt: Wenn es immer noch zu warm ist, bringst du das Fleisch und den Fisch in den Kühlraum zwei. Wegwerfen muss Nils nichts, und er soll genau das aufschreiben, was er abliest. Deshalb ist a richtig."
             }
           ]
         },
@@ -536,83 +500,83 @@ window.DTB_TESTS.push({
             {
               "s": "Herr Kaya",
               "g": "m",
-              "t": "Frau Neumann, haben Sie einen Moment? Es geht um meinen Urlaub."
+              "t": "Hotel Seeblick, Veranstaltungsbüro, Kaya, guten Tag."
             },
             {
               "s": "Frau Neumann",
               "g": "f",
-              "t": "Ja, kommen Sie rein. Was gibt's?"
+              "t": "Guten Tag, Herr Kaya. Hier ist Gabriele Neumann von der Firma Kranz Medizintechnik. Wir haben bei Ihnen für den vierzehnten März unsere Vertriebstagung gebucht."
             },
             {
               "s": "Herr Kaya",
               "g": "m",
-              "t": "Meine Schwester heiratet im Oktober, in Izmir. Ich würde gern vom 6. bis zum 17. Oktober freinehmen. Ich weiß, das ist ziemlich kurzfristig."
+              "t": "Ja, Frau Neumann, ich habe die Buchung vor mir. Raum Ostsee, vierzig Personen, mit Mittagessen. Was kann ich für Sie tun?"
             },
             {
               "s": "Frau Neumann",
               "g": "f",
-              "t": "Hm, Oktober ... Da ist doch die Fachmesse, vom 8. bis zum 11. Da sind wir komplett ausgebucht. Eigentlich haben wir für diese Woche eine Urlaubssperre."
+              "t": "Also, es gibt eine Änderung. Unsere Kollegen aus Österreich kommen jetzt auch dazu. Wir sind also nicht vierzig, sondern ungefähr fünfundfünfzig Personen."
             },
             {
               "s": "Herr Kaya",
               "g": "m",
-              "t": "Ich weiß. Aber die Hochzeit ist nun mal am 9. Die kann ich nicht verschieben."
+              "t": "Oh, das ist für den Raum Ostsee leider zu viel. Moment, ich schaue mal ... Ah, der Raum Panorama im dritten Stock ist an dem Tag noch frei. Da passen bis zu siebzig Personen rein."
             },
             {
               "s": "Frau Neumann",
               "g": "f",
-              "t": "Natürlich, das verstehe ich. Lassen Sie mich mal überlegen. Frau Brandl kommt im September aus der Elternzeit zurück. Die könnte vielleicht ein paar von Ihren Schichten übernehmen."
+              "t": "Und was kostet der Raum?"
             },
             {
               "s": "Herr Kaya",
               "g": "m",
-              "t": "Das wäre super. Ich habe übrigens schon mit Timo gesprochen. Er würde die Nachtdienste am Wochenende machen."
+              "t": "Normalerweise etwas mehr. Aber weil Sie schon lange bei uns buchen, berechnen wir Ihnen denselben Preis wie für den Raum Ostsee."
             },
             {
               "s": "Frau Neumann",
               "g": "f",
-              "t": "Gut, dass Sie sich schon gekümmert haben. Dann machen wir es so: Sie tragen den Urlaub im System ein, und ich spreche noch mit Frau Brandl. Wenn sie zusagt, genehmige ich den Antrag. Aber die ganzen zwei Wochen, das wird schwierig. Könnten Sie vielleicht schon am 14. wieder arbeiten?"
+              "t": "Das ist sehr nett, vielen Dank. Und das Mittagessen? Geht das Menü auch für fünfundfünfzig Leute?"
             },
             {
               "s": "Herr Kaya",
               "g": "m",
-              "t": "Hm, am 14. ... Ja, das ginge. Dann fliege ich eben am 13. zurück."
+              "t": "Bei so vielen Gästen empfehlen wir lieber ein Buffet. Das geht schneller, und jeder findet etwas. Ich schicke Ihnen heute noch ein Angebot."
             },
             {
               "s": "Frau Neumann",
               "g": "f",
-              "t": "Prima. Und noch etwas: Im November gibt es eine interne Schulung zum neuen Buchungssystem. Da sollten Sie unbedingt dabei sein. Sie machen ja die Nachtdienste und sind da oft allein."
+              "t": "Gut. Und noch eine Frage: Einige Kollegen aus Wien möchten am Abend vorher anreisen. Haben Sie noch Zimmer frei?"
             },
             {
               "s": "Herr Kaya",
               "g": "m",
-              "t": "Klar. Wann ist die genau?"
+              "t": "Für den dreizehnten sind wir leider ausgebucht, da ist eine Messe in der Stadt. Ich kann Ihnen aber unser Partnerhotel empfehlen, das ist nur zwei Minuten zu Fuß."
             },
             {
               "s": "Frau Neumann",
               "g": "f",
-              "t": "Das steht noch nicht fest. Ich schicke Ihnen eine Mail, sobald ich den Termin habe."
+              "t": "In Ordnung, schicken Sie mir die Adresse bitte mit. Vielen Dank, Herr Kaya."
             }
           ],
           "tasks": [
             {
               "nr": 24,
               "type": "rf",
-              "text": "Herr Kaya hat schon einen Kollegen gefunden, der einige seiner Dienste übernimmt.",
+              "text": "Frau Neumann möchte eine bestehende Buchung ändern.",
               "answer": true,
-              "explain": "Herr Kaya sagt: „Ich habe übrigens schon mit Timo gesprochen. Er würde die Nachtdienste am Wochenende machen.“ Die Aussage ist richtig."
+              "explain": "Die Tagung ist schon gebucht. Frau Neumann ruft an, weil jetzt fünfundfünfzig statt vierzig Personen kommen. Die Aussage ist richtig."
             },
             {
               "nr": 25,
               "type": "mc",
-              "text": "Was vereinbaren Frau Neumann und Herr Kaya?",
+              "text": "Herr Kaya ...",
               "options": {
-                "a": "Herr Kaya kommt früher aus dem Urlaub zurück als geplant.",
-                "b": "Herr Kaya verschiebt seinen Urlaub auf November.",
-                "c": "Frau Neumann genehmigt den Urlaub sofort."
+                "a": "bietet Frau Neumann einen größeren Raum ohne Aufpreis an.",
+                "b": "empfiehlt, die Tagung auf einen anderen Tag zu verschieben.",
+                "c": "reserviert für die Gäste aus Wien Zimmer im Hotel Seeblick."
               },
               "answer": "a",
-              "explain": "Frau Neumann fragt, ob er „schon am 14. wieder arbeiten“ kann, und Herr Kaya sagt: „Ja, das ginge.“ Geplant war der Urlaub bis zum 17. Oktober."
+              "explain": "Herr Kaya bietet den Raum Panorama an und sagt: Wir berechnen Ihnen denselben Preis wie für den Raum Ostsee. Für den dreizehnten ist das Hotel ausgebucht. Deshalb ist a richtig."
             }
           ]
         },
@@ -622,83 +586,78 @@ window.DTB_TESTS.push({
             {
               "s": "Jana",
               "g": "f",
-              "t": "Oliver, hast du die Info im Personalraum gesehen? Nächsten Monat gibt's einen Gesundheitstag für alle Mitarbeitenden."
+              "t": "Oliver, hast du die Info im Personalraum gesehen? Nächsten Monat gibt es einen Gesundheitstag für alle Mitarbeitenden."
             },
             {
               "s": "Oliver",
               "g": "m",
-              "t": "Nee, hab ich nicht. Was ist das genau?"
+              "t": "Nee, hab ich nicht. Was ist das denn genau? Wieder so ein Vortrag über gesunde Ernährung?"
             },
             {
               "s": "Jana",
               "g": "f",
-              "t": "Also, das organisiert die Krankenkasse zusammen mit der Personalabteilung. Man kann sich den Rücken untersuchen lassen, es gibt einen Vortrag über Ernährung im Schichtdienst und eine kurze Massage."
+              "t": "Nicht nur. Das Hotel macht das zusammen mit der Krankenkasse. Am fünfzehnten, im großen Saal, von zehn bis vier. Man kann den Blutdruck messen lassen, es gibt eine Beratung zum Schlafen bei Schichtarbeit, und eine Physiotherapeutin zeigt Übungen für den Rücken."
             },
             {
               "s": "Oliver",
               "g": "m",
-              "t": "Klingt nicht schlecht. Mein Rücken tut nach den Bankettschichten echt weh, die ganzen schweren Tabletts ... Wann ist das denn?"
+              "t": "Okay, das mit dem Rücken klingt gut. Nach einem langen Tag am Herd tut mir abends alles weh. Muss man sich da irgendwo anmelden?"
             },
             {
               "s": "Jana",
               "g": "f",
-              "t": "Am Dienstag, den 18., von zehn bis sechzehn Uhr im Tagungsraum drei. Und das Gute ist: Die Zeit zählt als Arbeitszeit. Man muss sich nur vorher anmelden."
+              "t": "Für den Tag selbst nicht. Du gehst einfach hin, wenn du Zeit hast. Und die Zeit zählt als Arbeitszeit, das hat Frau Schulze ausdrücklich gesagt."
             },
             {
               "s": "Oliver",
               "g": "m",
-              "t": "Und wo? Bei der Personalabteilung?"
+              "t": "Super. Und danach? Ein Tag bringt ja nicht so viel."
             },
             {
               "s": "Jana",
               "g": "f",
-              "t": "Nein, das dachte ich zuerst auch. Man meldet sich bei Frau Kühn vom Betriebsrat an. Die macht die Liste. Bis Ende der Woche."
+              "t": "Genau, deshalb gibt es danach einen Rückenkurs. Zehn Termine, immer am Dienstag nach der Frühschicht, direkt hier im Haus."
             },
             {
               "s": "Oliver",
               "g": "m",
-              "t": "Okay. Aber am 18. hab ich Spätdienst, ab vierzehn Uhr."
+              "t": "Und was kostet das? Bezahlt das die Krankenkasse?"
             },
             {
               "s": "Jana",
               "g": "f",
-              "t": "Dann geh doch vormittags hin. Die Rückenuntersuchung dauert nur zwanzig Minuten. Und die Massage gibt es sowieso nur am Vormittag, weil die Physiotherapeutin mittags wieder weg muss."
+              "t": "Zum großen Teil. Den Rest teilen sich das Hotel und wir. Wer mitmacht, zahlt zehn Euro für alle zehn Termine. Dafür muss man sich aber in die Liste beim Empfang eintragen, die Plätze sind begrenzt."
             },
             {
               "s": "Oliver",
               "g": "m",
-              "t": "Ah, gut zu wissen. Und gibt's danach noch was? Ich meine, etwas Regelmäßiges?"
+              "t": "Zehn Euro, das ist ja nichts. Ich trag mich gleich nach der Schicht ein. Machst du auch mit?"
             },
             {
               "s": "Jana",
               "g": "f",
-              "t": "Ja, angeblich schon. Wenn genug Leute Interesse haben, bietet das Hotel ab Januar einen Rückenkurs an. Einmal pro Woche, direkt nach der Frühschicht. Die Krankenkasse zahlt den größten Teil, wir müssten nur zehn Euro im Monat dazugeben."
-            },
-            {
-              "s": "Oliver",
-              "g": "m",
-              "t": "Zehn Euro, das ist okay. Da wäre ich dabei."
+              "t": "Klar. Dann haben wir wenigstens Gesellschaft beim Leiden."
             }
           ],
           "tasks": [
             {
               "nr": 26,
               "type": "rf",
-              "text": "Für den Gesundheitstag muss man sich bei der Personalabteilung anmelden.",
+              "text": "Jana bittet Oliver, bei der Organisation des Gesundheitstags mitzuhelfen.",
               "answer": false,
-              "explain": "Jana sagt: „Man meldet sich bei Frau Kühn vom Betriebsrat an.“ Die Aussage ist falsch."
+              "explain": "Jana informiert Oliver über den Gesundheitstag und den Rückenkurs. Sie bittet ihn nicht, etwas zu organisieren. Die Aussage ist falsch."
             },
             {
               "nr": 27,
               "type": "mc",
-              "text": "Was erfährt Oliver über den Rückenkurs?",
+              "text": "Oliver ...",
               "options": {
-                "a": "Die Krankenkasse bezahlt ihn vollständig.",
-                "b": "Die Teilnehmenden zahlen einen kleinen Betrag selbst.",
-                "c": "Er findet einmal pro Woche vor der Frühschicht statt."
+                "a": "bekommt den Rückenkurs ganz von der Krankenkasse bezahlt.",
+                "b": "beteiligt sich mit einem kleinen Betrag an den Kosten des Kurses.",
+                "c": "muss sich beim Empfang für den Gesundheitstag anmelden."
               },
               "answer": "b",
-              "explain": "Jana sagt: „wir müssten nur zehn Euro im Monat dazugeben“. Der Kurs ist nach der Frühschicht, und die Krankenkasse zahlt nur den größten Teil."
+              "explain": "Jana sagt: Wer mitmacht, zahlt zehn Euro für alle zehn Termine. Für den Gesundheitstag selbst muss man sich nicht anmelden. Deshalb ist b richtig."
             }
           ]
         }
@@ -709,27 +668,27 @@ window.DTB_TESTS.push({
       "statements": [
         {
           "key": "a",
-          "text": "Jemand arbeitet jedes Jahr im Sommer am Meer und im Winter in den Bergen."
+          "text": "Für manche ist es ein Gewinn, immer wieder an neuen Orten zu leben."
         },
         {
           "key": "b",
-          "text": "Jemand ärgert sich, weil die Unterkunft für das Personal schlecht ist."
+          "text": "Die Unterkünfte für Saisonkräfte sollten besser werden."
         },
         {
           "key": "c",
-          "text": "Jemand findet es schwer, in der Saison Kontakt zu Familie und Freunden zu halten."
+          "text": "Lange Saisons machen es schwer, Beziehungen zu pflegen."
         },
         {
           "key": "d",
-          "text": "Jemand verdient in der Saison weniger, als vereinbart war."
+          "text": "Saisonkräfte sollten genauso viel verdienen wie fest angestelltes Personal."
         },
         {
           "key": "e",
-          "text": "Jemand möchte nach der Saison im selben Betrieb fest angestellt werden."
+          "text": "Irgendwann wird Sicherheit wichtiger als Abwechslung."
         },
         {
           "key": "f",
-          "text": "Jemand nutzt die ruhigen Monate für eine Weiterbildung."
+          "text": "Die ruhigen Monate eignen sich gut, um beruflich dazuzulernen."
         }
       ],
       "dialogues": [
@@ -737,44 +696,39 @@ window.DTB_TESTS.push({
           "nr": 28,
           "script": [
             {
-              "s": "Felix",
-              "g": "m",
-              "t": "Ines, euer Hotel macht doch im November zu, oder? Was machst du eigentlich die ganzen Wintermonate?"
-            },
-            {
               "s": "Ines",
               "g": "f",
-              "t": "Ja, von Anfang November bis Mitte März ist bei uns an der Ostsee nichts los. Früher bin ich da einfach zu meinen Eltern gefahren und hab mich ausgeruht."
+              "t": "Felix, schön, dass du wieder da bist! Wie war dein Winter? Warst du wieder in Thailand?"
             },
             {
               "s": "Felix",
               "g": "m",
-              "t": "Und jetzt nicht mehr?"
+              "t": "Nein, dieses Mal nicht. Ich hab in Hamburg einen Kurs zum Sommelier gemacht. Zwölf Wochen, mit Prüfung am Ende."
             },
             {
               "s": "Ines",
               "g": "f",
-              "t": "Nee. Diesen Winter mache ich einen Kurs in Hotelbuchhaltung. Online und zweimal die Woche in Rostock. Ich will nicht ewig an der Rezeption stehen. Irgendwann möchte ich ins Büro, in die Buchhaltung oder ins Controlling."
+              "t": "Echt? In deiner freien Zeit? Also, ich könnte das nicht. Nach so einer Saison bin ich völlig fertig. Im November will ich nur noch schlafen und irgendwo am Strand liegen."
             },
             {
               "s": "Felix",
               "g": "m",
-              "t": "Und wer bezahlt das?"
+              "t": "Das hab ich die letzten drei Jahre auch gemacht. Aber danach hatte ich immer das Gefühl, ich stehe auf der Stelle. Jetzt darf ich hier im Restaurant die Weinkarte mitgestalten, und ich bekomme zweihundert Euro mehr im Monat."
             },
             {
               "s": "Ines",
               "g": "f",
-              "t": "Einen Teil die Arbeitsagentur, den Rest zahle ich selbst. Aber das lohnt sich, glaube ich. Und im März fange ich wieder im Hotel an, das ist schon abgesprochen."
+              "t": "Nicht schlecht. Aber war das nicht teuer?"
             },
             {
               "s": "Felix",
               "g": "m",
-              "t": "Respekt. Ich würde im Winter wahrscheinlich nur schlafen."
+              "t": "Ja, schon. Einen Teil hat das Arbeitsamt bezahlt. Und ehrlich gesagt: Wann sonst hätte ich die Zeit gehabt? Im Sommer arbeite ich sechs Tage die Woche."
             },
             {
               "s": "Ines",
               "g": "f",
-              "t": "Haha, das hab ich ja auch lange genug gemacht."
+              "t": "Hm. Für mich bleibt der Winter trotzdem zum Erholen da."
             }
           ]
         },
@@ -782,44 +736,39 @@ window.DTB_TESTS.push({
           "nr": 29,
           "script": [
             {
-              "s": "Carla",
-              "g": "f",
-              "t": "Hallo Ben! Endlich erreiche ich dich. Wie läuft's denn auf der Hütte?"
-            },
-            {
               "s": "Ben",
               "g": "m",
-              "t": "Hi Carla! Sorry, dass ich mich so selten melde. Hier oben auf zweitausend Metern hab ich fast nie Netz. Nur unten im Dorf."
+              "t": "Carla, du siehst so traurig aus. Alles okay?"
             },
             {
               "s": "Carla",
               "g": "f",
-              "t": "Und die Arbeit? Ist es sehr stressig?"
+              "t": "Ach, meine beste Freundin hat am Samstag geheiratet, und ich war nicht dabei. Ich konnte einfach nicht frei nehmen, mitten in der Hochsaison."
             },
             {
               "s": "Ben",
               "g": "m",
-              "t": "Na ja, mittags ist sehr viel los, aber das Team ist super. Und mein Zimmer ist echt in Ordnung, mit eigenem Bad und Blick auf die Berge. Daran liegt es nicht."
+              "t": "Oh, das tut mir leid. Aber du hast doch bestimmt per Video mitgefeiert, oder?"
             },
             {
               "s": "Carla",
               "g": "f",
-              "t": "Woran liegt was nicht?"
+              "t": "Zehn Minuten in der Pause, mit dem Handy im Hof. Das ist nicht dasselbe. Und es ist ja nicht nur die Hochzeit. Den Geburtstag von meinem Vater hab ich auch verpasst. Und mein Freund ist langsam ziemlich genervt, weil wir uns von Mai bis Oktober kaum sehen."
             },
             {
               "s": "Ben",
               "g": "m",
-              "t": "Ach, weißt du, ich vermisse einfach alle. Letzte Woche hatte meine Mutter Geburtstag, und ich konnte nicht mal richtig mit ihr telefonieren. Und Lena sehe ich vielleicht erst im April wieder. Das ist echt hart."
+              "t": "Also, ich sehe das lockerer. Das sind fünf Monate, danach hast du doch viel Zeit für alle."
             },
             {
               "s": "Carla",
               "g": "f",
-              "t": "Kann sie dich nicht mal besuchen?"
+              "t": "Das hab ich am Anfang auch gedacht. Aber die Leute warten nicht auf dich. Irgendwann rufen sie einfach nicht mehr an."
             },
             {
               "s": "Ben",
               "g": "m",
-              "t": "Sie hat ja selbst kaum frei. Mal sehen. Aber nächsten Winter überlege ich mir das zweimal."
+              "t": "Hm. Mir geht es eigentlich ganz gut damit."
             }
           ]
         },
@@ -829,42 +778,37 @@ window.DTB_TESTS.push({
             {
               "s": "Tom",
               "g": "m",
-              "t": "Svenja, du kennst dich hier ja schon aus, oder? Warst du letzten Sommer auch hier auf Sylt?"
+              "t": "Svenja, stimmt es, dass du im Winter wieder ins Allgäu gehst?"
             },
             {
               "s": "Svenja",
               "g": "f",
-              "t": "Ja, und den Sommer davor auch. Das ist jetzt schon meine fünfte Saison hier im Strandrestaurant."
+              "t": "Ja, zum vierten Mal. Im Sommer Sylt, im Winter die Berge. Ich liebe das."
             },
             {
               "s": "Tom",
               "g": "m",
-              "t": "Und was machst du im Winter? Hast du da einen anderen Job?"
+              "t": "Also, ich könnte das nicht. Immer wieder die Koffer packen, neue Kollegen, neues Zimmer. Ich brauche ein Zuhause, wo meine Sachen stehen."
             },
             {
               "s": "Svenja",
               "g": "f",
-              "t": "Klar, im Winter bin ich in Österreich, in einem Hotel in Lech. Also: Sommer an der Nordsee, Winter in den Alpen. Das mache ich jedes Jahr so. Dazwischen habe ich immer ein paar Wochen frei."
+              "t": "Mein Zuhause ist eben mein Koffer. Ich kenne inzwischen Leute aus ganz Europa. Hier lerne ich Surfen, dort Skifahren. Und jede Region hat ihre eigene Küche, da lerne ich als Köchin jedes Mal etwas Neues."
             },
             {
               "s": "Tom",
               "g": "m",
-              "t": "Ist das nicht anstrengend, immer dieses Hin und Her?"
+              "t": "Und wo meldest du dich an? Wo ist dein Arzt?"
             },
             {
               "s": "Svenja",
               "g": "f",
-              "t": "Manchmal schon. Aber ich mag die Abwechslung. Und ich habe keine Wohnung mehr, die ich bezahlen muss. Meine Sachen passen in zwei Koffer."
+              "t": "Ich bin bei meinen Eltern gemeldet. Das klappt schon. Ehrlich gesagt kann ich mir gerade nichts Schöneres vorstellen."
             },
             {
               "s": "Tom",
               "g": "m",
-              "t": "Echt? Das könnte ich nicht."
-            },
-            {
-              "s": "Svenja",
-              "g": "f",
-              "t": "Ist auch nicht für jeden was. Aber eine feste Stelle in einem Stadtrestaurant, das wäre mir zu langweilig, ehrlich gesagt."
+              "t": "Na ja, jeder, wie er will. Für mich wäre das zu unruhig."
             }
           ]
         },
@@ -872,39 +816,39 @@ window.DTB_TESTS.push({
           "nr": 31,
           "script": [
             {
-              "s": "Herr Lindner",
+              "s": "Herr Brockmann",
               "g": "m",
-              "t": "Mira, die Saison ist ja bald vorbei. Ich wollte mich bei Ihnen bedanken. Sie haben super gearbeitet."
+              "t": "Mira, ich hab gehört, Sie haben die Chefin gefragt, ob Sie nach der Saison bleiben können?"
             },
             {
               "s": "Mira",
               "g": "f",
-              "t": "Danke, Herr Lindner, das freut mich. Darf ich Sie gleich etwas fragen?"
+              "t": "Ja. Das Hotel hat ja seit letztem Jahr auch im Winter geöffnet, mit Wellness und Tagungen. Ich hätte gern einen unbefristeten Vertrag."
             },
             {
-              "s": "Herr Lindner",
+              "s": "Herr Brockmann",
               "g": "m",
-              "t": "Natürlich."
+              "t": "Wirklich? Sie sind doch erst sechsundzwanzig. In Ihrem Alter bin ich jedes Jahr woanders gewesen. Das war die beste Zeit meines Lebens."
             },
             {
               "s": "Mira",
               "g": "f",
-              "t": "Ich würde gern bei Ihnen bleiben. Also nicht nur bis Oktober, sondern richtig, mit einem unbefristeten Vertrag. Ich weiß, das Gasthaus am See ist im Winter geschlossen. Aber Sie haben doch auch das Restaurant in der Altstadt."
+              "t": "Das glaube ich Ihnen. Ich hab das ja auch sechs Jahre gemacht. Aber jetzt möchte ich endlich eine eigene Wohnung, nicht immer nur ein Personalzimmer. Und ich will planen können, auch mit dem Geld."
             },
             {
-              "s": "Herr Lindner",
+              "s": "Herr Brockmann",
               "g": "m",
-              "t": "Ja, stimmt. Da suchen wir tatsächlich jemanden für den Service. Ab wann könnten Sie denn?"
+              "t": "Aber dann sehen Sie doch nichts mehr von der Welt."
             },
             {
               "s": "Mira",
               "g": "f",
-              "t": "Eigentlich direkt nach der Saison. Das Geld hier war gut, das Trinkgeld auch. Aber ich möchte einfach nicht jedes Frühjahr wieder eine neue Stelle suchen."
+              "t": "Für Reisen gibt es ja Urlaub. Und mein Freund wohnt hier in der Gegend. Ich möchte nicht jedes Frühjahr wieder neu anfangen."
             },
             {
-              "s": "Herr Lindner",
+              "s": "Herr Brockmann",
               "g": "m",
-              "t": "Das verstehe ich gut. Schicken Sie mir doch bis Freitag eine kurze Bewerbung, dann reden wir nächste Woche darüber."
+              "t": "Na gut. Dann drücke ich Ihnen die Daumen."
             }
           ]
         }
@@ -916,160 +860,135 @@ window.DTB_TESTS.push({
         "31": "e"
       },
       "explain": {
-        "28": "Ines sagt: „Diesen Winter mache ich einen Kurs in Hotelbuchhaltung.“ Das Hotel ist im Winter geschlossen.",
-        "29": "Ben sagt: „ich vermisse einfach alle“ und konnte mit seiner Mutter „nicht mal richtig telefonieren“. Das Zimmer findet er gut, also nicht b.",
-        "30": "Svenja sagt: „Sommer an der Nordsee, Winter in den Alpen. Das mache ich jedes Jahr so.“",
-        "31": "Mira möchte „mit einem unbefristeten Vertrag“ bei Herrn Lindner bleiben. Über das Geld sagt sie: „Das Geld hier war gut“, also nicht d."
+        "28": "Felix hat den Winter für einen Kurs zum Sommelier genutzt und hat jetzt mehr Aufgaben und mehr Geld. Ines möchte sich im Winter lieber erholen.",
+        "29": "Carla hat die Hochzeit ihrer Freundin und den Geburtstag ihres Vaters verpasst, und ihr Freund ist genervt. Ben sieht das lockerer.",
+        "30": "Svenja arbeitet im Sommer auf Sylt und im Winter im Allgäu und liebt das. Tom braucht ein festes Zuhause.",
+        "31": "Mira möchte einen unbefristeten Vertrag, eine eigene Wohnung und planen können. Herr Brockmann findet, sie sollte noch mehr von der Welt sehen."
       }
     },
     "teil3": {
       "title": "Weniger Lebensmittelabfälle im Hotel - Ergebnisse des Pilotprojekts",
       "slides": [
-        "Ausgangslage: Was landet im Müll?",
-        "Maßnahmen am Frühstücksbuffet",
+        "Die Messung: Was landet im Müll?",
+        "Neue Regeln am Frühstücksbuffet",
         "Ergebnisse nach sechs Monaten",
-        "Nächste Schritte und Ihre Rolle"
+        "Reste, Tafel und nächste Schritte"
       ],
       "script": [
         {
-          "s": "Referentin",
-          "g": "f",
-          "t": "Guten Morgen, liebe Kolleginnen und Kollegen. Schön, dass so viele von Ihnen heute da sind, auch aus dem Service und aus dem Housekeeping. Mein Name ist Katrin Vogel, ich bin ja seit letztem Jahr für das Thema Nachhaltigkeit zuständig."
-        },
-        {
-          "s": "Referentin",
-          "g": "f",
-          "t": "Ich möchte Ihnen heute zeigen, was unser Pilotprojekt gegen Lebensmittelabfälle gebracht hat. Wir haben das ein halbes Jahr lang hier im Haus getestet. Und wenn es gut läuft, soll es in allen Hotels unserer Gruppe eingeführt werden."
-        },
-        {
-          "s": "Referentin",
-          "g": "f",
-          "t": "Zuerst zur Ausgangslage. Im letzten Jahr haben wir drei Wochen lang jeden Abfall aus Küche und Restaurant gewogen. Das Ergebnis war, ehrlich gesagt, erschreckend. Pro Gast und Tag sind etwa 180 Gramm Lebensmittel im Müll gelandet."
-        },
-        {
-          "s": "Referentin",
-          "g": "f",
-          "t": "Und der größte Teil kam nicht aus der Küche, wie viele von uns vermutet hatten. Er kam vom Frühstücksbuffet. Also Reste, die am Ende übrig bleiben, und Essen, das die Gäste auf dem Teller lassen."
-        },
-        {
-          "s": "Herr Brückner",
+          "s": "Herr Dietz",
           "g": "m",
-          "t": "Entschuldigung, darf ich kurz fragen: Haben Sie die Abfälle aus dem Bankett auch mitgezählt? Da bleibt ja oft am meisten übrig."
+          "t": "Guten Tag, liebe Kolleginnen und Kollegen aus Küche, Service und Housekeeping. Mein Name ist Marco Dietz, ich bin der Food-and-Beverage-Manager. Vor einem halben Jahr haben wir ein Projekt gegen Lebensmittelabfälle gestartet. Heute möchte ich Ihnen zeigen, was dabei herausgekommen ist. Und ich möchte erklären, wie es weitergeht. Fragen sind jederzeit willkommen."
         },
         {
-          "s": "Referentin",
-          "g": "f",
-          "t": "Gute Frage, Herr Brückner. Nein, das Bankett haben wir in der ersten Phase bewusst weggelassen. Die Mengen sind da von Veranstaltung zu Veranstaltung sehr unterschiedlich. Das kommt im nächsten Schritt, dazu sage ich am Ende noch etwas."
-        },
-        {
-          "s": "Referentin",
-          "g": "f",
-          "t": "So, jetzt zu den Maßnahmen am Frühstücksbuffet. Wir haben drei Dinge geändert. Erstens: kleinere Schüsseln und Platten. Statt einer großen Käseplatte stehen jetzt zwei kleine da, und die werden öfter nachgefüllt."
-        },
-        {
-          "s": "Referentin",
-          "g": "f",
-          "t": "Zweitens: In der letzten Stunde des Frühstücks, also ab zehn Uhr, füllen wir nur noch nach, was wirklich fast leer ist. Und drittens haben wir kleine Schilder aufgestellt. Darauf bitten wir die Gäste freundlich, lieber mehrmals zu kommen, als den Teller zu voll zu machen."
-        },
-        {
-          "s": "Referentin",
-          "g": "f",
-          "t": "Ganz wichtig: Das Angebot ist nicht kleiner geworden. Kein Gast soll das Gefühl haben, dass etwas fehlt."
-        },
-        {
-          "s": "Frau Okafor",
-          "g": "f",
-          "t": "Und wie haben die Gäste reagiert? Gab es keine Beschwerden?"
-        },
-        {
-          "s": "Referentin",
-          "g": "f",
-          "t": "Doch, am Anfang gab es ein paar. Vor allem, wenn um halb elf das Rührei aus war. Deshalb machen wir die Eier jetzt frisch auf Bestellung, sobald die Schale leer ist. Seitdem gibt es praktisch keine Beschwerden mehr. Bei der Gästebefragung war die Zufriedenheit mit dem Frühstück sogar etwas höher als vorher."
-        },
-        {
-          "s": "Referentin",
-          "g": "f",
-          "t": "Damit komme ich zu den Ergebnissen. Nach sechs Monaten sind die Abfälle pro Gast um 35 Prozent gesunken, von 180 auf etwa 115 Gramm. Das klingt vielleicht nicht so beeindruckend. Aber bei rund 90.000 Übernachtungen im Jahr sind das fast sechs Tonnen weniger Abfall."
-        },
-        {
-          "s": "Referentin",
-          "g": "f",
-          "t": "Und wir sparen beim Einkauf etwa 28.000 Euro pro Jahr. Ein Teil davon, und das freut Sie sicher, kommt Ihnen zugute: Die Geschäftsführung hat beschlossen, dass zehn Prozent der Einsparung in die Teamkasse gehen, für gemeinsame Feiern und Ausflüge."
-        },
-        {
-          "s": "Herr Brückner",
+          "s": "Herr Dietz",
           "g": "m",
-          "t": "Und was passiert mit dem Essen, das trotzdem übrig bleibt?"
+          "t": "Am Anfang haben wir sechs Wochen lang jeden Tag gewogen, was weggeworfen wird. Das Ergebnis war ehrlich gesagt erschreckend: Im Durchschnitt waren es achtundvierzig Kilo pro Tag. Und dann haben wir uns angeschaut, woher das kommt. Viele dachten, das meiste bleibt auf den Tellern der Gäste liegen. Das war aber nur etwa ein Drittel. Mehr als die Hälfte waren Speisen, die am Frühstücksbuffet übrig geblieben sind, also nie auf einem Teller gelandet sind. Der Rest kam aus der Vorbereitung in der Küche, das war nur ein kleiner Teil."
         },
         {
-          "s": "Referentin",
-          "g": "f",
-          "t": "Lebensmittel, die gar nicht auf dem Buffet waren und noch einwandfrei sind, holt zweimal pro Woche die Tafel in der Stadt ab. Und belegte Brötchen vom Buffet, die wir nicht mehr an Gäste geben dürfen, gibt es seit Mai in der Personalkantine. Das läuft sehr gut, wie Sie wissen."
+          "s": "Herr Dietz",
+          "g": "m",
+          "t": "Deshalb haben wir vor allem beim Frühstück etwas geändert. Wir verwenden jetzt kleinere Schüsseln und füllen sie öfter nach. Das Rührei machen wir nicht mehr in großen Mengen am Morgen, sondern frisch in kleinen Portionen, ungefähr alle zwanzig Minuten. Die Brötchen backen wir in zwei Runden, und am Buffet steht ein freundliches Schild: Nehmen Sie lieber zweimal. Außerdem liegt das Obst nicht mehr nur als ganze Früchte in großen Körben, sondern zum Teil geschnitten in kleinen Gläsern. Das wird viel lieber genommen."
         },
         {
-          "s": "Referentin",
+          "s": "Frau Berisha (Service)",
           "g": "f",
-          "t": "Zum Schluss die nächsten Schritte. Ab dem ersten Januar wird das Konzept in allen zwölf Hotels der Gruppe eingeführt. Außerdem nehmen wir uns jetzt das Bankett vor."
+          "t": "Entschuldigung, Berisha aus dem Service. Wer füllt denn die kleinen Schüsseln nach? Am Anfang war das bei uns ziemlich chaotisch. Manchmal war die Schüssel leer, und die Gäste haben sich beschwert."
         },
         {
-          "s": "Referentin",
-          "g": "f",
-          "t": "Und dafür brauche ich Ihre Hilfe. Wir suchen aus jeder Abteilung eine Person für eine kleine Arbeitsgruppe zum Bankett. Die Gruppe trifft sich einmal im Monat, natürlich während der Arbeitszeit. Wer Interesse hat, meldet sich bitte bis Ende des Monats bei mir, persönlich oder per Mail."
+          "s": "Herr Dietz",
+          "g": "m",
+          "t": "Ja, Frau Berisha, das stimmt, die ersten zwei Wochen waren nicht einfach. Inzwischen haben wir es so geregelt: Die Küche bereitet vor, und der Service füllt nach. Pro Schicht gibt es eine Person, die nur für das Buffet zuständig ist. Diese Person schaut alle zehn Minuten nach. Seitdem gibt es kaum noch Beschwerden."
         },
         {
-          "s": "Referentin",
+          "s": "Herr Dietz",
+          "g": "m",
+          "t": "Und jetzt zu den Ergebnissen. Nach sechs Monaten sind wir von achtundvierzig auf einunddreißig Kilo pro Tag gekommen. Das sind über dreißig Prozent weniger. Wir sparen damit im Jahr etwa neuntausend Euro beim Einkauf. Und was mich besonders freut: Die Gäste sind genauso zufrieden wie vorher. Das zeigen die Bewertungen im Internet. Natürlich gab es auch Kritik. Einige Stammgäste haben gesagt, das Buffet sieht jetzt nicht mehr so voll aus. Aber das waren nur wenige, und wir haben ihnen erklärt, warum wir das machen. Die meisten finden die Idee sogar gut."
+        },
+        {
+          "s": "Herr Dietz",
+          "g": "m",
+          "t": "Was passiert mit dem, was trotzdem übrig bleibt? Belegte Brötchen und andere Speisen vom Buffet dürfen wir aus Hygienegründen nicht weitergeben und auch nicht am nächsten Tag noch einmal anbieten. Die kommen deshalb noch am selben Tag in unsere Personalkantine. Die Kolleginnen und Kollegen essen sie dort in der Mittagspause."
+        },
+        {
+          "s": "Frau Okafor (Küche)",
           "g": "f",
-          "t": "Gibt es noch Fragen? ... Nein? Dann vielen Dank für Ihre Aufmerksamkeit."
+          "t": "Okafor aus der Küche. Ich hab gehört, wir arbeiten jetzt auch mit der Tafel zusammen. Holen die dann jeden Tag etwas ab?"
+        },
+        {
+          "s": "Herr Dietz",
+          "g": "m",
+          "t": "Nein, nicht jeden Tag. Die Tafel kommt zweimal pro Woche, dienstags und freitags. Und die Tafel darf nur Sachen nehmen, die noch original verpackt sind, zum Beispiel Joghurtbecher oder kleine Marmeladen. Alles, was schon offen am Buffet stand, ist dafür leider nicht erlaubt."
+        },
+        {
+          "s": "Frau Okafor (Küche)",
+          "g": "f",
+          "t": "Ah, okay. Und wer bringt die Sachen für die Tafel dann nach draußen?"
+        },
+        {
+          "s": "Herr Dietz",
+          "g": "m",
+          "t": "Das macht das Lager. Die Küche stellt die Kisten nur ins Kühlhaus, mit einem roten Aufkleber drauf. Den Rest übernehmen die Kollegen vom Lager."
+        },
+        {
+          "s": "Herr Dietz",
+          "g": "m",
+          "t": "Zum Schluss: Wie geht es weiter? Ab Januar übertragen wir die Regeln auch auf das Bankett, also auf die Kaffeepausen bei Tagungen. Das ist beschlossen. Beim Abendrestaurant sind wir noch nicht so weit. Da diskutieren wir noch, ob kleinere Portionen sinnvoll sind oder ob die Gäste das als geizig empfinden. Wir entscheiden das erst im Frühjahr."
+        },
+        {
+          "s": "Herr Dietz",
+          "g": "m",
+          "t": "Und dann habe ich noch eine Bitte an Sie alle. Wenn Sie eine Idee haben, wie wir noch weniger wegwerfen, schreiben Sie sie bitte auf eine Karte und werfen Sie sie in die Box im Personalraum. Die besten Ideen stellen wir bei der nächsten Versammlung vor. Vielen Dank fürs Zuhören!"
         }
       ],
       "tasks": [
         {
           "nr": 32,
           "type": "mc",
-          "text": "Woher kam laut der Messung der größte Teil der Abfälle?",
+          "text": "Der größte Teil der Abfälle ...",
           "options": {
-            "a": "Aus der Küche.",
-            "b": "Vom Frühstücksbuffet.",
-            "c": "Aus dem Bankett."
+            "a": "blieb auf den Tellern der Gäste zurück.",
+            "b": "wurde von den Gästen gar nicht erst genommen.",
+            "c": "entstand bei der Vorbereitung in der Küche."
           },
           "answer": "b",
-          "explain": "Frau Vogel sagt: „der größte Teil kam nicht aus der Küche ... Er kam vom Frühstücksbuffet.“ Das Bankett wurde nicht gemessen."
+          "explain": "Mehr als die Hälfte waren Speisen, die am Buffet übrig geblieben und nie auf einem Teller gelandet sind. Von den Tellern kam nur etwa ein Drittel."
         },
         {
           "nr": 33,
           "type": "mc",
-          "text": "Wie hat das Hotel auf die Beschwerden über das Rührei reagiert?",
+          "text": "Übrig gebliebene belegte Brötchen ...",
           "options": {
-            "a": "Eier werden frisch zubereitet, wenn die Schale leer ist.",
-            "b": "Rührei gibt es jetzt nur noch bis zehn Uhr.",
-            "c": "Am Buffet stehen wieder größere Schüsseln."
+            "a": "sind für die Mitarbeitenden in der Mittagspause gedacht.",
+            "b": "werden an die Tafel gegeben.",
+            "c": "werden am nächsten Morgen wieder angeboten."
           },
           "answer": "a",
-          "explain": "Frau Vogel sagt: „Deshalb machen wir die Eier jetzt frisch auf Bestellung, sobald die Schale leer ist.“"
+          "explain": "Herr Dietz sagt: Die kommen noch am selben Tag in die Personalkantine, und die Kolleginnen und Kollegen essen sie in der Mittagspause."
         },
         {
           "nr": 34,
           "type": "mc",
-          "text": "Was passiert mit belegten Brötchen, die vom Buffet übrig bleiben?",
+          "text": "Die Tafel ...",
           "options": {
-            "a": "Die Mitarbeitenden können sie in der Kantine essen.",
-            "b": "Sie kommen am nächsten Tag wieder auf das Buffet.",
-            "c": "Die Tafel holt sie zweimal pro Woche ab."
+            "a": "erhält nur ungeöffnete Waren.",
+            "b": "holt jeden Tag Lebensmittel im Hotel ab.",
+            "c": "nimmt auch Speisen vom Buffet mit."
           },
           "answer": "a",
-          "explain": "Frau Vogel sagt: Belegte Brötchen vom Buffet „gibt es seit Mai in der Personalkantine“. Die Tafel bekommt nur Lebensmittel, die nicht auf dem Buffet waren."
+          "explain": "Die Tafel darf nur Sachen nehmen, die noch original verpackt sind. Sie kommt zweimal pro Woche, nicht jeden Tag."
         },
         {
           "nr": 35,
           "type": "mc",
-          "text": "Worum bittet Frau Vogel die Zuhörenden am Ende?",
+          "text": "Für das Abendrestaurant ...",
           "options": {
-            "a": "In ihrer Abteilung die Abfälle zu wiegen.",
-            "b": "Ideen für Feiern und Ausflüge des Teams zu sammeln.",
-            "c": "Sich für eine Arbeitsgruppe zum Bankett zu melden."
+            "a": "gelten die neuen Regeln ab Januar.",
+            "b": "ist pro Schicht eine Person verantwortlich.",
+            "c": "ist noch offen, ob es Änderungen gibt."
           },
           "answer": "c",
-          "explain": "Frau Vogel sagt: „Wir suchen aus jeder Abteilung eine Person für eine kleine Arbeitsgruppe zum Bankett ... Wer Interesse hat, meldet sich bitte bis Ende des Monats bei mir.“"
+          "explain": "Beim Abendrestaurant wird noch diskutiert, die Entscheidung kommt erst im Frühjahr. Ab Januar gelten die Regeln nur für das Bankett."
         }
       ]
     },
@@ -1081,30 +1000,30 @@ window.DTB_TESTS.push({
             {
               "s": "Frau Seidel",
               "g": "f",
-              "t": "Guten Tag, hier spricht Birgit Seidel von der Textilpflege Hartmann. Es geht um Ihre Lieferung für morgen."
+              "t": "Hallo, hier ist Seidel, die Hochzeitsplanerin von Familie Brenner. Die Feier ist ja am Samstag bei Ihnen im großen Saal. Die Konditorei Lutz bringt die Hochzeitstorte schon um zehn Uhr morgens, die Feier beginnt aber erst um sieben."
             },
             {
               "s": "Frau Seidel",
               "g": "f",
-              "t": "Bei uns ist heute eine große Waschmaschine ausgefallen. Deshalb schaffen wir es leider nicht, die Bettwäsche wie immer um sieben Uhr zu bringen. Die Handtücher kommen pünktlich, die Bettwäsche aber erst gegen vierzehn Uhr."
+              "t": "Könnten Sie die Torte bis zum Abend in Ihrem Kühlraum aufbewahren? Sie ist ziemlich groß, drei Etagen. Abholen müssen Sie sie nicht, die Konditorei bringt sie direkt zu Ihnen."
             },
             {
               "s": "Frau Seidel",
               "g": "f",
-              "t": "Wenn Sie morgen Vormittag viele Abreisen haben und Bettwäsche früher brauchen, rufen Sie mich bitte heute noch zurück. Dann bringen wir Ihnen einen Teil mit einem zweiten Fahrzeug. Danke und auf Wiederhören."
+              "t": "Ich bin gegen fünf im Haus und schaue, ob alles passt. Rufen Sie mich bitte kurz an, ob das klappt. Danke!"
             }
           ],
           "task": {
             "nr": 36,
             "type": "mc",
-            "text": "Was teilt Frau Seidel mit?",
+            "text": "Frau Seidel ...",
             "options": {
-              "a": "Die ganze Lieferung kommt morgen erst am Nachmittag.",
-              "b": "Ein Teil der Bettwäsche kann bei Bedarf früher kommen.",
-              "c": "Die Handtücher werden später geliefert."
+              "a": "möchte, dass das Hotel die Torte bei der Konditorei abholt.",
+              "b": "bittet das Hotel, eine Torte bis zur Feier kühl zu lagern.",
+              "c": "hat schon Platz im Kühlraum reserviert."
             },
             "answer": "b",
-            "explain": "Frau Seidel sagt: Wenn Sie Bettwäsche früher brauchen, „bringen wir Ihnen einen Teil mit einem zweiten Fahrzeug“. Die Handtücher kommen pünktlich."
+            "explain": "Die Torte kommt am Morgen, die Feier ist erst am Abend. Frau Seidel fragt, ob das Hotel sie im Kühlraum aufbewahren kann. Die Konditorei bringt sie selbst."
           }
         },
         {
@@ -1113,94 +1032,94 @@ window.DTB_TESTS.push({
             {
               "s": "Herr Ruppert",
               "g": "m",
-              "t": "Ja, guten Tag, Ruppert hier von GastroKasse Nord. Ich wollte Sie kurz informieren: Heute Nacht spielen wir das Update für Ihr Kassensystem auf, und zwar zwischen dreiundzwanzig und ein Uhr."
+              "t": "Morgen, hier ist Ruppert von der Bäckerei Ruppert. Bei uns ist heute der große Ofen kaputtgegangen. Der Techniker kommt erst morgen früh."
             },
             {
               "s": "Herr Ruppert",
               "g": "m",
-              "t": "In dieser Zeit funktioniert die Kasse im Restaurant und an der Bar nicht. Wichtig ist: Bitte schließen Sie alle offenen Tische vor dreiundzwanzig Uhr ab, sonst können Daten verloren gehen."
+              "t": "Das heißt, die Brötchen für Ihr Frühstück sind morgen erst um halb acht bei Ihnen, nicht um halb sechs wie sonst."
             },
             {
               "s": "Herr Ruppert",
               "g": "m",
-              "t": "Neu starten müssen Sie nichts, das passiert automatisch. Und Kartenzahlung funktioniert danach ganz normal. Bei Problemen erreichen Sie unsere Hotline rund um die Uhr."
+              "t": "Ich könnte Ihnen aber heute Abend noch tiefgekühlte Brötchen bringen. Die backen Sie dann morgen früh einfach selbst auf. Sagen Sie mir bis sechs Bescheid, ob Sie das wollen. Tut mir leid!"
             }
           ],
           "task": {
             "nr": 37,
             "type": "mc",
-            "text": "Was soll das Restaurant tun?",
+            "text": "Herr Ruppert ...",
             "options": {
-              "a": "Die Kasse nach dem Update neu starten.",
-              "b": "Heute Abend nur Barzahlung annehmen.",
-              "c": "Alle offenen Rechnungen vor 23 Uhr abschließen."
+              "a": "bittet die Hotelküche, morgen früher zu liefern.",
+              "b": "hat schon tiefgekühlte Brötchen gebracht.",
+              "c": "bietet eine Lösung an, weil er morgen nicht pünktlich liefern kann."
             },
             "answer": "c",
-            "explain": "Herr Ruppert sagt: „Bitte schließen Sie alle offenen Tische vor dreiundzwanzig Uhr ab.“ Neu starten muss man nichts."
+            "explain": "Die Brötchen kommen erst um halb acht. Herr Ruppert bietet an, heute Abend tiefgekühlte Brötchen zu bringen, wenn das Hotel das möchte."
           }
         },
         {
           "nr": 38,
           "script": [
             {
-              "s": "Frau Engel",
+              "s": "Frau Wendland",
               "g": "f",
-              "t": "Hallo Herr Wagner, hier ist Doris Engel aus der Personalabteilung. Es geht um den Erste-Hilfe-Kurs, für den Sie sich angemeldet haben."
+              "t": "Hallo Herr Demir, hier ist Wendland vom Housekeeping. Unser Zimmermädchen hat in Zimmer 305 eine Armbanduhr gefunden. Der Gast, ein Herr Barth, ist heute früh abgereist."
             },
             {
-              "s": "Frau Engel",
+              "s": "Frau Wendland",
               "g": "f",
-              "t": "Der Trainer ist leider krank geworden, deshalb verschieben wir den Kurs vom Donnerstag auf nächsten Montag. Uhrzeit und Raum bleiben gleich, also neun Uhr im Seminarraum im Erdgeschoss."
+              "t": "Ich hab die Uhr ins Fundbuch eingetragen und bei Ihnen an der Rezeption in den Tresor gelegt."
             },
             {
-              "s": "Frau Engel",
+              "s": "Frau Wendland",
               "g": "f",
-              "t": "Ich habe schon mit Ihrer Abteilungsleiterin gesprochen, Sie sind am Montag für den Kurs freigestellt. Falls Sie trotzdem nicht können, geben Sie mir bitte bis morgen Bescheid. Danke!"
+              "t": "Könnten Sie Herrn Barth bitte anrufen und fragen, wohin wir sie schicken sollen? Die Nummer steht ja in der Buchung. Danke!"
             }
           ],
           "task": {
             "nr": 38,
             "type": "mc",
-            "text": "Was ändert sich beim Erste-Hilfe-Kurs?",
+            "text": "Frau Wendland ...",
             "options": {
-              "a": "Der Ort.",
-              "b": "Der Tag.",
-              "c": "Die Uhrzeit."
+              "a": "hat den Gast schon über den Fund informiert.",
+              "b": "bittet darum, mit einem früheren Gast Kontakt aufzunehmen.",
+              "c": "sucht eine Uhr, die sie im Hotel verloren hat."
             },
             "answer": "b",
-            "explain": "Frau Engel sagt: „wir verschieben den Kurs vom Donnerstag auf nächsten Montag. Uhrzeit und Raum bleiben gleich.“"
+            "explain": "Frau Wendland möchte, dass Herr Demir den abgereisten Gast anruft. Sie hat ihn noch nicht informiert, und die Uhr gehört Herrn Barth."
           }
         },
         {
           "nr": 39,
           "script": [
             {
-              "s": "Frau Lindqvist",
+              "s": "Frau Sandner",
               "g": "f",
-              "t": "Guten Tag, Lindqvist von Nordlicht Reisen. Ich rufe wegen unserer Reisegruppe an, die heute bei Ihnen übernachtet. 32 Personen, Buchungsnummer 4471."
+              "t": "Guten Abend, Sandner mein Name. Ich habe bei Ihnen ab dem 20. für drei Nächte ein Einzelzimmer gebucht. Mein Flug aus Lissabon wurde leider auf den späten Abend verlegt."
             },
             {
-              "s": "Frau Lindqvist",
+              "s": "Frau Sandner",
               "g": "f",
-              "t": "Der Bus steht leider seit zwei Stunden im Stau. Die Gruppe kommt erst gegen einundzwanzig Uhr an statt um siebzehn Uhr. Das warme Abendessen um neunzehn Uhr schaffen sie also nicht."
+              "t": "Ich bin also nicht vor halb zwölf bei Ihnen, vielleicht auch noch später. Bitte geben Sie das Zimmer nicht weg. Ist die Rezeption dann noch besetzt?"
             },
             {
-              "s": "Frau Lindqvist",
+              "s": "Frau Sandner",
               "g": "f",
-              "t": "Ein spätes Menü ist nicht nötig, die Leute sind sicher müde. Könnten Sie stattdessen für die Ankunft etwas Kleines vorbereiten, eine Suppe oder belegte Brote? Die Mehrkosten übernehmen wir natürlich. Vielen Dank!"
+              "t": "Mein Kollege, Herr Falk, kommt übrigens wie geplant am Nachmittag. Vielen Dank!"
             }
           ],
           "task": {
             "nr": 39,
             "type": "mc",
-            "text": "Was wünscht Frau Lindqvist?",
+            "text": "Frau Sandner ...",
             "options": {
-              "a": "Die Gruppe möchte heute gar nichts mehr essen.",
-              "b": "Die Gäste sollen bei der Ankunft einen kleinen Imbiss bekommen.",
-              "c": "Das warme Abendessen soll um 21 Uhr serviert werden."
+              "a": "möchte ihr Zimmer stornieren.",
+              "b": "wird erst kurz vor Mitternacht oder danach im Hotel sein.",
+              "c": "teilt mit, dass ihr Kollege später anreist."
             },
             "answer": "b",
-            "explain": "Frau Lindqvist sagt: „Ein spätes Menü ist nicht nötig“, aber das Hotel soll „für die Ankunft etwas Kleines vorbereiten, eine Suppe oder belegte Brote“."
+            "explain": "Wegen des Fluges ist Frau Sandner nicht vor halb zwölf im Hotel. Ihr Kollege kommt wie geplant am Nachmittag."
           }
         },
         {
@@ -1209,87 +1128,115 @@ window.DTB_TESTS.push({
             {
               "s": "Herr Baumann",
               "g": "m",
-              "t": "Hallo, Jens Baumann hier, Getränkehandel Franke. Ich wollte Sie auf etwas aufmerksam machen: Wir haben seit diesem Monat sechs neue alkoholfreie Biere und Schorlen von regionalen Brauereien im Sortiment."
+              "t": "Guten Tag, Baumann vom Reisedienst Sonnenland. Ich bin der Reiseleiter der Seniorengruppe, die heute bei Ihnen ankommt, dreißig Personen."
             },
             {
               "s": "Herr Baumann",
               "g": "m",
-              "t": "Am dritten Dezember machen wir dazu eine Verkostung bei uns im Lager, von fünfzehn bis achtzehn Uhr. Sie und Ihr Barteam sind herzlich eingeladen."
+              "t": "Wir stehen auf der Autobahn im Stau und sind bestimmt eine Stunde später da als geplant. Könnten Sie das Abendessen deshalb um acht statt um sieben servieren? Die Gäste möchten vorher kurz auf die Zimmer."
             },
             {
               "s": "Herr Baumann",
               "g": "m",
-              "t": "Bestellen müssen Sie nichts, es geht erst mal nur ums Probieren. Ich bräuchte nur bis Freitag eine kurze Mail, mit wie vielen Personen Sie kommen. Danke und bis bald!"
+              "t": "Die Zimmerliste mit allen Namen schicke ich Ihnen gleich noch per Mail. Vielen Dank, bis später!"
             }
           ],
           "task": {
             "nr": 40,
             "type": "mc",
-            "text": "Worum bittet Herr Baumann?",
+            "text": "Herr Baumann ...",
             "options": {
-              "a": "Um einen Termin für einen Besuch im Hotel.",
-              "b": "Um eine Bestellung der neuen Getränke bis Freitag.",
-              "c": "Um eine Nachricht, wie viele Personen zur Verkostung kommen."
+              "a": "möchte, dass das Hotel ihm die Zimmerliste schickt.",
+              "b": "hat die Namen der Gäste schon an die Rezeption geschickt.",
+              "c": "bittet darum, das Essen für eine Gruppe später anzubieten."
             },
             "answer": "c",
-            "explain": "Herr Baumann sagt: „Ich bräuchte nur bis Freitag eine kurze Mail, mit wie vielen Personen Sie kommen.“ Bestellen muss man nichts."
+            "explain": "Die Gruppe kommt wegen des Staus eine Stunde später. Herr Baumann bittet, das Abendessen um acht zu servieren. Die Zimmerliste schickt er selbst noch."
           }
         }
       ]
     }
   },
   "hoerenSchreiben": {
-    "situation": "Sie arbeiten in der Tagungsabteilung des Hotels Weserblick. Sie hören eine Nachricht auf dem Anrufbeantworter. Ihre Kollegin, Frau Haas, ist für diese Kundin zuständig. Notieren Sie die Informationen für Frau Haas.",
+    "situation": "Sie arbeiten an der Rezeption eines Hotels. Sie hören eine telefonische Mitteilung. Informieren Sie Ihre Kollegin. Notieren Sie die Informationen.",
     "script": [
       {
-        "s": "Frau Brömmel",
-        "g": "f",
-        "t": "Guten Tag, hier spricht Katharina Brömmel von der Firma Ostwind Solartechnik. Wir hatten gestern bei Ihnen unser Vertriebsseminar im Raum Elbe, mit 24 Teilnehmern. Leider war ich mit einigen Dingen gar nicht zufrieden."
+        "s": "Herr Tiedtke",
+        "g": "m",
+        "t": "Moin, hier spricht Ralf Tiedtke vom Textilservice Hansawasch in Lübeck. Tiedtke, ich buchstabiere: T, I, E, D, T, K, E."
       },
       {
-        "s": "Frau Brömmel",
-        "g": "f",
-        "t": "Am Morgen hat der Beamer nicht funktioniert, und wir haben fast eine Stunde auf den Techniker gewartet. Und das Mittagessen kam vierzig Minuten zu spät. Dadurch ist unser ganzer Zeitplan durcheinandergekommen."
+        "s": "Herr Tiedtke",
+        "g": "m",
+        "t": "Sie hatten ja nach einem Angebot für Ihre Hotelwäsche gefragt. Also, Bettwäsche und Handtücher waschen wir Ihnen für zwei Euro dreißig pro Zimmer und Tag."
       },
       {
-        "s": "Frau Brömmel",
-        "g": "f",
-        "t": "Ich erwarte dafür einen Preisnachlass auf die Rechnung. Bitte rufen Sie mich bis Donnerstag zurück und machen Sie mir einen Vorschlag. Meine Nummer ist null vier zwei eins - fünf acht drei - neun zwei sieben null. Danke."
+        "s": "Herr Tiedtke",
+        "g": "m",
+        "t": "Wir holen die Wäsche zweimal pro Woche ab, immer montags und donnerstags. Starten könnten wir ab dem ersten April."
+      },
+      {
+        "s": "Herr Tiedtke",
+        "g": "m",
+        "t": "Und wenn Sie einen Vertrag über zwei Jahre machen, bekommen Sie fünf Prozent Rabatt. Bitte rufen Sie mich bis zum zwanzigsten März zurück."
+      },
+      {
+        "s": "Herr Tiedtke",
+        "g": "m",
+        "t": "Meine Nummer ist null vier fünf eins, sieben eins, drei drei, null acht. Ich wiederhole: null vier fünf eins, sieben eins, drei drei, null acht. Danke und tschüss!"
       }
     ],
     "task41": {
       "nr": 41,
-      "answer": "c",
-      "explain": "Frau Brömmel ist „gar nicht zufrieden“: Der Beamer war kaputt und das Essen kam zu spät. Sie erwartet einen Preisnachlass. Das ist eine Beschwerde."
+      "answer": "a",
+      "explain": "Herr Tiedtke reagiert auf Ihre Anfrage und nennt Preis, Abholtage, Starttermin und einen Rabatt. Er macht ein Angebot, deshalb ist a richtig."
     },
     "note": {
-      "anrede": "Frau",
-      "name": "Brömmel",
-      "firma": "Ostwind Solartechnik",
-      "telefon": "0421 5839270",
+      "anrede": "Herr",
+      "name": "Tiedtke",
+      "firma": "Textilservice Hansawasch, Lübeck",
+      "telefon": "0451 713308",
       "infos": [
-        "Vertriebsseminar gestern im Raum Elbe, 24 Teilnehmer",
-        "Beamer kaputt, fast 1 Stunde auf Techniker gewartet",
-        "Mittagessen 40 Minuten zu spät"
+        "Bettwäsche und Handtücher: 2,30 Euro pro Zimmer und Tag",
+        "Abholung 2x pro Woche (Montag und Donnerstag)",
+        "Start ab 1. April",
+        "Vertrag über 2 Jahre: 5 Prozent Rabatt"
       ],
-      "todo": "Bis Donnerstag zurückrufen und einen Vorschlag für einen Preisnachlass machen."
+      "todo": "Bis 20. März zurückrufen und sagen, ob wir das Angebot annehmen."
     },
     "keywords": {
       "name": [
-        "brömmel"
+        "tiedtke"
       ],
       "telefon": [
-        "5839270"
+        "713308"
       ],
       "infos": [
-        "beamer",
-        "mittagessen",
-        "40",
-        "elbe"
+        [
+          "2,30",
+          "pro zimmer"
+        ],
+        [
+          "montag",
+          "donnerstag",
+          "2x pro woche",
+          "zweimal"
+        ],
+        [
+          "1. april",
+          "01.04",
+          "april"
+        ],
+        [
+          "rabatt",
+          "5 prozent",
+          "2 jahre",
+          "zwei jahre"
+        ]
       ],
       "todo": [
-        "donnerstag",
-        "nachlass"
+        "rückruf",
+        "20. märz"
       ]
     }
   },
@@ -1297,18 +1244,18 @@ window.DTB_TESTS.push({
     "teil1": {
       "situation": "Lesen Sie den Text. Welche Wörter a-j passen in die Lücken 46-51? Jedes Wort nur einmal. Nicht alle Wörter passen.",
       "words": {
-        "a": "DEREN",
-        "b": "DENEN",
-        "c": "ALS",
-        "d": "WORÜBER",
-        "e": "WO",
-        "f": "DEM",
-        "g": "WESHALB",
-        "h": "DIE",
-        "i": "WOMIT",
-        "j": "OBWOHL"
+        "a": "DAFÜR",
+        "b": "WEIL",
+        "c": "ÜBER",
+        "d": "AUF",
+        "e": "SELBSTVERSTÄNDLICH",
+        "f": "TROTZDEM",
+        "g": "DARAN",
+        "h": "DENN",
+        "i": "OBWOHL",
+        "j": "UM"
       },
-      "text": "Betreff: Bewerbung als Restaurantleiterin - Ihre Anzeige vom 3. Oktober\n\nSehr geehrte Frau Haberland,\n\nmit großem Interesse habe ich Ihre Anzeige im Gastro-Stellenmarkt gelesen. Seit vier Jahren arbeite ich {{46}} stellvertretende Restaurantleiterin im Hotel Bergfried in Garmisch-Partenkirchen. Zu meinen Aufgaben gehören die Dienstplanung für ein Team von zwölf Personen und die Betreuung von Gruppen, {{47}} bei uns Feiern und Tagungen veranstalten. Außerdem bin ich für unsere Auszubildenden verantwortlich, {{48}} Prüfungsergebnisse in den letzten Jahren immer sehr gut waren.\n\nBesonders wichtig ist mir ein freundlicher Umgang mit den Gästen. Ich bin überzeugt: Jeder Gast, {{49}} wir mit echter Aufmerksamkeit begegnen, kommt gern wieder.\n\n{{50}} ich mich in meiner jetzigen Stelle sehr wohl fühle, möchte ich mich beruflich weiterentwickeln und mehr Verantwortung übernehmen. Ich würde sehr gern in einem Haus arbeiten, {{51}} regionale Küche und echte Gastfreundschaft im Mittelpunkt stehen. Ihr Seehotel passt deshalb sehr gut zu meinen Vorstellungen.\n\nGern stelle ich mich Ihnen in einem persönlichen Gespräch vor. Ab dem 1. Februar könnte ich bei Ihnen anfangen.\n\nMit freundlichen Grüßen\nNatalia Rossi",
+      "text": "Betreff: Ihre Einladung zum Vorstellungsgespräch am 14. März\n\nSehr geehrter Herr Brandstätter,\n\nvielen Dank für Ihre Einladung zum Vorstellungsgespräch für die Stelle als Empfangsleiter im Hotel Hafenblick. Ich freue mich sehr {{46}} Ihr Interesse an meiner Bewerbung.\n\nLeider kann ich am 14. März nicht nach Bremen kommen, {{47}} in meinem jetzigen Hotel findet an diesem Tag eine große Fachtagung statt. Ich bin für die Organisation am Empfang verantwortlich und kann nicht frei nehmen. Ich hoffe, Sie haben {{48}} Verständnis.\n\n{{49}} möchte ich die Chance auf ein Gespräch mit Ihnen auf keinen Fall verpassen. Wäre es möglich, den Termin {{50}} eine Woche zu verschieben? Am 21. März hätte ich den ganzen Tag Zeit. {{51}} bin ich auch mit einem Gespräch per Video einverstanden, falls Ihnen das lieber ist.\n\nIch freue mich auf Ihre Antwort.\n\nMit freundlichen Grüßen\nBenedikt Mertens",
       "answers": {
         "46": "c",
         "47": "h",
@@ -1318,77 +1265,77 @@ window.DTB_TESTS.push({
         "51": "e"
       },
       "explain": {
-        "46": "„arbeiten als ...“ nennt die Funktion oder den Beruf: „als stellvertretende Restaurantleiterin“.",
-        "47": "Relativpronomen im Nominativ Plural: „Gruppen, die bei uns Feiern veranstalten“. Die Gruppen sind das Subjekt.",
-        "48": "Genitiv Plural: „Auszubildende, deren Prüfungsergebnisse ...“ - die Ergebnisse gehören zu den Auszubildenden.",
-        "49": "„begegnen“ braucht den Dativ: „Jeder Gast, dem wir begegnen“ (maskulin, Singular).",
-        "50": "Gegensatz: Sie fühlt sich wohl, möchte aber trotzdem wechseln. Deshalb „Obwohl“.",
-        "51": "„wo“ steht hier für einen Ort: „in einem Haus, wo (= in dem) regionale Küche im Mittelpunkt steht“."
+        "46": "„sich freuen über“ steht für etwas, das schon da ist (das Interesse). „Sich freuen auf“ gilt nur für die Zukunft.",
+        "47": "Nach der Lücke steht die normale Wortstellung (findet ... statt). Deshalb DENN. Nach „weil“ müsste das Verb am Ende stehen.",
+        "48": "Es heißt „Verständnis für etwas haben“: „Sie haben dafür Verständnis“.",
+        "49": "Gegensatz: Er kann nicht kommen, will das Gespräch aber nicht verpassen. Das Verb folgt direkt: TROTZDEM. Nach „obwohl“ stünde das Verb am Ende.",
+        "50": "„etwas um eine Woche verschieben“ nennt, wie viel später der Termin ist. „Auf“ steht vor einem Datum (auf den 21. März).",
+        "51": "„selbstverständlich“ = natürlich, ohne Problem. Er bietet zusätzlich ein Videogespräch an."
       }
     },
     "teil2": {
       "situation": "Lesen Sie den Text. Welcher Ausdruck (a, b oder c) passt in die Lücken 52-57?",
-      "text": "Betreff: Einladung zur Mitarbeiterversammlung\n\nLiebe Kolleginnen und Kollegen,\n\nin den letzten Monaten haben uns viele von Ihnen {{52}} angesprochen, dass die Arbeitszeiten in der Hochsaison sehr belastend sind. Wir nehmen diese Rückmeldungen sehr ernst. Deshalb haben wir gemeinsam mit dem Betriebsrat ein neues Arbeitszeitmodell {{53}}, das wir Ihnen gern vorstellen möchten.\n\nDie wichtigste Neuerung: Künftig können Sie {{54}} zwischen einer Vier-Tage-Woche und der klassischen Fünf-Tage-Woche wählen. Die Zahl der Wochenstunden bleibt dabei gleich. Außerdem werden geteilte Dienste, also Schichten mit einer langen Pause am Nachmittag, nur noch {{55}} Ausnahme eingeplant. Das neue Modell soll zunächst ein Jahr lang getestet werden. Danach entscheiden wir gemeinsam, ob wir es beibehalten.\n\nDie Mitarbeiterversammlung findet am Mittwoch, 12. Februar, um 15 Uhr im Saal „Seeblick“ statt. Bitte {{56}} Sie sich bis zum 5. Februar in der Mitarbeiter-App an, damit wir besser planen können. Wer an diesem Tag Dienst hat, wird für die Dauer der Versammlung {{57}}. Für Kaffee und Kuchen ist gesorgt.\n\nWir freuen uns auf Ihre Fragen und Ideen.\n\nMit freundlichen Grüßen\nAnnette Hollweg\nGeschäftsführung, Seehotel Rosenau",
+      "text": "Betreff: Ihre Anfrage - Firmenpreis für Ihre Monteure\n\nSehr geehrter Herr Kowalczyk,\n\nvielen Dank für Ihre Anfrage vom 3. Februar. Ihre Monteure arbeiten ab März etwa ein Jahr lang auf der Baustelle des neuen Klärwerks in unserer Nähe. Gern {{52}} wir Ihnen dafür folgendes Angebot.\n\nFür Ihre Firma {{53}} wir ab dem 1. März jede Woche von Montag bis Freitag acht Einzelzimmer vor. Der Firmenpreis {{54}} 79 Euro pro Zimmer und Nacht. Im Preis sind ein frühes Frühstück ab 5:30 Uhr, ein Parkplatz für Ihre Firmenwagen und WLAN {{55}}. Die Rechnung erhalten Sie einmal im Monat.\n\nDieses Angebot ist bis zum 15. Februar {{56}}. Für eine verbindliche {{57}} benötigen wir Ihre schriftliche Bestätigung. Danach können Sie einzelne Zimmer bis 18 Uhr am Vortag kostenlos stornieren, zum Beispiel wenn ein Monteur krank ist.\n\nWir würden uns freuen, Ihre Mitarbeiter bei uns begrüßen zu dürfen.\n\nMit freundlichen Grüßen\nSebastian Heinemann\nVerkauf, Landhotel Brunnenhof",
       "gaps": [
         {
           "nr": 52,
           "options": {
-            "a": "darauf",
-            "b": "darüber",
-            "c": "davon"
+            "a": "unterbreiten",
+            "b": "unterbrechen",
+            "c": "unterschreiben"
           },
           "answer": "a",
-          "explain": "Man sagt „jemanden auf etwas ansprechen“, also „darauf angesprochen“."
+          "explain": "Die feste Verbindung heißt „ein Angebot unterbreiten“, also vorlegen. „Unterbrechen“ bedeutet „stoppen“, und unterschreiben würde der Kunde, nicht das Hotel."
         },
         {
           "nr": 53,
           "options": {
-            "a": "entwickelt",
-            "b": "entwickelte",
-            "c": "entwickeln"
+            "a": "merken",
+            "b": "schreiben",
+            "c": "tragen"
           },
           "answer": "a",
-          "explain": "Perfekt mit „haben“: „haben ... ein neues Modell entwickelt“. Man braucht das Partizip II."
+          "explain": "„Zimmer vormerken“ heißt: Die Zimmer sind für den Kunden reserviert, aber noch nicht fest gebucht. „Vorschreiben“ bedeutet „befehlen“, „vortragen“ bedeutet „eine Rede halten“."
         },
         {
           "nr": 54,
           "options": {
-            "a": "sich",
-            "b": "eigens",
-            "c": "selbst"
+            "a": "betrifft",
+            "b": "bezahlt",
+            "c": "beträgt"
           },
           "answer": "c",
-          "explain": "„Sie können selbst wählen“ bedeutet: Sie entscheiden allein. „wählen“ ist hier nicht reflexiv, deshalb passt „sich“ nicht."
+          "explain": "Bei Preisen und Summen sagt man „Der Preis beträgt ...“. „Betrifft“ heißt „hat mit etwas zu tun“, und ein Preis kann nichts bezahlen."
         },
         {
           "nr": 55,
           "options": {
-            "a": "für",
-            "b": "zur",
-            "c": "als"
+            "a": "erhalten",
+            "b": "behalten",
+            "c": "enthalten"
           },
           "answer": "c",
-          "explain": "Die feste Wendung ist „etwas nur noch als Ausnahme einplanen“."
+          "explain": "„Im Preis enthalten“ heißt: Diese Leistungen kosten nichts extra. „Erhalten“ bedeutet „bekommen“, „behalten“ bedeutet „nicht zurückgeben“."
         },
         {
           "nr": 56,
           "options": {
-            "a": "melden",
-            "b": "melde",
-            "c": "meldet"
+            "a": "gültig",
+            "b": "fällig",
+            "c": "zulässig"
           },
           "answer": "a",
-          "explain": "Höfliche Aufforderung in der Sie-Form: „Bitte melden Sie sich ... an.“"
+          "explain": "Ein Angebot ist bis zu einem Datum „gültig“. „Fällig“ ist eine Rechnung, die man bezahlen muss, „zulässig“ bedeutet „erlaubt“."
         },
         {
           "nr": 57,
           "options": {
-            "a": "befreit",
-            "b": "freigestellt",
-            "c": "freigegeben"
+            "a": "Bewertung",
+            "b": "Buchung",
+            "c": "Rechnung"
           },
           "answer": "b",
-          "explain": "Im Arbeitsleben sagt man: Man wird für eine Veranstaltung „von der Arbeit freigestellt“."
+          "explain": "Der Kunde muss bestätigen, damit die Reservierung fest wird: eine „verbindliche Buchung“. Eine Bewertung schreibt ein Gast nach dem Aufenthalt, und die Rechnung kommt erst nach der Leistung."
         }
       ]
     }
@@ -1399,154 +1346,238 @@ window.DTB_TESTS.push({
     "themes": [
       {
         "key": "A",
-        "title": "Kein Smartphone während der Schicht",
-        "text": "Die Hotelleitung plant, dass Mitarbeitende im Service und an der Rezeption ihr Smartphone während der Arbeitszeit im Spind lassen müssen. Private Anrufe sollen nur noch in den Pausen möglich sein."
+        "title": "Trinkgeld für alle",
+        "text": "Das Trinkgeld soll nicht mehr beim Servicepersonal bleiben, sondern in eine gemeinsame Kasse gehen. Am Monatsende wird es auf alle Beschäftigten verteilt, auch auf Küche, Housekeeping und Haustechnik."
       },
       {
         "key": "B",
-        "title": "Englischkurs für alle mit Gästekontakt",
-        "text": "Die Geschäftsführung möchte, dass alle Mitarbeitenden mit Gästekontakt einmal pro Woche nach der Schicht an einem Englischkurs im Hotel teilnehmen. Der Kurs ist kostenlos, zählt aber nicht als Arbeitszeit."
+        "title": "Personalessen nicht mehr kostenlos",
+        "text": "Das Personalessen soll ab März 3,50 Euro pro Mahlzeit kosten. Dafür können die Mitarbeitenden aus denselben Gerichten wählen wie die Gäste im Restaurant."
       }
     ],
     "checklist": [
       "Einleitung mit Bezug zum Thema",
+      "Vorteile nennen",
+      "Nachteile nennen",
       "eigene Meinung mit Begründung",
-      "Vorteile und Nachteile abwägen",
       "mindestens ein Beispiel aus dem Arbeitsalltag",
-      "Vorschlag oder Kompromiss",
-      "Schluss mit Zusammenfassung"
+      "Schluss (z. B. Vorschlag oder Frage an die Kolleginnen und Kollegen) und Gruß",
+      "eine Anredeform im ganzen Text (du/ihr oder Sie)"
     ],
     "modelAnswers": {
-      "A": "Liebe Kolleginnen und Kollegen,\n\nich möchte gern etwas zu dem Plan sagen, dass wir im Service und an der Rezeption unser Smartphone im Spind lassen sollen.\n\nZuerst einmal verstehe ich die Hotelleitung gut. Wenn eine Mitarbeiterin an der Rezeption auf ihr Handy schaut, während ein Gast wartet, wirkt das unhöflich. Auch im Restaurant habe ich schon erlebt, dass Gäste sich beschwert haben, weil ein Kellner am Tisch Nachrichten gelesen hat. Für das Image unseres Hauses ist das wirklich schlecht.\n\nAndererseits sehe ich auch Probleme. Viele von uns haben Kinder oder pflegen Angehörige. Wenn die Kita anruft, weil ein Kind krank ist, müssen wir schnell erreichbar sein. Außerdem nutzen wir das Handy manchmal auch beruflich, zum Beispiel für die Dienstplan-App oder um ein Foto von einem Schaden im Zimmer zu machen.\n\nDeshalb schlage ich einen Kompromiss vor: Das Handy bleibt während der Schicht in der Tasche oder im Büro, und wir benutzen es nicht vor den Gästen. In dringenden Fällen können Angehörige aber über die Rezeption anrufen, oder wir dürfen kurz ins Büro gehen.\n\nSo bleiben wir professionell und sind trotzdem für Notfälle erreichbar. Was meint ihr dazu?\n\nViele Grüße\nMarek aus dem Restaurant",
-      "B": "Hallo zusammen,\n\nin den letzten Tagen wurde viel über den geplanten Englischkurs für alle mit Gästekontakt gesprochen. Ich möchte hier meine Meinung dazu sagen.\n\nGrundsätzlich finde ich die Idee sehr gut. Wir haben immer mehr internationale Gäste, besonders während der Messen. An der Rezeption erlebe ich oft, dass Kolleginnen und Kollegen unsicher sind, wenn ein Gast eine Frage auf Englisch stellt. Ein Kurs im Hotel ist außerdem praktisch, weil wir nicht extra in die Stadt fahren müssen. Und kostenlos ist er auch.\n\nTrotzdem habe ich ein Problem mit dem Plan: Der Kurs soll nach der Schicht stattfinden und nicht als Arbeitszeit zählen. Nach acht Stunden im Service sind viele müde. Wer Kinder hat oder einen langen Heimweg, kann oft gar nicht teilnehmen. Wenn das Hotel möchte, dass wir besser Englisch sprechen, dann ist das ja auch im Interesse der Firma.\n\nMein Vorschlag wäre deshalb, dass zumindest die Hälfte der Kurszeit als Arbeitszeit angerechnet wird. Man könnte den Kurs auch in ruhigeren Monaten intensiver anbieten, zum Beispiel im Januar.\n\nDann wären sicher viel mehr Kolleginnen und Kollegen motiviert mitzumachen.\n\nViele Grüße\nSofia von der Rezeption"
+      "A": "Liebe Kolleginnen und Kollegen,\n\ndie Hotelleitung möchte das Trinkgeld in Zukunft auf alle verteilen. Ich arbeite im Restaurant und möchte meine Sicht dazu schreiben.\n\nIch verstehe gut, warum die Idee entstanden ist. Ein Gast ist nicht nur zufrieden, weil der Service freundlich war. Das Essen kommt aus der Küche, und das Zimmer hat das Housekeeping sauber gemacht. Trotzdem bekommen diese Kolleginnen und Kollegen bisher fast nie etwas. Eine gemeinsame Kasse wäre also gerechter und könnte das Teamgefühl stärken.\n\nAuf der anderen Seite ist das Trinkgeld für uns im Service ein wichtiger Teil des Einkommens. An einem guten Samstagabend bekomme ich bis zu 60 Euro. Wenn alles geteilt wird, bleibt davon vielleicht ein Drittel. Ich fürchte, dass sich manche dann weniger Mühe geben, weil sich besonderer Einsatz nicht mehr lohnt.\n\nMein Vorschlag ist deshalb ein Kompromiss: Die Hälfte kommt in die gemeinsame Kasse, die andere Hälfte bleibt bei der Person, die bedient hat.\n\nWas halten Sie davon?\n\nMit freundlichen Grüßen\nStefan Brunner, Restaurant",
+      "B": "Liebe Kolleginnen und Kollegen,\n\nab März soll unser Personalessen 3,50 Euro kosten. Darüber haben wir in der Pause schon viel diskutiert, und ich möchte meine Meinung auch hier schreiben.\n\nZuerst das Positive: Das Essen würde besser. Im Moment gibt es fast jeden Tag Nudeln oder Eintopf. Wenn wir die Gerichte der Gäste bekommen, gibt es mehr Auswahl und auch Gemüse und Salat. Gerade wer zehn Stunden auf den Beinen ist, braucht eine gute Mahlzeit.\n\nAndererseits sind 3,50 Euro pro Tag viel Geld. Bei zwanzig Arbeitstagen sind das 70 Euro im Monat. Für Auszubildende oder Aushilfen mit kleinem Lohn ist das zu teuer. Ich fürchte, dass einige dann gar nicht mehr richtig essen und nur schnell ein Brötchen holen.\n\nIch finde, gutes Essen für die Mitarbeitenden gehört zu einem fairen Arbeitgeber. Mein Vorschlag: Das neue Essen einführen, aber zu einem kleineren Preis, zum Beispiel 1,50 Euro. Für Auszubildende sollte es kostenlos bleiben.\n\nWie sehen Sie das?\n\nViele Grüße\nAyşe Yıldız, Rezeption"
     }
   },
   "sprechen": {
     "teil1": {
       "topics": [
         {
-          "title": "Beschreiben Sie Ihren Arbeitsplatz oder einen Arbeitsplatz, den Sie gut kennen.",
-          "hints": "(z. B. Betrieb, Abteilung, Kolleginnen und Kollegen, Arbeitszeiten, Kontakt mit Gästen oder Kunden)"
+          "title": "Beschreiben Sie, wie für Sie ein angenehmes Arbeitsumfeld aussieht.",
+          "hints": "(z. B. Zusammenarbeit mit Kolleginnen und Kollegen, Führungsstil, Arbeitszeiten, Anerkennung)",
+          "questions": [
+            "Warum ist Ihnen gerade dieser Punkt besonders wichtig?",
+            "Was kann ein Betrieb tun, wenn die Stimmung im Team schlecht ist?",
+            "Wie wichtig ist ein gutes Arbeitsumfeld in Ihrem Herkunftsland im Vergleich zum Gehalt?"
+          ],
+          "modelMonologue": "Ein angenehmes Arbeitsumfeld ist für mich der Hauptgrund, warum ich lange bei einer Firma bleibe. Ich habe schon an Orten gearbeitet, wo das Gehalt gut war, aber die Stimmung schlecht, und da bin ich nach einem Jahr gegangen.\n\nAls Erstes die Zusammenarbeit. Ich mag es, wenn man sich im Team aufeinander verlassen kann. Wenn ich sage, ich übernehme eine Aufgabe, dann mache ich sie auch, und das erwarte ich von den anderen auch. Außerdem finde ich es schön, wenn man in der Pause zusammen isst und nicht jeder allein am Handy sitzt.\n\nZweitens der Führungsstil. Mir gefällt eine Chefin, die klare Ziele gibt, mich aber selbst entscheiden lässt, wie ich sie erreiche. Kontrolle jede halbe Stunde macht mich nervös und unsicher.\n\nDrittens die Arbeitszeiten. Ich verstehe, dass man nicht immer pünktlich nach Hause gehen kann. Aber der Dienstplan sollte früh feststehen, mindestens zwei Wochen vorher. Dann kann ich auch mein Privatleben planen, zum Beispiel meinen Sportkurs.\n\nUnd zuletzt die Anerkennung. Damit meine ich nicht unbedingt Geld. Manchmal reicht ein einfaches Danke, wenn man an einem stressigen Tag länger geblieben ist. In meiner letzten Firma gab es das nie, und das hat mich wirklich frustriert.\n\nAlso, kurz zusammengefasst: Verlässlichkeit, Vertrauen, planbare Zeiten und ein bisschen Wertschätzung. Mehr brauche ich eigentlich nicht."
         },
         {
-          "title": "Erzählen Sie von Ihrer Ausbildung oder Ihrem beruflichen Weg.",
-          "hints": "(z. B. Ausbildung, erste Stelle, Weiterbildungen, Wechsel, Pläne für die Zukunft)"
+          "title": "Erzählen Sie von einem beruflichen Vorbild.",
+          "hints": "(z. B. Beruf und Arbeitsweise der Person, warum Sie sie bewundern, was Sie übernommen haben)",
+          "questions": [
+            "Warum haben Sie gerade diese Person gewählt?",
+            "Kann auch eine bekannte Person aus den Medien ein berufliches Vorbild sein? Warum (nicht)?",
+            "Sind Sie selbst für jemanden ein Vorbild? Wie zeigt sich das?"
+          ],
+          "modelMonologue": "Mein berufliches Vorbild ist mein erster Küchenchef. Ich habe bei ihm in einem Hotel am Meer in Portugal gearbeitet, da war ich gerade neunzehn.\n\nZuerst zu seiner Arbeitsweise. Er war jeden Morgen der Erste in der Küche und hat alles selbst kontrolliert: die Lieferungen, die Kühlräume, die Sauberkeit. Dabei war er aber nie hektisch. Auch wenn hundertzwanzig Gäste gleichzeitig bestellt haben, hat er ruhig und klar gesprochen. Jeder wusste genau, was er zu tun hatte.\n\nWarum bewundere ich ihn? Erstens wegen seiner Geduld mit jungen Leuten. Wenn ich einen Fehler gemacht habe, hat er nicht geschrien, sondern mir gezeigt, wie es richtig geht. Zweitens, weil er nie Lebensmittel verschwendet hat. Aus Resten hat er am nächsten Tag ein Mittagessen für das Personal gekocht, und das war oft das beste Essen der Woche.\n\nWas habe ich von ihm übernommen? Vor allem die Organisation. Ich bereite meinen Arbeitsplatz immer komplett vor, bevor der Service beginnt. Er hat immer gesagt: Eine gute Vorbereitung ist schon die halbe Arbeit. Und ich versuche auch, ruhig zu bleiben, wenn es stressig wird. Das klappt nicht immer, aber immer öfter.\n\nInzwischen bin ich selbst stellvertretende Küchenchefin. Wenn ich heute neue Auszubildende anleite, denke ich oft an ihn. Ich hoffe, dass ich für sie ein bisschen so bin, wie er für mich war."
         },
         {
-          "title": "Beschreiben Sie einen typischen Arbeitstag.",
-          "hints": "(z. B. Beginn, Aufgaben, Pausen, schwierige Situationen, Ende der Schicht)"
+          "title": "Berichten Sie, wie die Arbeitssuche in einem Land Ihrer Wahl funktioniert.",
+          "hints": "(z. B. wo man offene Stellen findet, Bewerbungsweg, Bedeutung von Zeugnissen, Hilfe vom Staat)",
+          "questions": [
+            "Was finden Sie an der Arbeitssuche in diesem Land besonders gut? Warum?",
+            "Was ist für ausländische Bewerber dort besonders schwierig?",
+            "Wie unterscheidet sich das von der Arbeitssuche in Deutschland?"
+          ],
+          "modelMonologue": "Ich möchte über die Arbeitssuche in Spanien sprechen. Ich habe dort fünf Jahre gelebt und in der Hotellerie gearbeitet.\n\nZuerst: Wo findet man offene Stellen? Natürlich auf Internetportalen, das ist wie überall. Aber in der Gastronomie läuft viel über direkte Kontakte. Viele Leute gehen einfach mit ihrem Lebenslauf von Hotel zu Hotel und geben ihn an der Rezeption ab. Das funktioniert vor allem vor der Saison, also im März und April, wirklich gut.\n\nDann der Bewerbungsweg. Normalerweise schickt man einen Lebenslauf mit Foto, ein Anschreiben ist oft nicht nötig. Danach gibt es ein kurzes Gespräch, manchmal schon am nächsten Tag. In kleineren Betrieben macht man oft einen Probetag, und dann entscheidet der Chef sofort.\n\nWie wichtig sind Zeugnisse? Weniger wichtig als in Deutschland. Arbeitszeugnisse wie hier gibt es kaum. Man nennt lieber eine Person aus der letzten Firma, die man anrufen kann. Die Erfahrung zählt mehr als die Papiere.\n\nUnd die Hilfe vom Staat? Es gibt eine staatliche Arbeitsagentur, ähnlich wie hier. Dort kann man sich arbeitslos melden und auch Kurse besuchen. Viele junge Leute sagen aber, dass sie über die Agentur selten eine Stelle finden.\n\nAlso, mein Fazit: In Spanien geht vieles schneller und persönlicher als in Deutschland. Dafür sind die Verträge oft nur für eine Saison befristet."
         },
         {
-          "title": "Berichten Sie von einer Situation, in der Sie bei der Arbeit ein Problem gelöst haben.",
-          "hints": "(z. B. Beschwerde eines Gastes, Fehler in einer Lieferung, Ausfall einer Kollegin, technisches Problem)"
+          "title": "Stellen Sie eine Geschäftsidee vor, die Sie gern umsetzen würden.",
+          "hints": "(z. B. Idee und Angebot, Kundinnen und Kunden, Standort, Startkapital)",
+          "questions": [
+            "Warum glauben Sie, dass es für diese Idee genug Kunden gibt?",
+            "Was ist das größte Risiko bei dieser Idee?",
+            "Ist es in Ihrem Herkunftsland leichter oder schwerer als in Deutschland, eine Firma zu gründen? Warum?"
+          ],
+          "modelMonologue": "Meine Geschäftsidee ist ein kleines Frühstückscafé, und zwar mit Frühstück aus verschiedenen Ländern.\n\nZuerst zur Idee. Die meisten Cafés hier bieten Brötchen, Käse und Marmelade an. Ich möchte jeden Tag eine andere Küche zeigen: montags türkisches Frühstück mit Oliven und Eiern, dienstags ein englisches Frühstück, am Wochenende vielleicht mexikanisch. Dazu gibt es Kaffee von einer kleinen Rösterei aus der Region.\n\nWer wären meine Kunden? Unter der Woche Berufstätige, die vor der Arbeit schnell etwas essen oder einen Kaffee mitnehmen. Am Wochenende eher Familien und junge Leute, die lange und gemütlich frühstücken wollen. Ich könnte mir auch vorstellen, dass Firmen bei mir Frühstück für Besprechungen bestellen.\n\nDer Standort ist sehr wichtig. Ideal wäre eine Straße mit vielen Büros und einer Straßenbahnhaltestelle. Das Café muss nicht groß sein, zwanzig Plätze reichen am Anfang.\n\nUnd das Startkapital? Ich habe ausgerechnet, dass ich für die Küche, die Möbel und die ersten drei Monatsmieten ungefähr 60.000 Euro brauche. Einen Teil habe ich gespart, den Rest muss ich über einen Kredit finanzieren. Ich möchte auch mit der Bank über ein Gründerdarlehen sprechen.\n\nNatürlich ist das ein Risiko, weil es viele Cafés gibt. Aber ich glaube, mit der internationalen Idee bin ich etwas Besonderes. Ich habe schon über zehn Jahre Erfahrung in der Küche, und jetzt möchte ich endlich mein eigenes Projekt."
         }
       ],
-      "examinerQuestions": [
-        "Was gefällt Ihnen an Ihrer Arbeit am besten?",
-        "Arbeiten Sie lieber allein oder im Team? Warum?",
-        "Wie gehen Sie mit Stress in der Hochsaison um?",
-        "Welche Weiterbildung würden Sie gern machen?",
-        "Was würden Sie an Ihrem Arbeitsplatz gern ändern?",
-        "Könnten Sie sich vorstellen, als Saisonkraft zu arbeiten?"
-      ],
       "usefulPhrases": [
-        "Ich arbeite seit ... als ... bei ...",
-        "Zu meinen Aufgaben gehört es, ...",
-        "Mein Arbeitstag beginnt normalerweise um ...",
-        "Besonders gut gefällt mir, dass ...",
-        "Schwierig finde ich manchmal, wenn ...",
-        "In dieser Situation habe ich zuerst ... und dann ...",
-        "Für die Zukunft plane ich, ..."
-      ]
+        "Ich spreche heute über ...",
+        "Dazu möchte ich drei Punkte nennen.",
+        "Erstens ..., zweitens ..., und drittens ...",
+        "Das zeigt ein Beispiel aus meiner letzten Stelle: ...",
+        "Was mir dabei besonders wichtig ist, ist ...",
+        "Damit bin ich am Ende meiner Präsentation.",
+        "Das ist schwer zu sagen. Einerseits ..., andererseits ...",
+        "Ich bin da anderer Meinung, weil ..."
+      ],
+      "partner": {
+        "topic": "Ein Arbeitgeber, den Sie gut kennen: ein Möbelhaus",
+        "script": [
+          {
+            "s": "Frau Brezovar",
+            "g": "f",
+            "t": "Ich möchte über meinen Arbeitgeber sprechen. Ich arbeite seit vier Jahren in einem großen Möbelhaus am Stadtrand, in der Abteilung für Küchenplanung."
+          },
+          {
+            "s": "Frau Brezovar",
+            "g": "f",
+            "t": "Das Möbelhaus gehört zu einer Kette mit 35 Filialen in Deutschland. Bei uns arbeiten ungefähr 280 Leute, im Verkauf, im Lager, in der Auslieferung und im Restaurant."
+          },
+          {
+            "s": "Frau Brezovar",
+            "g": "f",
+            "t": "Was ich besonders gut finde: Die Firma bildet sehr viel selbst aus. Ich bin als Verkäuferin gekommen, und nach einem Jahr durfte ich einen internen Kurs zur Küchenplanerin machen. Der Kurs hat sechs Monate gedauert, in der Arbeitszeit, und die Firma hat alles bezahlt."
+          },
+          {
+            "s": "Frau Brezovar",
+            "g": "f",
+            "t": "Seitdem verdiene ich ungefähr 400 Euro mehr im Monat, und die Arbeit ist viel interessanter. Ich plane mit den Kunden am Computer ihre neue Küche, das dauert oft zwei Stunden."
+          },
+          {
+            "s": "Frau Brezovar",
+            "g": "f",
+            "t": "Weniger schön ist die Arbeit am Samstag. Da kommen die meisten Kunden, und wir dürfen nur selten freinehmen. Im Vergleich zu meiner alten Stelle im Supermarkt ist das aber immer noch besser."
+          },
+          {
+            "s": "Frau Brezovar",
+            "g": "f",
+            "t": "Insgesamt bin ich zufrieden und möchte vorerst dort bleiben."
+          }
+        ],
+        "question": "Ihre Partnerin hat über ihren Arbeitgeber gesprochen. Erklären Sie bitte, wie sie von der Verkäuferin zur Küchenplanerin geworden ist.",
+        "modelAnswer": "Sie hat erzählt, dass sie zuerst als Verkäuferin in dem Möbelhaus angefangen hat. Nach einem Jahr durfte sie einen internen Kurs machen, der sechs Monate gedauert hat. Der Kurs war in der Arbeitszeit, und die Firma hat alle Kosten übernommen. Jetzt verdient sie etwa 400 Euro mehr und findet die Arbeit viel interessanter."
+      }
     },
     "teil2": {
       "prompts": [
-        "Du hast doch letzte Woche diese Schulung zum Thema Allergene gemacht. Wie war's denn? Hat sich das gelohnt?",
-        "Ich überlege, nächsten Winter in einem Skihotel zu arbeiten. Du hast doch auch schon mal eine Saison gemacht. Was meinst du, soll ich das machen?"
+        "Ab nächstem Monat dürfen wir in der Pause nicht mehr auf der Gästeterrasse sitzen, nur noch im Personalraum. Findest du das fair?",
+        "Du hast ja an Weihnachten und an Silvester Dienst. Macht dir das eigentlich nichts aus?"
+      ],
+      "modelReplies": [
+        "Ehrlich gesagt nicht so richtig. Ich verstehe, dass die Gäste ihre Ruhe haben wollen. Aber unser Personalraum hat kein Fenster, und nach vier Stunden in der Küche brauche ich frische Luft. Im Sommer habe ich meine Pause immer in der Ecke hinter den Pflanzen gemacht, da hat uns kaum ein Gast gesehen. Vielleicht kann die Leitung uns einen kleinen Platz im Hof einrichten. Wo machst du denn deine Pause?",
+        "Ehrlich gesagt nicht so viel. Meine Familie lebt in Portugal, und für ein paar Tage im Dezember ist der Flug viel zu teuer. Ich finde die Stimmung im Hotel an den Feiertagen sogar schön, die Gäste sind meistens gut gelaunt. Letztes Jahr haben wir um Mitternacht mit den Gästen auf der Terrasse angestoßen, das war wirklich etwas Besonderes. Außerdem bekommen wir Feiertagszuschläge, und das Geld kann ich gut gebrauchen. Wie ist das bei dir, feierst du lieber zu Hause mit der Familie?"
       ],
       "usefulPhrases": [
-        "Ja, das war wirklich interessant, weil ...",
-        "Ehrlich gesagt war ich ein bisschen enttäuscht, denn ...",
-        "Am meisten habe ich über ... gelernt.",
-        "An deiner Stelle würde ich ...",
-        "Das kommt darauf an, ob ...",
-        "Ein Vorteil ist ..., ein Nachteil ist aber ...",
-        "Und wie ist das bei dir?"
+        "Ehrlich gesagt nicht so richtig.",
+        "Ich verstehe, dass ..., aber ...",
+        "Vielleicht kann die Leitung ...",
+        "Ehrlich gesagt nicht so viel.",
+        "Das war wirklich etwas Besonderes.",
+        "Wie ist das bei dir?",
+        "Wo machst du denn ...?"
       ]
     },
     "teil3": {
-      "situation": "Sie arbeiten im Restaurant des Hotels Kranichhof. Am Samstag findet eine Hochzeit mit 120 Gästen statt. Heute ist Donnerstag. Zwei Servicekräfte haben sich krank gemeldet, und die Blumendekoration für die Tische ist noch nicht bestellt worden.",
-      "task": "Überlegen Sie gemeinsam, wie Sie die Hochzeit trotzdem gut vorbereiten können. Sprechen Sie darüber, was zu tun ist und wer was übernimmt.",
+      "situation": "Sie arbeiten an der Rezeption eines Ferienhotels an der Ostsee. Familie Becker hat vor fünf Monaten für eine Woche ein Familienzimmer mit Meerblick gebucht. Bei der Ankunft gestern Abend war wegen einer Überbuchung kein Familienzimmer frei, und die Familie musste in zwei kleinen Zimmern auf verschiedenen Etagen schlafen. Heute Morgen hat sich Herr Becker beschwert und will abreisen, wenn sich nichts ändert.",
+      "task": "Überlegen Sie gemeinsam, wie Sie auf die Beschwerde reagieren können. Sprechen Sie über die Punkte unten und einigen Sie sich auf eine Lösung.",
       "points": [
-        "Personal: Wer kann einspringen?",
-        "Blumendekoration: Wo bestellen, bis wann?",
-        "Ablauf am Samstag: Wer macht Getränke, wer das Buffet?",
-        "Brautpaar informieren: ja oder nein?"
+        "Zimmer: Welche Lösung ist heute möglich?",
+        "Herr Becker: Wer spricht mit ihm? Wann?",
+        "Entschädigung: Was anbieten?",
+        "Langfristig: Wie Überbuchungen vermeiden?"
       ],
       "usefulPhrases": [
-        "Was hältst du davon, wenn wir ...?",
-        "Ich schlage vor, dass ...",
-        "Das ist eine gute Idee, aber ...",
-        "Wäre es nicht besser, ...?",
-        "Ich kann mich um ... kümmern.",
-        "Übernimmst du ...?",
-        "Dann sind wir uns also einig: ..."
+        "Lass uns zuerst schauen, ...",
+        "Was hältst du davon, wenn ...?",
+        "Ich hätte eine andere Idee: ...",
+        "Da bin ich nicht ganz deiner Meinung.",
+        "Okay, das ist ein Argument.",
+        "Das finde ich richtig.",
+        "Ich fasse kurz zusammen: ..."
       ],
       "modelDialogue": [
         {
           "s": "A",
-          "g": "f",
-          "t": "Also, wir haben ein Problem: Zwei Leute sind krank, und am Samstag kommen 120 Gäste. Was machen wir?"
+          "g": "m",
+          "t": "Herr Becker war gerade an der Rezeption. Er ist sehr verärgert. Die Familie schläft in zwei kleinen Zimmern auf verschiedenen Etagen, obwohl sie vor Monaten ein Familienzimmer gebucht hat."
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Ich schlage vor, dass wir zuerst die Aushilfen anrufen. Tim und Selin haben letzten Monat bei der Firmenfeier gut gearbeitet."
+          "g": "f",
+          "t": "Ja, mit zwei kleinen Kindern ist das wirklich schwierig. Er hat gesagt, dass sie abreisen, wenn sich heute nichts ändert. Lass uns zuerst schauen, welche Zimmer heute frei werden."
         },
         {
           "s": "A",
-          "g": "f",
-          "t": "Gute Idee. Und wenn die nicht können, fragen wir im Frühstücksteam. Die haben am Samstagabend meistens frei."
+          "g": "m",
+          "t": "Ich habe schon nachgesehen. Ab heute Mittag ist die Suite im dritten Stock frei. Sie hat auch Meerblick. Was hältst du davon, wenn wir der Familie die Suite geben?"
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Okay. Ich kümmere mich heute noch um die Anrufe. Und was ist mit den Blumen?"
+          "g": "f",
+          "t": "Das wäre perfekt, aber die Suite ist ab Donnerstag schon wieder gebucht. Dann müssten die Beckers noch einmal umziehen. Ich glaube nicht, dass sie das wollen."
         },
         {
           "s": "A",
-          "g": "f",
-          "t": "Die müssen wir sofort bestellen. Ich rufe gleich das Blumengeschäft Rosenthal an. Die haben uns schon einmal kurzfristig beliefert."
+          "g": "m",
+          "t": "Hm, das stimmt. Aber vielleicht wird bis Donnerstag ein Familienzimmer frei. Ich kann prüfen, ob jemand früher abreist."
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Und wenn die es bis Samstag nicht schaffen?"
+          "g": "f",
+          "t": "Ich hätte eine andere Idee: Wir fragen die Gäste, die ab Donnerstag die Suite gebucht haben, ob sie ein anderes schönes Zimmer nehmen würden. Dafür bekommen sie ein Abendessen gratis. Dann kann die Familie die ganze Woche in der Suite bleiben."
         },
         {
           "s": "A",
-          "g": "f",
-          "t": "Dann nehmen wir Kerzen und die grünen Tischläufer aus dem Lager. Das sieht auch schön aus."
+          "g": "m",
+          "t": "Gute Idee, das ist besser als ein zweiter Umzug. Und mit Herrn Becker sollte jemand persönlich sprechen. Ich finde, das sollte die Hotelleitung machen, nicht wir an der Rezeption."
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Gut. Am Samstag selbst würde ich die Getränke übernehmen, und du organisierst das Buffet. Einverstanden?"
+          "g": "f",
+          "t": "Da bin ich nicht ganz deiner Meinung. Die Hotelleitung ist heute bis zum Nachmittag in einer Besprechung. So lange können wir die Familie nicht warten lassen. Ich würde lieber selbst sofort mit ihm sprechen und mich entschuldigen."
         },
         {
           "s": "A",
-          "g": "f",
-          "t": "Ja, einverstanden. Sollen wir das Brautpaar informieren?"
+          "g": "m",
+          "t": "Okay, das ist ein Argument. Aber dann sollte die Hotelleitung am Abend noch kurz zu der Familie gehen. Und was bieten wir als Entschädigung an?"
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Über das Personal nicht, das ist unsere Aufgabe. Aber wenn wir andere Blumen nehmen müssen, sollten wir sie vorher fragen."
+          "g": "f",
+          "t": "Auf jeden Fall muss die Familie die erste Nacht nicht bezahlen. Das war ja nicht das Zimmer, das sie gebucht hatte."
         },
         {
           "s": "A",
+          "g": "m",
+          "t": "Das finde ich richtig. Und vielleicht noch etwas für die Kinder? Zum Beispiel Eintrittskarten für das Meeresmuseum."
+        },
+        {
+          "s": "B",
           "g": "f",
-          "t": "Stimmt. Dann sind wir uns einig: Du rufst die Aushilfen an, ich bestelle die Blumen, und morgen um zehn sprechen wir noch einmal."
+          "t": "Gut, aber ich würde nicht zu viel versprechen, bevor die Hotelleitung zugestimmt hat. Über die kostenlose Nacht kann ich selbst entscheiden, den Rest frage ich nach."
+        },
+        {
+          "s": "A",
+          "g": "m",
+          "t": "Einverstanden. Und langfristig? Das ist schon die zweite Überbuchung in diesem Monat. Ich glaube, das Problem ist, dass wir Buchungen über zwei verschiedene Portale bekommen."
+        },
+        {
+          "s": "B",
+          "g": "f",
+          "t": "Genau. Die freien Zimmer werden in den Portalen nicht immer sofort aktualisiert. Wir sollten mit der IT sprechen, ob man das automatisch verbinden kann. Bis dahin sollten wir jeden Abend alle Buchungen kontrollieren."
+        },
+        {
+          "s": "A",
+          "g": "m",
+          "t": "Gut. Ich fasse kurz zusammen: Du sprichst jetzt mit Herrn Becker, entschuldigst dich und bietest die Suite und die kostenlose Nacht an. Ich frage die Gäste, die ab Donnerstag die Suite gebucht haben, und informiere die Hotelleitung."
+        },
+        {
+          "s": "B",
+          "g": "f",
+          "t": "Und das Thema mit den Portalen bringe ich morgen in die Teambesprechung mit."
         }
       ]
     }

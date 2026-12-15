@@ -3,72 +3,72 @@ window.DTB_TESTS.push({
   "id": "mt10",
   "title": "Modelltest 10",
   "sector": "Banken, Versicherungen und Finanzen",
-  "summary": "Ein Modelltest aus der Welt von Banken und Versicherungen: mobiles Arbeiten, Jahresgespräch mit Zielvereinbarung, Schadenservice, Videoberatung und Teilzeitarbeit.",
+  "summary": "Ein Modelltest aus Banken, Versicherungen und Finanzen: nachhaltige Geldanlage, Teilzeitarbeit, Gehalt und Rente, Betrug am Telefon, Beratung per Video, mobiles Arbeiten und ein unbezahlter Wasserschaden.",
   "lesen": {
     "teil1": {
-      "situation": "Sie lesen im Intranet Ihrer Bank Hinweise auf Artikel und Angebote. Ihre Kolleginnen und Kollegen suchen bestimmte Informationen. Entscheiden Sie, welcher Text a-h zu welcher Person 1-5 passt.",
+      "situation": "Sie lesen im Intranet Ihrer Bank kurze Hinweise auf Artikel und Angebote. Ihre Kolleginnen und Kollegen suchen bestimmte Informationen. Entscheiden Sie, welcher Text a-h zu welcher Person 1-5 passt.",
       "persons": [
         {
           "nr": 1,
-          "text": "Mirela arbeitet am Service-Schalter einer Filiale. Sie möchte sich zur Bankfachwirtin weiterbilden, ihre Stelle aber auf keinen Fall aufgeben."
+          "text": "Mirela vermutet, dass ihr männlicher Kollege für dieselbe Arbeit mehr bekommt."
         },
         {
           "nr": 2,
-          "text": "Tobias ist als Versicherungsberater im Außendienst viele Stunden im Auto unterwegs und hat deshalb immer öfter Rückenschmerzen."
+          "text": "Tobias versteht nicht, warum auf seiner Gehaltsabrechnung so wenig übrig bleibt."
         },
         {
           "nr": 3,
-          "text": "Henrike betreut Firmenkunden. Sie sucht Hilfe, wie sie Kunden eine Kreditabsage freundlich, aber klar erklären kann."
+          "text": "Henrike muss vor dem Vorstand sprechen und ist jedes Mal furchtbar nervös."
         },
         {
           "nr": 4,
-          "text": "Ömer hat gerade seine Ausbildung zum Bankkaufmann beendet und möchte gern für einige Monate im Ausland Berufserfahrung sammeln."
+          "text": "Ömer hat eine schriftliche Rüge bekommen und hält sie für ungerecht."
         },
         {
           "nr": 5,
-          "text": "Svenja kommt bald aus der Elternzeit zurück. Sie möchte wissen, ob sie Anspruch auf ihren alten Arbeitsplatz hat."
+          "text": "Svenja möchte für zwei Jahre in die Filiale nach Singapur wechseln."
         }
       ],
       "texts": [
         {
           "key": "a",
-          "title": "Neue Schreibtische für die Zentrale",
-          "text": "Ab März erhalten alle Arbeitsplätze in der Zentrale höhenverstellbare Schreibtische. So können die Kolleginnen und Kollegen im Innendienst zwischendurch auch im Stehen arbeiten. Der Umbau erfolgt etagenweise am Wochenende. Bitte räumen Sie vorher Ihre Schreibtische auf. Genaue Termine erhalten Sie von Ihrer Abteilungsleitung."
+          "title": "Der Vorstand lädt zur Sprechstunde",
+          "text": "Einmal im Quartal steht ein Mitglied des Vorstands eine Stunde lang für Fragen aus der Belegschaft zur Verfügung. Diesmal geht es um das neue Großraumbüro, über dessen schlechte Luft sich viele beschwert haben. Wer nervös ist, kann seine Frage vorher auch anonym einreichen."
         },
         {
           "key": "b",
-          "title": "Fit im Außendienst",
-          "text": "Lange Fahrten, kurze Pausen, viel Sitzen: Wer beruflich viel unterwegs ist, belastet seinen Rücken stark. Unser neuer Online-Kurs zeigt einfache Übungen, die Sie auf jedem Rastplatz oder im Hotelzimmer machen können. Dazu gibt es Tipps für die richtige Sitzposition im Auto. Die Teilnahme ist für alle Beschäftigten kostenlos."
+          "title": "Vom Brutto zum Netto",
+          "text": "Lohnsteuer, Solidaritätszuschlag, Renten-, Kranken- und Pflegeversicherung: Auf dem monatlichen Zettel der Personalabteilung stehen viele Abzüge. Unser Erklärvideo zeigt Zeile für Zeile, was in welche Kasse fließt. Haben Sie einen Fehler entdeckt? Dann sprechen Sie mit dem Team Entgelt."
         },
         {
           "key": "c",
-          "title": "Nein sagen, ohne den Kunden zu verlieren",
-          "text": "Nicht jeder Finanzierungswunsch lässt sich erfüllen. Doch wie teilt man einem langjährigen Geschäftskunden mit, dass die Bank seinen Antrag ablehnt? In unserem Tagesseminar üben Sie schwierige Gespräche mit Rollenspielen. Sie lernen, Entscheidungen verständlich zu begründen, Alternativen anzubieten und auch bei Kritik ruhig und professionell zu bleiben."
+          "title": "Wenn die Knie zittern",
+          "text": "Herzklopfen, trockener Mund, ein leerer Kopf: Lampenfieber vor wichtigen Präsentationen kennen viele. In unserem Workshop üben Sie mit einer Schauspielerin Atemtechniken, eine ruhige Haltung und den Umgang mit Fragen. Am Ende halten Sie einen kurzen Vortrag vor der Kamera."
         },
         {
           "key": "d",
-          "title": "Bachelor Banking und Finance in Vollzeit",
-          "text": "Sie haben Abitur und möchten tiefer in die Finanzwelt einsteigen? Unsere Partnerhochschule bietet ab dem Wintersemester einen sechssemestrigen Vollzeitstudiengang an. Vorlesungen finden täglich von Montag bis Freitag am Campus statt. Für Beschäftigte, die dafür ihren Arbeitsvertrag ruhen lassen, gibt es eine begrenzte Zahl an Stipendien."
+          "title": "Vier Tage arbeiten, fünf Tage Gehalt?",
+          "text": "Eine Sparkasse in Hessen testet seit Monaten die Vier-Tage-Woche. Die ersten Ergebnisse: Die Beschäftigten sind erholter und seltener krank. Doch Kolleginnen in den Filialen finden die Verteilung der Dienste ungerecht. Wird das Modell in den nächsten Jahren auf die ganze Bank übertragen?"
         },
         {
           "key": "e",
-          "title": "Zurück nach der Babypause: Was gilt rechtlich?",
-          "text": "Viele Eltern sind unsicher, was sie nach der Elternzeit im Betrieb erwartet. Unsere Juristin erklärt, ob man an den bisherigen Arbeitsplatz zurückkehren kann, wann der Arbeitgeber eine gleichwertige Stelle anbieten darf und wie man einen Antrag auf Teilzeit stellt. Am Ende des Artikels finden Sie eine Checkliste für das Rückkehrgespräch."
+          "title": "Karriere mit Koffer",
+          "text": "Ein Posten in Asien oder Amerika kann den Aufstieg beschleunigen. Vor der Abreise sollten Sie mit der Personalabteilung einen Entsendungsvertrag aushandeln: Wer zahlt Umzug, Wohnung und Schule für die Kinder, und welche Position bekommen Sie nach der Rückkehr? Auch Rente und Krankenversicherung müssen geregelt sein."
         },
         {
           "key": "f",
-          "title": "Bankfachwirt neben dem Beruf",
-          "text": "Arbeiten und gleichzeitig den nächsten Karriereschritt machen: Unser Lehrgang zum geprüften Bankfachwirt läuft über 18 Monate. Der Unterricht findet zweimal pro Woche abends online statt, dazu kommen einige Samstage in Präsenz. So können Sie in Vollzeit weiterarbeiten. Die Bank übernimmt bei erfolgreicher Prüfung die Hälfte der Kosten."
+          "title": "Gleiches Geld für gleiche Leistung",
+          "text": "In vielen Firmen dürfen Sie inzwischen erfahren, was Personen des anderen Geschlechts in vergleichbaren Positionen im Mittel verdienen. Die Auskunft gibt die Personalabteilung oder der Betriebsrat. Was können Sie tun, wenn der Unterschied groß ist?"
         },
         {
           "key": "g",
-          "title": "Elternzeit richtig planen",
-          "text": "Sie erwarten ein Kind? Dann sollten Sie früh an die Formalitäten denken. Wir erklären, bis wann Sie die Elternzeit schriftlich beantragen müssen, wie Sie das Elterngeld berechnen und wie sich Mutter und Vater die Monate aufteilen können. Außerdem: Welche Unterlagen braucht die Personalabteilung schon vor der Geburt?"
+          "title": "Neue Gehaltstabelle ab Juli",
+          "text": "Nach dem Tarifabschluss steigen die Gehälter im Juli um 4,2 Prozent. Alle Beschäftigten bekommen dazu ein Schreiben. Auszubildende erhalten 100 Euro mehr. Was am Ende übrig bleibt, hängt von Steuerklasse und Abgaben ab. Wer innerhalb der Bank die Abteilung wechselt, behält seine Gehaltsstufe."
         },
         {
           "key": "h",
-          "title": "Ein Jahr London, Wien oder Madrid?",
-          "text": "Junge Fachkräfte mit abgeschlossener Ausbildung können sich jetzt für unser Austauschprogramm bewerben. Sie arbeiten sechs bis zwölf Monate in einer Partnerbank im europäischen Ausland und lernen dort den Alltag im Privatkundengeschäft kennen. Die Bank zahlt Ihr Gehalt weiter und hilft bei der Wohnungssuche. Bewerbungsschluss ist der 15. Januar."
+          "title": "Abmahnung erhalten: Was nun?",
+          "text": "Zu spät gekommen, eine Anweisung nicht befolgt: Mit einer Abmahnung zeigt der Arbeitgeber, dass er ein Verhalten nicht akzeptiert. Ist der Vorwurf falsch, können Sie eine Gegendarstellung zur Personalakte geben oder die Entfernung verlangen. Wann droht beim nächsten Mal die Kündigung?"
         }
       ],
       "answers": {
@@ -79,45 +79,24 @@ window.DTB_TESTS.push({
         "5": "e"
       },
       "explain": {
-        "1": "Text f: Der Lehrgang findet abends online und an einigen Samstagen statt, „so können Sie in Vollzeit weiterarbeiten“. Text d ist ein Vollzeitstudium, dafür müsste Mirela ihre Arbeit unterbrechen.",
-        "2": "Text b richtet sich an Beschäftigte, die viel unterwegs sind, und bietet Rückenübungen und Tipps für das Sitzen im Auto. Text a betrifft nur den Innendienst in der Zentrale.",
-        "3": "Text c: Man lernt, wie man einem Geschäftskunden mitteilt, „dass die Bank seinen Antrag ablehnt“, und wie man Entscheidungen verständlich begründet.",
-        "4": "Text h: Fachkräfte „mit abgeschlossener Ausbildung“ können sechs bis zwölf Monate in einer Partnerbank im Ausland arbeiten.",
-        "5": "Text e erklärt, ob man nach der Elternzeit an den bisherigen Arbeitsplatz zurückkehren kann. Text g ist für Eltern, die die Elternzeit erst planen."
+        "1": "Mirela glaubt, dass Männer mehr Geld bekommen. Text f erklärt, dass man erfahren darf, was das andere Geschlecht in vergleichbaren Positionen verdient.",
+        "2": "Tobias versteht seine Abrechnung nicht. Text b erklärt Zeile für Zeile den Weg vom Brutto zum Netto. Text g ist über die neue Gehaltstabelle.",
+        "3": "Henrike hat Angst vor Präsentationen. Text c ist ein Workshop gegen Lampenfieber. Text a ist nur eine Sprechstunde des Vorstands.",
+        "4": "Ömer hat eine Abmahnung bekommen. Text h erklärt, was man gegen einen falschen Vorwurf tun kann.",
+        "5": "Svenja will eine Zeit lang im Ausland arbeiten. Text e erklärt, was man vor einer Entsendung nach Asien oder Amerika regeln muss."
       }
     },
     "teil2": {
-      "situation": "Sie sind neu bei der Nordhafen Bank AG und lesen im Intranet Informationen für neue Mitarbeitende. Lesen Sie die Texte und die Aufgaben 6-9. Ist die Aussage richtig oder falsch und welche Antwort (a, b oder c) passt am besten?",
+      "situation": "Sie sind neu bei der Kronsberg Bank AG und lesen im Intranet Informationen für neue Mitarbeitende. Lesen Sie die Texte und die Aufgaben 6-9. Ist die Aussage richtig oder falsch und welche Antwort (a, b oder c) passt am besten?",
       "texts": [
         {
           "doc": {
-            "title": "Mobiles Arbeiten bei der Nordhafen Bank",
-            "meta": [
-              [
-                "Bereich",
-                "Personal und Organisation"
-              ],
-              [
-                "Stand",
-                "Oktober 2026"
-              ]
-            ],
+            "title": "Intranet: Regelungen für Beschäftigte",
+            "meta": [],
             "sections": [
               {
-                "heading": "Wer darf mobil arbeiten?",
-                "text": "Alle Beschäftigten, deren Tätigkeit es erlaubt, können bis zu zwei Tage pro Woche mobil arbeiten. Das gilt grundsätzlich erst nach dem Ende der sechsmonatigen Probezeit. In den ersten Monaten ist es uns wichtig, dass Sie Ihr Team, die Abläufe und die Ansprechpartner im Haus persönlich kennenlernen. Ausnahmen während der Probezeit sind nur in besonderen Fällen möglich und müssen von der Bereichsleitung genehmigt werden."
-              },
-              {
-                "heading": "Planung im Team",
-                "text": "Damit in jeder Abteilung genug Kolleginnen und Kollegen vor Ort sind, tragen Sie Ihre mobilen Arbeitstage bis Donnerstag der Vorwoche in den Teamkalender ein. Einen gesonderten Antrag brauchen Sie dafür nicht. Ihre Führungskraft kann aber Tage ablehnen, wenn zum Beispiel wichtige Besprechungen oder Kundentermine anstehen. Kurzfristige Änderungen sprechen Sie bitte direkt mit Ihrer Führungskraft ab. Während der Kernzeit von 9 bis 15 Uhr müssen Sie telefonisch und per Chat erreichbar sein."
-              },
-              {
-                "heading": "Datenschutz und Sicherheit",
-                "text": "Bitte arbeiten Sie ausschließlich mit dem Laptop der Bank und melden Sie sich immer über die gesicherte Verbindung an. Öffentliche WLAN-Netze, etwa in Cafés oder Zügen, sind nicht erlaubt. Unterlagen mit Kundendaten dürfen zu Hause nicht ausgedruckt werden, auch nicht, wenn Sie sie später vernichten."
-              },
-              {
-                "heading": "Ausstattung",
-                "text": "Laptop und Headset erhalten Sie am ersten Arbeitstag. Einen zweiten Bildschirm können Sie beim IT-Service kostenlos ausleihen. Kosten für Internet und Strom werden nicht erstattet. Einen Bürostuhl stellt die Bank für zu Hause nicht zur Verfügung. Die Betriebsärztin berät Sie aber gern, wie Sie Ihren Arbeitsplatz zu Hause richtig einrichten."
+                "heading": "Mobiles Arbeiten",
+                "text": "Beschäftigte der Kronsberg Bank können an bis zu zwei Tagen pro Woche mobil arbeiten, sofern ihre Tätigkeit dies zulässt. Diese Möglichkeit besteht grundsätzlich erst nach Ablauf der sechsmonatigen Probezeit, da neue Kolleginnen und Kollegen ihr Team und die Abläufe zunächst vor Ort kennenlernen sollen. Ausnahmen sind nur in besonderen Fällen möglich und von der Bereichsleitung zu genehmigen.\n\nFür die einzelnen Tage ist kein förmlicher Antrag erforderlich. Die geplanten mobilen Arbeitstage sind jedoch bis Donnerstag der Vorwoche in den Teamkalender einzutragen, damit in jeder Abteilung genügend Personal anwesend ist. Die Führungskraft ist berechtigt, einzelne Tage abzulehnen, etwa im Falle wichtiger Besprechungen oder Kundentermine. Kurzfristige Änderungen sind direkt mit ihr abzusprechen. Während der Kernzeit von 9 bis 15 Uhr ist die Erreichbarkeit per Telefon und Chat sicherzustellen.\n\nGearbeitet wird ausschließlich mit dem Laptop der Bank über die gesicherte Verbindung. Die Nutzung öffentlicher WLAN-Netze, etwa in Cafés oder Zügen, ist untersagt. Unterlagen mit Kundendaten dürfen außerhalb der Bank nicht ausgedruckt werden, auch wenn sie anschließend vernichtet werden.\n\nLaptop und Headset werden am ersten Arbeitstag ausgegeben; ein zweiter Bildschirm kann beim IT-Service kostenlos ausgeliehen werden. Kosten für Strom und Internet werden nicht erstattet. Zur Einrichtung eines gesunden Arbeitsplatzes zu Hause berät die Betriebsärztin."
               }
             ]
           },
@@ -125,49 +104,32 @@ window.DTB_TESTS.push({
             {
               "nr": 6,
               "type": "rf",
-              "text": "Neue Mitarbeitende können in der Probezeit normalerweise nicht mobil arbeiten.",
+              "text": "Im ersten halben Jahr arbeiten neue Beschäftigte in der Regel nur in der Bank.",
               "answer": true,
-              "explain": "Im Text steht: Mobiles Arbeiten gilt „grundsätzlich erst nach dem Ende der sechsmonatigen Probezeit“. Ausnahmen gibt es nur in besonderen Fällen. Die Aussage ist also richtig."
+              "explain": "Im Text steht: Mobiles Arbeiten ist „grundsätzlich erst nach Ablauf der sechsmonatigen Probezeit“ möglich. Ausnahmen gibt es nur in besonderen Fällen. Die Aussage ist richtig."
             },
             {
               "nr": 7,
               "type": "mc",
-              "text": "Wer mobil arbeiten möchte,",
+              "text": "Beschäftigte, die von zu Hause arbeiten möchten, ...",
               "options": {
-                "a": "darf Kundenunterlagen ausdrucken, wenn er sie danach vernichtet.",
-                "b": "trägt seine Tage rechtzeitig in den Teamkalender ein.",
-                "c": "muss jeden Monat einen Antrag bei der Bereichsleitung stellen."
+                "a": "müssen für jeden Tag einen Antrag bei der Führungskraft stellen.",
+                "b": "geben ihre Tage frühzeitig im gemeinsamen Kalender der Abteilung an.",
+                "c": "brauchen dafür die Genehmigung der Bereichsleitung."
               },
               "answer": "b",
-              "explain": "Im Text steht: „tragen Sie Ihre mobilen Arbeitstage bis Donnerstag der Vorwoche in den Teamkalender ein. Einen gesonderten Antrag brauchen Sie dafür nicht.“ Ausdrucken ist ausdrücklich verboten."
+              "explain": "Im Text steht: Die mobilen Arbeitstage „sind jedoch bis Donnerstag der Vorwoche in den Teamkalender einzutragen“. Ein Antrag ist nicht nötig, die Bereichsleitung entscheidet nur über Ausnahmen in der Probezeit. Deshalb ist b richtig."
             }
           ]
         },
         {
           "doc": {
-            "title": "Pflichtschulungen und Weiterbildung",
-            "meta": [
-              [
-                "Bereich",
-                "Personalentwicklung"
-              ],
-              [
-                "Kontakt",
-                "akademie@nordhafenbank.example"
-              ]
-            ],
+            "title": "Aus dem Verhaltenskodex",
+            "meta": [],
             "sections": [
               {
-                "heading": "Pflichtschulungen",
-                "text": "Als Bank sind wir gesetzlich verpflichtet, alle Beschäftigten regelmäßig zu schulen. Dazu gehören die Themen Geldwäscheprävention, Datenschutz und Informationssicherheit. Die drei E-Learnings müssen Sie innerhalb der ersten acht Wochen nach Ihrem Eintritt abschließen und danach einmal im Jahr wiederholen. Wer die Frist nicht einhält, erhält eine Erinnerung, und die Führungskraft wird informiert. Die Zeit, die Sie dafür brauchen, gilt selbstverständlich als Arbeitszeit. Nach jedem bestandenen Abschlusstest wird Ihre Teilnahmebescheinigung automatisch im Lernportal gespeichert. Sie müssen sie also nicht an die Personalabteilung weiterleiten."
-              },
-              {
-                "heading": "Ihr persönliches Weiterbildungsbudget",
-                "text": "Nach der Probezeit steht jeder und jedem Beschäftigten ein Budget von 1.500 Euro pro Kalenderjahr für externe Weiterbildungen zur Verfügung. Das können Fachseminare sein, aber auch Sprachkurse, zum Beispiel Englisch für Finanzberufe. Interne Seminare unserer Akademie werden nicht von diesem Budget abgezogen. Den Antrag stellen Sie über Ihre Führungskraft, und zwar spätestens sechs Wochen vor Kursbeginn. Bitte beachten Sie: Wenn ein Kurs mehr als 1.000 Euro kostet und Sie die Bank innerhalb von zwölf Monaten nach dem Kursende auf eigenen Wunsch verlassen, müssen Sie einen Teil der Kosten zurückzahlen. Die genaue Höhe richtet sich nach der Zahl der Monate, die noch fehlen."
-              },
-              {
-                "heading": "Fragen?",
-                "text": "Das Team der Personalentwicklung berät Sie gern bei der Auswahl passender Angebote. Einmal im Monat gibt es außerdem eine offene Sprechstunde, für die Sie sich nicht anmelden müssen. Die aktuellen Termine finden Sie im Lernportal unter „Beratung“."
+                "heading": "Geschenke und Einladungen",
+                "text": "Beschäftigte der Kronsberg Bank dürfen sich bei ihren Entscheidungen nicht von persönlichen Vorteilen beeinflussen lassen. Geschenke von Kundinnen und Kunden oder Geschäftspartnern sind daher nur in engen Grenzen anzunehmen. Kleine Aufmerksamkeiten bis zu einem Wert von 25 Euro, etwa eine Schachtel Pralinen zu Weihnachten, sind gestattet. Geldgeschenke und Gutscheine sind dagegen unabhängig von ihrem Wert abzulehnen.\n\nGeschenke mit einem höheren Wert sind der Compliance-Abteilung innerhalb von drei Arbeitstagen über das Formular im Intranet zu melden. Sie entscheidet, ob das Geschenk zurückgegeben, an eine soziale Einrichtung weitergegeben oder ausnahmsweise behalten werden darf. Ist eine Rückgabe aus Gründen der Höflichkeit nicht möglich, wird das Geschenk bis zur Entscheidung bei der Compliance-Abteilung aufbewahrt.\n\nFür Einladungen zu Geschäftsessen oder Veranstaltungen gilt Folgendes: Die Teilnahme ist zulässig, sofern ein dienstlicher Anlass besteht und die Kosten angemessen sind. Einladungen, die Begleitpersonen oder Übernachtungen einschließen, sind vor der Zusage von der Führungskraft zu genehmigen. Während laufender Kreditverhandlungen dürfen von den betreffenden Kunden keine Einladungen angenommen werden.\n\nIn Zweifelsfällen berät die Compliance-Abteilung vertraulich. Die Regeln gelten auch für Geschenke, die an die private Adresse geschickt werden. Verstöße gegen diese Regeln können arbeitsrechtliche Folgen haben."
               }
             ]
           },
@@ -175,81 +137,81 @@ window.DTB_TESTS.push({
             {
               "nr": 8,
               "type": "rf",
-              "text": "Die drei Pflicht-E-Learnings macht man nicht nur am Anfang, sondern danach auch jedes Jahr wieder.",
+              "text": "Auch ein kleines Trinkgeld in bar dürfen Beschäftigte nicht annehmen.",
               "answer": true,
-              "explain": "Im Text steht: Die E-Learnings müssen Sie in den ersten acht Wochen abschließen „und danach einmal im Jahr wiederholen“. Deshalb ist die Aussage richtig."
+              "explain": "Im Text steht: „Geldgeschenke und Gutscheine sind dagegen unabhängig von ihrem Wert abzulehnen.“ Die Grenze von 25 Euro gilt nur für kleine Aufmerksamkeiten. Die Aussage ist richtig."
             },
             {
               "nr": 9,
               "type": "mc",
-              "text": "Für das Weiterbildungsbudget gilt:",
+              "text": "Einladungen zu einem Geschäftsessen ...",
               "options": {
-                "a": "Man kann es schon während der Probezeit nutzen.",
-                "b": "Bei teuren Kursen muss man unter Umständen Geld zurückzahlen.",
-                "c": "Man muss einen Kurs spätestens zwei Wochen vor Beginn beantragen."
+                "a": "müssen immer vorher von der Führungskraft genehmigt werden.",
+                "b": "sind in Ordnung, wenn es einen beruflichen Grund gibt und das Essen nicht übertrieben teuer ist.",
+                "c": "sind der Compliance-Abteilung innerhalb von drei Arbeitstagen zu melden."
               },
               "answer": "b",
-              "explain": "Im Text steht: Kostet ein Kurs mehr als 1.000 Euro und verlässt man die Bank innerhalb von zwölf Monaten, „müssen Sie einen Teil der Kosten zurückzahlen“. Das Budget gilt erst nach der Probezeit, die Frist ist sechs Wochen."
+              "explain": "Im Text steht: Die Teilnahme ist zulässig, „sofern ein dienstlicher Anlass besteht und die Kosten angemessen sind“. Eine Genehmigung braucht man nur bei Begleitpersonen oder Übernachtungen, die Meldung gilt für Geschenke. Deshalb ist b richtig."
             }
           ]
         }
       ]
     },
     "teil3": {
-      "situation": "Sie lesen in einem Forum für Beschäftigte aus der Finanzbranche. Welche Antwort a-f passt zu welcher Frage 10-13? Für eine Frage gibt es keine passende Antwort. Markieren Sie dann ein x.",
-      "forumTitle": "Forum: Arbeiten bei Banken und Versicherungen - Kolleginnen und Kollegen helfen sich",
+      "situation": "Sie lesen in einem Forum für Beschäftigte bei Banken und Versicherungen Fragen und Antworten. Welche Antwort a-f passt zu welcher Frage 10-13? Für eine Frage gibt es keine passende Antwort. Markieren Sie dann x.",
+      "forumTitle": "Forum: Gehalt, Rente und Co.",
       "questions": [
         {
           "nr": 10,
-          "author": "Daniel",
-          "text": "Hallo zusammen, ich bin seit sechs Jahren Bankkaufmann, möchte aber zu einer Versicherung wechseln. Dort würde ich gern Kunden zu Lebens- und Sachversicherungen beraten. Reicht meine Ausbildung dafür aus oder brauche ich eine zusätzliche Qualifikation? Und wer bezahlt so etwas normalerweise? Ich freue mich über Erfahrungen von Leuten, die diesen Wechsel schon gemacht haben."
+          "author": "Arne",
+          "text": "Ich bin seit drei Jahren Kundenberater in einer Sparkasse und habe seitdem keine Gehaltserhöhung bekommen. Meine Aufgaben sind aber deutlich mehr geworden. Nächsten Monat habe ich mein Jahresgespräch. Wie spreche ich das Thema am besten an, ohne fordernd zu wirken?"
         },
         {
           "nr": 11,
-          "author": "Marco",
-          "text": "Ich bin vor drei Wochen in die Kreditabteilung einer großen Bank gekommen. Alle reden in Abkürzungen, es gibt unzählige interne Richtlinien und Programme, und ich habe das Gefühl, dass ich gar nichts verstehe. Meine Kollegen sind nett, aber sehr beschäftigt. Wie habt ihr euch am Anfang schnell zurechtgefunden? Habt ihr Tipps für mich?"
+          "author": "Hartmut",
+          "text": "Ich bin 61 und arbeite seit über 40 Jahren in der Versicherungsbranche. Langsam merke ich, dass mir die Kraft für den vollen Arbeitstag fehlt. Kann ich schon früher in Rente gehen, und wie viel weniger bekomme ich dann ungefähr?"
         },
         {
           "nr": 12,
-          "author": "Ilona",
-          "text": "Meine Versicherung bietet eine betriebliche Altersvorsorge an. Ein Teil meines Gehalts würde dann direkt in einen Vertrag eingezahlt, und der Arbeitgeber gibt noch etwas dazu. Ich bin allerdings schon 56 Jahre alt. Lohnt sich das in meinem Alter überhaupt noch? Hat jemand von euch in einer ähnlichen Situation so einen Vertrag abgeschlossen?"
+          "author": "Gudrun",
+          "text": "Ich zahle seit vier Jahren über meinen Arbeitgeber in eine Betriebsrente ein, die Firma legt jeden Monat etwas dazu. Jetzt wechsle ich zu einer anderen Versicherung. Was passiert mit dem Geld, das schon angespart ist? Ist es dann weg?"
         },
         {
           "nr": 13,
-          "author": "Nadine",
-          "text": "Gestern hat ein Kunde in unserer Filiale laut geschimpft und mich beleidigt, weil seine Karte gesperrt war. Andere Kunden haben alles mitbekommen, und ich wusste überhaupt nicht, wie ich reagieren soll. Ich zittere heute noch. Wie geht ihr mit solchen Situationen um? Kann man so etwas irgendwie lernen?"
+          "author": "Larissa",
+          "text": "Ich habe zum 30. September gekündigt und fange im Oktober bei einer Direktbank an. Bei uns gibt es jedes Jahr im November ein Weihnachtsgeld. Habe ich darauf trotzdem noch Anspruch, zumindest anteilig für neun Monate?"
         }
       ],
       "posts": [
         {
           "key": "a",
           "author": "Konstantin",
-          "text": "Kleiner Tipp für alle, die bald die Stelle wechseln: Kümmert euch rechtzeitig um euer Arbeitszeugnis. Bei mir hat es nach der Kündigung fast vier Monate gedauert, bis ich es bekommen habe. Man hat einen Anspruch darauf, und ein Zwischenzeugnis kann man auch schon vorher verlangen. Lest es außerdem genau, denn manche Formulierungen klingen positiver, als sie gemeint sind."
+          "text": "Wer die Stelle wechselt, sollte das Gehalt gut verhandeln. Ich habe beim Wechsel zu einer Direktbank zwölf Prozent mehr bekommen. Mein Tipp: Nicht als Erster eine Zahl nennen und vorher im Internet vergleichen, was in der Branche üblich ist."
         },
         {
           "key": "b",
-          "author": "Renate",
-          "text": "Das tut mir leid, so etwas ist wirklich belastend. Wichtig ist: ruhig bleiben, nichts persönlich nehmen und den Kunden möglichst in einen Nebenraum bitten. Bei Beleidigungen darfst du das Gespräch auch beenden und deine Filialleitung holen. Unsere Bank bietet ein Deeskalationstraining an, das hat mir sehr geholfen. Frag doch mal, ob es so etwas bei euch auch gibt."
+          "author": "Gisela",
+          "text": "Das hängt davon ab, wie die Sonderzahlung in deinem Vertrag oder im Tarif beschrieben ist. Soll sie die Betriebstreue belohnen, gibt es oft eine Stichtagsregel, und wer vorher geht, bekommt nichts. Ist sie dagegen Lohn für geleistete Arbeit, steht dir ein Teil zu."
         },
         {
           "key": "c",
-          "author": "Jasmin",
-          "text": "Mir ging es genauso! Geholfen hat mir zuerst ein eigenes Glossar: Jede neue Abkürzung habe ich aufgeschrieben und einmal pro Woche mit meiner Patin besprochen. Frag doch, ob es bei euch ein Patenprogramm gibt. Außerdem findest du die wichtigsten Richtlinien meistens im Intranet zusammengefasst. Nach zwei, drei Monaten wird es wirklich viel leichter, versprochen."
+          "author": "Wiebke",
+          "text": "Lass dir am besten einen Beratungstermin bei der Deutschen Rentenversicherung geben, das ist kostenlos. Grundsätzlich gibt es für jeden Monat vor der Regelaltersgrenze 0,3 Prozent Abschlag. Mit 45 Beitragsjahren kannst du ab 65 sogar ohne Abschlag aufhören. Bei dir könnte das also bald interessant werden."
         },
         {
           "key": "d",
-          "author": "Holger",
-          "text": "Ich habe vor zwei Jahren den gleichen Schritt gemacht. Meine Bankausbildung wurde zwar positiv gesehen, aber für die Beratung brauchte ich trotzdem die Sachkundeprüfung bei der IHK. Die Vorbereitung hat etwa drei Monate gedauert, und mein neuer Arbeitgeber hat den Kurs und die Prüfungsgebühr bezahlt. Sprich das am besten schon im Vorstellungsgespräch an."
+          "author": "Bastian",
+          "text": "Ich habe mir vor meinem letzten Termin eine Liste gemacht: Welche Projekte habe ich übernommen, was hat das der Bank gebracht? Mit konkreten Beispielen wirkt man sachlich und nicht gierig. Nenn ruhig eine Zahl, die etwas über deinem Ziel liegt."
         },
         {
           "key": "e",
           "author": "Pavel",
-          "text": "Wenn ihr intern die Abteilung wechseln wollt, schaut regelmäßig in die interne Stellenbörse. Viele Stellen werden zuerst nur dort veröffentlicht, bevor sie extern ausgeschrieben werden. Ich habe mich so von der Kreditabteilung ins Controlling beworben. Ein kurzes Gespräch mit der neuen Abteilungsleitung vor der Bewerbung war dabei sehr hilfreich."
+          "text": "Wenn die Betriebsrente später ausgezahlt wird, gehen davon noch Beiträge zur Kranken- und Pflegeversicherung ab, und das ist nicht wenig. Das hat mich beim Renteneintritt ziemlich überrascht. Rechnet also nicht mit dem vollen Betrag, den die Firma euch jedes Jahr mitteilt."
         },
         {
           "key": "f",
-          "author": "Bettina",
-          "text": "Viele Kolleginnen und Kollegen vergessen, die vermögenswirksamen Leistungen zu beantragen. Bei uns zahlt der Arbeitgeber 40 Euro im Monat dazu, wenn man einen Sparvertrag oder einen Bausparvertrag hat. Das ist geschenktes Geld! Man muss nur ein Formular ausfüllen und bei der Personalabteilung abgeben. Fragt einfach nach, ob euer Tarifvertrag das auch vorsieht."
+          "author": "Rabea",
+          "text": "Wer im Minijob arbeitet, zahlt automatisch in die Rentenversicherung ein, außer man lässt sich befreien. Ich habe das nicht gemacht, weil jeder Monat für die Rente zählt. Vor allem für Frauen, die lange in Teilzeit arbeiten, ist das wichtig."
         }
       ],
       "answers": {
@@ -259,54 +221,62 @@ window.DTB_TESTS.push({
         "13": "b"
       },
       "explain": {
-        "10": "Holger (d) hat denselben Wechsel gemacht: Er brauchte „trotzdem die Sachkundeprüfung bei der IHK“, und der neue Arbeitgeber hat sie bezahlt.",
-        "11": "Jasmin (c) hatte am Anfang dasselbe Problem mit Abkürzungen und Richtlinien und empfiehlt ein Glossar, ein Patenprogramm und das Intranet.",
-        "12": "Keine Antwort passt. Bettina (f) schreibt über vermögenswirksame Leistungen, nicht über die betriebliche Altersvorsorge und das Alter von Ilona.",
-        "13": "Renate (b) erklärt, wie man mit unfreundlichen Kunden umgeht, und empfiehlt ein Deeskalationstraining."
+        "10": "Bastian rät: eine Liste mit übernommenen Projekten machen und konkrete Beispiele nennen, dann wirkt man sachlich. Das ist ein Tipp für Arnes Gespräch. Deshalb passt d.",
+        "11": "Wiebke schreibt: Für jeden Monat vor der Regelaltersgrenze gibt es 0,3 Prozent Abschlag, mit 45 Beitragsjahren geht es ab 65 ohne Abschlag. Deshalb passt c.",
+        "12": "Keine Antwort passt. Pavel (e) schreibt auch über die Betriebsrente, aber nur über die Abzüge bei der Auszahlung im Ruhestand. Gudrun fragt, was beim Jobwechsel mit dem Geld passiert. Deshalb x.",
+        "13": "Gisela schreibt: Ob man die Sonderzahlung bekommt, hängt vom Vertrag ab. Bei einer Stichtagsregel bekommt man nichts, bei Lohn für geleistete Arbeit einen Teil. Deshalb passt b."
       }
     },
     "teil4": {
-      "situation": "Sie arbeiten in der Personalabteilung der Nordhafen Bank AG und lesen das Protokoll eines Jahresgesprächs mit Zielvereinbarung. Welche Antwort (a, b oder c) passt am besten?",
+      "situation": "Sie arbeiten in der Filiale Mainzer Straße der Rheintal Sparbank. Sie lesen das Protokoll der letzten Teambesprechung. Welche Lösung (a, b oder c) ist richtig?",
       "doc": {
-        "title": "Protokoll Jahresgespräch mit Zielvereinbarung",
+        "title": "Protokoll der Teambesprechung Filiale Mainzer Straße",
         "meta": [
           [
-            "Mitarbeiterin",
-            "Paulina Wrobel, Kundenberaterin Privatkunden, Filiale Elbvorstadt"
-          ],
-          [
-            "Führungskraft",
-            "Jens Ohlendorf, Filialleiter"
-          ],
-          [
             "Datum",
-            "18. November 2026"
+            "4. November, 8:00-9:15 Uhr"
           ],
           [
             "Ort",
-            "Besprechungsraum der Filiale Elbvorstadt"
+            "Besprechungsraum im 1. OG"
+          ],
+          [
+            "Protokoll",
+            "NB"
+          ],
+          [
+            "Anwesend",
+            "Wolfgang Reiter (WR, Filialleitung), Nadine Becker (NB, Teamleitung Service), Jan Kowalski (JK, Privatkundenberatung), Sophie Arndt (SA, Privatkundenberatung), Mehmet Kılıç (MK, Firmenkundenberatung), Birgit Haller (BH, Baufinanzierung), Tim Ludwig (TL, Auszubildender)"
+          ],
+          [
+            "Entschuldigt",
+            "Renate Faust (RF, Wertpapierberatung)"
           ]
         ],
         "sections": [
           {
-            "heading": "1. Rückblick auf das laufende Jahr",
-            "text": "Von den drei Zielen für 2026 wurden zwei vollständig erreicht. Frau Wrobel hat mit 410 Beratungsgesprächen die vereinbarte Zahl von 360 deutlich übertroffen. Auch die Kundenbefragung im Sommer hat sehr gute Ergebnisse gebracht: 94 Prozent der befragten Kundinnen und Kunden waren mit ihrer Beratung zufrieden oder sehr zufrieden. Das dritte Ziel, die Qualifizierung zur Wertpapierberaterin, konnte nicht umgesetzt werden. Der Lehrgang wurde von der Bank verschoben, weil die Trainerin längere Zeit krank war. Herr Ohlendorf betont, dass Frau Wrobel dafür nicht verantwortlich ist. Das Ziel wird deshalb bei der Bewertung nicht negativ berücksichtigt."
+            "heading": "TOP 1: Begrüßung und Genehmigung des letzten Protokolls",
+            "text": "WR begrüßt das Team. Das Protokoll vom 7. Oktober wird mit einer Korrektur genehmigt: Die interne Schulung zur Baufinanzierung findet am 12. November statt, nicht am 19. November. Die Tagesordnung wird ohne Änderungen angenommen."
           },
           {
-            "heading": "2. Zusammenarbeit und Arbeitsweise",
-            "text": "Herr Ohlendorf lobt die gute Zusammenarbeit im Team. Besonders positiv war, dass Frau Wrobel im Frühjahr den neuen Auszubildenden in der Kundenberatung begleitet hat. Der Auszubildende hat ihre Unterstützung in seinem Feedback ausdrücklich gelobt. Herr Ohlendorf schlägt vor, dass Frau Wrobel ihre Erfahrungen im nächsten Teammeeting kurz vorstellt. Kritisch sieht Herr Ohlendorf, dass Beratungsgespräche nicht immer rechtzeitig im Beratungsprogramm dokumentiert wurden. In mehreren Fällen fehlten die Protokolle noch eine Woche nach dem Termin. Frau Wrobel erklärt, dass sie an Tagen mit vielen Terminen kaum Zeit dafür hatte. Beide sind sich einig, dass eine vollständige Dokumentation aus rechtlichen Gründen notwendig ist."
+            "heading": "TOP 2: Zusammenlegung mit der Filiale Rosenhof",
+            "text": "WR informiert, dass die Filiale Rosenhof zum 31. März geschlossen und mit unserer Filiale zusammengelegt wird. Die Kundinnen und Kunden werden im Januar schriftlich informiert. Ihre Konten und Kontonummern bleiben unverändert. Die drei Beschäftigten aus Rosenhof wechseln zu uns; Kündigungen gibt es nicht. Die Kundinnen und Kunden aus Rosenhof werden nach Möglichkeit weiter von ihren bisherigen Beraterinnen und Beratern betreut. Am alten Standort bleibt ein Geldautomat erhalten, außerdem können dort weiterhin Kontoauszüge gedruckt werden. Für die zusätzlichen Beschäftigten werden im Februar zwei weitere Beratungsräume im Erdgeschoss eingerichtet. NB plant bis Ende Januar, wie die Öffnungszeiten am Serviceschalter angepasst werden."
           },
           {
-            "heading": "3. Wünsche der Mitarbeiterin",
-            "text": "Frau Wrobel möchte sich langfristig auf die Wertpapierberatung spezialisieren. Außerdem würde sie gern dauerhaft Auszubildende betreuen. Für die Dokumentation wünscht sie sich feste Zeitfenster ohne Kundentermine. Einen Wechsel in eine andere Filiale oder in die Zentrale möchte sie zurzeit nicht. Herr Ohlendorf unterstützt ihre Pläne und sagt zu, die Wünsche bei der Zielvereinbarung zu berücksichtigen."
+            "heading": "TOP 3: Betrug am Telefon",
+            "text": "JK berichtet von zwei Fällen im Oktober, in denen ältere Kunden am Telefon von angeblichen Bankmitarbeitern unter Druck gesetzt wurden und danach hohe Beträge abheben wollten. In einem Fall konnte NB am Schalter den Betrug verhindern. Beschluss: Bei ungewöhnlich hohen Barabhebungen von älteren Kundinnen und Kunden wird künftig immer ein kurzes Gespräch in einem separaten Raum angeboten. Die Auszahlung darf trotzdem nicht verweigert werden, wenn die Person das Geld haben möchte. SA erstellt bis Ende November einen Leitfaden mit Fragen für dieses Gespräch. Außerdem werden im Kassenbereich Plakate mit Warnhinweisen aufgehängt."
           },
           {
-            "heading": "4. Zielvereinbarung für 2027",
-            "text": "Ziel 1 (Gewichtung 40 Prozent): Frau Wrobel schließt den Zertifikatslehrgang Wertpapierberatung bis Ende Juni 2027 erfolgreich ab. Die Bank übernimmt die Kosten vollständig. Für die sechs Präsenztage wird Frau Wrobel freigestellt, die Tage gelten als Arbeitszeit.\n\nZiel 2 (Gewichtung 30 Prozent): Jedes Beratungsgespräch wird spätestens am folgenden Arbeitstag vollständig dokumentiert. Dafür werden im Terminkalender täglich 30 Minuten ohne Kundentermine reserviert. Herr Ohlendorf prüft einmal im Monat stichprobenartig, ob die Protokolle vollständig sind.\n\nZiel 3 (Gewichtung 30 Prozent): Ab April übernimmt Frau Wrobel die Aufgabe der Ausbildungsbeauftragten für die Filiale. Voraussetzung ist die Teilnahme am zweitägigen internen Seminar „Ausbilden in der Praxis“ im März."
+            "heading": "TOP 4: Beratung per Video",
+            "text": "MK und BH berichten über ihre Erfahrungen mit der Videoberatung, die seit Juli getestet wird. Besonders Firmenkunden und junge Familien nutzen das Angebot gern, weil sie keine Anfahrt haben. Für Kreditverträge ist bisher trotzdem eine Unterschrift in der Filiale nötig; erst ab Januar ist auch eine elektronische Unterschrift möglich. Beschluss: Ab Dezember bieten alle Beraterinnen und Berater mindestens zwei Videotermine pro Woche an. Die Kundinnen und Kunden buchen die Termine über die Website. JK fragt, ob Videoberatungen auch von zu Hause aus möglich sind. Das ist aus Datenschutzgründen vorerst nicht erlaubt. Der kleine Besprechungsraum im zweiten Stock wird dafür mit Kamera und Headset ausgestattet."
           },
           {
-            "heading": "5. Weitere Vereinbarungen",
-            "text": "Beide Seiten bewerten das Gespräch als offen und konstruktiv. Im Mai findet ein kurzes Zwischengespräch statt, in dem der Stand aller drei Ziele besprochen wird. Die Zielerreichung ist die Grundlage für die variable Vergütung. Das Protokoll wird von beiden Seiten unterschrieben und in die Personalakte aufgenommen. Ist Frau Wrobel mit einzelnen Punkten nicht einverstanden, kann sie innerhalb von zwei Wochen eine schriftliche Stellungnahme ergänzen."
+            "heading": "TOP 5: Prüfung durch die Innenrevision",
+            "text": "WR kündigt an, dass die Innenrevision die Filiale in der Woche ab dem 24. November prüft. Schwerpunkte sind die Kassenbestände, die Dokumentation von Beratungsgesprächen und die Einhaltung des Vier-Augen-Prinzips im Tresorraum. NB bittet alle Beraterinnen und Berater, offene Beratungsprotokolle bis zum 20. November im System abzuschließen. TL fragt, ob auch Auszubildende an der Prüfung beteiligt sind. WR erklärt, dass die Prüfer möglicherweise auch Auszubildende befragen, eine besondere Vorbereitung aber nicht nötig ist. Außerdem wird kontrolliert, ob alle Beschäftigten die Pflichtschulung zur Geldwäsche absolviert haben. Wer die Online-Schulung noch nicht gemacht hat, muss sie bis zum 21. November nachholen."
+          },
+          {
+            "heading": "TOP 6: Sonstiges",
+            "text": "BH informiert, dass die Zinskonditionen für Baufinanzierungen zum 1. Dezember angepasst werden. Die neuen Konditionen werden per Rundschreiben verschickt. NB teilt mit, dass die Filiale am 24. und am 31. Dezember nur bis 12 Uhr geöffnet ist. Wer an diesen Tagen arbeiten möchte, meldet sich bis zum 21. November bei NB. MK bittet darum, Besucherparkplätze vor der Filiale nicht mit privaten Autos zu belegen. Die nächste Teambesprechung findet am 2. Dezember statt."
           }
         ]
       },
@@ -314,211 +284,227 @@ window.DTB_TESTS.push({
         {
           "nr": 14,
           "type": "mc",
-          "text": "Das Ziel in der Wertpapierberatung wurde 2026 nicht erreicht, weil",
+          "text": "Kundinnen und Kunden der Filiale Rosenhof ...",
           "options": {
-            "a": "die Bank den Lehrgang verschoben hat.",
-            "b": "Frau Wrobel zu wenige Beratungsgespräche geführt hat.",
-            "c": "Frau Wrobel einen Auszubildenden betreuen musste."
+            "a": "bekommen im Januar neue Kontonummern.",
+            "b": "können ab April am alten Standort kein Bargeld mehr abheben.",
+            "c": "werden künftig in der Filiale Mainzer Straße betreut."
           },
-          "answer": "a",
-          "explain": "Im Protokoll steht: „Der Lehrgang wurde von der Bank verschoben, weil die Trainerin längere Zeit krank war.“ Die Zahl der Gespräche war sogar höher als vereinbart."
+          "answer": "c",
+          "explain": "Unter TOP 2 steht: Die Filiale Rosenhof wird „mit unserer Filiale zusammengelegt“. Die Kontonummern bleiben, und ein Geldautomat bleibt am alten Standort. Deshalb ist c richtig."
         },
         {
           "nr": 15,
           "type": "mc",
-          "text": "Herr Ohlendorf kritisiert, dass Frau Wrobel",
+          "text": "Frau Arndt ...",
           "options": {
-            "a": "zu viel Zeit für einzelne Kundengespräche braucht.",
-            "b": "zu wenig mit den Kolleginnen und Kollegen zusammenarbeitet.",
-            "c": "Beratungsgespräche nicht immer rechtzeitig dokumentiert."
+            "a": "schreibt eine Anleitung für Gespräche mit gefährdeten Kunden.",
+            "b": "hat im Oktober einen Betrug am Schalter verhindert.",
+            "c": "verweigert bei hohen Abhebungen die Auszahlung."
           },
-          "answer": "c",
-          "explain": "Unter Punkt 2 steht: „Kritisch sieht Herr Ohlendorf, dass Beratungsgespräche nicht immer rechtzeitig im Beratungsprogramm dokumentiert wurden.“ Die Zusammenarbeit lobt er."
+          "answer": "a",
+          "explain": "Frau Arndt ist laut Teilnehmerliste SA. Unter TOP 3 steht: „SA erstellt bis Ende November einen Leitfaden mit Fragen für dieses Gespräch.“ Den Betrug hat NB verhindert. Deshalb ist a richtig."
         },
         {
           "nr": 16,
           "type": "mc",
-          "text": "Für den Zertifikatslehrgang gilt:",
+          "text": "Videoberatungen ...",
           "options": {
-            "a": "Die Präsenztage zählen als Arbeitszeit.",
-            "b": "Frau Wrobel bezahlt einen Teil der Kosten selbst.",
-            "c": "Der Lehrgang muss bis Ende 2027 abgeschlossen sein."
+            "a": "werden bisher nur von Firmenkunden genutzt.",
+            "b": "gehören bald für das ganze Beratungsteam zum festen Wochenplan.",
+            "c": "machen schon jetzt Kreditverträge ohne Besuch in der Filiale möglich."
           },
-          "answer": "a",
-          "explain": "Bei Ziel 1 steht: „Für die sechs Präsenztage wird Frau Wrobel freigestellt, die Tage gelten als Arbeitszeit.“ Die Bank zahlt alles, die Frist ist Ende Juni 2027."
+          "answer": "b",
+          "explain": "Unter TOP 4 steht: „Ab Dezember bieten alle Beraterinnen und Berater mindestens zwei Videotermine pro Woche an.“ Die elektronische Unterschrift kommt erst im Januar. Deshalb ist b richtig."
         },
         {
           "nr": 17,
           "type": "mc",
-          "text": "Die Aufgabe als Ausbildungsbeauftragte",
+          "text": "Herr Ludwig ...",
           "options": {
-            "a": "spielt für die variable Vergütung keine Rolle.",
-            "b": "übernimmt Frau Wrobel erst nach einem Seminar.",
-            "c": "beginnt direkt nach dem Jahresgespräch."
+            "a": "möchte wissen, ob die Prüfung auch ihn betrifft.",
+            "b": "muss sich besonders auf die Prüfung vorbereiten.",
+            "c": "kontrolliert das Vier-Augen-Prinzip im Tresorraum."
           },
-          "answer": "b",
-          "explain": "Bei Ziel 3 steht: Die Aufgabe beginnt im April, „Voraussetzung ist die Teilnahme am zweitägigen internen Seminar“ im März. Das Ziel zählt mit 30 Prozent für die Vergütung."
+          "answer": "a",
+          "explain": "Herr Ludwig ist laut Teilnehmerliste TL, der Auszubildende. Unter TOP 5 steht: „TL fragt, ob auch Auszubildende an der Prüfung beteiligt sind.“ Eine Vorbereitung ist nicht nötig. Deshalb ist a richtig."
         },
         {
           "nr": 18,
           "type": "mc",
-          "text": "Wenn Frau Wrobel mit dem Protokoll nicht einverstanden ist,",
+          "text": "Am 24. und am 31. Dezember ...",
           "options": {
-            "a": "wird ein neues Gespräch mit der Personalabteilung vereinbart.",
-            "b": "findet im Mai ein Zwischengespräch dazu statt.",
-            "c": "kann sie eine schriftliche Stellungnahme hinzufügen."
+            "a": "bleibt die Filiale geschlossen.",
+            "b": "treten neue Zinskonditionen in Kraft.",
+            "c": "können Kundinnen und Kunden nur vormittags in die Filiale kommen."
           },
           "answer": "c",
-          "explain": "Unter Punkt 5 steht: Sie „kann ... innerhalb von zwei Wochen eine schriftliche Stellungnahme ergänzen“. Das Zwischengespräch im Mai ist für alle Ziele geplant, nicht für Einwände gegen das Protokoll."
+          "explain": "Unter TOP 6 steht: „... die Filiale am 24. und am 31. Dezember nur bis 12 Uhr geöffnet ist.“ Die Zinsen ändern sich am 1. Dezember. Deshalb ist c richtig."
         }
       ]
     }
   },
   "lesenSchreiben": {
-    "situation": "Sie arbeiten im Schadenservice für Gewerbekunden der Weserland Versicherung AG. Ihre Teamleiterin leitet Ihnen diese E-Mail weiter und bittet Sie zu antworten.",
+    "situation": "Sie arbeiten im Kundenservice für Gewerbekunden der Weserland Versicherung AG. Ihre Teamleiterin leitet Ihnen eine Beschwerde weiter und bittet Sie, der Kundin zu antworten.",
     "forward": {
-      "from": "Dorothea Lenz (Teamleiterin Schadenservice Gewerbe)",
-      "subject": "FW: Wasserschaden Café Rosenhof - Schadennummer GW-2026-18834",
-      "body": "Hallo,\n\nbitte antworten Sie Frau Rothkegel heute noch. Entschuldigen Sie sich für die lange Wartezeit (unser Gutachter war zwei Wochen krank). Schlagen Sie ihr einen Besichtigungstermin am Dienstag oder Mittwoch nächster Woche vor. Erklären Sie ihr: Neue Geräte bitte erst nach der Besichtigung bestellen, die beschädigten Geräte aufheben und Fotos davon machen. Eine Abschlagszahlung ist möglich, sobald das Gutachten vorliegt.\n\nDanke!\nD. Lenz"
+      "from": "Dorothea Lenz (Teamleitung Kundenservice Gewerbe)",
+      "subject": "FW: Doppelte Abbuchung des Jahresbeitrags - Vertrag GV-448170",
+      "body": "Hallo,\n\nbitte entschuldigen Sie sich bei Frau Kaya für die doppelte Abbuchung und auch für das unfreundliche Telefonat. Der Fehler ist bei der Umstellung auf unser neues Abrechnungssystem passiert. Die 1.240 Euro und die Bankgebühren überweisen wir ihr bis zum 9. Januar zurück. Als Entschuldigung bekommt sie außerdem 10 % Nachlass auf ihren Beitrag im nächsten Jahr.\n\nDanke!\nDorothea Lenz"
     },
     "original": {
-      "from": "Sabine Rothkegel, Café Rosenhof",
-      "to": "Weserland Versicherung AG, Schadenservice Gewerbe",
-      "subject": "Wasserschaden vom 2. November - immer noch keine Rückmeldung",
-      "body": "Sehr geehrte Damen und Herren,\n\nam 2. November habe ich Ihnen einen Wasserschaden in meinem Café gemeldet. In der Nacht ist in der Küche eine Wasserleitung geplatzt. Dabei wurden unser Geschirrspüler, ein Kühlschrank und ein Teil des Bodens beschädigt. Meine Schadennummer lautet GW-2026-18834.\n\nLeider habe ich seit meiner Meldung nichts mehr von Ihnen gehört. Am Telefon hieß es vor zehn Tagen, dass sich ein Gutachter bei mir meldet. Bis heute ist aber niemand gekommen, und auf meine E-Mail von letzter Woche habe ich auch keine Antwort bekommen.\n\nFür meinen Betrieb ist die Situation sehr schwierig. Ohne Geschirrspüler und Kühlschrank kann ich nur einen Teil der Speisen anbieten, und wir haben deutlich weniger Gäste. Ich würde die Geräte gern so schnell wie möglich ersetzen. Darf ich die neuen Geräte schon jetzt bestellen, oder muss ich auf den Gutachter warten?\n\nAußerdem möchte ich wissen, ob Sie mir einen Teil des Geldes schon vorher auszahlen können. Die neuen Geräte kosten zusammen etwa 6.500 Euro. Diesen Betrag kann ich nicht einfach so vorstrecken.\n\nIch bitte Sie dringend um eine schnelle Antwort.\n\nMit freundlichen Grüßen\nSabine Rothkegel\nCafé Rosenhof, Bremen"
+      "from": "Derya Kaya, Blumenwerkstatt Kaya",
+      "to": "Weserland Versicherung AG, Kundenservice Gewerbe",
+      "subject": "Doppelte Abbuchung des Jahresbeitrags - Vertrag GV-448170",
+      "body": "Sehr geehrte Damen und Herren,\n\nam 2. Januar haben Sie den Jahresbeitrag für meine Betriebsversicherung in Höhe von 1.240 Euro zweimal von meinem Geschäftskonto abgebucht. Dadurch war mein Konto überzogen, und meine Bank hat mir Gebühren von 38 Euro berechnet. Außerdem konnte ich eine Rechnung meines Großhändlers nicht pünktlich bezahlen. Das war mir sehr unangenehm.\n\nIch habe sofort bei Ihrer Hotline angerufen. Der Mitarbeiter war jedoch sehr unfreundlich. Er meinte nur, dafür sei er nicht zuständig, ich solle einen Brief schreiben. So geht man nicht mit Kunden um, die seit zwölf Jahren bei Ihnen versichert sind.\n\nIch erwarte, dass Sie mir den doppelt abgebuchten Betrag sofort zurücküberweisen und auch die Bankgebühren übernehmen.\n\nMit freundlichen Grüßen\nDerya Kaya\nBlumenwerkstatt Kaya"
     },
     "tasks": [
       {
         "nr": 19,
         "type": "mc",
-        "text": "Frau Rothkegel schreibt, weil",
+        "text": "Frau Kaya ist unter anderem verärgert, weil …",
         "options": {
-          "a": "die Versicherung den Schaden nicht übernehmen will.",
-          "b": "der Gutachter den Schaden falsch bewertet hat.",
-          "c": "sie seit ihrer Schadensmeldung keine Rückmeldung bekommen hat."
+          "a": "die Versicherung ihren Beitrag um 1.240 Euro erhöht hat.",
+          "b": "sie ihre Versicherung schriftlich kündigen soll.",
+          "c": "man ihr am Telefon nicht weiterhelfen wollte."
         },
         "answer": "c",
-        "explain": "Sie schreibt: „Leider habe ich seit meiner Meldung nichts mehr von Ihnen gehört.“ Ein Gutachter war noch gar nicht da, und von einer Ablehnung steht nichts in der E-Mail."
+        "explain": "Frau Kaya schreibt, dass der Mitarbeiter an der Hotline sehr unfreundlich war und nur sagte, er sei nicht zuständig. Der Beitrag wurde nicht erhöht, sondern zweimal abgebucht."
       },
       {
         "nr": 20,
         "type": "mc",
-        "text": "Frau Rothkegel möchte unter anderem wissen,",
+        "text": "Die Weserland Versicherung …",
         "options": {
-          "a": "ob sie die neuen Geräte schon jetzt bestellen darf.",
-          "b": "wie sie den Schaden online melden kann.",
-          "c": "ob ihr Versicherungsbeitrag wegen des Schadens steigt."
+          "a": "bietet Frau Kaya für das nächste Jahr einen günstigeren Beitrag an.",
+          "b": "überweist Frau Kaya nur den doppelt abgebuchten Betrag zurück.",
+          "c": "möchte, dass Frau Kaya ihr einen Brief schreibt."
         },
         "answer": "a",
-        "explain": "Sie fragt: „Darf ich die neuen Geräte schon jetzt bestellen, oder muss ich auf den Gutachter warten?“ Den Schaden hat sie schon gemeldet, nach dem Beitrag fragt sie nicht."
+        "explain": "In der Notiz der Teamleiterin steht: „Als Entschuldigung bekommt sie außerdem 10 % Nachlass auf ihren Beitrag im nächsten Jahr.“ Auch die Bankgebühren werden erstattet, also ist b falsch."
       }
     ],
     "writing": {
       "nr": 21,
-      "task": "Schreiben Sie eine E-Mail an Frau Rothkegel. Setzen Sie alle Punkte Ihrer Teamleiterin um. Achten Sie auf angemessene Sprache (Anrede, Höflichkeit, formelle Sprache).",
+      "task": "Schreiben Sie eine E-Mail an Frau Kaya. Setzen Sie alle Punkte Ihrer Teamleiterin um. Achten Sie auf angemessene Sprache (Anrede, Höflichkeit, formelle Sprache).",
       "points": [
-        "sich für die lange Wartezeit entschuldigen und den Grund nennen (Gutachter war krank)",
-        "einen Besichtigungstermin am Dienstag oder Mittwoch nächster Woche vorschlagen",
-        "erklären: neue Geräte erst nach der Besichtigung bestellen, beschädigte Geräte aufheben und fotografieren",
-        "informieren: Abschlagszahlung möglich, sobald das Gutachten vorliegt"
+        "sich für die doppelte Abbuchung und das unfreundliche Telefonat entschuldigen",
+        "Grund nennen: Fehler bei der Umstellung auf das neue Abrechnungssystem",
+        "1.240 Euro und Bankgebühren bis 9. Januar zurücküberweisen",
+        "10 % Nachlass auf den Beitrag im nächsten Jahr anbieten"
       ],
       "checklist": [
-        "Betreff mit Schadennummer und passende Anrede",
-        "Entschuldigung mit Begründung",
-        "konkreter Terminvorschlag (Dienstag oder Mittwoch)",
-        "klare Hinweise zu Bestellung, Fotos und Aufbewahrung der Geräte",
-        "Information zur Abschlagszahlung",
-        "freundlicher Schluss und Grußformel"
+        "Betreff und passende Anrede",
+        "Entschuldigung für die Abbuchung und das Telefonat",
+        "Grund: Umstellung auf das neue Abrechnungssystem",
+        "Rückzahlung von 1.240 Euro und den Bankgebühren bis 9. Januar",
+        "10 % Nachlass auf den Beitrag im nächsten Jahr",
+        "Nur die Punkte der Teamleitung umsetzen, nichts dazu erfinden (zum Beispiel keinen Rabatt, wenn er nicht genannt ist)",
+        "Grußformel"
       ],
-      "modelAnswer": "Betreff: Ihr Wasserschaden vom 2. November - Schadennummer GW-2026-18834\n\nSehr geehrte Frau Rothkegel,\n\nvielen Dank für Ihre E-Mail. Zunächst möchte ich mich bei Ihnen für die lange Wartezeit entschuldigen. Unser Gutachter war leider zwei Wochen krank, deshalb konnten wir Ihren Fall nicht so schnell bearbeiten wie geplant. Ich verstehe gut, dass die Situation für Ihr Café sehr belastend ist.\n\nGern schlage ich Ihnen einen Besichtigungstermin vor: Unser Gutachter könnte am Dienstag oder am Mittwoch nächster Woche zu Ihnen kommen. Bitte teilen Sie mir mit, welcher Tag und welche Uhrzeit Ihnen besser passen.\n\nZu Ihrer Frage: Bitte bestellen Sie die neuen Geräte erst nach der Besichtigung. Der Gutachter muss die beschädigten Geräte noch sehen. Heben Sie den Geschirrspüler und den Kühlschrank deshalb bitte auf und machen Sie schon jetzt Fotos davon und vom beschädigten Boden.\n\nEine Abschlagszahlung ist möglich, sobald das Gutachten vorliegt. Dann müssen Sie den gesamten Betrag nicht allein vorstrecken.\n\nFür Rückfragen erreichen Sie mich jederzeit per E-Mail oder telefonisch.\n\nMit freundlichen Grüßen\n\nLukas Brandner\nSchadenservice Gewerbe\nWeserland Versicherung AG"
+      "modelAnswer": "Betreff: Doppelte Abbuchung - Vertrag GV-448170\n\nSehr geehrte Frau Kaya,\n\nvielen Dank für Ihre Nachricht. Es tut uns sehr leid, dass wir Ihren Jahresbeitrag zweimal abgebucht haben. Ebenso möchte ich mich für das unfreundliche Telefonat mit unserem Mitarbeiter entschuldigen. So sollte kein Kunde behandelt werden, und ich kann Ihren Ärger sehr gut verstehen.\n\nDer Fehler ist bei der Umstellung auf unser neues Abrechnungssystem passiert.\n\nDen doppelt abgebuchten Betrag von 1.240 Euro überweisen wir Ihnen bis zum 9. Januar zurück. Die Gebühren Ihrer Bank in Höhe von 38 Euro erstatten wir Ihnen ebenfalls bis zu diesem Datum.\n\nAls Entschuldigung erhalten Sie außerdem einen Nachlass von 10 % auf Ihren Beitrag im nächsten Jahr.\n\nWir danken Ihnen für Ihre langjährige Treue und hoffen, dass Sie weiterhin mit uns zufrieden sind.\n\nMit freundlichen Grüßen\n\nKatharina Böhm\nKundenservice Gewerbe\nWeserland Versicherung AG"
     }
   },
   "hoeren": {
     "teil1": {
       "dialogues": [
         {
-          "title": "Gespräch 1: Urlaub über den Jahreswechsel",
+          "title": "Gespräch 1",
           "script": [
             {
+              "s": "Frau Albers",
+              "g": "f",
+              "t": "Jonas, hast du einen Moment? Ich hab hier eine Beschwerde auf dem Tisch, und ich glaube, das ist einer von deinen Kunden."
+            },
+            {
               "s": "Jonas",
               "g": "m",
-              "t": "Frau Albers, haben Sie kurz einen Moment? Es geht um meinen Urlaub über Weihnachten."
+              "t": "Oh. Wer denn?"
             },
             {
               "s": "Frau Albers",
               "g": "f",
-              "t": "Ja, klar, Jonas. Setzen Sie sich. Was haben Sie denn geplant?"
+              "t": "Herr Brandt, von Brandt Metallbau. Er hat vor acht Tagen eine Überweisung an einen Lieferanten in Polen beauftragt. Das Geld ist dort immer noch nicht angekommen, und jetzt will der Lieferant nicht mehr liefern."
             },
             {
               "s": "Jonas",
               "g": "m",
-              "t": "Also, meine Familie wohnt ja in Porto, und ich würde gern vom 22. Dezember bis zum 5. Januar hinfliegen. Den Antrag habe ich noch nicht gestellt, ich wollte erst mit Ihnen sprechen."
+              "t": "Ach, Herr Brandt. Ja, der hat mich letzte Woche angerufen. Ich hab den Auftrag selbst eingegeben. Eigentlich dauert das höchstens zwei Tage."
             },
             {
               "s": "Frau Albers",
               "g": "f",
-              "t": "Gut, dass Sie fragen. Das ist nämlich ein bisschen schwierig. Bei uns im Rechnungswesen gibt es zum Jahreswechsel eine Urlaubssperre, und zwar vom 28. Dezember bis zum 10. Januar. Da läuft der Jahresabschluss, und da brauchen wir wirklich alle."
+              "t": "Eben. Er ist ziemlich verärgert. In seiner Mail schreibt er sogar, dass er einen Anwalt einschalten will."
             },
             {
               "s": "Jonas",
               "g": "m",
-              "t": "Oh. Das wusste ich nicht. Das steht aber nicht in meinem Arbeitsvertrag, oder?"
+              "t": "Muss das dann nicht an die Rechtsabteilung gehen?"
             },
             {
               "s": "Frau Albers",
               "g": "f",
-              "t": "Nein, das ist eine Regelung in unserer Abteilung, die steht im Intranet. Aber Sie sind ja neu, das konnten Sie nicht wissen. Also, was ich Ihnen anbieten kann: Sie nehmen frei vom 19. bis zum 27. Dezember. Dann sind Sie an Weihnachten bei Ihrer Familie."
+              "t": "Nein, so weit sind wir noch lange nicht. Das klären wir erst mal selbst. Bitte schau im System nach, wo die Zahlung gerade steht. Vielleicht fehlt eine Angabe, oder sie hängt noch in der Prüfung."
             },
             {
               "s": "Jonas",
               "g": "m",
-              "t": "Hm, das ist kürzer als geplant. Aber na ja, Weihnachten ist mir am wichtigsten. Und die restlichen Urlaubstage? Verfallen die dann?"
+              "t": "Okay. Und dann?"
             },
             {
               "s": "Frau Albers",
               "g": "f",
-              "t": "Nein, keine Sorge. Resturlaub können Sie bis zum 31. März ins nächste Jahr mitnehmen. Vielleicht passt Ihnen ja eine Woche im Februar."
+              "t": "Wenn du weißt, woran es liegt, rufst du Herrn Brandt heute noch an. Persönlich, nicht per Mail. Er soll merken, dass sich jemand kümmert."
             },
             {
               "s": "Jonas",
               "g": "m",
-              "t": "Ja, das wäre gut. Muss ich dann noch etwas mit Herrn Kurz absprechen? Er ist doch meine Vertretung."
+              "t": "Verstehe. Soll ich ihm auch schriftlich antworten?"
             },
             {
               "s": "Frau Albers",
               "g": "f",
-              "t": "Das mache ich schon, ich spreche morgen mit ihm. Sie müssen nur Ihren Antrag mit den neuen Daten bis Freitag ins System eingeben. Dann kann ich ihn freigeben."
+              "t": "Das mache ich. Die Beschwerde ist an die Filialleitung gegangen, deshalb antworte ich offiziell. Ich brauche von dir nur eine kurze Notiz, was passiert ist."
             },
             {
               "s": "Jonas",
               "g": "m",
-              "t": "Mache ich. Vielen Dank, Frau Albers!"
+              "t": "Gut. Und wenn der Fehler bei uns liegt?"
+            },
+            {
+              "s": "Frau Albers",
+              "g": "f",
+              "t": "Dann sagen wir das auch ehrlich. Und die Gebühr für die Überweisung bekommt er dann zurück. Das darfst du ihm am Telefon schon versprechen."
+            },
+            {
+              "s": "Jonas",
+              "g": "m",
+              "t": "In Ordnung. Ich schau gleich nach."
             }
           ],
           "tasks": [
             {
               "nr": 22,
               "type": "rf",
-              "text": "Jonas kann seinen Urlaub wie geplant bis Anfang Januar nehmen.",
+              "text": "Jonas beschwert sich bei Frau Albers über einen unfreundlichen Kunden.",
               "answer": false,
-              "explain": "Frau Albers sagt, dass es vom 28. Dezember bis zum 10. Januar eine Urlaubssperre gibt. Jonas kann nur vom 19. bis zum 27. Dezember frei nehmen."
+              "explain": "Nicht Jonas beschwert sich, sondern der Kunde Herr Brandt. Frau Albers spricht Jonas auf diese Beschwerde an und bittet ihn, den Fall zu klären. Die Aussage ist falsch."
             },
             {
               "nr": 23,
               "type": "mc",
-              "text": "Was muss Jonas bis Freitag tun?",
+              "text": "Jonas ...",
               "options": {
-                "a": "mit seinem Vertreter Herrn Kurz sprechen",
-                "b": "seinen Antrag mit den neuen Daten ins System eingeben",
-                "c": "eine Woche Urlaub im Februar beantragen"
+                "a": "antwortet Herrn Brandt schriftlich auf seine Beschwerde.",
+                "b": "sucht die Ursache des Problems und meldet sich dann persönlich beim Kunden.",
+                "c": "gibt die Beschwerde an die Rechtsabteilung weiter."
               },
               "answer": "b",
-              "explain": "Frau Albers sagt: „Sie müssen nur Ihren Antrag mit den neuen Daten bis Freitag ins System eingeben.“ Mit Herrn Kurz spricht sie selbst."
+              "explain": "Frau Albers sagt: Schau im System nach, wo die Zahlung steht, und ruf Herrn Brandt heute noch an. Die schriftliche Antwort schreibt sie selbst, und die Rechtsabteilung ist nicht nötig. Deshalb ist b richtig."
             }
           ]
         },
         {
-          "title": "Gespräch 2: Kopfschmerzen am Bildschirm",
+          "title": "Gespräch 2",
           "script": [
             {
               "s": "Lea",
@@ -528,78 +514,93 @@ window.DTB_TESTS.push({
             {
               "s": "Murat",
               "g": "m",
-              "t": "Ach, ich habe seit ein paar Wochen nachmittags Kopfschmerzen. Ich glaube, das kommt vom Bildschirm. Wir sitzen ja den ganzen Tag vor den Schadensakten am Monitor."
+              "t": "Ach, ich hab seit ein paar Wochen ständig Kopfschmerzen. Meistens nachmittags, wenn ich lange am Bildschirm sitze. Abends ist es dann besonders schlimm."
             },
             {
               "s": "Lea",
               "g": "f",
-              "t": "Das hatte ich letztes Jahr auch. Warst du schon beim Betriebsarzt?"
+              "t": "Das kenne ich. So ging es mir letztes Jahr auch. Hast du schon mal deine Augen testen lassen?"
             },
             {
               "s": "Murat",
               "g": "m",
-              "t": "Beim Betriebsarzt? Nein. Ich dachte, ich muss zu meinem eigenen Augenarzt. Aber da bekomme ich erst im März einen Termin. Und eine Brille muss ich dann ja auch selbst bezahlen."
+              "t": "Na ja, meine Brille ist ungefähr fünf Jahre alt. Ich wollte eigentlich zum Optiker. Aber ich hab gehört, die Krankenkasse zahlt bei Erwachsenen fast nichts dazu."
             },
             {
               "s": "Lea",
               "g": "f",
-              "t": "Nein, eben nicht. Wer viel am Bildschirm arbeitet, hat Anspruch auf eine Untersuchung beim Betriebsarzt. Der macht einen Sehtest. Und wenn du eine spezielle Bildschirmbrille brauchst, zahlt die Firma sie bis 250 Euro."
+              "t": "Das stimmt. Aber du weißt schon, dass die Firma da hilft? Wir haben Anspruch auf eine Augenuntersuchung beim Betriebsarzt. Und wenn der sagt, dass du für den Bildschirm eine spezielle Brille brauchst, dann muss die Firma die Bildschirmbrille bezahlen. Nur ein teures Gestell zahlst du selbst."
             },
             {
               "s": "Murat",
               "g": "m",
-              "t": "Echt? Das wusste ich gar nicht. Und meine normale Brille? Die ist auch schon ziemlich alt."
+              "t": "Echt? Das wusste ich gar nicht. Und für meine normale Brille gibt es auch was?"
+            },
+            {
+              "s": "Dana",
+              "g": "f",
+              "t": "Entschuldigt, dass ich mich einmische, ich sitze ja direkt daneben. Nein, Murat, nur für die Bildschirmbrille. Die normale musst du selbst bezahlen. Ich hab das letzten Herbst genauso gemacht."
             },
             {
               "s": "Lea",
               "g": "f",
-              "t": "Nee, die normale Brille zahlt sie natürlich nicht, nur die für die Arbeit am Computer. Und auch nur, wenn der Betriebsarzt sagt, dass du eine brauchst."
+              "t": "Und ehrlich, die Bildschirmbrille hat bei mir viel verändert. Keine Kopfschmerzen mehr."
             },
             {
               "s": "Murat",
               "g": "m",
-              "t": "Okay. Und wie komme ich an einen Termin? Muss ich da bei der Personalabteilung anrufen?"
+              "t": "Und wie komme ich an einen Termin? Muss ich in der Personalabteilung anrufen?"
             },
             {
-              "s": "Lea",
+              "s": "Dana",
               "g": "f",
-              "t": "Nein, das geht ganz einfach über das Gesundheitsportal im Intranet. Da klickst du auf „Betriebsärztlicher Dienst“ und suchst dir eine Zeit aus. Der Arzt ist jeden Dienstag hier im Haus, im Erdgeschoss neben der Kantine."
+              "t": "Nein, das geht über das Gesundheitsportal im Intranet. Da siehst du die freien Zeiten und buchst einfach selbst. Der Betriebsarzt ist jeden Donnerstag im Haus."
             },
             {
               "s": "Murat",
               "g": "m",
-              "t": "Super, dann schaue ich gleich nach. Und bei dir, hat die Brille geholfen?"
+              "t": "Brauche ich eine Überweisung oder so was?"
             },
             {
               "s": "Lea",
               "g": "f",
-              "t": "Ja, total. Und ich mache jetzt auch öfter kurze Pausen und schaue mal aus dem Fenster. Das hilft auch."
+              "t": "Nein, gar nicht. Bring einfach deine alte Brille mit."
+            },
+            {
+              "s": "Murat",
+              "g": "m",
+              "t": "Gut, dann schau ich gleich in der Mittagspause rein. Danke, ihr beiden."
+            },
+            {
+              "s": "Dana",
+              "g": "f",
+              "t": "Gern. Und mach zwischendurch mal Pause und schau aus dem Fenster."
             }
           ],
           "tasks": [
             {
               "nr": 24,
               "type": "rf",
-              "text": "Die Firma übernimmt auch die Kosten für Murats normale Brille, weil sie schon alt ist.",
-              "answer": false,
-              "explain": "Lea sagt: „die normale Brille zahlt sie natürlich nicht, nur die für die Arbeit am Computer“. Deshalb ist die Aussage falsch."
+              "text": "Lea macht Murat auf eine Leistung seines Arbeitgebers aufmerksam.",
+              "answer": true,
+              "explain": "Lea sagt: Du weißt schon, dass die Firma da hilft? Die Firma bietet eine Untersuchung beim Betriebsarzt an und bezahlt die Bildschirmbrille. Die Aussage ist richtig."
             },
             {
               "nr": 25,
               "type": "mc",
-              "text": "Wie bekommt Murat einen Termin beim Betriebsarzt?",
+              "text": "Murat ...",
               "options": {
-                "a": "Er ruft in der Personalabteilung an.",
-                "b": "Er bekommt eine Überweisung von seinem Augenarzt.",
-                "c": "Er bucht ihn im Gesundheitsportal im Intranet."
+                "a": "ruft wegen eines Termins in der Personalabteilung an.",
+                "b": "lässt sich zuerst von seinem Augenarzt überweisen.",
+                "c": "vereinbart den Termin selbst online im Firmennetz."
               },
               "answer": "c",
-              "explain": "Lea sagt: „das geht ganz einfach über das Gesundheitsportal im Intranet“. Bei der Personalabteilung muss Murat nicht anrufen."
+              "explain": "Dana sagt: Das geht über das Gesundheitsportal im Intranet, da buchst du einfach selbst. Anrufen muss Murat nicht, und eine Überweisung braucht er nicht. Deshalb ist c richtig."
             }
           ]
         },
         {
-          "title": "Gespräch 3: Ein Geschäftskonto für einen Gründer",
+          "title": "Gespräch 3",
           "script": [
             {
               "s": "Frau Petersen",
@@ -609,52 +610,62 @@ window.DTB_TESTS.push({
             {
               "s": "Herr Demir",
               "g": "m",
-              "t": "Guten Tag, Frau Petersen, hier ist Emre Demir. Ich mache mich im Januar selbstständig, mit einem kleinen Elektrobetrieb, und brauche ein Geschäftskonto."
+              "t": "Guten Tag, Frau Petersen, mein Name ist Kerem Demir. Ich mache mich gerade selbstständig, mit Software für ... also, für Handwerksbetriebe. Und ich brauche jetzt ein Geschäftskonto."
             },
             {
               "s": "Frau Petersen",
               "g": "f",
-              "t": "Herzlichen Glückwunsch, Herr Demir! Da helfen wir Ihnen gern. Welche Rechtsform hat Ihr Betrieb denn?"
+              "t": "Herzlichen Glückwunsch zur Gründung! Haben Sie schon ein privates Konto bei uns?"
             },
             {
               "s": "Herr Demir",
               "g": "m",
-              "t": "Ich bin erst mal allein, also ein Einzelunternehmen. Ich habe gelesen, dass man einen Handelsregisterauszug braucht. Den habe ich aber nicht."
+              "t": "Ja, seit Jahren. Aber mein Steuerberater sagt, ich soll Privates und Geschäftliches trennen."
             },
             {
               "s": "Frau Petersen",
               "g": "f",
-              "t": "Den brauchen Sie auch nicht, Sie sind ja nicht im Handelsregister eingetragen. Bringen Sie einfach Ihren Personalausweis und die Gewerbeanmeldung mit. Haben Sie die schon?"
+              "t": "Da hat er recht. Das macht später vieles einfacher. Ist Ihre Firma ein Einzelunternehmen oder eine GmbH?"
             },
             {
               "s": "Herr Demir",
               "g": "m",
-              "t": "Ja, die habe ich letzte Woche beim Ordnungsamt bekommen. Und was kostet das Konto?"
+              "t": "Ein Einzelunternehmen. Also erst mal nur ich."
             },
             {
               "s": "Frau Petersen",
               "g": "f",
-              "t": "Das Gründerkonto kostet zwölf Euro im Monat, aber die ersten sechs Monate sind kostenlos. Überweisungen im Online-Banking sind inklusive."
+              "t": "Gut, dann ist es ziemlich unkompliziert. Für die Eröffnung brauchen wir Ihren Ausweis und die Gewerbeanmeldung. Einen Handelsregisterauszug brauchen Sie nicht."
             },
             {
               "s": "Herr Demir",
               "g": "m",
-              "t": "Das klingt gut. Kann ich das alles auch online machen? Ich bin gerade viel auf Baustellen."
+              "t": "Ah, gut. Die Gewerbeanmeldung habe ich letzte Woche bekommen. Kann ich das Konto nicht einfach online eröffnen?"
             },
             {
               "s": "Frau Petersen",
               "g": "f",
-              "t": "Grundsätzlich ja, mit einer Video-Legitimation. Aber ich würde Ihnen ein persönliches Gespräch empfehlen. Dann können wir auch über eine Kreditkarte und über Versicherungen für Ihren Betrieb sprechen. Hätten Sie am Donnerstag um zehn Uhr Zeit?"
+              "t": "Grundsätzlich ja. Aber beim ersten Geschäftskonto empfehle ich ein persönliches Gespräch. Dann können wir auch über Kartenzahlung und einen kleinen Kreditrahmen sprechen. Das dauert etwa eine Stunde."
             },
             {
               "s": "Herr Demir",
               "g": "m",
-              "t": "Donnerstagvormittag bin ich leider bei einem Kunden. Ginge es auch am Freitag?"
+              "t": "Okay, das ist wahrscheinlich sinnvoll. Wann hätten Sie Zeit?"
             },
             {
               "s": "Frau Petersen",
               "g": "f",
-              "t": "Freitag um zehn bin ich schon belegt, aber um halb drei wäre noch frei."
+              "t": "Donnerstag um zehn Uhr wäre noch frei."
+            },
+            {
+              "s": "Herr Demir",
+              "g": "m",
+              "t": "Donnerstag geht leider nicht, da bin ich den ganzen Tag bei einem Kunden in Lübeck. Freitag vielleicht?"
+            },
+            {
+              "s": "Frau Petersen",
+              "g": "f",
+              "t": "Freitag um zehn ist schon vergeben. Aber um halb drei ginge es."
             },
             {
               "s": "Herr Demir",
@@ -664,33 +675,33 @@ window.DTB_TESTS.push({
             {
               "s": "Frau Petersen",
               "g": "f",
-              "t": "Schön, dann trage ich Sie ein: Freitag, 14 Uhr 30, in unserer Filiale am Hafenmarkt. Ich schicke Ihnen noch eine Bestätigung per E-Mail."
+              "t": "Schön. Dann trage ich Sie ein. Bringen Sie die Unterlagen einfach im Original mit, vorher schicken müssen Sie nichts. Eine Bestätigung bekommen Sie gleich per E-Mail."
             },
             {
               "s": "Herr Demir",
               "g": "m",
-              "t": "Vielen Dank. Dann bis Freitag!"
+              "t": "Vielen Dank, Frau Petersen. Bis Freitag."
             }
           ],
           "tasks": [
             {
               "nr": 26,
               "type": "rf",
-              "text": "Herr Demir muss für die Kontoeröffnung einen Handelsregisterauszug mitbringen.",
+              "text": "Herr Demir ruft an, weil es mit seinem Geschäftskonto ein Problem gibt.",
               "answer": false,
-              "explain": "Frau Petersen sagt: „Den brauchen Sie auch nicht, Sie sind ja nicht im Handelsregister eingetragen.“ Er braucht nur Personalausweis und Gewerbeanmeldung."
+              "explain": "Herr Demir hat noch kein Geschäftskonto. Er macht sich selbstständig und möchte eins eröffnen. Die Aussage ist falsch."
             },
             {
               "nr": 27,
               "type": "mc",
-              "text": "Wann treffen sich Herr Demir und Frau Petersen?",
+              "text": "Herr Demir ...",
               "options": {
-                "a": "am Donnerstag um 10 Uhr",
-                "b": "am Freitag um 14:30 Uhr",
-                "c": "am Freitag um 10 Uhr"
+                "a": "hat am Donnerstagvormittag einen Termin bei Frau Petersen.",
+                "b": "spricht am Freitagnachmittag persönlich mit Frau Petersen.",
+                "c": "schickt seine Unterlagen vor dem Termin an die Bank."
               },
               "answer": "b",
-              "explain": "Am Donnerstag hat Herr Demir keine Zeit, am Freitag um zehn ist Frau Petersen belegt. Sie vereinbaren: „Freitag, 14 Uhr 30“."
+              "explain": "Am Donnerstag ist Herr Demir in Lübeck, und Freitag um zehn ist besetzt. Sie treffen sich am Freitag um halb drei. Die Unterlagen bringt er mit. Deshalb ist b richtig."
             }
           ]
         }
@@ -701,27 +712,27 @@ window.DTB_TESTS.push({
       "statements": [
         {
           "key": "a",
-          "text": "Die Person zeigt, dass man auch in Teilzeit eine Führungsaufgabe haben kann."
+          "text": "Auch mit reduzierter Stundenzahl kann man eine Führungsrolle gut erfüllen."
         },
         {
           "key": "b",
-          "text": "Die Person bereut, dass sie weniger arbeitet, weil sie dadurch berufliche Nachteile hat."
+          "text": "Teilzeitkräfte werden seltener befördert als Kolleginnen und Kollegen in Vollzeit."
         },
         {
           "key": "c",
-          "text": "Die Person arbeitet zwar in Teilzeit, muss aber oft länger bleiben als vereinbart."
+          "text": "In Teilzeit arbeitet man oft mehr, als im Vertrag steht."
         },
         {
           "key": "d",
-          "text": "Die Person möchte ihre Arbeitszeit für eine begrenzte Zeit verringern, um einen Angehörigen zu unterstützen."
+          "text": "Für manche ist es selbstverständlich, die eigene Arbeit zu reduzieren, wenn Angehörige Hilfe brauchen."
         },
         {
           "key": "e",
-          "text": "Die Person hat ihre Arbeitszeit reduziert, um sich beruflich weiterzuqualifizieren."
+          "text": "Wer seine Arbeitszeit verringert, kann damit in seine berufliche Zukunft investieren."
         },
         {
           "key": "f",
-          "text": "Die Person arbeitet bald wieder mehr Stunden, weil sich ihre familiäre Situation verändert hat."
+          "text": "Wie viele Stunden man arbeiten möchte, kann sich im Laufe des Lebens ändern."
         }
       ],
       "dialogues": [
@@ -731,37 +742,37 @@ window.DTB_TESTS.push({
             {
               "s": "Uwe",
               "g": "m",
-              "t": "Na, Sabine, du siehst so zufrieden aus. Gibt's was Neues?"
+              "t": "Sabine, stimmt das? Du gehst ab Januar wieder auf vierzig Stunden?"
             },
             {
               "s": "Sabine",
               "g": "f",
-              "t": "Ja, ich hatte gerade ein Gespräch mit der Personalabteilung. Ab März gehe ich wieder auf 39 Stunden."
+              "t": "Ja, ich hab's gestern unterschrieben. Ich freu mich richtig drauf."
             },
             {
               "s": "Uwe",
               "g": "m",
-              "t": "Ach was! Du hast doch die letzten vier Jahre nur vormittags gearbeitet, oder?"
+              "t": "Echt? Ich würde nie freiwillig zurück. Ich arbeite seit drei Jahren dreißig Stunden und hab endlich Zeit für mich. Das gebe ich nicht mehr her."
             },
             {
               "s": "Sabine",
               "g": "f",
-              "t": "Genau, 20 Stunden, wegen der Kinder. Aber die sind jetzt elf und dreizehn und kommen nachmittags gut allein zurecht. Und ehrlich gesagt fehlt mir die Arbeit am Nachmittag. Da passieren hier die spannenden Sachen, die großen Kundentermine und so."
+              "t": "Bei mir war das damals ganz anders. Als die Zwillinge klein waren, ging es nur mit zwanzig Stunden. Aber jetzt sind sie vierzehn, kommen nachmittags allein klar und wollen sowieso nichts mehr mit mir machen."
             },
             {
               "s": "Uwe",
               "g": "m",
-              "t": "Und das war einfach so möglich? Ich dachte immer, man kommt aus der Teilzeit nur schwer wieder raus."
+              "t": "Na ja, aber du könntest die Zeit doch für dich nutzen. Sport, Hobbys, was weiß ich."
             },
             {
               "s": "Sabine",
               "g": "f",
-              "t": "Bei mir war das zum Glück geregelt. Ich hatte damals eine Brückenteilzeit vereinbart, also eine Teilzeit mit einem festen Ende. Dann hat man das Recht, zur alten Stundenzahl zurückzukehren."
+              "t": "Ich hab jetzt einfach Lust, wieder richtig mitzuarbeiten. Bei den großen Kreditprojekten war ich immer nur halb dabei. Und wer weiß, in ein paar Jahren will ich vielleicht wieder weniger. Das passt eben nicht immer gleich."
             },
             {
               "s": "Uwe",
               "g": "m",
-              "t": "Gut zu wissen. Dann freue ich mich, dass du nachmittags wieder da bist."
+              "t": "Also, ich bleibe dabei: Für mich sind dreißig Stunden genau richtig. Und das bleibt auch so."
             }
           ]
         },
@@ -771,37 +782,42 @@ window.DTB_TESTS.push({
             {
               "s": "Anke",
               "g": "f",
-              "t": "Felix, ich habe gehört, du arbeitest nur noch vier Tage die Woche? Ist alles in Ordnung bei dir?"
+              "t": "Felix, ich hab gehört, du reduzierst auf dreißig Stunden? Ist alles okay bei dir?"
             },
             {
               "s": "Felix",
               "g": "m",
-              "t": "Ja, ja, alles bestens. Ich habe im Oktober mit einem Masterstudium neben dem Beruf angefangen, Finanzmanagement. Freitags sind die Vorlesungen, und am Wochenende muss ich viel lernen."
+              "t": "Ja, alles gut. Ich fange im April ein Fernstudium an, Finanzwirtschaft. Dafür brauche ich jeden Freitag und viele Abende."
             },
             {
               "s": "Anke",
               "g": "f",
-              "t": "Wow, das ist aber viel auf einmal. Und reicht das Geld?"
+              "t": "Und das Geld? Du verdienst dann ein Viertel weniger. Das wäre mir viel zu riskant."
             },
             {
               "s": "Felix",
               "g": "m",
-              "t": "Na ja, ich verdiene natürlich zwanzig Prozent weniger. Das merke ich schon. Aber ich habe vorher etwas gespart, und die zwei Jahre schaffe ich."
+              "t": "Ja, die nächsten drei Jahre wird es knapp. Aber mit dem Abschluss kann ich mich auf Stellen bewerben, die ich jetzt nie bekommen würde. Zum Beispiel in der Vermögensberatung oder im Risikomanagement."
             },
             {
               "s": "Anke",
               "g": "f",
-              "t": "Hattest du keine Angst, dass dir das hier bei der Karriere schadet?"
+              "t": "Das kannst du doch auch neben einer vollen Stelle machen. Viele machen das so."
             },
             {
               "s": "Felix",
               "g": "m",
-              "t": "Doch, am Anfang schon. Aber mein Chef findet das gut. Und nach dem Abschluss möchte ich mich ja intern auf eine Stelle im Risikomanagement bewerben. Bis jetzt bin ich sehr froh über meine Entscheidung."
+              "t": "Hab ich mir angeschaut. Die meisten hören nach einem Jahr auf, weil sie es nicht schaffen. Ich will das lieber richtig machen als gar nicht."
             },
             {
               "s": "Anke",
               "g": "f",
-              "t": "Dann wünsche ich dir viel Erfolg!"
+              "t": "Na ja, ich weiß nicht. Ich hätte Angst, dass mich die Bank dann nicht mehr ernst nimmt."
+            },
+            {
+              "s": "Felix",
+              "g": "m",
+              "t": "Im Gegenteil. Meine Chefin findet es super und unterstützt mich sogar."
             }
           ]
         },
@@ -811,42 +827,37 @@ window.DTB_TESTS.push({
             {
               "s": "Herr Krämer",
               "g": "m",
-              "t": "Frau Yilmaz, hätten Sie einen Moment Zeit? Es ist etwas Privates."
+              "t": "Frau Yilmaz, ich habe gehört, Sie wollen ab nächsten Monat nur noch vormittags arbeiten?"
             },
             {
               "s": "Frau Yilmaz",
               "g": "f",
-              "t": "Natürlich, Herr Krämer. Kommen Sie rein."
+              "t": "Ja, erst mal für ein Jahr. Mein Vater hatte im Sommer einen Schlaganfall. Er wohnt jetzt bei uns, und nachmittags braucht er jemanden."
             },
             {
               "s": "Herr Krämer",
               "g": "m",
-              "t": "Mein Vater hatte vor zwei Wochen einen Schlaganfall. Er kommt nächste Woche aus der Reha nach Hause und braucht dann viel Hilfe. Meine Schwester wohnt leider in Kanada."
+              "t": "Das tut mir sehr leid. Aber wäre ein Pflegedienst nicht die bessere Lösung? Sie haben so lange auf Ihre jetzige Stelle hingearbeitet."
             },
             {
               "s": "Frau Yilmaz",
               "g": "f",
-              "t": "Das tut mir sehr leid. Wie kann ich Ihnen helfen?"
+              "t": "Der Pflegedienst kommt morgens schon. Aber den ganzen Nachmittag kann keiner bezahlen. Und ehrlich gesagt möchte ich das auch selbst machen. Er hat sich früher um mich gekümmert, jetzt bin ich dran."
             },
             {
               "s": "Herr Krämer",
               "g": "m",
-              "t": "Ich würde gern eine Zeit lang weniger arbeiten. Vielleicht 25 Stunden, für ungefähr ein Jahr. Bis ein Pflegedienst richtig organisiert ist."
+              "t": "Ich verstehe das. Ich hätte nur Sorge um Ihre Rente und um Ihre Karriere."
             },
             {
               "s": "Frau Yilmaz",
               "g": "f",
-              "t": "Das sollte möglich sein. Für so etwas gibt es die Familienpflegezeit. Die Personalabteilung kann Ihnen die Einzelheiten erklären. Und danach kommen Sie wieder auf Ihre volle Stundenzahl."
+              "t": "Das habe ich mir auch überlegt. Aber für mich stellt sich die Frage gar nicht. Wenn meine Familie mich braucht, bin ich da. Und die Bank hat mir zugesagt, dass ich danach wieder voll zurückkommen kann."
             },
             {
               "s": "Herr Krämer",
               "g": "m",
-              "t": "Das wäre mir wichtig. Danke für Ihr Verständnis."
-            },
-            {
-              "s": "Frau Yilmaz",
-              "g": "f",
-              "t": "Selbstverständlich. Ihre Kunden verteilen wir in dieser Zeit im Team."
+              "t": "Na ja, hoffentlich klappt das dann auch."
             }
           ]
         },
@@ -854,44 +865,39 @@ window.DTB_TESTS.push({
           "nr": 31,
           "script": [
             {
-              "s": "Jan",
-              "g": "m",
-              "t": "Frau Brandt, darf ich Sie mal etwas Persönliches fragen? Sie arbeiten doch Teilzeit, oder?"
-            },
-            {
-              "s": "Frau Brandt",
+              "s": "Frau Hagemann",
               "g": "f",
-              "t": "Ja, 30 Stunden, von Montag bis Donnerstag. Warum?"
+              "t": "Timo, ganz ehrlich: Wie schaffen Sie das? Teamleiter und nur vier Tage in der Woche?"
             },
             {
-              "s": "Jan",
+              "s": "Timo",
               "g": "m",
-              "t": "Ich finde es toll, dass man das als Teamleiterin machen kann. Ich dachte immer, Führungskräfte müssen jeden Tag da sein."
+              "t": "Am Anfang war ich auch unsicher. Aber es funktioniert erstaunlich gut. Mittwochs bin ich nicht da, und an dem Tag entscheidet Frau Oswald, meine Stellvertreterin."
             },
             {
-              "s": "Frau Brandt",
+              "s": "Frau Hagemann",
               "g": "f",
-              "t": "Das denken viele. Am Anfang war die Geschäftsleitung auch skeptisch. Aber es funktioniert, wenn man gut organisiert ist. Freitags vertritt mich Herr Lorenz, und alle wissen, wer wofür zuständig ist."
+              "t": "Ich weiß nicht. Ein Chef muss doch immer ansprechbar sein. Wenn ein großer Kunde anruft und Sie sind nicht da?"
             },
             {
-              "s": "Jan",
+              "s": "Timo",
               "g": "m",
-              "t": "Und machen Sie dann nicht trotzdem ständig Überstunden?"
+              "t": "Dann kümmert sich Frau Oswald darum. Wir sprechen uns jeden Dienstagabend ab. Und das Team ist viel selbstständiger geworden. Früher kamen die Kollegen mit jeder Kleinigkeit zu mir."
             },
             {
-              "s": "Frau Brandt",
+              "s": "Frau Hagemann",
               "g": "f",
-              "t": "Ehrlich gesagt nein. Mein Diensthandy bleibt am Freitag aus. Das war mir von Anfang an wichtig, und das Team respektiert das."
+              "t": "Hm. Aber Sie verpassen doch bestimmt wichtige Besprechungen."
             },
             {
-              "s": "Jan",
+              "s": "Timo",
               "g": "m",
-              "t": "Das macht mir Mut. Vielleicht möchte ich später auch mal ein Team leiten, aber ich will auch Zeit für meine Familie haben."
+              "t": "Die plane ich einfach nicht auf Mittwoch. Und unsere Zahlen sind seit letztem Jahr besser als vorher. Ich glaube, Verantwortung hängt nicht an der Zahl der Tage."
             },
             {
-              "s": "Frau Brandt",
+              "s": "Frau Hagemann",
               "g": "f",
-              "t": "Dann sprechen Sie das ruhig früh bei Ihrem Jahresgespräch an."
+              "t": "Na ja. Für meine Abteilung könnte ich mir das trotzdem nicht vorstellen."
             }
           ]
         }
@@ -903,175 +909,135 @@ window.DTB_TESTS.push({
         "31": "a"
       },
       "explain": {
-        "28": "Sabine geht ab März wieder auf 39 Stunden, weil ihre Kinder jetzt „gut allein zurecht“ kommen.",
-        "29": "Felix arbeitet nur noch vier Tage, weil er ein Masterstudium neben dem Beruf macht. Er hatte am Anfang Angst um die Karriere, ist aber froh über seine Entscheidung (also nicht b).",
-        "30": "Herr Krämer möchte für ungefähr ein Jahr nur 25 Stunden arbeiten, weil sein Vater nach einem Schlaganfall Hilfe braucht.",
-        "31": "Frau Brandt ist Teamleiterin und arbeitet 30 Stunden. Überstunden macht sie nach eigener Aussage nicht (also nicht c)."
+        "28": "Sabine hat früher wegen der kleinen Kinder zwanzig Stunden gearbeitet und geht jetzt wieder auf vierzig. Sie sagt: Das passt eben nicht immer gleich. Uwe will immer bei dreißig Stunden bleiben.",
+        "29": "Felix arbeitet weniger, um ein Fernstudium zu machen. Mit dem Abschluss kann er sich auf bessere Stellen bewerben. Anke findet das zu riskant.",
+        "30": "Frau Yilmaz arbeitet nur noch vormittags, weil ihr Vater nachmittags Hilfe braucht. Sie sagt: Wenn meine Familie mich braucht, bin ich da. Herr Krämer hat Bedenken.",
+        "31": "Timo leitet sein Team an vier Tagen in der Woche, und es funktioniert gut. Er sagt: Verantwortung hängt nicht an der Zahl der Tage. Frau Hagemann ist skeptisch."
       }
     },
     "teil3": {
-      "title": "Videoberatung für Privatkunden",
+      "title": "Nachhaltige Geldanlage im Beratungsgespräch",
       "slides": [
-        "Warum Videoberatung?",
-        "Technik und Ausstattung",
-        "Ablauf eines Termins",
-        "Schulungen und Zeitplan"
+        "Warum wir etwas ändern müssen",
+        "Die drei Fragen im Beratungsprogramm",
+        "Neue Fonds und ein neues Sparprodukt",
+        "E-Learning, Workshop und Expertenteam"
       ],
       "script": [
         {
-          "s": "Frau Haas",
-          "g": "f",
-          "t": "Guten Morgen, liebe Kolleginnen und Kollegen. Schön, dass so viele gekommen sind. Mein Name ist Miriam Haas, ich leite das Projekt „Videoberatung“."
-        },
-        {
-          "s": "Frau Haas",
-          "g": "f",
-          "t": "Ich möchte Ihnen heute kurz erklären, was sich im neuen Jahr für Sie in der Privatkundenberatung ändert. Sie können gern auch zwischendurch fragen, das ist kein Problem."
-        },
-        {
-          "s": "Frau Haas",
-          "g": "f",
-          "t": "Also, zuerst zur Frage: Warum machen wir das überhaupt? Wir haben im Frühjahr über dreitausend Kundinnen und Kunden befragt. Und ein Ergebnis war sehr deutlich: Viele schaffen es während unserer Öffnungszeiten einfach nicht in die Filiale."
-        },
-        {
-          "s": "Frau Haas",
-          "g": "f",
-          "t": "Sie arbeiten selbst bis 18 Uhr, haben kleine Kinder oder wohnen weit weg. Diese Kunden wünschen sich Termine am frühen Abend, und zwar bequem von zu Hause aus."
-        },
-        {
-          "s": "Herr Steiner",
+          "s": "Herr Gerlach",
           "g": "m",
-          "t": "Darf ich gleich mal fragen: Heißt das, dass Filialen geschlossen werden? Das hört man ja im Moment überall."
+          "t": "Guten Tag, liebe Kolleginnen und Kollegen aus der Privatkundenberatung. Mein Name ist Jürgen Gerlach, ich leite die Wertpapierberatung in der Zentrale. Heute geht es um ein Thema, das in fast jedem Anlagegespräch eine Rolle spielt: nachhaltige Geldanlagen. Ich erkläre Ihnen, was sich ab dem nächsten Quartal ändert. Fragen können Sie jederzeit stellen."
         },
         {
-          "s": "Frau Haas",
-          "g": "f",
-          "t": "Nein, das ist mir wirklich wichtig: Mit diesem Projekt wird keine einzige Filiale geschlossen. Die Videoberatung ist ein zusätzliches Angebot. Und es geht auch nicht darum, dass Sie pro Tag mehr Gespräche führen sollen. Die Zahl der Termine bleibt gleich, nur der Weg zum Kunden ist ein anderer."
-        },
-        {
-          "s": "Frau Haas",
-          "g": "f",
-          "t": "Damit komme ich zum zweiten Punkt, zur Technik. Jede Filiale bekommt bis Mitte Dezember einen ruhigen Raum, der speziell für Videogespräche eingerichtet wird. Mit einer guten Kamera, einem Mikrofon und mit Licht, damit Sie nicht im Dunkeln sitzen."
-        },
-        {
-          "s": "Frau Haas",
-          "g": "f",
-          "t": "Die Kunden brauchen nur einen Computer oder ein Smartphone und einen Link, den sie per E-Mail bekommen. Eine extra App müssen sie nicht installieren."
-        },
-        {
-          "s": "Herr Okafor",
+          "s": "Herr Gerlach",
           "g": "m",
-          "t": "Und können wir die Videotermine dann auch aus dem Homeoffice machen? Gerade abends wäre das ja praktisch."
+          "t": "Wie Sie wissen, müssen wir in jeder Anlageberatung fragen, ob der Kunde bei seiner Geldanlage auf Umwelt und soziale Themen achten möchte. Das ist seit einiger Zeit Pflicht. Außerdem wollen immer mehr Kunden von sich aus wissen, was mit ihrem Geld passiert, vor allem jüngere. Unser Qualitätsteam hat sich im Herbst eine Stichprobe von Beratungsgesprächen angeschaut. Das Ergebnis war nicht gut. In vier von zehn Gesprächen wurde die Frage gar nicht gestellt oder nicht dokumentiert. Das ist ein Risiko für die Bank, und es ist auch nicht fair gegenüber den Kunden."
         },
         {
-          "s": "Frau Haas",
-          "g": "f",
-          "t": "Gute Frage, die kam schon öfter. In der ersten Phase leider nicht. Unser Datenschutzbeauftragter möchte zuerst Erfahrungen sammeln. Bis mindestens zum Sommer finden alle Videoberatungen also in der Filiale statt. Danach schauen wir uns das noch einmal neu an."
-        },
-        {
-          "s": "Frau Haas",
-          "g": "f",
-          "t": "Dritter Punkt: Wie läuft so ein Termin ab? Der Kunde bucht online einen Termin und wählt dabei, ob er in die Filiale kommen oder per Video sprechen möchte. Sie sehen den Termin wie immer in Ihrem Kalender."
-        },
-        {
-          "s": "Frau Haas",
-          "g": "f",
-          "t": "Während des Gesprächs können Sie Ihren Bildschirm teilen und dem Kunden zum Beispiel Grafiken zur Geldanlage zeigen. Und wenn sich der Kunde entscheidet, also zum Beispiel ein Depot eröffnen oder einen Sparplan abschließen möchte, dann unterschreibt er direkt digital."
-        },
-        {
-          "s": "Frau Haas",
-          "g": "f",
-          "t": "Er bekommt einen Code auf sein Smartphone, gibt ihn ein, fertig. Er muss also nicht noch einmal extra in die Filiale kommen, und wir müssen auch nichts mehr per Post verschicken."
-        },
-        {
-          "s": "Herr Steiner",
+          "s": "Herr Gerlach",
           "g": "m",
-          "t": "Gilt das auch für Baufinanzierungen?"
+          "t": "Ich weiß, woran das liegt. Die Frage war im Programm versteckt, und viele Kunden verstehen sie nicht. Deshalb gibt es ab April im Beratungsprogramm drei einfache Fragen mit festen Antwortmöglichkeiten. Und das ist der wichtigste Punkt: Ohne diese drei Antworten können Sie die Beratung im Programm nicht abschließen. Vergessen geht also nicht mehr. Die Fragen haben wir mit Kolleginnen aus drei Filialen getestet. Die Kunden haben sie gut verstanden, und das Gespräch dauert dadurch nur etwa fünf Minuten länger."
         },
         {
-          "s": "Frau Haas",
+          "s": "Frau Ernst (Filiale Hafen)",
           "g": "f",
-          "t": "Nein, da gibt es eine Ausnahme. Für Immobilienkredite brauchen wir weiterhin die Unterschrift vor Ort. Die Beratung kann aber gern per Video beginnen."
+          "t": "Ernst, Filiale Hafen. Viele meiner Kunden sind schon älter, und denen ist das Thema ehrlich gesagt egal. Die wollen einfach eine sichere Anlage. Muss ich die dann trotzdem überzeugen?"
         },
         {
-          "s": "Frau Haas",
-          "g": "f",
-          "t": "So, und damit zum letzten Punkt, den Schulungen. Ich weiß, viele von Ihnen sind etwas nervös, weil die Situation vor der Kamera ungewohnt ist. Deshalb bekommt jede Beraterin und jeder Berater ein halbtägiges Online-Training."
-        },
-        {
-          "s": "Frau Haas",
-          "g": "f",
-          "t": "Darin geht es um die Technik, aber auch darum, wie man vor der Kamera wirkt: Blickkontakt, Sprechtempo, Hintergrund. Danach üben Sie in kleinen Gruppen zwei Probegespräche mit Kolleginnen und Kollegen, die die Kunden spielen."
-        },
-        {
-          "s": "Frau Haas",
-          "g": "f",
-          "t": "Ein Handbuch im Intranet gibt es natürlich auch. Aber nur mit einem Handbuch lernt man so etwas nicht, deshalb sind uns die Übungen so wichtig."
-        },
-        {
-          "s": "Herr Okafor",
+          "s": "Herr Gerlach",
           "g": "m",
-          "t": "Und wann finden die Trainings statt? Im Dezember haben wir ja immer besonders viele Termine."
+          "t": "Nein, Frau Ernst, auf keinen Fall. Fragen müssen Sie, überzeugen nicht. Wenn ein Kunde sagt, das ist mir nicht wichtig, dann kreuzen Sie keine Präferenz an, und die Sache ist erledigt. Der Kunde entscheidet, nicht wir. Bitte drängen Sie niemanden zu einem Produkt, nur weil es grün klingt."
         },
         {
-          "s": "Frau Haas",
+          "s": "Frau Ernst (Filiale Hafen)",
           "g": "f",
-          "t": "Das wissen wir, deshalb haben wir den Dezember bewusst freigehalten. Die Trainings laufen in der zweiten und dritten Januarwoche. Die Termine schicken wir Ihnen nächste Woche, und Sie können sich dann selbst eintragen."
+          "t": "Okay, dann ist das für mich kein Problem."
         },
         {
-          "s": "Frau Haas",
+          "s": "Herr Gerlach",
+          "g": "m",
+          "t": "Damit bin ich bei einem zweiten Punkt. Versprechen Sie bitte nie, dass eine Anlage hundert Prozent grün ist. Das kann niemand garantieren. Wenn ein Kunde später sagt, er wurde falsch informiert, ist das für uns alle sehr unangenehm. Nutzen Sie stattdessen das Informationsblatt zu jedem Fonds. Da steht genau drin, in welche Firmen der Fonds investiert und in welche nicht."
+        },
+        {
+          "s": "Herr Gerlach",
+          "g": "m",
+          "t": "Jetzt zu den Produkten. Bisher hatten wir fünf nachhaltige Fonds im Angebot. Ab April sind es zwölf, darunter auch zwei mit sehr kleinem Risiko. Das ist beschlossen. Außerdem gibt es die Idee für ein eigenes Sparprodukt, bei dem die Bank einen kleinen Bonus zahlt, wenn das Geld in Projekte aus der Region fließt. Darüber diskutieren wir aber noch mit dem Vorstand. Wann und ob es kommt, kann ich Ihnen heute nicht sagen."
+        },
+        {
+          "s": "Frau Brandner (Privatkundenberatung)",
           "g": "f",
-          "t": "Für die Kunden startet das Angebot dann am 1. Februar. Gut, so viel von meiner Seite. Gibt es noch Fragen? Nein? Dann vielen Dank für Ihre Aufmerksamkeit."
+          "t": "Brandner, Privatkundenberatung. Und wie werden wir darauf vorbereitet? Ich fühle mich bei dem Thema ehrlich gesagt noch nicht ganz sicher."
+        },
+        {
+          "s": "Herr Gerlach",
+          "g": "m",
+          "t": "Da sind Sie nicht allein, Frau Brandner. Es gibt zwei Angebote. Erstens ein E-Learning von etwa zwei Stunden. Das müssen alle machen, die Anlageberatung anbieten, und zwar bis Ende März. Am Ende gibt es einen kurzen Test. Wer ihn nicht besteht, kann ihn einfach wiederholen. Zweitens bieten wir einen Workshop von einem halben Tag an, mit Übungsgesprächen. Der ist freiwillig, aber ich empfehle ihn sehr."
+        },
+        {
+          "s": "Herr Gerlach",
+          "g": "m",
+          "t": "Und wenn ein Kunde eine sehr schwierige Frage hat, müssen Sie nicht alles selbst wissen. In der Zentrale gibt es ein kleines Expertenteam mit drei Kolleginnen und Kollegen. Die erreichen Sie dienstags und donnerstags über eine eigene Hotline. Im Durchschnitt bekommen Sie innerhalb von einer Stunde eine Antwort. Sie können sie auch direkt in ein Kundengespräch dazuholen, per Telefon oder per Video."
+        },
+        {
+          "s": "Frau Brandner (Privatkundenberatung)",
+          "g": "f",
+          "t": "Das ist gut zu wissen. Danke."
+        },
+        {
+          "s": "Herr Gerlach",
+          "g": "m",
+          "t": "Gern. Dann noch einmal kurz zusammengefasst: drei Fragen im Programm ab April, zwölf Fonds, das E-Learning bis Ende März. Die Präsentation und die Liste der neuen Fonds bekommen Ihre Filialleitungen morgen per Mail. Vielen Dank für Ihre Aufmerksamkeit!"
         }
       ],
       "tasks": [
         {
           "nr": 32,
           "type": "mc",
-          "text": "Warum führt die Bank die Videoberatung ein?",
+          "text": "Die Frage nach Umwelt und sozialen Themen ...",
           "options": {
-            "a": "Weil viele Kunden während der Öffnungszeiten nicht in die Filiale kommen können.",
-            "b": "Weil mehrere Filialen geschlossen werden.",
-            "c": "Weil die Beraterinnen und Berater mehr Gespräche pro Tag führen sollen."
+            "a": "fehlte bisher in einem Teil der Gespräche.",
+            "b": "wird künftig nur noch neuen Kunden gestellt.",
+            "c": "ist für die Bank freiwillig."
           },
           "answer": "a",
-          "explain": "Frau Haas sagt: „Viele schaffen es während unserer Öffnungszeiten einfach nicht in die Filiale.“ Filialen werden nicht geschlossen, und die Zahl der Termine bleibt gleich."
+          "explain": "Herr Gerlach sagt: In vier von zehn Gesprächen wurde die Frage gar nicht gestellt oder nicht dokumentiert. Die Frage ist Pflicht."
         },
         {
           "nr": 33,
           "type": "mc",
-          "text": "Was sagt Frau Haas zur Technik?",
+          "text": "Kunden, denen das Thema nicht wichtig ist, ...",
           "options": {
-            "a": "In jeder Filiale wird ein eigener Raum für Videogespräche eingerichtet.",
-            "b": "Die Beratung per Video ist auch aus dem Homeoffice möglich.",
-            "c": "Die Kunden müssen eine spezielle App installieren."
+            "a": "sollen nicht zu einer grünen Anlage gedrängt werden.",
+            "b": "müssen trotzdem einen nachhaltigen Fonds wählen.",
+            "c": "werden an das Expertenteam weitergeleitet."
           },
           "answer": "a",
-          "explain": "Sie sagt: „Jede Filiale bekommt bis Mitte Dezember einen ruhigen Raum, der speziell für Videogespräche eingerichtet wird.“ Eine App ist nicht nötig, und Homeoffice ist in der ersten Phase nicht erlaubt."
+          "explain": "Fragen muss man, überzeugen nicht. Herr Gerlach sagt: Der Kunde entscheidet, nicht wir. Bitte drängen Sie niemanden zu einem Produkt."
         },
         {
           "nr": 34,
           "type": "mc",
-          "text": "Wenn ein Kunde in der Videoberatung ein Depot eröffnen möchte,",
+          "text": "Das neue Sparprodukt mit Bonus ...",
           "options": {
-            "a": "schickt ihm die Bank die Unterlagen per Post.",
-            "b": "muss er danach zur Unterschrift in die Filiale kommen.",
-            "c": "unterschreibt er digital mit einem Code auf dem Smartphone."
+            "a": "gibt es ab April.",
+            "b": "hat der Vorstand bereits abgelehnt.",
+            "c": "wird noch mit der Leitung der Bank besprochen."
           },
           "answer": "c",
-          "explain": "Frau Haas sagt: „Er bekommt einen Code auf sein Smartphone, gibt ihn ein, fertig.“ In die Filiale muss man nur bei Immobilienkrediten."
+          "explain": "Über das Sparprodukt diskutiert man noch mit dem Vorstand. Ab April gibt es nur die zwölf Fonds."
         },
         {
           "nr": 35,
           "type": "mc",
-          "text": "Wie werden die Beraterinnen und Berater auf die Videoberatung vorbereitet?",
+          "text": "Das E-Learning ...",
           "options": {
-            "a": "Sie machen ein Online-Training und üben Gespräche mit Kollegen.",
-            "b": "Sie besuchen im Dezember ein Seminar in der Zentrale.",
-            "c": "Sie lesen ein Handbuch im Intranet."
+            "a": "ist für alle Beraterinnen und Berater Pflicht, und zwar noch vor April.",
+            "b": "dauert einen halben Tag.",
+            "c": "kann man freiwillig machen."
           },
           "answer": "a",
-          "explain": "Es gibt „ein halbtägiges Online-Training“, danach üben alle „zwei Probegespräche mit Kolleginnen und Kollegen“. Ein Handbuch allein reicht nicht, und der Dezember bleibt frei."
+          "explain": "Das E-Learning müssen alle machen, die Anlageberatung anbieten, bis Ende März. Freiwillig ist nur der Workshop von einem halben Tag."
         }
       ]
     },
@@ -1083,62 +1049,62 @@ window.DTB_TESTS.push({
             {
               "s": "Herr Bauer",
               "g": "m",
-              "t": "Guten Tag, Frau Lorenz, hier spricht Thomas Bauer vom IT-Service. Es geht um Ihre Störungsmeldung von gestern. Sie konnten sich ja nicht mehr im Kreditsystem anmelden."
+              "t": "Guten Tag, Frau Neumann, hier ist Bauer, Kontonummer endet auf 4418. Ich habe gestern meine Bankkarte verloren, wahrscheinlich im Bus."
             },
             {
               "s": "Herr Bauer",
               "g": "m",
-              "t": "Das Problem war Ihre alte Zugangskarte, die ist leider defekt. Eine neue Karte liegt jetzt für Sie bereit, und zwar am Empfang im zweiten Stock. Bitte holen Sie sie bis Mittwoch ab und bringen Sie Ihren Personalausweis mit, sonst dürfen die Kollegen sie nicht herausgeben."
+              "t": "Gesperrt habe ich sie schon gestern Abend über die Notrufnummer, das ist erledigt. Jetzt brauche ich aber eine neue. Bitte schicken Sie die nicht an meine alte Adresse. Ich bin letzte Woche umgezogen, in die Gartenstraße 15 in Bonn."
             },
             {
               "s": "Herr Bauer",
               "g": "m",
-              "t": "Ihr Passwort bleibt übrigens gleich, das müssen Sie nicht ändern. Danke und tschüs."
+              "t": "Wenn Sie dafür noch etwas brauchen, rufen Sie mich bitte an. Danke."
             }
           ],
           "task": {
             "nr": 36,
             "type": "mc",
-            "text": "Was soll Frau Lorenz tun?",
+            "text": "Herr Bauer ...",
             "options": {
-              "a": "Herrn Bauer vom IT-Service zurückrufen",
-              "b": "ihr Passwort im Kreditsystem ändern",
-              "c": "eine neue Zugangskarte mit ihrem Ausweis abholen"
+              "a": "bittet die Bank, seine Karte zu sperren.",
+              "b": "hat eine Karte gefunden, die jemand anderem gehört.",
+              "c": "möchte eine Ersatzkarte an seine neue Wohnung geschickt bekommen."
             },
             "answer": "c",
-            "explain": "Herr Bauer sagt: „Bitte holen Sie sie bis Mittwoch ab und bringen Sie Ihren Personalausweis mit.“ Das Passwort bleibt gleich."
+            "explain": "Herr Bauer hat seine Karte schon selbst gesperrt. Er braucht eine neue Karte und hat eine neue Adresse."
           }
         },
         {
           "nr": 37,
           "script": [
             {
-              "s": "Frau Neumann",
+              "s": "Frau Wiese",
               "g": "f",
-              "t": "Hallo, hier ist Carina Neumann von der Weiterbildungsakademie. Ich rufe an wegen des Seminars „Baufinanzierung kompakt“ am 3. Dezember, für das Sie angemeldet sind."
+              "t": "Guten Tag, Herr Kemper, hier ist Wiese von Ihrer Bank, Abteilung Schließfächer. Ich rufe an, weil unser Tresorraum vom 3. bis zum 14. umgebaut wird."
             },
             {
-              "s": "Frau Neumann",
+              "s": "Frau Wiese",
               "g": "f",
-              "t": "Es gibt eine Änderung: Weil sich viele Teilnehmende aus den Außenfilialen angemeldet haben, findet das Seminar nicht im Schulungszentrum statt, sondern online. Datum und Uhrzeit bleiben gleich, also von neun bis sechzehn Uhr."
+              "t": "In dieser Zeit kommt leider niemand an die Schließfächer, auch Sie nicht. Wenn Sie in diesen zwei Wochen etwas aus Ihrem Fach brauchen, kommen Sie bitte bis zum 2. vorbei und nehmen es mit."
             },
             {
-              "s": "Frau Neumann",
+              "s": "Frau Wiese",
               "g": "f",
-              "t": "Den Link bekommen Sie eine Woche vorher per E-Mail. Wenn Sie nicht mehr teilnehmen möchten, melden Sie sich bitte bis Freitag bei mir. Vielen Dank!"
+              "t": "Ihr Fach bleibt natürlich verschlossen, wir öffnen und räumen nichts. Bei Fragen erreichen Sie mich in der Filiale. Vielen Dank."
             }
           ],
           "task": {
             "nr": 37,
             "type": "mc",
-            "text": "Was ändert sich beim Seminar?",
+            "text": "Frau Wiese ...",
             "options": {
-              "a": "Es findet online statt.",
-              "b": "Es wird auf einen anderen Tag verschoben.",
-              "c": "Es beginnt und endet zu einer anderen Uhrzeit."
+              "a": "teilt mit, dass Kunden eine Zeit lang nicht an ihr Fach kommen.",
+              "b": "möchte selbst ein Schließfach mieten.",
+              "c": "hat den Inhalt des Fachs von Herrn Kemper schon umgeräumt."
             },
             "answer": "a",
-            "explain": "Frau Neumann sagt: Das Seminar findet „nicht im Schulungszentrum statt, sondern online. Datum und Uhrzeit bleiben gleich.“"
+            "explain": "Wegen des Umbaus kommt vom 3. bis 14. niemand an die Schließfächer. Die Bank öffnet die Fächer nicht und räumt nichts um."
           }
         },
         {
@@ -1147,30 +1113,30 @@ window.DTB_TESTS.push({
             {
               "s": "Herr Vogel",
               "g": "m",
-              "t": "Ja, guten Tag, mein Name ist Martin Vogel, meine Versicherungsnummer ist K 4471 902. Ich habe letzte Woche einen Parkschaden gemeldet, das hat auch alles geklappt."
+              "t": "Hallo, hier ist Vogel vom IT-Service in der Zentrale. Eine Info für die Filiale Südstadt: Heute Nacht bekommt Ihr Geldautomat im Vorraum ein Software-Update."
             },
             {
               "s": "Herr Vogel",
               "g": "m",
-              "t": "Am Montag habe ich Ihnen dann den Kostenvoranschlag von der Werkstatt per E-Mail geschickt, 1.850 Euro. Jetzt fragt die Werkstatt, ob sie schon mit der Reparatur anfangen kann oder ob noch ein Gutachter kommt. Ich brauche das Auto nämlich dringend für die Arbeit."
+              "t": "Das machen wir von hier aus, Sie müssen nichts tun. Der Automat ist aber von zweiundzwanzig Uhr bis ungefähr zwei Uhr nachts außer Betrieb. Den Kontoauszugsdrucker betrifft das nicht."
             },
             {
               "s": "Herr Vogel",
               "g": "m",
-              "t": "Könnten Sie mir bitte Bescheid sagen? Am besten per E-Mail, tagsüber kann ich schlecht telefonieren. Danke!"
+              "t": "Hängen Sie bitte vor Feierabend einen Hinweis für die Kunden an die Tür. Danke schön!"
             }
           ],
           "task": {
             "nr": 38,
             "type": "mc",
-            "text": "Herr Vogel möchte wissen,",
+            "text": "Herr Vogel ...",
             "options": {
-              "a": "wann er den Kostenvoranschlag schicken soll.",
-              "b": "wie er einen Parkschaden melden kann.",
-              "c": "ob die Werkstatt mit der Reparatur beginnen darf."
+              "a": "bittet die Filiale, ein Update zu installieren.",
+              "b": "hat den Geldautomaten schon repariert.",
+              "c": "teilt mit, dass ein Gerät in der Nacht nicht zur Verfügung steht."
             },
             "answer": "c",
-            "explain": "Herr Vogel sagt: „Jetzt fragt die Werkstatt, ob sie schon mit der Reparatur anfangen kann.“ Den Schaden hat er schon gemeldet und den Kostenvoranschlag schon geschickt."
+            "explain": "Der Geldautomat ist wegen des Updates von zweiundzwanzig bis zwei Uhr außer Betrieb. Das Update macht die Zentrale selbst."
           }
         },
         {
@@ -1179,30 +1145,30 @@ window.DTB_TESTS.push({
             {
               "s": "Sandra",
               "g": "f",
-              "t": "Hallo zusammen, hier ist Sandra. Kurze Info zu unserem Weihnachtsessen am 12. Dezember: Das Restaurant „Zur Fähre“ hat leider abgesagt, die haben einen Wasserschaden."
+              "t": "Hi Henrik, Sandra hier. Ich bin ja heute noch auf dem Seminar in Frankfurt. Morgen um neun habe ich das Gespräch mit Frau Vossen wegen ihres Autokredits."
             },
             {
               "s": "Sandra",
               "g": "f",
-              "t": "Ich habe aber schon ein anderes Restaurant gefunden und reserviert, das „Speicher 7“ am Hafen, gleich gegenüber vom Büro. Die Uhrzeit bleibt, also 19 Uhr."
+              "t": "Ich hab leider vergessen, die Unterlagen auszudrucken. Könntest du das bitte machen und sie in den Besprechungsraum 2 legen? Alles liegt im System unter Vossen, Kredit."
             },
             {
               "s": "Sandra",
               "g": "f",
-              "t": "Das Restaurant möchte vorher wissen, wer Fleisch, Fisch oder vegetarisch isst. Schickt mir bitte bis Montag eine kurze E-Mail mit eurer Wahl. Das Essen zahlt wie immer die Bank, die Getränke zahlt jeder selbst. Bis dann!"
+              "t": "Das Gespräch mache ich natürlich selbst, ich bin um halb neun da. Danke dir!"
             }
           ],
           "task": {
             "nr": 39,
             "type": "mc",
-            "text": "Was sollen die Kolleginnen und Kollegen bis Montag tun?",
+            "text": "Sandra ...",
             "options": {
-              "a": "ihre Essenswahl per E-Mail mitteilen",
-              "b": "Geld für das Essen einsammeln",
-              "c": "ein anderes Restaurant reservieren"
+              "a": "bittet Henrik, etwas für einen Kundentermin vorzubereiten.",
+              "b": "möchte, dass Henrik das Gespräch mit Frau Vossen führt.",
+              "c": "hat die Unterlagen schon ausgedruckt."
             },
             "answer": "a",
-            "explain": "Sandra sagt: „Schickt mir bitte bis Montag eine kurze E-Mail mit eurer Wahl.“ Das Restaurant hat sie schon reserviert, und das Essen zahlt die Bank."
+            "explain": "Henrik soll die Unterlagen ausdrucken und in den Besprechungsraum legen. Das Gespräch führt Sandra selbst."
           }
         },
         {
@@ -1211,92 +1177,118 @@ window.DTB_TESTS.push({
             {
               "s": "Herr Schulte",
               "g": "m",
-              "t": "Guten Tag, hier spricht Frank Schulte vom Gebäudemanagement. Ich möchte Sie als Filialleitung über die Räumungsübung informieren. Sie findet am Donnerstag, dem 26. November, um zehn Uhr statt."
+              "t": "Guten Tag, Schulte von der Steuerkanzlei Schulte und Partner. Ich rufe für unsere Mandantin an, die Bäckerei Moll."
             },
             {
               "s": "Herr Schulte",
               "g": "m",
-              "t": "Wenn der Alarm kommt, verlassen bitte alle Beschäftigten das Gebäude, auch wenn sie gerade ein Kundengespräch führen. Die Kunden nehmen Sie dann einfach mit nach draußen. Sammelpunkt ist der Parkplatz hinter dem Gebäude."
+              "t": "Für die Steuererklärung brauchen wir von Ihnen die Zinsbescheinigung und die Jahresübersicht für das Geschäftskonto. Die Vollmacht von Frau Moll habe ich Ihnen heute Morgen schon per Mail geschickt."
             },
             {
               "s": "Herr Schulte",
               "g": "m",
-              "t": "Bitte informieren Sie Ihr Team, aber noch nicht die Kunden. Vielen Dank."
+              "t": "Könnten Sie die Unterlagen bitte direkt an unsere Kanzlei schicken? Bei Rückfragen erreichen Sie mich unter 0228 41 77 30. Vielen Dank."
             }
           ],
           "task": {
             "nr": 40,
             "type": "mc",
-            "text": "Was gilt für die Räumungsübung?",
+            "text": "Herr Schulte ...",
             "options": {
-              "a": "Die Kunden sollen vorher über die Übung informiert werden.",
-              "b": "Auch Beschäftigte in Kundengesprächen müssen das Gebäude verlassen.",
-              "c": "Die Übung findet am Freitagvormittag statt."
+              "a": "möchte ein Konto für seine Kanzlei eröffnen.",
+              "b": "braucht für eine Kundin Nachweise der Bank.",
+              "c": "bittet die Bank, ihm eine Vollmacht zu schicken."
             },
             "answer": "b",
-            "explain": "Herr Schulte sagt: „verlassen bitte alle Beschäftigten das Gebäude, auch wenn sie gerade ein Kundengespräch führen.“ Die Kunden sollen vorher nichts erfahren, und die Übung ist am Donnerstag."
+            "explain": "Herr Schulte braucht für die Bäckerei Moll die Zinsbescheinigung und die Jahresübersicht. Die Vollmacht hat er selbst schon geschickt."
           }
         }
       ]
     }
   },
   "hoerenSchreiben": {
-    "situation": "Sie arbeiten im Firmenkundenservice der Nordhafen Bank. Sie hören eine telefonische Mitteilung auf dem Anrufbeantworter. Informieren Sie Ihre Kollegin. Notieren Sie die Informationen.",
+    "situation": "Sie arbeiten in der Firmenkundenberatung einer Bank. Sie hören eine telefonische Mitteilung. Informieren Sie Ihre Kollegin. Notieren Sie die Informationen.",
     "script": [
       {
-        "s": "Herr Wessling",
-        "g": "m",
-        "t": "Guten Tag, hier ist Rüdiger Wessling von der Firma Wessling Gerüstbau GmbH. Ich bin Firmenkunde bei Ihnen, und ich rufe an, weil ich mich wirklich ärgere."
+        "s": "Frau Behnke",
+        "g": "f",
+        "t": "Guten Tag, hier spricht Ilona Behnke vom Getränkemarkt Lohmeier in Rendsburg. Behnke, ich buchstabiere: B, E, H, N, K, E."
       },
       {
-        "s": "Herr Wessling",
-        "g": "m",
-        "t": "Im August haben wir mit Ihrer Bank ein Kartenterminal für 19 Euro im Monat vereinbart. Jetzt wurden aber im Oktober und im November jeweils 39 Euro abgebucht. Das ist ja mehr als das Doppelte!"
+        "s": "Frau Behnke",
+        "g": "f",
+        "t": "Ich muss mich leider beschweren. Der Einzahlungsautomat in Ihrer Filiale in der Bahnhofstraße ist schon seit zehn Tagen kaputt. Und seit drei Tagen ist auch der Nachttresor gesperrt."
       },
       {
-        "s": "Herr Wessling",
-        "g": "m",
-        "t": "Ich möchte, dass Sie das korrigieren und mir das zu viel bezahlte Geld zurücküberweisen. Bitte rufen Sie mich bis Donnerstag zurück."
+        "s": "Frau Behnke",
+        "g": "f",
+        "t": "Also, wir müssen jeden Abend ungefähr sechstausend Euro Bargeld einzahlen. Jetzt fahre ich damit nach Haselbek, das sind zwölf Kilometer. Das ist unpraktisch und, na ja, auch nicht sicher."
       },
       {
-        "s": "Herr Wessling",
-        "g": "m",
-        "t": "Meine Nummer ist null vier zwei eins, sechs drei, acht vier, sieben zwei null. Ich wiederhole: null vier zwei eins, sechs drei, acht vier, sieben zwei null. Danke."
+        "s": "Frau Behnke",
+        "g": "f",
+        "t": "Bis alles repariert ist, möchte ich, dass ein Geldtransport das Geld kostenlos bei uns abholt."
+      },
+      {
+        "s": "Frau Behnke",
+        "g": "f",
+        "t": "Rufen Sie mich bitte bis morgen zwölf Uhr zurück. Meine Nummer ist null vier drei drei eins, fünf neun, drei null, zwei sieben. Ich wiederhole: null vier drei drei eins, fünf neun, drei null, zwei sieben."
       }
     ],
     "task41": {
       "nr": 41,
       "answer": "c",
-      "explain": "Herr Wessling sagt: „ich rufe an, weil ich mich wirklich ärgere“. Ihm wurde zu viel Geld abgebucht. Es ist also eine Beschwerde."
+      "explain": "Frau Behnke sagt: „Ich muss mich leider beschweren.“ Automat und Nachttresor funktionieren nicht, und sie verlangt eine Lösung. Deshalb ist c richtig."
     },
     "note": {
-      "anrede": "Herr",
-      "name": "Wessling",
-      "firma": "Wessling Gerüstbau GmbH",
-      "telefon": "0421 6384720",
+      "anrede": "Frau",
+      "name": "Behnke",
+      "firma": "Getränkemarkt Lohmeier, Rendsburg",
+      "telefon": "04331 593027",
       "infos": [
-        "Kartenterminal im August vereinbart: 19 Euro pro Monat",
-        "im Oktober und November jeweils 39 Euro abgebucht",
-        "möchte Korrektur und Rückzahlung des zu viel bezahlten Betrags"
+        "Einzahlungsautomat in der Filiale Bahnhofstraße seit 10 Tagen kaputt",
+        "Nachttresor seit 3 Tagen gesperrt",
+        "zahlt täglich ca. 6.000 Euro bar ein, fährt jetzt nach Haselbek (12 km)",
+        "möchte bis zur Reparatur kostenlose Abholung durch einen Geldtransport"
       ],
-      "todo": "Herrn Wessling bis Donnerstag zurückrufen."
+      "todo": "Bis morgen 12 Uhr zurückrufen."
     },
     "keywords": {
       "name": [
-        "wessling"
+        "behnke"
       ],
       "telefon": [
-        "6384720"
+        "593027"
       ],
       "infos": [
-        "kartenterminal",
-        "19",
-        "39",
-        "oktober"
+        [
+          "einzahlungsautomat",
+          "automat",
+          "10 tage",
+          "zehn tage"
+        ],
+        [
+          "nachttresor",
+          "tresor",
+          "3 tage",
+          "drei tage"
+        ],
+        [
+          "6000",
+          "haselbek",
+          "12 km",
+          "täglich"
+        ],
+        [
+          "geldtransport",
+          "abholung",
+          "abholen",
+          "kostenlos"
+        ]
       ],
       "todo": [
-        "zurückruf",
-        "donnerstag"
+        "rückruf",
+        "12 uhr"
       ]
     }
   },
@@ -1304,18 +1296,18 @@ window.DTB_TESTS.push({
     "teil1": {
       "situation": "Lesen Sie den Text. Welche Wörter a-j passen in die Lücken 46-51? Jedes Wort nur einmal. Nicht alle Wörter passen.",
       "words": {
-        "a": "DARAN",
-        "b": "MIT",
-        "c": "ÜBER",
-        "d": "DAFÜR",
+        "a": "DAHER",
+        "b": "WO",
+        "c": "WOHIN",
+        "d": "FÜR",
         "e": "UM",
-        "f": "AN",
-        "g": "DARÜBER",
-        "h": "VON",
-        "i": "AUF",
-        "j": "DAMIT"
+        "f": "DABEI",
+        "g": "AB",
+        "h": "OBWOHL",
+        "i": "SIE",
+        "j": "IHR"
       },
-      "text": "Betreff: Neue Kollegin in der Baufinanzierung\n\nLiebe Kolleginnen und Kollegen,\n\nab dem 1. Dezember verstärkt Frau Elena Sommer unser Team in der Baufinanzierung. Ich freue mich sehr {{46}}, dass wir die Stelle so schnell besetzen konnten. Frau Sommer kennt sich bereits gut {{47}} Immobilienkrediten aus, denn sie hat vorher sieben Jahre bei einer Bausparkasse gearbeitet. Natürlich ist sie aber noch nicht {{48}} unsere internen Abläufe und Programme gewöhnt.\n\nHerr Kessler wird sich in den ersten drei Wochen {{49}} ihre Einarbeitung kümmern. Er stellt ihr unsere Systeme vor und nimmt sie zu einigen Kundengesprächen mit. Bitte denken Sie {{50}}, Frau Sommer in Ihre E-Mail-Verteiler aufzunehmen und sie zu unseren Teambesprechungen am Dienstag einzuladen.\n\nIch weiß, dass im Dezember besonders viel zu tun ist. Trotzdem bitte ich Sie um Ihre Unterstützung, wenn Frau Sommer Fragen hat. Ich bin sicher, dass sie sich in den ersten Wochen jederzeit {{51}} Sie verlassen kann.\n\nAm Freitag, dem 4. Dezember, möchten wir Frau Sommer um 12 Uhr in der Teeküche mit einem kleinen Mittagsimbiss begrüßen. Bitte sagen Sie mir bis Mittwoch Bescheid, ob Sie dabei sind.\n\nViele Grüße\nAndrea Feldmann\nTeamleitung Baufinanzierung",
+      "text": "Betreff: Interne Bewerbung für die Firmenkundenberatung\n\nSehr geehrte Frau Hennig,\n\nim Intranet habe ich gelesen, dass in der Firmenkundenberatung {{46}} dem 1. Juli eine Stelle frei wird. Um diese Stelle möchte ich mich gern bewerben.\n\nSeit sechs Jahren arbeite ich als Kundenberater in der Filiale Altstadt, {{47}} ich vor allem Privatkunden betreue. In dieser Zeit habe ich aber auch viele Selbstständige und kleine Handwerksbetriebe beraten. {{48}} hat mir besonders gefallen, dass ich die Betriebe über längere Zeit begleiten konnte.\n\n{{49}} mein Wissen zu erweitern, habe ich im letzten Jahr einen Kurs zur Bilanzanalyse besucht. {{50}} kann ich auch die Zahlen von Firmenkunden gut einschätzen.\n\nMein Filialleiter, Herr Lorenz, weiß von meiner Bewerbung und unterstützt {{51}}. Für ein Gespräch komme ich gern zu Ihnen in die Zentrale.\n\nMit freundlichen Grüßen\nMaximilian Rehberg",
       "answers": {
         "46": "g",
         "47": "b",
@@ -1325,77 +1317,77 @@ window.DTB_TESTS.push({
         "51": "i"
       },
       "explain": {
-        "46": "sich freuen über etwas. Vor einem dass-Satz steht das Pronominaladverb: „sich darüber freuen, dass ...“.",
-        "47": "sich auskennen mit + Dativ: „sich gut mit Immobilienkrediten auskennen“.",
-        "48": "gewöhnt sein an + Akkusativ: „an unsere internen Abläufe gewöhnt“.",
-        "49": "sich kümmern um + Akkusativ: „sich um ihre Einarbeitung kümmern“.",
-        "50": "denken an etwas. Vor einem Infinitiv mit zu steht das Pronominaladverb: „Denken Sie daran, ... aufzunehmen“.",
-        "51": "sich verlassen auf + Akkusativ: „sich auf Sie verlassen“."
+        "46": "„ab dem 1. Juli“ nennt den Beginn in der Zukunft. „Für dem“ ist grammatisch falsch.",
+        "47": "„wo“ steht für einen Ort: „in der Filiale, wo (= in der) ich Privatkunden betreue“. „Wohin“ fragt nach einer Richtung.",
+        "48": "„dabei“ = bei dieser Arbeit mit Selbstständigen und Betrieben.",
+        "49": "Ziel ohne eigenes Subjekt: „um ... zu“ + Infinitiv (um mein Wissen zu erweitern).",
+        "50": "Folge des Kurses, das Verb folgt direkt: „Daher kann ich ...“.",
+        "51": "„jemanden/etwas unterstützen“ braucht den Akkusativ: „unterstützt sie“ (= die Bewerbung). „Ihr“ ist Dativ."
       }
     },
     "teil2": {
       "situation": "Lesen Sie den Text. Welcher Ausdruck (a, b oder c) passt in die Lücken 52-57?",
-      "text": "Betreff: Neues Freigabeverfahren im Online-Banking\n\nSehr geehrte Kundin, sehr geehrter Kunde,\n\nzum 1. Februar stellen wir das Freigabeverfahren für Überweisungen im Online-Banking um. {{52}} Ihre Zahlungen noch besser zu schützen, ersetzen wir die bisherigen TAN-Listen durch die App „NordhafenSecure“. Die App, {{53}} Sie kostenlos in jedem App-Store herunterladen können, erzeugt für jede Überweisung einen eigenen Code.\n\nBitte aktivieren Sie die App spätestens {{54}} 31. Januar. Nach diesem Datum können Sie mit den alten TAN-Listen keine Aufträge mehr freigeben. {{55}} Sie kein Smartphone besitzen, können Sie alternativ ein TAN-Lesegerät bestellen. Die Kosten von einmalig 12 Euro werden {{56}} Ihrem Konto abgebucht.\n\nEine Anleitung Schritt für Schritt finden Sie auf unserer Internetseite unter „Sicherheit“. Bitte beachten Sie außerdem: Unsere Mitarbeiterinnen und Mitarbeiter werden Sie niemals per E-Mail oder am Telefon nach Ihren Zugangsdaten fragen. Geben Sie diese Daten deshalb nie an Dritte weiter.\n\nFür Fragen steht Ihnen unser Kundenservice von Montag bis Samstag zwischen 8 und 20 Uhr gern zur {{57}}.\n\nMit freundlichen Grüßen\n\nIhre Nordhafen Bank AG",
+      "text": "Betreff: Kündigung des Rahmenvertrags Nr. RV-2290 (Druck und Versand)\n\nSehr geehrte Damen und Herren,\n\nseit sechs Jahren drucken und versenden Sie für uns die jährlichen Briefe an unsere Versicherten. Hiermit {{52}} wir den Rahmenvertrag fristgerecht zum 30. Juni.\n\nGrund für diese Entscheidung ist, dass wir unsere Kundenpost ab Juli fast nur noch digital {{53}}. Die meisten Versicherten erhalten ihre Unterlagen dann im Kundenportal. Laut § 9 des Vertrags beträgt die {{54}} drei Monate zum Quartalsende.\n\nBitte bestätigen Sie uns den {{55}} dieses Schreibens und das Vertragsende schriftlich. Alle Aufträge, die wir Ihnen bis zum 30. Juni senden, sollen wie gewohnt {{56}} werden.\n\nMit Ihren Leistungen waren wir immer sehr zufrieden. Wenn Sie es wünschen, {{57}} wir Ihnen gern eine Referenz aus, die Sie bei anderen Kunden verwenden können.\n\nMit freundlichen Grüßen\nDr. Susanne Vogt\nEinkauf, Rheintal Versicherung AG",
       "gaps": [
         {
           "nr": 52,
           "options": {
-            "a": "Statt",
-            "b": "Damit",
-            "c": "Um"
+            "a": "erkunden",
+            "b": "verkünden",
+            "c": "kündigen"
           },
           "answer": "c",
-          "explain": "Ein Ziel mit Infinitiv: „Um ... zu schützen“. „Damit“ braucht einen Nebensatz mit konjugiertem Verb, „Statt“ passt nicht zur Bedeutung."
+          "explain": "Einen Vertrag beendet man, man „kündigt“ ihn. Das steht auch im Betreff. „Verkünden“ heißt „öffentlich mitteilen“, „erkunden“ heißt „etwas untersuchen“."
         },
         {
           "nr": 53,
           "options": {
-            "a": "der",
-            "b": "die",
-            "c": "deren"
+            "a": "abwechseln",
+            "b": "abwickeln",
+            "c": "abwenden"
           },
           "answer": "b",
-          "explain": "Relativpronomen im Akkusativ, feminin: „die App, die Sie herunterladen können“."
+          "explain": "„Die Post digital abwickeln“ heißt: sie digital bearbeiten und erledigen. „Abwechseln“ und „abwenden“ haben eine ganz andere Bedeutung."
         },
         {
           "nr": 54,
           "options": {
-            "a": "bis zum",
-            "b": "seit dem",
-            "c": "vom"
+            "a": "Kündigungsfrist",
+            "b": "Kündigungsschutz",
+            "c": "Kündigungsgrund"
           },
           "answer": "a",
-          "explain": "Eine Frist: „spätestens bis zum 31. Januar“."
+          "explain": "„Drei Monate zum Quartalsende“ ist eine Zeit, also die „Kündigungsfrist“. Der Kündigungsgrund steht schon im Satz davor, Kündigungsschutz gibt es für Arbeitnehmer."
         },
         {
           "nr": 55,
           "options": {
-            "a": "Obwohl",
-            "b": "Falls",
-            "c": "Sodass"
+            "a": "Ausgang",
+            "b": "Eingang",
+            "c": "Umgang"
           },
           "answer": "b",
-          "explain": "Eine Bedingung: „Falls Sie kein Smartphone besitzen, ...“."
+          "explain": "Der Dienstleister soll bestätigen, dass der Brief angekommen ist: „den Eingang bestätigen“. Den Ausgang kennt nur der Absender, und „Umgang“ passt hier nicht."
         },
         {
           "nr": 56,
           "options": {
-            "a": "an",
-            "b": "von",
-            "c": "aus"
+            "a": "ausgefüllt",
+            "b": "ausgeführt",
+            "c": "ausgerichtet"
           },
           "answer": "b",
-          "explain": "Feste Verbindung: Geld wird „von einem Konto abgebucht“."
+          "explain": "„Einen Auftrag ausführen“ heißt: ihn erledigen. Ein Formular wird „ausgefüllt“, eine Feier wird „ausgerichtet“."
         },
         {
           "nr": 57,
           "options": {
-            "a": "Auskunft",
-            "b": "Hilfe",
-            "c": "Verfügung"
+            "a": "füllen",
+            "b": "legen",
+            "c": "stellen"
           },
           "answer": "c",
-          "explain": "Feste Wendung: „jemandem zur Verfügung stehen“."
+          "explain": "Die feste Verbindung heißt „eine Referenz (ein Zeugnis) ausstellen“. „Ausfüllen“ passt zu Formularen, „auslegen“ bedeutet „interpretieren“."
         }
       ]
     }
@@ -1406,149 +1398,238 @@ window.DTB_TESTS.push({
     "themes": [
       {
         "key": "A",
-        "title": "Filialen auch am Samstag geöffnet",
-        "text": "Die Geschäftsleitung plant, die größeren Filialen ab dem nächsten Jahr auch samstags von 9 bis 13 Uhr zu öffnen. Die Beraterinnen und Berater sollen abwechselnd samstags arbeiten und dafür einen Tag in der Woche frei bekommen."
+        "title": "Lockerer Dresscode",
+        "text": "Die Pflicht zu Anzug, Kostüm und Krawatte soll wegfallen, und alle dürfen sich bequemer kleiden. Im Kundengespräch muss die Kleidung aber weiterhin „gepflegt und seriös“ sein."
       },
       {
         "key": "B",
-        "title": "Keine festen Arbeitsplätze mehr in der Zentrale",
-        "text": "In der Zentrale sollen die festen Arbeitsplätze abgeschafft werden. Weil viele Beschäftigte mobil arbeiten, soll es nur noch Schreibtische für 70 Prozent der Mitarbeitenden geben, die man täglich online bucht."
+        "title": "Weniger Papier im Büro",
+        "text": "Die Drucker an den Arbeitsplätzen sollen abgeschafft werden, es gibt nur noch einen zentralen Drucker pro Etage. Ausdrucke für die Kundschaft bleiben erlaubt, interne Unterlagen werden nur noch digital bearbeitet."
       }
     ],
     "checklist": [
       "Einleitung mit Bezug zum Thema",
+      "Vorteile nennen",
+      "Nachteile nennen",
       "eigene Meinung mit Begründung",
-      "Vorteile und Nachteile nennen",
       "mindestens ein Beispiel aus dem Arbeitsalltag",
-      "Vorschlag oder Wunsch an die Geschäftsleitung",
-      "Schluss mit Zusammenfassung"
+      "Schluss (z. B. Vorschlag oder Frage an die Kolleginnen und Kollegen) und Gruß",
+      "eine Anredeform im ganzen Text (du/ihr oder Sie)"
     ],
     "modelAnswers": {
-      "A": "Liebe Kolleginnen und Kollegen,\n\nich möchte etwas zur geplanten Samstagsöffnung unserer Filialen sagen. Grundsätzlich finde ich die Idee gut, ich sehe aber auch einige Probleme.\n\nFür viele Kundinnen und Kunden ist der Samstag der einzige Tag, an dem sie in Ruhe zu uns kommen können. In meiner Filiale höre ich oft, dass Berufstätige für ein Beratungsgespräch extra Urlaub nehmen müssen. Mit einer Öffnung am Samstagvormittag könnten wir diesen Kunden entgegenkommen und vielleicht auch neue Kunden gewinnen.\n\nAndererseits ist der Samstag für viele von uns ein wichtiger Familientag. Wer kleine Kinder hat, findet am Wochenende oft keine Betreuung. Außerdem frage ich mich, ob am Samstag genug Kolleginnen und Kollegen aus dem Service da sind, zum Beispiel für Fragen zu Karten oder Überweisungen.\n\nDeshalb schlage ich vor, die Samstagsöffnung zuerst ein halbes Jahr lang in zwei Filialen zu testen. Die Dienste sollten freiwillig sein, solange es genug Freiwillige gibt. Wer am Samstag arbeitet, sollte sich den freien Tag in der Woche selbst aussuchen dürfen.\n\nInsgesamt bin ich also für die Samstagsöffnung, aber nur mit fairen Regeln für das Team.\n\nViele Grüße\nNatalia",
-      "B": "Hallo zusammen,\n\nin der Zentrale soll es bald keine festen Arbeitsplätze mehr geben. Ich sehe diesen Plan ziemlich kritisch und möchte meine Gründe erklären.\n\nNatürlich verstehe ich die Idee. An vielen Tagen sind bei uns in der Abteilung die Hälfte der Schreibtische leer, weil Kolleginnen und Kollegen mobil arbeiten. Wenn man Fläche spart, spart die Bank auch Miete und Energie. Das ist ein gutes Argument.\n\nTrotzdem habe ich Zweifel. Ich arbeite im Kreditbereich und brauche viele Unterlagen, die ich nicht jeden Abend in einen Schrank räumen möchte. Außerdem ist es für die Zusammenarbeit wichtig, dass das Team nahe beieinander sitzt. Wenn jeder jeden Tag woanders sitzt, muss man Kollegen erst suchen. Ich befürchte auch, dass es an Tagen mit vielen Besprechungen nicht genug Plätze gibt, zum Beispiel montags und dienstags.\n\nMein Vorschlag wäre deshalb: Jede Abteilung bekommt einen festen Bereich, in dem die Plätze geteilt werden. Außerdem sollte es genug abschließbare Schränke geben. Und nach drei Monaten sollte man die Buchungszahlen prüfen.\n\nWenn diese Punkte beachtet werden, kann ich mit dem Desk Sharing leben. Ohne klare Regeln halte ich es aber für keine gute Lösung.\n\nViele Grüße\nMarkus"
+      "A": "Liebe Kolleginnen und Kollegen,\n\ndie Bank möchte den Dresscode lockern. Ich arbeite seit zwölf Jahren in der Kundenberatung und möchte dazu meine Meinung äußern.\n\nIch finde die Idee zum großen Teil richtig. Im Sommer ist ein Anzug in unseren Räumen einfach unangenehm, besonders wenn die Klimaanlage nicht richtig funktioniert. Außerdem wirkt eine Bank mit Krawattenpflicht heute etwas altmodisch. Jüngere Bewerberinnen und Bewerber achten auf solche Dinge, wenn sie einen Arbeitgeber wählen.\n\nEs gibt aber ein Problem: Was bedeutet „gepflegt und seriös“ genau? Für die eine Person sind saubere Jeans in Ordnung, für die andere nicht. Ich fürchte, dass es deshalb Diskussionen im Team gibt. Und viele Kundinnen und Kunden, gerade ältere, erwarten bei einem Gespräch über ihr Geld klassische Kleidung. Ein Kunde hat mich einmal gefragt, ob ich wirklich der Berater sei, weil ich an einem heißen Tag ausnahmsweise keine Krawatte trug.\n\nDeshalb wünsche ich mir klare Beispiele, was erlaubt ist und was nicht. Dann kann die neue Regel gut funktionieren.\n\nWie sehen Sie das?\n\nFreundliche Grüße\nThomas Kessler, Privatkunden",
+      "B": "Liebe Kolleginnen und Kollegen,\n\nab dem nächsten Quartal sollen die Drucker an unseren Arbeitsplätzen verschwinden. Ich möchte hier meine Gedanken dazu teilen.\n\nDer Plan hat klare Vorteile. Wir drucken viel zu viel. In meinem Team landen täglich Stapel von Listen im Papierkorb, die man nur einmal angesehen hat. Weniger Papier ist gut für die Umwelt und spart Kosten für Toner und Wartung. Außerdem liegen dann keine vertraulichen Unterlagen mehr offen auf den Schreibtischen.\n\nTrotzdem habe ich Zweifel. Bei einer Baufinanzierung prüfe ich oft Verträge mit über dreißig Seiten. Auf Papier finde ich Fehler leichter als am Bildschirm. Außerdem muss ich für jeden Ausdruck für eine Kundin auf den Flur laufen. Wenn sie gerade bei mir am Tisch sitzt, ist das unpraktisch.\n\nInsgesamt unterstütze ich das Ziel. Ich würde mir aber einen zweiten Bildschirm für alle wünschen, damit man lange Dokumente gut lesen kann. Und jeder Beratungsraum sollte einen eigenen Drucker behalten.\n\nWas meinen Sie dazu?\n\nMit freundlichen Grüßen\nElena Schmitt, Baufinanzierung"
     }
   },
   "sprechen": {
     "teil1": {
       "topics": [
         {
-          "title": "Beschreiben Sie Ihren Arbeitsplatz oder einen Arbeitsplatz, den Sie gut kennen.",
-          "hints": "(z. B. Firma und Branche, Aufgaben, Arbeitszeiten, Kolleginnen und Kollegen)"
+          "title": "Erzählen Sie, was eine gute Arbeitsatmosphäre ausmacht.",
+          "hints": "(z. B. Verhältnis zu Kolleginnen und Kollegen, Kommunikation mit der Leitung, Arbeitsplatzgestaltung, Umgang mit Stress)",
+          "questions": [
+            "Was kann eine Führungskraft tun, um die Atmosphäre zu verbessern? Nennen Sie ein Beispiel.",
+            "Ist eine gute Arbeitsatmosphäre im Großraumbüro schwieriger als in Einzelbüros? Warum?",
+            "Wie ist das Verhältnis zwischen Chefs und Mitarbeitenden in Ihrem Herkunftsland? Gibt es Unterschiede zu Deutschland?"
+          ],
+          "modelMonologue": "Ich möchte darüber sprechen, was für mich eine gute Arbeitsatmosphäre ausmacht. Ich habe schon in drei Firmen gearbeitet, und die Unterschiede waren wirklich groß.\n\nZuerst das Verhältnis zu den Kollegen. Am wichtigsten ist mir Respekt. Man muss nicht jeden mögen, aber man sollte höflich bleiben und sich nicht gegenseitig die Arbeit schwer machen. In meiner jetzigen Firma fragen wir uns zum Beispiel morgens kurz, wer gerade viel zu tun hat. Dann verteilen wir die Aufgaben neu.\n\nZweitens die Kommunikation mit der Leitung. Ich finde es gut, wenn die Leitung offen sagt, was in der Firma passiert. Bei meinem letzten Arbeitgeber haben wir wichtige Neuigkeiten oft zuerst aus der Zeitung erfahren. Das hat viel Misstrauen erzeugt.\n\nDrittens die Arbeitsplatzgestaltung. Wir arbeiten in einem Großraumbüro mit vierzig Leuten. Das kann sehr laut sein. Deshalb gibt es bei uns kleine Räume für Telefonate und eine ruhige Zone ohne Gespräche. Seitdem ist die Stimmung viel besser.\n\nUnd zum Schluss der Umgang mit Stress. Stress gibt es überall, besonders am Monatsende. Wichtig ist, dass man ihn nicht an anderen auslässt. Eine Kollegin von mir bringt in stressigen Wochen immer Obst für alle mit. Das ist eine Kleinigkeit, aber alle freuen sich.\n\nKurz zusammengefasst: Respekt, Offenheit, ein ruhiger Arbeitsplatz und ein fairer Umgang mit Stress. Dann arbeiten die Leute gern und auch besser."
         },
         {
-          "title": "Berichten Sie über eine Weiterbildung, die Sie gemacht haben oder machen möchten.",
-          "hints": "(z. B. Thema, Dauer, Kosten, Nutzen für den Beruf)"
+          "title": "Beschreiben Sie, wie die Jobsuche in einem Land Ihrer Wahl abläuft.",
+          "hints": "(z. B. beliebte Branchen, Suchwege, Auswahlverfahren, Chancen für Berufseinsteiger)",
+          "questions": [
+            "Warum sind gerade diese Branchen dort so beliebt?",
+            "Welche Unterschiede zur Jobsuche in Deutschland sind Ihnen aufgefallen?",
+            "Würden Sie jungen Leuten raten, in diesem Land eine Stelle zu suchen? Warum (nicht)?"
+          ],
+          "modelMonologue": "Ich möchte über die Jobsuche in Indien sprechen, genauer gesagt in Bangalore. Dort habe ich nach dem Studium meine erste Stelle bei einer Bank gefunden.\n\nZuerst zu den beliebten Branchen. Bangalore ist das Zentrum der IT-Branche in Indien. Sehr viele junge Leute wollen in der Softwareentwicklung arbeiten. Aber auch Banken und Versicherungen sind beliebt, weil die Stellen sicher sind und viele internationale Firmen dort Büros haben.\n\nDann die Suchwege. Viele Studierende bekommen ihre erste Stelle direkt über die Universität. Firmen kommen an die Hochschule, stellen sich vor und führen an einem Tag Tests und Gespräche durch. Das nennt man Campus-Recruiting. Wer so keine Stelle findet, sucht über Jobportale oder über Kontakte in der Familie.\n\nDas Auswahlverfahren ist oft lang. Zuerst gibt es einen schriftlichen Test, meistens Mathematik, Logik und Englisch. Danach kommt eine Gruppendiskussion, und erst dann ein persönliches Gespräch. Bei meiner Bank waren das vier Runden an zwei Tagen.\n\nWie sind die Chancen für Berufseinsteiger? Einerseits gut, weil die Wirtschaft wächst. Andererseits gibt es sehr viele Bewerber. Für eine Stelle bewerben sich manchmal hunderte Leute. Deshalb sind gute Noten und gutes Englisch sehr wichtig.\n\nAlso, mein Fazit: Die Jobsuche in Indien ist sehr wettbewerbsorientiert. Wer gut vorbereitet ist, findet aber schnell eine Stelle, oft schon vor dem Ende des Studiums."
         },
         {
-          "title": "Erzählen Sie, wie Sie mit schwierigen Situationen im Kundenkontakt umgehen.",
-          "hints": "(z. B. unzufriedene Kunden, Beschwerden, Hilfe durch Kollegen)"
+          "title": "Stellen Sie ein digitales Angebot vor, das Sie gut kennen.",
+          "hints": "(z. B. Funktionen, Zielgruppe, Sicherheit, Vor- und Nachteile)",
+          "questions": [
+            "Warum nutzen manche Menschen dieses Angebot trotzdem nicht?",
+            "Was ist sicherer: dieses Angebot oder der klassische Weg? Begründen Sie Ihre Meinung.",
+            "Wie verbreitet ist dieses Angebot in Ihrem Herkunftsland im Vergleich zu Deutschland?"
+          ],
+          "modelMonologue": "Ich möchte ein digitales Angebot vorstellen, das ich jeden Tag benutze, nämlich das Bezahlen mit dem Smartphone.\n\nZuerst zu den Funktionen. Man speichert seine Bankkarte in einer App auf dem Handy. An der Kasse hält man das Handy einfach an das Kartenlesegerät, und schon ist bezahlt. Man kann damit auch Geld an Freunde schicken, zum Beispiel, wenn man zusammen essen war. In der App sieht man sofort, wofür man wie viel ausgegeben hat.\n\nFür wen ist das Angebot? Eigentlich für alle, die ein Smartphone haben. Besonders junge Leute nutzen es, weil sie ihr Handy sowieso immer dabeihaben. Ältere Kunden sind oft skeptischer, das merke ich auch bei meiner Arbeit in der Bankfiliale.\n\nEin wichtiges Thema ist die Sicherheit. Viele denken, dass das Bezahlen mit dem Handy gefährlich ist. Aber eigentlich ist es ziemlich sicher. Man muss jede Zahlung mit dem Fingerabdruck oder dem Gesicht bestätigen, und die echte Kartennummer wird nicht übertragen.\n\nDie Vorteile sind klar: Es ist schnell, man braucht kein Portemonnaie, und man hat einen guten Überblick über seine Ausgaben. Nachteile gibt es aber auch. Wenn der Akku leer ist, kann man nicht bezahlen. Und in manchen kleinen Geschäften geht immer noch nur Bargeld.\n\nAlso, insgesamt finde ich das Angebot sehr praktisch. Ich nehme aber trotzdem immer noch zwanzig Euro in bar mit, nur für alle Fälle."
         },
         {
-          "title": "Berichten Sie, wie Menschen in Ihrem Herkunftsland ihre Bankgeschäfte erledigen.",
-          "hints": "(z. B. Bargeld oder Karte, Online-Banking, Filialen, Beratung)"
+          "title": "Stellen Sie eine Geschäftsidee vor, mit der Sie sich gern selbstständig machen würden.",
+          "hints": "(z. B. Was bieten Sie an? Wer braucht das? Was kostet der Start? Was kann schiefgehen?)",
+          "questions": [
+            "Warum glauben Sie, dass Sie für diese Selbstständigkeit geeignet sind?",
+            "Wie würden Sie Werbung für Ihr Angebot machen?",
+            "Machen sich in Ihrem Herkunftsland mehr Menschen selbstständig als in Deutschland? Woran liegt das?"
+          ],
+          "modelMonologue": "Ich möchte meine Geschäftsidee vorstellen: eine Hundetagesstätte, also eine Art Kita für Hunde.\n\nWas biete ich an? Berufstätige Hundebesitzer können ihren Hund morgens vor der Arbeit bei mir abgeben und abends wieder abholen. Tagsüber spielen die Hunde in kleinen Gruppen auf einer großen Wiese, sie gehen mit mir spazieren, und sie bekommen ihr Futter. So ist der Hund nicht acht oder neun Stunden allein zu Hause.\n\nWer braucht das? Vor allem Menschen, die Vollzeit arbeiten und nicht von zu Hause arbeiten können. Seit ein paar Jahren haben viel mehr Menschen einen Hund. Jetzt müssen viele wieder ins Büro, und sie wissen nicht, wohin mit dem Tier. In meinem Bekanntenkreis kenne ich allein fünf Leute mit genau diesem Problem.\n\nWas kostet der Start? Ich brauche ein Grundstück mit Zaun und einen kleinen Raum für schlechtes Wetter. Die Miete schätze ich auf etwa 1.200 Euro im Monat. Dazu kommen ein Transporter, Versicherungen und eine Erlaubnis vom Veterinäramt. Insgesamt brauche ich ungefähr 30.000 Euro für den Anfang.\n\nWas kann schiefgehen? Hunde können krank werden oder sich streiten. Deshalb würde ich jeden Hund vorher einen Probetag machen lassen. Außerdem könnte es Ärger mit Nachbarn wegen des Lärms geben.\n\nZusammengefasst: Die Nachfrage ist da, und ich liebe Hunde. Ich glaube, das ist eine gute Kombination für eine eigene Firma."
         }
       ],
-      "examinerQuestions": [
-        "Was gefällt Ihnen an Ihrer Arbeit besonders gut?",
-        "Wer hat die Kosten für die Weiterbildung bezahlt?",
-        "Können Sie ein konkretes Beispiel für eine schwierige Situation nennen?",
-        "Würden Sie gern in Teilzeit arbeiten? Warum oder warum nicht?",
-        "Was ist in Deutschland anders als in Ihrem Herkunftsland?",
-        "Welche Pläne haben Sie für die nächsten Jahre im Beruf?"
-      ],
       "usefulPhrases": [
-        "Ich möchte über ... sprechen.",
-        "Zu meinen Aufgaben gehört es, ...",
-        "Ein typischer Arbeitstag sieht so aus: ...",
-        "Besonders wichtig finde ich, dass ...",
-        "Im Vergleich zu meinem Herkunftsland ...",
-        "Ein Beispiel dafür ist ...",
-        "Zusammenfassend kann ich sagen, dass ..."
-      ]
+        "Ich möchte Ihnen ... vorstellen.",
+        "Mein Vortrag hat vier Teile.",
+        "Zum Beispiel habe ich selbst erlebt, dass ...",
+        "Das hat Vorteile, aber auch Nachteile.",
+        "In ... ist das ganz anders als hier.",
+        "Zum Schluss noch eine persönliche Meinung: ...",
+        "Das ist ein wichtiger Punkt. Ich würde sagen, ...",
+        "Wenn ich Sie richtig verstehe, fragen Sie, ob ..."
+      ],
+      "partner": {
+        "topic": "Ein Arbeitgeber, den Sie gut kennen: ein Fahrradhersteller",
+        "script": [
+          {
+            "s": "Frau Achterberg",
+            "g": "f",
+            "t": "Ich spreche über meinen Arbeitgeber. Das ist ein Fahrradhersteller in Norddeutschland. Ich arbeite dort seit fünf Jahren im Einkauf."
+          },
+          {
+            "s": "Frau Achterberg",
+            "g": "f",
+            "t": "Die Firma baut vor allem E-Bikes und Lastenräder. Wir haben ungefähr 350 Mitarbeitende, und im letzten Jahr haben wir mehr als 40.000 Räder verkauft, die meisten an Fahrradgeschäfte in Deutschland und in den Niederlanden."
+          },
+          {
+            "s": "Frau Achterberg",
+            "g": "f",
+            "t": "Was mir besonders gefällt, ist das Thema Gesundheit. Jeder Mitarbeitende kann ein Rad der Firma für den Arbeitsweg benutzen. Und wer an mindestens hundert Tagen im Jahr mit dem Rad kommt, bekommt drei zusätzliche Urlaubstage. Ich habe sie im letzten Jahr bekommen."
+          },
+          {
+            "s": "Frau Achterberg",
+            "g": "f",
+            "t": "Schwierig war allerdings die Zeit vor zwei Jahren. Wir haben aus Asien keine Bauteile bekommen, und mehrere tausend Räder standen fast fertig im Lager. Im Einkauf haben wir damals viele Überstunden gemacht und neue Lieferanten in Europa gesucht."
+          },
+          {
+            "s": "Frau Achterberg",
+            "g": "f",
+            "t": "Heute kaufen wir ungefähr die Hälfte der Teile in Europa. Das ist etwas teurer, aber viel sicherer."
+          },
+          {
+            "s": "Frau Achterberg",
+            "g": "f",
+            "t": "Insgesamt bin ich sehr gern dort. Ich finde es schön, ein Produkt zu verkaufen, das gut für die Umwelt ist."
+          }
+        ],
+        "question": "Ihre Partnerin hat über ihren Arbeitgeber gesprochen. Erklären Sie bitte, warum die Firma heute mehr Teile in Europa kauft.",
+        "modelAnswer": "Sie hat erzählt, dass die Firma vor zwei Jahren keine Bauteile aus Asien bekommen hat. Deshalb standen mehrere tausend fast fertige Räder im Lager. Danach hat der Einkauf neue Lieferanten in Europa gesucht. Heute kommt ungefähr die Hälfte der Teile aus Europa. Das ist zwar etwas teurer, aber die Lieferung ist viel sicherer."
+      }
     },
     "teil2": {
       "prompts": [
-        "Du, ich überlege, meine Stunden auf 30 pro Woche zu reduzieren. Was meinst du, ist das eine gute Idee?",
-        "Sag mal, nächste Woche habe ich mein erstes Jahresgespräch. Wie bereitest du dich auf so ein Gespräch vor?"
+        "Ab Januar soll in der Filiale jeder einmal im Monat samstags Beratungstermine übernehmen. Was hältst du davon?",
+        "Die Bank schickt dieses Jahr ein Team zum Drachenbootrennen auf dem Rhein. Hast du Lust mitzumachen?"
+      ],
+      "modelReplies": [
+        "Ehrlich gesagt bin ich davon nicht begeistert. Ich verstehe zwar, dass viele Kunden unter der Woche keine Zeit für ein Beratungsgespräch haben. Aber der Samstag ist für mich der einzige Tag, an dem ich mit meiner Familie etwas unternehmen kann. Bei der Bank meiner Schwester gibt es so eine Regel schon, und sie bekommt dafür einen freien Tag unter der Woche. So eine Lösung fände ich fair. Vielleicht kann man auch zuerst fragen, wer freiwillig samstags arbeiten möchte. Und du, würdest du samstags arbeiten?",
+        "Oh, das klingt lustig! Ich bin zwar noch nie Drachenboot gefahren, aber ich bin gern auf dem Wasser. Ich finde solche Aktionen gut, weil man Kolleginnen und Kollegen aus anderen Abteilungen kennenlernt. Im Alltag sieht man ja meistens nur das eigene Team. Vor zwei Jahren habe ich bei einem Fußballturnier der Bank mitgemacht, und seitdem verstehe ich mich super mit den Leuten aus der Kreditabteilung. Das hilft auch bei der Arbeit. Weißt du, wie oft wir vorher trainieren müssen?"
       ],
       "usefulPhrases": [
-        "Gute Frage, darüber habe ich auch schon nachgedacht.",
-        "Das kommt ganz darauf an, ob ...",
-        "Bei mir war es so: ...",
-        "Ich an deiner Stelle würde ...",
-        "Hast du schon mit ... gesprochen?",
-        "Auf jeden Fall solltest du ...",
-        "Und wie siehst du das?"
+        "Ehrlich gesagt bin ich davon nicht begeistert.",
+        "Ich verstehe zwar, dass ... Aber ...",
+        "Oh, das klingt lustig!",
+        "Ich finde solche Aktionen gut, weil ...",
+        "Seitdem verstehe ich mich super mit ...",
+        "Und du, ...?",
+        "Weißt du, wie oft ...?"
       ]
     },
     "teil3": {
-      "situation": "Sie arbeiten im telefonischen Kundenservice einer Kfz-Versicherung. Im November rufen besonders viele Kunden an, weil man bis zum 30. November die Versicherung wechseln kann. Jetzt ist eine Kollegin für drei Wochen krank, und die Wartezeiten am Telefon werden immer länger.",
-      "task": "Überlegen Sie gemeinsam, wie Sie die nächsten drei Wochen organisieren können. Sprechen Sie darüber, was zu tun ist und wer was übernimmt.",
+      "situation": "Sie arbeiten in der Schadenabteilung einer Versicherung. Herr Krüger hat vor sieben Wochen einen Wasserschaden in seiner Wohnung gemeldet, hat aber bis heute kein Geld bekommen. Am Telefon haben ihm drei Mitarbeiter drei verschiedene Auskünfte gegeben. Jetzt hat er sich schriftlich beschwert und will alle seine Verträge kündigen.",
+      "task": "Überlegen Sie gemeinsam, wie Sie auf die Beschwerde reagieren. Sprechen Sie über die Punkte unten und einigen Sie sich auf eine Lösung.",
       "points": [
-        "Telefondienst im Team neu verteilen",
-        "Unterstützung aus anderen Abteilungen oder Aushilfen",
-        "Kunden über Wartezeiten informieren (Rückrufservice, Internetseite)",
-        "Überstunden und Ausgleich"
+        "Herr Krüger: Wer meldet sich? Was sagen?",
+        "Schadenfall: Wie schneller abschließen?",
+        "Entschädigung: Was anbieten?",
+        "Langfristig: Wie verschiedene Auskünfte vermeiden?"
       ],
       "usefulPhrases": [
-        "Was hältst du davon, wenn wir ...?",
-        "Ich schlage vor, dass ...",
-        "Das ist eine gute Idee, aber ...",
-        "Ich bin nicht sicher, ob das funktioniert.",
-        "Dann übernehme ich ... und du kümmerst dich um ...",
-        "Sollen wir das mit der Teamleitung absprechen?",
-        "Also, halten wir fest: ..."
+        "Ich finde es wichtig, dass ...",
+        "Wir sollten auf keinen Fall ...",
+        "Ich hätte da eine Idee: ...",
+        "Das ist ein Argument.",
+        "Da hast du recht, trotzdem ...",
+        "Darauf können wir uns einigen.",
+        "Halten wir fest: ..."
       ],
       "modelDialogue": [
         {
           "s": "A",
-          "g": "f",
-          "t": "Die Wartezeiten sind gestern auf über zwanzig Minuten gestiegen. So geht das nicht weiter. Was können wir machen?"
+          "g": "m",
+          "t": "Hast du die Beschwerde von Herrn Krüger gelesen? Seit sieben Wochen wartet er auf sein Geld für den Wasserschaden, und am Telefon hat er dreimal etwas anderes gehört. Kein Wunder, dass er alles kündigen will."
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Ich schlage vor, dass wir zuerst den Telefondienst neu verteilen. Wir könnten Pausen versetzt machen, damit mittags immer genug Leute am Telefon sind."
+          "g": "f",
+          "t": "Ja, das ist peinlich. Er hat bei uns nicht nur die Hausratversicherung, sondern auch die Haftpflicht und die Autoversicherung. Ich finde es wichtig, dass er ab jetzt nur noch mit einer Person spricht."
         },
         {
           "s": "A",
-          "g": "f",
-          "t": "Gute Idee. Aber das allein reicht nicht. Was hältst du davon, wenn wir die Schadenabteilung um Hilfe bitten? Die kennen sich mit Kfz-Verträgen auch gut aus."
+          "g": "m",
+          "t": "Genau. Ich würde vorschlagen, dass du das übernimmst. Du hast am meisten Erfahrung mit Wasserschäden. Was meinst du?"
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Das ist möglich, aber die haben im Herbst selbst viel zu tun. Vielleicht können sie uns zwei Nachmittage pro Woche jemanden schicken. Sollen wir das mit der Teamleitung absprechen?"
+          "g": "f",
+          "t": "Okay, das mache ich. Ich rufe ihn heute noch an, entschuldige mich und gebe ihm meine Durchwahl. Aber ich muss ihm auch sagen können, wann er sein Geld bekommt. Warum dauert das eigentlich so lange?"
         },
         {
           "s": "A",
-          "g": "f",
-          "t": "Ja, das übernehme ich. Ich spreche heute noch mit Frau Seidel. Und was machen wir mit den Kunden, die so lange warten?"
+          "g": "m",
+          "t": "Ich habe mir die Akte angesehen. Der Gutachter war erst nach vier Wochen da, und dann fehlte noch eine Rechnung vom Handwerker. Aber niemand hat Herrn Krüger gesagt, dass wir diese Rechnung brauchen."
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Wir könnten einen Rückrufservice anbieten. Die Kunden hinterlassen ihre Nummer, und wir rufen in ruhigeren Zeiten zurück, zum Beispiel am späten Nachmittag."
+          "g": "f",
+          "t": "Das darf nicht wahr sein. Ich hätte da eine Idee: Den Teil des Schadens, der schon klar ist, zahlen wir sofort aus, zum Beispiel die Möbel und den Teppich. Nur die Reparatur der Wand wartet noch auf die Rechnung."
         },
         {
           "s": "A",
-          "g": "f",
-          "t": "Das finde ich gut. Außerdem sollten wir auf der Internetseite einen Hinweis schreiben, dass man den Wechsel auch online machen kann."
+          "g": "m",
+          "t": "Das ist ein Argument. Aber wir sollten auf keinen Fall wieder etwas versprechen, was wir nicht halten können. Kannst du die Zahlung diese Woche wirklich freigeben?"
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Stimmt, das entlastet uns. Darum kümmere ich mich. Und Überstunden? Ich könnte zwei Wochen lang jeden Tag eine Stunde länger bleiben."
+          "g": "f",
+          "t": "Bis 5.000 Euro darf ich das selbst. Es geht um ungefähr 3.800 Euro, das klappt also. Und was bieten wir ihm zusätzlich an? Er hatte ja viel Ärger."
         },
         {
           "s": "A",
-          "g": "f",
-          "t": "Ich auch, aber nur, wenn wir die Stunden im Dezember wieder abbauen können. Das sollten wir auch mit Frau Seidel klären."
+          "g": "m",
+          "t": "Vielleicht einen Monatsbeitrag für alle seine Verträge kostenlos? Das wäre ein deutliches Zeichen."
         },
         {
           "s": "B",
+          "g": "f",
+          "t": "Da hast du recht, trotzdem bin ich vorsichtig. Das muss die Abteilungsleitung genehmigen, und das dauert wieder. Ich würde ihm lieber zuerst eine persönliche Entschuldigung vom Abteilungsleiter schicken."
+        },
+        {
+          "s": "A",
           "g": "m",
-          "t": "Einverstanden. Also, halten wir fest: Du sprichst mit der Teamleitung über Hilfe und Überstunden, ich organisiere den Rückrufservice und den Hinweis auf der Internetseite."
+          "t": "Nur eine Entschuldigung? Ich glaube, das ist ihm ziemlich egal. Er will vor allem sein Geld und einen festen Ansprechpartner. Ich frage heute einfach die Abteilungsleitung."
+        },
+        {
+          "s": "B",
+          "g": "f",
+          "t": "Gut, darauf können wir uns einigen. Und langfristig? Ich glaube, das Hauptproblem ist, dass die Kollegen am Telefon nicht sehen, was in der Akte fehlt."
+        },
+        {
+          "s": "A",
+          "g": "m",
+          "t": "Richtig. Alle am Telefon sollten sofort sehen können, wer den Fall bearbeitet und welche Unterlagen noch fehlen."
+        },
+        {
+          "s": "B",
+          "g": "f",
+          "t": "Und bei längeren Fällen sollte der Kunde automatisch alle zwei Wochen eine kurze Nachricht über den Stand bekommen. Dann muss er nicht selbst anrufen."
+        },
+        {
+          "s": "A",
+          "g": "m",
+          "t": "Sehr gut. Halten wir fest: Du rufst Herrn Krüger heute an, bist ab jetzt seine Ansprechpartnerin und zahlst diese Woche die 3.800 Euro aus. Ich spreche mit der Abteilungsleitung über den kostenlosen Monatsbeitrag."
+        },
+        {
+          "s": "B",
+          "g": "f",
+          "t": "Und die Ideen für das System und die Nachrichten an die Kunden bringen wir beide in die nächste Teamsitzung mit."
         }
       ]
     }

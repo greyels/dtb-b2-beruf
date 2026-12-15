@@ -3,72 +3,72 @@ window.DTB_TESTS.push({
   "id": "mt03",
   "title": "Modelltest 3",
   "sector": "IT und Software",
-  "summary": "Ein Modelltest aus einem Softwareunternehmen: Datenschutz und IT-Sicherheit, Homeoffice, Einarbeitung neuer Mitarbeitender, Weiterbildung und Kundensupport.",
+  "summary": "Ein Modelltest aus IT und Software: Einarbeitung neuer Mitarbeitender, KI-Werkzeuge im Job, Datenschutz nach einem Laptopdiebstahl, eine überlastete Ticket-App, mobiles Arbeiten und Probleme nach einem Update.",
   "lesen": {
     "teil1": {
-      "situation": "Sie lesen im Intranet Ihrer Firma Hinweise auf Seminare, Angebote und Artikel. Sie möchten Ihre Kolleginnen und Kollegen darüber informieren. Entscheiden Sie, welcher Text a-h zu welcher Person 1-5 passt.",
+      "situation": "Sie lesen im Intranet Ihrer Firma kurze Hinweise auf Artikel und Angebote. Sie möchten Ihre Kolleginnen und Kollegen darüber informieren. Entscheiden Sie, welcher Text a-h zu welcher Person 1-5 passt.",
       "persons": [
         {
           "nr": 1,
-          "text": "Katarina arbeitet seit Kurzem als Entwicklerin und möchte lernen, wie man Softwareprojekte mit agilen Methoden plant und im Team steuert."
+          "text": "Katarina möchte im Sommer vier Wochen von Portugal aus arbeiten."
         },
         {
           "nr": 2,
-          "text": "Yusuf ist Systemadministrator. Er hat oft Rückenschmerzen und sucht Tipps, wie er seinen Arbeitsplatz gesünder einrichten kann."
+          "text": "Yusuf bekommt abends ständig Nachrichten vom Chef und will endlich Ruhe."
         },
         {
           "nr": 3,
-          "text": "Fatma möchte nach ihrer Elternzeit mit weniger Stunden in ihren Job zurückkehren und wissen, welche Rechte sie dabei hat."
+          "text": "Fatma findet, dass sie für ihre Leistung zu wenig verdient."
         },
         {
           "nr": 4,
-          "text": "Robert leitet ein kleines Team. Zwischen zwei Mitarbeitern gibt es Streit, und er weiß nicht, wie er das Problem fair lösen soll."
+          "text": "Robert hat sein Arbeitszeugnis bekommen und versteht einige Formulierungen nicht."
         },
         {
           "nr": 5,
-          "text": "Lena möchte sich auf eine Stelle als IT-Projektleiterin bewerben und ihre Bewerbungsunterlagen vorher von Fachleuten überprüfen lassen."
+          "text": "Lena will künftig als freie Programmiererin für mehrere Firmen tätig sein."
         }
       ],
       "texts": [
         {
           "key": "a",
-          "title": "Bewerbungsunterlagen auf dem Prüfstand",
-          "text": "Sie wollen sich intern oder extern auf eine neue Position bewerben? Unsere Personalberaterinnen lesen Ihr Anschreiben und Ihren Lebenslauf und geben Ihnen in einem 45-minütigen Einzelgespräch konkrete Verbesserungsvorschläge. Besonders gefragt: Tipps für Bewerbungen auf Führungs- und Projektleitungsstellen in der IT-Branche. Termine nach Vereinbarung, auch per Video. → mehr"
+          "title": "Ohne Chef, aber mit Risiko",
+          "text": "Sie wollen Ihre Aufträge selbst auswählen und Ihr eigener Boss sein? Dann prüfen Sie vorher, ob Sie wirklich unabhängig sind. Wer nur einen Kunden hat und fest in dessen Team eingeplant ist, gilt schnell als scheinselbstständig. Wie sichern Sie sich ab, und was sollten Sie verdienen?"
         },
         {
           "key": "b",
-          "title": "Gesund durch die kalte Jahreszeit",
-          "text": "Auch in diesem Herbst bietet unser Betriebsarzt wieder kostenlose Grippeimpfungen an. Die Impfungen finden an drei Terminen im Erdgeschoss statt, eine Anmeldung über das Intranet ist erforderlich. Außerdem gibt es Informationen dazu, wie man sich im Großraumbüro vor Ansteckung schützen kann. → mehr"
+          "title": "Neue Regeln fürs mobile Arbeiten",
+          "text": "Ab Sommer dürfen alle Beschäftigten bis zu drei Tage pro Woche von zu Hause arbeiten. Wer das möchte, stellt einen Antrag bei der Teamleitung. Wichtig: Auch im Homeoffice gelten die Regeln zum Datenschutz. Bildschirm und Headset bekommen Sie von der IT."
         },
         {
           "key": "c",
-          "title": "Bildschirmarbeit ohne Schmerzen",
-          "text": "Wer täglich acht Stunden am Computer sitzt, belastet Nacken und Rücken. Eine Physiotherapeutin zeigt im Video, wie Sie Stuhl, Tisch und Monitor richtig einstellen, und stellt einfache Übungen für zwischendurch vor. Zusätzlich können Sie eine persönliche Beratung direkt an Ihrem Schreibtisch buchen. → mehr"
+          "title": "Feierabend heißt Feierabend",
+          "text": "Nach Dienstschluss noch schnell eine Mail beantworten? Grundsätzlich müssen Beschäftigte in ihrer Freizeit nicht erreichbar sein, außer es gibt eine Rufbereitschaft. Zwischen zwei Arbeitstagen sind elf Stunden Pause vorgeschrieben. Wie spricht man das Thema im Team an, ohne Streit?"
         },
         {
           "key": "d",
-          "title": "Wenn es im Team Streit gibt",
-          "text": "Unterschiedliche Meinungen gehören zum Arbeitsalltag. Schwierig wird es, wenn Spannungen die Zusammenarbeit blockieren. Das eintägige Seminar richtet sich an Teamleitungen und zeigt, wie man Konfliktgespräche vorbereitet, neutral moderiert und gemeinsam mit allen Beteiligten Lösungen findet, die auch langfristig funktionieren. Mit vielen praktischen Übungen. → mehr"
+          "title": "Geheimsprache in Beurteilungen",
+          "text": "„Stets bemüht“ klingt freundlich, ist aber eine schlechte Note. Wer den Job wechselt, erhält eine schriftliche Bewertung, und die hat ihre eigenen Codes. Eine Personalerin übersetzt typische Sätze und erklärt, wann man eine Korrektur verlangen kann."
         },
         {
           "key": "e",
-          "title": "Zurück aus der Elternzeit - was gilt?",
-          "text": "Wer nach der Elternzeit mit weniger Stunden zurückkehren möchte, hat unter bestimmten Bedingungen einen gesetzlichen Anspruch auf Teilzeit. Unsere Fachanwältin erklärt, wann der Antrag gestellt werden muss, in welchen Fällen der Arbeitgeber ablehnen darf und ob man später wieder auf Vollzeit erhöhen kann. Mit Musterschreiben zum Herunterladen. → mehr"
+          "title": "Mehr Geld? Gut vorbereitet ins Gespräch",
+          "text": "Eine Gehaltserhöhung bekommt selten, wer nur darauf wartet. Sammeln Sie Erfolge aus den letzten Monaten, informieren Sie sich über das übliche Einkommen in Ihrer Region und wählen Sie einen guten Termin. Welche Fehler sollten Sie im Gespräch mit der Chefin vermeiden?"
         },
         {
           "key": "f",
-          "title": "Scrum von Anfang an",
-          "text": "Sprint, Daily Stand-up, Retrospektive: Was steckt hinter diesen Begriffen? In diesem zweitägigen Workshop für Einsteigerinnen und Einsteiger üben Sie an einem echten Softwareprojekt, wie man Aufgaben plant, Prioritäten setzt und den Fortschritt im Team sichtbar macht. Vorkenntnisse sind nicht nötig. → mehr"
+          "title": "Laptop am Strand?",
+          "text": "Den Rechner einpacken und mit Meerblick programmieren: Viele Beschäftigte wünschen sich eine Workation. Doch wer im EU-Ausland arbeitet, braucht schon ab dem ersten Tag eine Bescheinigung für die Sozialversicherung, und bei längeren Aufenthalten können auch Steuern ein Thema werden. Was müssen Firma und Team vorher klären?"
         },
         {
           "key": "g",
-          "title": "Mehr Plätze in der Betriebskita",
-          "text": "Gute Nachrichten für junge Eltern: Ab März stehen in unserer Betriebskita zwölf zusätzliche Plätze für Kinder ab einem Jahr zur Verfügung. Die Öffnungszeiten werden auf 7 bis 18 Uhr erweitert. Anmeldungen nimmt die Personalabteilung ab sofort entgegen. Die Plätze werden nach Eingangsdatum vergeben. → mehr"
+          "title": "Programmiererinnen und Programmierer gesucht",
+          "text": "Unser Standort in Portugal wächst: Für mehrere Kundenprojekte suchen wir Verstärkung in Festanstellung. Sie arbeiten in internationalen Teams und sind künftig für Firmen aus ganz Europa tätig. Einige Wochen Einarbeitung in Lissabon sind vorgesehen, Umzugskosten übernehmen wir."
         },
         {
           "key": "h",
-          "title": "Zertifikat Cloud-Administration",
-          "text": "Server, Speicher und Netzwerke wandern zunehmend in die Cloud. In diesem fünftägigen Intensivkurs lernen Administratorinnen und Administratoren, virtuelle Infrastrukturen sicher aufzubauen und zu überwachen. Am Ende steht eine international anerkannte Prüfung. Voraussetzung sind mindestens zwei Jahre Berufserfahrung im Netzwerkbereich. → mehr"
+          "title": "Leistung lohnt sich: Neue Prämie für Projektteams",
+          "text": "Ab dem nächsten Jahr verdienen Teams, die ihre Projektziele erreichen, bis zu zehn Prozent mehr. Wie die Ziele formuliert werden, legt jede Abteilung selbst fest. Wer wenig Erfahrung mit Zielvereinbarungen hat, findet im Intranet einige Beispiele."
         }
       ],
       "answers": {
@@ -79,11 +79,11 @@ window.DTB_TESTS.push({
         "5": "a"
       },
       "explain": {
-        "1": "Text f ist ein Workshop für Einsteiger zu Scrum: Man übt, wie man Aufgaben plant und den Fortschritt im Team sichtbar macht. Das passt zu Katarina.",
-        "2": "Text c zeigt, wie man Stuhl, Tisch und Monitor richtig einstellt, gegen Schmerzen in Nacken und Rücken. Text h ist zwar für Administratoren, aber nicht zum Thema Gesundheit.",
-        "3": "Text e erklärt den Anspruch auf Teilzeit nach der Elternzeit. Text g (Betriebskita) nennt keine Rechte.",
-        "4": "Text d ist ein Seminar für Teamleitungen zu Konfliktgesprächen. Das passt zu Robert.",
-        "5": "In Text a prüfen Personalberaterinnen Anschreiben und Lebenslauf, besonders für Projektleitungsstellen in der IT."
+        "1": "Katarina will eine Zeit lang im Ausland arbeiten. Text f erklärt, was man bei einer „Workation“ im EU-Ausland klären muss. Text b ist nur über Homeoffice zu Hause.",
+        "2": "Yusuf will nach Feierabend nicht erreichbar sein. Text c sagt, dass Beschäftigte in ihrer Freizeit grundsätzlich nicht erreichbar sein müssen.",
+        "3": "Fatma möchte mehr Gehalt. Text e gibt Tipps, wie man ein Gespräch über eine Gehaltserhöhung vorbereitet. Text h ist eine Prämie für ganze Teams.",
+        "4": "Robert versteht sein Zeugnis nicht. Text d übersetzt die „Geheimsprache“ in schriftlichen Bewertungen.",
+        "5": "Lena will selbstständig arbeiten. Text a warnt vor Scheinselbstständigkeit, wenn man nur einen Kunden hat. Text g bietet eine feste Stelle an."
       }
     },
     "teil2": {
@@ -91,24 +91,12 @@ window.DTB_TESTS.push({
       "texts": [
         {
           "doc": {
-            "title": "Arbeitszeit und Zeiterfassung",
+            "title": "Willkommensmappe: Ihr Start bei Datenwerk",
             "meta": [],
             "sections": [
               {
-                "heading": "Gleitzeit",
-                "text": "Bei der Datenwerk Solutions GmbH arbeiten Sie im Gleitzeitmodell. Die Kernarbeitszeit liegt montags bis donnerstags zwischen 10 und 15 Uhr, freitags zwischen 10 und 13 Uhr. In dieser Zeit sollen alle Mitarbeitenden erreichbar sein, entweder im Büro oder im Homeoffice. Wann Sie Ihren Arbeitstag außerhalb der Kernzeit beginnen und beenden, entscheiden Sie selbst. Bitte beachten Sie jedoch, dass die Arbeitszeit nicht vor 6 Uhr beginnen und nicht nach 21 Uhr enden darf."
-              },
-              {
-                "heading": "Zeiterfassung",
-                "text": "Ihre Arbeitszeit erfassen Sie täglich im System „TimeTrack“. Das gilt auch für Tage, an denen Sie zu Hause oder unterwegs arbeiten. Pausen werden automatisch abgezogen: Bei mehr als sechs Stunden Arbeit sind es 30 Minuten, bei mehr als neun Stunden 45 Minuten."
-              },
-              {
-                "heading": "Gleitzeitkonto und Überstunden",
-                "text": "Auf Ihrem Gleitzeitkonto dürfen sich höchstens 40 Plusstunden und 10 Minusstunden ansammeln. Stunden, die über diese Grenze hinausgehen, verfallen am Monatsende, es sei denn, Ihre Teamleitung hat die Mehrarbeit vorher schriftlich angeordnet. In diesem Fall werden die Stunden auf ein separates Überstundenkonto gebucht. Diese Überstunden können Sie sich entweder auszahlen lassen oder innerhalb von sechs Monaten in Freizeit ausgleichen."
-              },
-              {
-                "heading": "Gleittage",
-                "text": "Plusstunden auf dem Gleitzeitkonto können Sie in Absprache mit Ihrem Team auch als ganze freie Tage nehmen. Pro Quartal sind bis zu vier solcher Gleittage möglich. Einen Gleittag beantragen Sie wie Urlaub über das Self-Service-Portal, und zwar mindestens drei Arbeitstage im Voraus.\n\nBei Fragen zur Zeiterfassung wenden Sie sich bitte an Frau Brückner in der Personalabteilung (Durchwahl 214)."
+                "heading": "Arbeitszeit und Zeiterfassung",
+                "text": "Bei der Datenwerk Solutions GmbH gilt ein Gleitzeitmodell. Die Kernarbeitszeit, in der alle Beschäftigten erreichbar sein müssen, liegt montags bis donnerstags zwischen 10 und 15 Uhr. Freitags endet sie bereits um 13 Uhr. Diese Regelung gilt sowohl für die Arbeit im Büro als auch im Homeoffice. Außerhalb der Kernzeit können Beginn und Ende des Arbeitstages frei gewählt werden, sofern die Arbeitszeit nicht vor 6 Uhr beginnt und nicht nach 21 Uhr endet.\n\nDie Arbeitszeit ist täglich im System „TimeTrack“ zu erfassen, auch bei mobiler Arbeit oder auf Dienstreisen. Pausen werden automatisch abgezogen: bei mehr als sechs Stunden Arbeit 30 Minuten, bei mehr als neun Stunden 45 Minuten.\n\nAuf dem Gleitzeitkonto dürfen höchstens 40 Plusstunden und 10 Minusstunden angesammelt werden. Stunden oberhalb dieser Grenze verfallen zum Monatsende, es sei denn, die Mehrarbeit wurde von der Teamleitung vorab schriftlich angeordnet. In diesem Fall werden sie einem gesonderten Überstundenkonto gutgeschrieben. Überstunden auf diesem Konto können auf Antrag ausgezahlt oder innerhalb von sechs Monaten durch Freizeit ausgeglichen werden.\n\nEin Guthaben auf dem Gleitzeitkonto kann nach Abstimmung im Team auch in Form ganzer freier Tage abgebaut werden. Pro Quartal sind bis zu vier solcher Gleittage möglich. Sie sind wie Urlaub im Self-Service-Portal zu beantragen, und zwar mindestens drei Arbeitstage im Voraus."
               }
             ]
           },
@@ -116,44 +104,32 @@ window.DTB_TESTS.push({
             {
               "nr": 6,
               "type": "rf",
-              "text": "Freitags müssen alle Mitarbeitenden bis 15 Uhr erreichbar sein.",
+              "text": "An Freitagen gilt dieselbe Kernarbeitszeit wie an den anderen Arbeitstagen.",
               "answer": false,
-              "explain": "Im Text steht: Die Kernarbeitszeit liegt „freitags zwischen 10 und 13 Uhr“. Deshalb ist die Aussage falsch."
+              "explain": "Im Text steht: Die Kernarbeitszeit liegt montags bis donnerstags zwischen 10 und 15 Uhr. Freitags endet sie bereits um 13 Uhr. Die Aussage ist falsch."
             },
             {
               "nr": 7,
               "type": "mc",
-              "text": "Stunden über der Grenze von 40 Plusstunden ...",
+              "text": "Plusstunden über der Höchstgrenze des Gleitzeitkontos",
               "options": {
-                "a": "bleiben nur erhalten, wenn die Mehrarbeit vorher schriftlich angeordnet wurde.",
-                "b": "werden am Monatsende automatisch ausgezahlt.",
-                "c": "können als zusätzliche Gleittage genommen werden."
+                "a": "gehen nicht verloren, wenn die Teamleitung die Extraarbeit vorher schriftlich verlangt hat.",
+                "b": "werden zum Monatsende ausgezahlt.",
+                "c": "werden automatisch auf dem Gleitzeitkonto gesammelt und später als Gleittage genommen."
               },
               "answer": "a",
-              "explain": "Im Text steht: Die Stunden „verfallen am Monatsende, es sei denn, Ihre Teamleitung hat die Mehrarbeit vorher schriftlich angeordnet“. Deshalb ist a richtig."
+              "explain": "Im Text steht: Stunden oberhalb dieser Grenze verfallen zum Monatsende, es sei denn, die Mehrarbeit wurde von der Teamleitung vorab schriftlich angeordnet. Ausgezahlt werden nur Stunden vom Überstundenkonto, und nur auf Antrag. Deshalb ist a richtig."
             }
           ]
         },
         {
           "doc": {
-            "title": "Weiterbildung bei Datenwerk",
+            "title": "Aus dem Handbuch für Beschäftigte",
             "meta": [],
             "sections": [
               {
-                "heading": "Ihr Budget",
-                "text": "Jede Mitarbeiterin und jeder Mitarbeiter hat pro Kalenderjahr ein persönliches Weiterbildungsbudget von 1.500 Euro und bis zu fünf Weiterbildungstage. Das Budget kann für Seminare, Online-Kurse, Fachkonferenzen und Zertifizierungsprüfungen genutzt werden. Fachbücher und Software-Lizenzen für den privaten Gebrauch gehören nicht dazu. Nicht genutztes Budget kann nicht ins nächste Jahr übertragen werden."
-              },
-              {
-                "heading": "So beantragen Sie eine Weiterbildung",
-                "text": "Bevor Sie sich für eine Maßnahme anmelden, besprechen Sie diese bitte mit Ihrer Teamleitung. Anschließend stellen Sie den Antrag im Self-Service-Portal. Die Personalabteilung prüft den Antrag innerhalb von zehn Arbeitstagen. Erst nach der Genehmigung dürfen Sie sich verbindlich anmelden. Kosten für Kurse, die ohne Genehmigung gebucht wurden, werden nicht erstattet. Die Kursgebühr zahlt die Firma direkt an den Anbieter. Reise- und Übernachtungskosten rechnen Sie nach der Veranstaltung über die normale Reisekostenabrechnung ab."
-              },
-              {
-                "heading": "Rückzahlung",
-                "text": "Kostet eine Weiterbildung mehr als 1.000 Euro, schließen wir mit Ihnen eine Rückzahlungsvereinbarung ab. Wenn Sie das Unternehmen innerhalb von zwölf Monaten nach Abschluss der Maßnahme auf eigenen Wunsch verlassen, müssen Sie einen Teil der Kosten zurückzahlen. Der Betrag wird mit jedem Monat kleiner, den Sie nach der Weiterbildung bei uns bleiben."
-              },
-              {
-                "heading": "Nach der Weiterbildung",
-                "text": "Wir freuen uns, wenn Sie Ihr neues Wissen weitergeben, zum Beispiel in unserer monatlichen „Lernrunde“ am Donnerstagnachmittag. Eine Pflicht dazu besteht aber nicht. Ihre Teilnahmebescheinigung laden Sie bitte im Portal hoch, damit sie in Ihre Personalakte aufgenommen wird."
+                "heading": "Weiterbildung",
+                "text": "Allen Beschäftigten steht pro Kalenderjahr ein persönliches Weiterbildungsbudget von 1.500 Euro sowie bis zu fünf Weiterbildungstage zur Verfügung. Das Budget kann für Seminare, Online-Kurse, Fachkonferenzen und Zertifizierungsprüfungen verwendet werden. Fachbücher und Software-Lizenzen für den privaten Gebrauch sind davon ausgenommen. Nicht genutzte Beträge verfallen am Jahresende und können nicht übertragen werden.\n\nVor der Anmeldung zu einer Maßnahme ist diese mit der Teamleitung abzustimmen. Anschließend ist der Antrag im Self-Service-Portal zu stellen; die Personalabteilung prüft ihn innerhalb von zehn Arbeitstagen. Eine verbindliche Anmeldung ist erst nach der Genehmigung zulässig. Kosten für Kurse, die ohne Genehmigung gebucht wurden, werden nicht übernommen. Die Kursgebühr wird vom Unternehmen direkt an den Anbieter überwiesen. Reise- und Übernachtungskosten sind nach der Veranstaltung über die reguläre Reisekostenabrechnung geltend zu machen.\n\nÜbersteigen die Kosten einer Maßnahme 1.000 Euro, wird vorab eine Rückzahlungsvereinbarung geschlossen. Scheiden Beschäftigte innerhalb von zwölf Monaten nach Abschluss der Weiterbildung auf eigenen Wunsch aus, sind die Kosten anteilig zu erstatten. Der Betrag verringert sich mit jedem vollen Monat der Betriebszugehörigkeit nach der Maßnahme.\n\nDie Weitergabe des erworbenen Wissens, etwa in der monatlichen „Lernrunde“, ist ausdrücklich erwünscht, jedoch nicht verpflichtend. Teilnahmebescheinigungen sind im Portal hochzuladen, damit sie in die Personalakte aufgenommen werden können."
               }
             ]
           },
@@ -161,81 +137,81 @@ window.DTB_TESTS.push({
             {
               "nr": 8,
               "type": "rf",
-              "text": "Wer nach einer Weiterbildung für über 1.000 Euro innerhalb eines Jahres selbst kündigt, muss einen Teil des Geldes zurückzahlen.",
+              "text": "Wer nach einem Kurs für 1.200 Euro im folgenden halben Jahr selbst kündigt, muss einen Teil der Kosten übernehmen.",
               "answer": true,
-              "explain": "Im Text steht: Bei Kosten über 1.000 Euro „müssen Sie einen Teil der Kosten zurückzahlen“, wenn Sie das Unternehmen innerhalb von zwölf Monaten auf eigenen Wunsch verlassen. Deshalb ist die Aussage richtig."
+              "explain": "Im Text steht: Bei Kosten über 1.000 Euro gibt es eine Rückzahlungsvereinbarung. Wer innerhalb von zwölf Monaten auf eigenen Wunsch ausscheidet, muss die Kosten anteilig erstatten. Die Aussage ist also richtig."
             },
             {
               "nr": 9,
               "type": "mc",
-              "text": "Wer an einer Weiterbildung teilnehmen möchte, ...",
+              "text": "Beschäftigte, die an einem Kurs teilnehmen möchten,",
               "options": {
-                "a": "darf sich erst nach der Genehmigung verbindlich anmelden.",
-                "b": "kann nicht genutztes Budget auch im nächsten Jahr verwenden.",
-                "c": "bezahlt die Kursgebühr zuerst selbst und bekommt sie später zurück."
+                "a": "dürfen ihn erst fest buchen, wenn der Antrag bewilligt ist.",
+                "b": "können nicht genutztes Budget ins nächste Jahr mitnehmen.",
+                "c": "zahlen die Kursgebühr zunächst selbst und reichen danach die Rechnung ein."
               },
               "answer": "a",
-              "explain": "Im Text steht: „Erst nach der Genehmigung dürfen Sie sich verbindlich anmelden.“ Die Kursgebühr zahlt die Firma direkt, und Restbudget verfällt. Deshalb ist a richtig."
+              "explain": "Im Text steht: Eine verbindliche Anmeldung ist erst nach der Genehmigung zulässig. Restbudget verfällt am Jahresende, und die Kursgebühr überweist das Unternehmen direkt. Deshalb ist a richtig."
             }
           ]
         }
       ]
     },
     "teil3": {
-      "situation": "Sie lesen in einem Forum, in dem Berufstätige Fragen zum Arbeitsleben stellen. Welche Antwort a-f passt zu welcher Frage 10-13? Für eine Frage gibt es keine passende Antwort. Markieren Sie dann ein x.",
-      "forumTitle": "Forum: Rat und Hilfe im Job",
+      "situation": "Sie lesen in einem Forum zum Arbeiten im Homeoffice Fragen und Antworten. Welche Antwort a-f passt zu welcher Frage 10-13? Für eine Frage gibt es keine passende Antwort. Markieren Sie dann x.",
+      "forumTitle": "Forum: Mobiles Arbeiten - eure Erfahrungen",
       "questions": [
         {
           "nr": 10,
-          "author": "Tobias",
-          "text": "Hallo zusammen, ich arbeite seit zwei Monaten als Softwaretester in einer kleinen Firma und bin noch in der Probezeit. Jetzt hat mein Chef gesagt, dass ich nächsten Samstag und Sonntag arbeiten soll, weil ein wichtiges Release fertig werden muss. Ich hatte aber schon etwas mit Freunden geplant. Muss ich da wirklich kommen? Und kann ich in der Probezeit überhaupt Nein sagen, ohne Probleme zu bekommen?"
+          "author": "Niklas",
+          "text": "Ich arbeite drei Tage pro Woche zu Hause. Mein Laptop von der Firma ist alt, und die Entwicklungsumgebung stürzt dauernd ab. Privat habe ich einen schnellen Rechner. Spricht etwas dagegen, wenn ich einfach mit dem arbeite? Meinem Chef wäre das vermutlich egal."
         },
         {
           "nr": 11,
-          "author": "Miriam",
-          "text": "Hallo, ich brauche dringend einen Rat. Mein Urlaub für Ende Mai ist seit Januar genehmigt, und ich habe schon eine Reise nach Portugal gebucht. Jetzt ist ein Kollege für längere Zeit krank geworden, und meine Chefin möchte, dass ich meinen Urlaub in den Herbst verschiebe. Darf sie das einfach verlangen? Und wenn ich die Reise stornieren muss: Wer bezahlt dann die Stornokosten?"
+          "author": "Doreen",
+          "text": "Letzte Woche war ich im Homeoffice und bin auf dem Weg vom Schreibtisch in die Küche auf der Treppe gestürzt. Ich wollte mir nur einen Kaffee holen. Jetzt ist mein Handgelenk gebrochen. Bin ich in so einem Fall eigentlich über die Firma versichert?"
         },
         {
           "nr": 12,
           "author": "Svenja",
-          "text": "Hallo, ich arbeite als Sachbearbeiterin in einer IT-Firma und möchte mich zur Datenbankadministratorin weiterbilden. Ich habe einen passenden Kurs gefunden, aber er findet eine Woche lang tagsüber statt. Abends geht bei mir nicht, weil ich zwei kleine Kinder habe. Die Kursgebühr würde ich selbst bezahlen, mir geht es nur um die Zeit. Gibt es eine Möglichkeit, dafür von der Arbeit freigestellt zu werden?"
+          "text": "Seit Kurzem verlangt unser Teamleiter, dass wir im Homeoffice den ganzen Tag die Kamera anlassen. Er möchte sehen, ob wir wirklich am Platz sitzen. Ich finde das sehr unangenehm und fühle mich beobachtet. Darf er das einfach so anordnen?"
         },
         {
           "nr": 13,
           "author": "Arda",
-          "text": "Ich habe meine Stelle gekündigt und gestern mein Arbeitszeugnis bekommen. Auf den ersten Blick klingt alles freundlich. Ein Bekannter meinte aber, dass ein Satz wie „Er hat sich stets bemüht, die Aufgaben zu erledigen“ eigentlich negativ ist. Jetzt bin ich unsicher. Woran erkenne ich, ob mein Zeugnis wirklich gut ist? Und kann ich etwas tun, wenn es schlechter ist, als ich dachte?"
+          "text": "Seit ich fast nur noch zu Hause arbeite, sind meine Strom- und Heizkosten deutlich gestiegen. Mein Arbeitgeber beteiligt sich daran nicht. Lohnt es sich, diese Kosten in der Steuererklärung anzugeben? Und brauche ich dafür ein eigenes Arbeitszimmer?"
         }
       ],
       "posts": [
         {
           "key": "a",
-          "author": "Matthias",
-          "text": "Auch in der Probezeit gilt dein Arbeitsvertrag. Schau nach, ob darin etwas über Wochenendarbeit oder Überstunden steht. Ist das nicht geregelt, darf dein Chef Arbeit am Wochenende eigentlich nur in echten Notfällen verlangen. Trotzdem würde ich nicht einfach ablehnen, denn in der Probezeit kann man ohne Angabe von Gründen gekündigt werden. Sprich lieber offen mit ihm und schlag zum Beispiel vor, nur am Samstag zu arbeiten."
+          "author": "Mirko",
+          "text": "Schau mal in die IT-Richtlinie eures Unternehmens, die hast du bestimmt beim Start unterschrieben. Fast überall ist es verboten, Kundendaten oder Quellcode auf eigenen Geräten zu speichern. Wenn da etwas verloren geht, haftest im schlimmsten Fall du. Fordere lieber ein neues Notebook an."
         },
         {
           "key": "b",
           "author": "Renate",
-          "text": "Bevor du eine teure Fortbildung machst, die der Arbeitgeber bezahlt, solltest du die Vereinbarung genau lesen. Oft steht darin, dass man einen Teil der Kosten zurückzahlen muss, wenn man die Firma innerhalb von zwei oder drei Jahren verlässt. Bei mir war das genauso: Als ich ein gutes Jobangebot bekommen habe, musste ich fast 2.000 Euro zurückzahlen."
+          "text": "Einen gesetzlichen Anspruch auf Homeoffice gibt es bei uns nicht. Bei meinem Arbeitgeber darf man zwei Tage pro Woche zu Hause arbeiten, mit dem Laptop von der Firma. Wer mehr möchte, muss mit dem Teamleiter sprechen. Bei mir hat das ohne Probleme geklappt."
         },
         {
           "key": "c",
-          "author": "Oliver",
-          "text": "Das klingt nach einem Fall für den Bildungsurlaub. In fast allen Bundesländern gibt es dafür ein Gesetz. Meistens hat man pro Jahr Anspruch auf fünf Arbeitstage, an denen man für eine Weiterbildung bezahlt freigestellt wird. Wichtig ist aber, dass der Kurs offiziell als Bildungsurlaub anerkannt ist. Frag am besten beim Anbieter nach und stell den Antrag rechtzeitig, oft sechs Wochen vorher."
+          "author": "Fabian",
+          "text": "Eine dauerhafte Videoüberwachung von Beschäftigten ist nach dem Datenschutz nicht zulässig. In Besprechungen darf ein Vorgesetzter natürlich fordern, dass man sich zeigt. Für jede technische Kontrolle der Leistung braucht es aber die Zustimmung des Betriebsrats. Sprich den doch mal an."
         },
         {
           "key": "d",
-          "author": "Jana",
-          "text": "Wer im Urlaub krank wird, sollte sich sofort beim Arbeitgeber melden und zum Arzt gehen. Mit einer ärztlichen Bescheinigung werden die Krankheitstage nicht als Urlaub gezählt. Man bekommt diese Tage also später zurück. Aber Achtung: Man darf den Urlaub nicht einfach selbst um diese Tage verlängern. Die zusätzlichen freien Tage muss man ganz normal neu beantragen."
+          "author": "Henrike",
+          "text": "Wer auf dem direkten Weg zur Firma oder zurück verunglückt, ist über die Berufsgenossenschaft versichert. Bei mir war das so, als ich im Winter mit dem Fahrrad gestürzt bin. Wichtig: Wer unterwegs einen Umweg zum Einkaufen macht, verliert den Schutz. Meldet den Unfall also sofort."
         },
         {
           "key": "e",
           "author": "Bernd",
-          "text": "Leider hat dein Bekannter recht. Arbeitszeugnisse sind in Deutschland oft in einer Art Geheimsprache geschrieben. „Stets bemüht“ bedeutet, dass jemand die Erwartungen nicht erfüllt hat. Ein sehr gutes Zeugnis erkennt man an Formulierungen wie „stets zu unserer vollsten Zufriedenheit“. Lass dein Zeugnis am besten von einer Fachanwältin oder deiner Gewerkschaft prüfen. Du hast nämlich Anspruch auf ein wohlwollendes Zeugnis und kannst eine Korrektur verlangen."
+          "text": "Das Finanzamt erkennt pro Tag am heimischen Schreibtisch sechs Euro an, höchstens 1.260 Euro im Jahr. Ein separater Raum ist dafür nicht nötig, der Küchentisch reicht. Notiere dir am besten in einem Kalender, an welchen Tagen du nicht ins Büro gefahren bist."
         },
         {
           "key": "f",
-          "author": "Heike",
-          "text": "Mein Tipp an alle: Bittet regelmäßig um ein Zwischenzeugnis, zum Beispiel wenn eure Führungskraft wechselt oder wenn ihr eine neue Aufgabe übernehmt. Dann habt ihr bei einer späteren Bewerbung schon ein aktuelles Dokument in der Hand. Außerdem merkt man so früh, wie die Firma die eigene Arbeit bewertet, und kann rechtzeitig mit der Chefin darüber sprechen."
+          "author": "Malin",
+          "text": "Bei uns zahlt der Arbeitgeber jedem 30 Euro im Monat für Strom- und Heizkosten, wenn man überwiegend zu Hause arbeitet. Das Geld kommt einfach mit dem Gehalt. Fragt doch mal nach, ob es so etwas bei euch auch gibt. Viele Firmen machen das inzwischen."
         }
       ],
       "answers": {
@@ -245,58 +221,62 @@ window.DTB_TESTS.push({
         "13": "e"
       },
       "explain": {
-        "10": "Matthias (a) schreibt über Wochenendarbeit in der Probezeit und rät zu einem offenen Gespräch mit dem Chef.",
-        "11": "Miriam fragt, ob ein genehmigter Urlaub verschoben werden muss und wer die Stornokosten zahlt. Jana (d) schreibt nur über Krankheit im Urlaub. Keine Antwort passt, also x.",
-        "12": "Oliver (c) erklärt den Bildungsurlaub: bezahlte Freistellung für eine Weiterbildung. Renate (b) schreibt über Rückzahlung, aber Svenja zahlt den Kurs selbst.",
-        "13": "Bernd (e) erklärt, was „stets bemüht“ bedeutet, und sagt, dass man eine Korrektur verlangen kann. Heike (f) schreibt nur über Zwischenzeugnisse."
+        "10": "Mirko schreibt: Fast überall ist es verboten, Firmendaten auf eigenen Geräten zu speichern, man soll in die IT-Richtlinie schauen. Das passt zu Niklas' Frage nach seinem privaten Rechner. Deshalb passt a.",
+        "11": "Keine Antwort passt. Henrike (d) schreibt auch über einen Sturz und die Versicherung, aber nur über den Weg zur Firma. Doreen ist zu Hause im Homeoffice gestürzt. Deshalb x.",
+        "12": "Fabian schreibt: Eine dauerhafte Videoüberwachung ist nicht zulässig, nur in Besprechungen darf man das Bild verlangen. Deshalb passt c.",
+        "13": "Bernd schreibt: Das Finanzamt erkennt sechs Euro pro Tag am Schreibtisch zu Hause an, ein eigener Raum ist nicht nötig. Das beantwortet beide Fragen von Arda. Deshalb passt e."
       }
     },
     "teil4": {
-      "situation": "Sie arbeiten neu bei der Datenwerk Solutions GmbH. Lesen Sie die interne Richtlinie zu Datenschutz und IT-Sicherheit und lösen Sie die Aufgaben 14-18.",
+      "situation": "Sie arbeiten in einem Softwareunternehmen im Projekt „Kundenportal 3.0“. Sie lesen das Protokoll des letzten Projektmeetings. Welche Lösung (a, b oder c) passt am besten?",
       "doc": {
-        "title": "Richtlinie zu Datenschutz und IT-Sicherheit",
+        "title": "Protokoll des Projektmeetings „Kundenportal 3.0“",
         "meta": [
           [
-            "Gültig ab",
-            "1. Januar"
+            "Datum",
+            "9. Oktober, 10:00-11:30 Uhr"
           ],
           [
-            "Version",
-            "3.2"
+            "Ort",
+            "Raum „Turing“ und Videokonferenz"
           ],
           [
-            "Verantwortlich",
-            "Henrik Albers, IT-Sicherheitsbeauftragter"
+            "Protokoll",
+            "JM"
+          ],
+          [
+            "Anwesend",
+            "Stefanie Rauch (SR, Projektleitung), Jonas Meier (JM, Backend-Entwicklung), Aylin Demirci (AD, Frontend-Entwicklung), Patrick Lorenz (PL, Qualitätssicherung), Nina Hagedorn (NH, UX-Design), Oliver Brandt (OB, IT-Betrieb), Katrin Vogel (KV, Kundensupport)"
+          ],
+          [
+            "Entschuldigt",
+            "Marco Weiß (MW, Vertrieb)"
           ]
         ],
         "sections": [
           {
-            "heading": "§ 1 Geltungsbereich",
-            "text": "Diese Richtlinie gilt für alle Beschäftigten der Datenwerk Solutions GmbH, auch für Auszubildende, Praktikantinnen und Praktikanten sowie für externe Dienstleister, die Zugang zu unseren Systemen haben. Sie gilt unabhängig davon, ob Sie im Büro, im Homeoffice oder unterwegs arbeiten."
+            "heading": "TOP 1: Begrüßung und Genehmigung des letzten Protokolls",
+            "text": "SR begrüßt die Teilnehmenden, drei davon sind per Video zugeschaltet. Das Protokoll vom 25. September wird ohne Änderungen genehmigt. Auf Wunsch von KV wird ein zusätzlicher Punkt zum Ticketsystem als TOP 5 in die Tagesordnung aufgenommen."
           },
           {
-            "heading": "§ 2 Passwörter und Anmeldung",
-            "text": "Passwörter müssen mindestens 14 Zeichen lang sein. Einen regelmäßigen Passwortwechsel verlangen wir nicht mehr, da alle Konten zusätzlich durch eine Zwei-Faktor-Anmeldung geschützt sind. Ein neues Passwort ist nur dann nötig, wenn der Verdacht besteht, dass eine andere Person es kennt. Für die Verwaltung Ihrer Passwörter verwenden Sie ausschließlich den Passwortmanager der Firma. Passwörter dürfen weder notiert noch weitergegeben werden, auch nicht an Vorgesetzte. Der IT-Support wird Sie niemals nach Ihrem Passwort fragen."
+            "heading": "TOP 2: Release-Termin",
+            "text": "SR informiert, dass der geplante Release am 3. November nicht zu halten ist. Grund sind Verzögerungen bei der Schnittstelle zum Abrechnungssystem eines externen Partners. JM bestätigt, dass die Schnittstelle erst Mitte November vollständig getestet werden kann. Beschluss: Die neue Version wird am 1. Dezember veröffentlicht. Ein früherer Teil-Release ohne Abrechnungsfunktion wurde diskutiert, aber abgelehnt, weil die Kundinnen und Kunden sonst zweimal umstellen müssten. SR informiert die Geschäftsführung und MW über den neuen Termin. PL weist darauf hin, dass durch die Verschiebung auch die Schulungen für die Kundinnen und Kunden neu geplant werden müssen. Die Abstimmung der neuen Schulungstermine übernimmt KV."
           },
           {
-            "heading": "§ 3 Dienstliche Geräte",
-            "text": "Dienstliche Laptops und Smartphones sind für die berufliche Nutzung bestimmt. Eine private Nutzung in geringem Umfang, zum Beispiel eine kurze Recherche in der Pause, ist erlaubt. Private Software darf jedoch nicht installiert werden. Wenn Sie Ihren Arbeitsplatz verlassen, sperren Sie bitte den Bildschirm, auch bei kurzen Unterbrechungen. Private USB-Sticks und externe Festplatten dürfen nicht an Firmengeräte angeschlossen werden. Für den Austausch von Dateien nutzen Sie bitte den Cloudspeicher der Firma."
+            "heading": "TOP 3: Ergebnisse des Beta-Tests",
+            "text": "PL und NH stellen die Ergebnisse des Beta-Tests mit 40 Testpersonen vor. Insgesamt war die Rückmeldung positiv, besonders zur neuen Terminübersicht. Kritik gab es an der Lesbarkeit: Mehrere Testpersonen mit Sehbehinderung konnten die hellgraue Schrift auf weißem Hintergrund kaum erkennen. Außerdem lassen sich einige Schaltflächen mit Screenreadern nicht bedienen. NH überarbeitet bis zum 24. Oktober Farben und Kontraste. AD passt danach die Schaltflächen an. Zusätzlich wird ein externer Test der Barrierefreiheit beauftragt; das Angebot dafür holt PL ein. Die Testpersonen wünschen sich außerdem eine Erinnerung per SMS vor ihren Terminen. Diese Funktion wird erst in einer späteren Version umgesetzt."
           },
           {
-            "heading": "§ 4 Personenbezogene Daten",
-            "text": "Daten von Kundinnen, Kunden und Beschäftigten dürfen nur verarbeitet werden, soweit es für die jeweilige Aufgabe erforderlich ist. Für Tests in der Softwareentwicklung dürfen grundsätzlich keine echten Kundendaten verwendet werden. Stattdessen sind anonymisierte oder künstlich erzeugte Testdaten zu nutzen. Ausnahmen kann nur der Datenschutzbeauftragte genehmigen, und zwar schriftlich und zeitlich begrenzt. Personenbezogene Daten dürfen an externe Empfänger nur verschlüsselt per E-Mail gesendet werden."
+            "heading": "TOP 4: Rufbereitschaft nach dem Release",
+            "text": "OB erläutert, dass in den ersten vier Wochen nach dem Release mit mehr Störungen zu rechnen ist. Für diese Zeit wird deshalb eine Rufbereitschaft am Wochenende eingerichtet, jeweils samstags und sonntags von 8 bis 20 Uhr. Eingeteilt werden alle Entwicklerinnen und Entwickler sowie OB selbst, jede Person höchstens an zwei Wochenenden. Ein Wochenende in Bereitschaft wird mit einem freien Tag ausgeglichen; ein tatsächlicher Einsatz wird zusätzlich als Arbeitszeit erfasst. JM und AD weisen darauf hin, dass sie über Weihnachten Urlaub beantragt haben. OB berücksichtigt das und verschickt den Plan bis Mitte November."
           },
           {
-            "heading": "§ 5 Arbeiten außerhalb des Büros",
-            "text": "Im Homeoffice und auf Reisen verbinden Sie sich mit dem Firmennetz nur über das VPN. Öffentliche WLAN-Netze, etwa in Cafés, Zügen oder Hotels, dürfen Sie nur mit aktivem VPN nutzen. Bei Telefonaten und Videokonferenzen in öffentlichen Räumen sprechen Sie bitte nicht über vertrauliche Inhalte. Eine Blickschutzfolie für den Bildschirm erhalten Sie auf Wunsch bei der IT. Ausgedruckte Unterlagen mit personenbezogenen Daten entsorgen Sie bitte im Büro in den Datenschutzbehältern, nicht im Hausmüll."
+            "heading": "TOP 5: Neues Ticketsystem im Support",
+            "text": "KV berichtet, dass der Kundensupport ab Januar ein neues Ticketsystem nutzt. Kundinnen und Kunden können Fehler dann direkt im Portal melden, und die Meldungen landen automatisch beim zuständigen Team. Bisher wurden Fehlermeldungen per E-Mail weitergeleitet, was oft zu Verzögerungen geführt hat. Die Entwicklung soll Fehler künftig nur noch im Ticketsystem bearbeiten. Ob die Entwicklerinnen und Entwickler dort auch Zugriff auf Kundendaten bekommen, entscheidet die Datenschutzbeauftragte. Bis zu dieser Entscheidung wird die Frage zurückgestellt. KV bietet an, im Dezember eine einstündige Einführung in das neue System für die Entwicklung durchzuführen."
           },
           {
-            "heading": "§ 6 Sicherheitsvorfälle",
-            "text": "Verdächtige E-Mails, verlorene Geräte oder einen möglichen Angriff melden Sie bitte sofort, spätestens aber innerhalb von zwei Stunden, an die IT-Hotline (Durchwahl 999). Die Hotline ist rund um die Uhr erreichbar, also auch abends und am Wochenende. Wer versehentlich auf einen Link in einer Phishing-Mail geklickt hat, muss keine Konsequenzen befürchten, wenn er es sofort meldet. Versuchen Sie nicht, das Problem selbst zu lösen. Schalten Sie das Gerät nicht aus, trennen Sie es aber vom Netz."
-          },
-          {
-            "heading": "§ 7 Schulung und Verstöße",
-            "text": "Alle Beschäftigten nehmen einmal im Jahr an einer Online-Schulung zur IT-Sicherheit teil. Verstöße gegen diese Richtlinie können arbeitsrechtliche Folgen haben."
+            "heading": "TOP 6: Sonstiges",
+            "text": "AD fragt, ob sie im Februar an einer Entwicklerkonferenz in Hamburg teilnehmen kann. SR unterstützt den Wunsch, die Kosten muss aber die Abteilungsleitung genehmigen. OB informiert, dass die Testserver am 18. Oktober in ein neues Rechenzentrum umziehen und an diesem Tag nicht erreichbar sind. SR erinnert daran, dass die Arbeitszeiten für das Projekt ab sofort täglich im System erfasst werden müssen und nicht erst am Monatsende. Die nächste Projektsitzung findet am 23. Oktober statt."
           }
         ]
       },
@@ -304,122 +284,123 @@ window.DTB_TESTS.push({
         {
           "nr": 14,
           "type": "mc",
-          "text": "Was gilt für Passwörter?",
+          "text": "Die neue Version des Kundenportals ...",
           "options": {
-            "a": "Man muss sie alle drei Monate ändern.",
-            "b": "Man muss sie nur ändern, wenn der Verdacht besteht, dass jemand sie kennt.",
-            "c": "Man darf sie in Ausnahmefällen dem IT-Support nennen."
+            "a": "wird wie geplant am 3. November veröffentlicht.",
+            "b": "erscheint zunächst ohne Abrechnungsfunktion.",
+            "c": "kommt rund vier Wochen später heraus als ursprünglich vorgesehen."
           },
-          "answer": "b",
-          "explain": "In § 2 steht: „Ein neues Passwort ist nur dann nötig, wenn der Verdacht besteht, dass eine andere Person es kennt.“ Der IT-Support fragt nie nach dem Passwort. Deshalb ist b richtig."
+          "answer": "c",
+          "explain": "Unter TOP 2 steht: Der Release am 3. November ist „nicht zu halten“, die Version wird „am 1. Dezember veröffentlicht“. Ein Teil-Release ohne Abrechnung wurde abgelehnt. Deshalb ist c richtig."
         },
         {
           "nr": 15,
           "type": "mc",
-          "text": "Dienstliche Geräte ...",
+          "text": "Frau Hagedorn ...",
           "options": {
-            "a": "müssen auch bei einer kurzen Abwesenheit gesperrt werden.",
-            "b": "dürfen überhaupt nicht privat genutzt werden.",
-            "c": "dürfen mit privaten USB-Sticks verbunden werden, wenn diese geprüft wurden."
+            "a": "holt ein Angebot für einen externen Test ein.",
+            "b": "soll dafür sorgen, dass die Texte besser zu sehen sind.",
+            "c": "passt die Schaltflächen für Screenreader an."
           },
-          "answer": "a",
-          "explain": "In § 3 steht: „Wenn Sie Ihren Arbeitsplatz verlassen, sperren Sie bitte den Bildschirm, auch bei kurzen Unterbrechungen.“ Private Nutzung in geringem Umfang ist erlaubt, private USB-Sticks nie. Deshalb ist a richtig."
+          "answer": "b",
+          "explain": "Frau Hagedorn ist laut Teilnehmerliste NH. Unter TOP 3 steht: „NH überarbeitet bis zum 24. Oktober Farben und Kontraste.“ Das Angebot holt PL ein, die Schaltflächen ändert AD. Deshalb ist b richtig."
         },
         {
           "nr": 16,
           "type": "mc",
-          "text": "Für Softwaretests ...",
+          "text": "Für die Rufbereitschaft am Wochenende ...",
           "options": {
-            "a": "braucht man immer eine Genehmigung des Datenschutzbeauftragten.",
-            "b": "dürfen echte Kundendaten verwendet werden, wenn die Teamleitung zustimmt.",
-            "c": "sollen normalerweise anonymisierte oder künstliche Daten genutzt werden."
+            "a": "muss jede Entwicklerin und jeder Entwickler zwei Wochenenden übernehmen.",
+            "b": "wird nur ein tatsächlicher Einsatz als Arbeitszeit ausgeglichen.",
+            "c": "bekommen die eingeteilten Personen später einen zusätzlichen Ruhetag."
           },
           "answer": "c",
-          "explain": "In § 4 steht: „Stattdessen sind anonymisierte oder künstlich erzeugte Testdaten zu nutzen.“ Eine Genehmigung braucht man nur für Ausnahmen. Deshalb ist c richtig."
+          "explain": "Unter TOP 4 steht: „Ein Wochenende in Bereitschaft wird mit einem freien Tag ausgeglichen.“ Zwei Wochenenden sind die Höchstzahl, nicht die Pflicht. Deshalb ist c richtig."
         },
         {
           "nr": 17,
           "type": "mc",
-          "text": "Wer in einem Café arbeitet, ...",
+          "text": "Frau Vogel ...",
           "options": {
-            "a": "darf dort keine Videokonferenzen führen.",
-            "b": "darf das öffentliche WLAN nur zusammen mit dem VPN benutzen.",
-            "c": "muss eine Blickschutzfolie für den Bildschirm verwenden."
+            "a": "kündigt an, dass Fehlermeldungen bald auf anderem Weg ankommen.",
+            "b": "entscheidet über den Zugriff der Entwicklung auf Kundendaten.",
+            "c": "leitet Fehlermeldungen in Zukunft per E-Mail weiter."
           },
-          "answer": "b",
-          "explain": "In § 5 steht: „Öffentliche WLAN-Netze, etwa in Cafés ... dürfen Sie nur mit aktivem VPN nutzen.“ Die Folie gibt es nur auf Wunsch, und Videokonferenzen sind ohne vertrauliche Inhalte erlaubt. Deshalb ist b richtig."
+          "answer": "a",
+          "explain": "Frau Vogel ist laut Teilnehmerliste KV. Unter TOP 5 steht: „KV berichtet, dass der Kundensupport ab Januar ein neues Ticketsystem nutzt.“ Über die Kundendaten entscheidet die Datenschutzbeauftragte. Deshalb ist a richtig."
         },
         {
           "nr": 18,
           "type": "mc",
-          "text": "Wer auf einen Link in einer Phishing-Mail geklickt hat, ...",
+          "text": "Am 18. Oktober ...",
           "options": {
-            "a": "muss mit arbeitsrechtlichen Folgen rechnen.",
-            "b": "sollte den Laptop sofort ausschalten.",
-            "c": "sollte das sofort melden, auch am Abend."
+            "a": "fährt Frau Demirci zu einer Konferenz nach Hamburg.",
+            "b": "kann die Testumgebung nicht genutzt werden.",
+            "c": "findet die nächste Projektsitzung statt."
           },
-          "answer": "c",
-          "explain": "In § 6 steht, dass man Vorfälle sofort meldet und die Hotline „auch abends und am Wochenende“ erreichbar ist. Das Gerät soll man nicht ausschalten, und bei sofortiger Meldung gibt es keine Konsequenzen. Deshalb ist c richtig."
+          "answer": "b",
+          "explain": "Unter TOP 6 steht: Die Testserver ziehen „am 18. Oktober“ um und sind „an diesem Tag nicht erreichbar“. Die Konferenz ist im Februar, die nächste Sitzung am 23. Oktober. Deshalb ist b richtig."
         }
       ]
     }
   },
   "lesenSchreiben": {
-    "situation": "Sie arbeiten im Kundensupport der Datenwerk Solutions GmbH. Ihre Teamleiterin leitet Ihnen diese E-Mail weiter und bittet Sie zu antworten.",
+    "situation": "Sie arbeiten im Kundensupport der Datenwerk Solutions GmbH. Ihre Teamleiterin leitet Ihnen eine Beschwerde weiter und bittet Sie, dem Kunden zu antworten.",
     "forward": {
       "from": "Nadine Kowalski (Teamleitung Kundensupport)",
-      "subject": "FW: Probleme nach dem Update von KanzleiPlan 4.0",
-      "body": "Hallo,\n\nbitte antworten Sie Herrn Engelke heute noch.\n\n- Entschuldigen Sie sich bitte dafür, dass wir das Update nicht angekündigt haben.\n- Die Termine können wir aus der Datensicherung von Freitag wiederherstellen. Schlagen Sie dafür bitte einen Termin für die Fernwartung vor.\n- Die Schulung bieten wir kostenlos an, aber nur online (ca. 2 Stunden).\n\nDanke!\nNadine Kowalski"
+      "subject": "FW: Probleme mit FahrPlan Online seit dem letzten Update",
+      "body": "Hallo,\n\nbitte entschuldigen Sie sich bei Herrn Aksoy für die Probleme und dafür, dass ihn niemand zurückgerufen hat. Die Ursache ist ein Fehler im letzten Update, den unsere Entwickler bis zum 15. Mai korrigieren. Eine kostenlose Schulung vor Ort können wir leider nicht anbieten, weil sie nicht zu seinem Vertrag gehört. Sagen Sie ihm bitte freundlich, dass ein solcher Termin 290 Euro kostet.\n\nDanke!\nNadine Kowalski"
     },
     "original": {
-      "from": "Ralf Engelke, Steuerkanzlei Engelke & Partner",
+      "from": "Ömer Aksoy, Fahrschule Aksoy",
       "to": "Kundensupport, Datenwerk Solutions GmbH",
-      "subject": "Probleme nach dem Update von KanzleiPlan 4.0",
-      "body": "Sehr geehrte Damen und Herren,\n\nseit Ihrem Update auf Version 4.0 am vergangenen Wochenende haben wir mit Ihrer Software KanzleiPlan erhebliche Schwierigkeiten. Die Terminübersicht lädt sehr langsam, und zweimal sind bereits eingetragene Mandantentermine einfach verschwunden. Da wir gerade mitten in den Jahresabschlüssen stecken, ist das für uns besonders ärgerlich.\n\nAußerdem wurde die Menüführung komplett verändert. Meine Mitarbeiterinnen finden wichtige Funktionen nicht mehr, zum Beispiel den Export der Arbeitszeiten. Über diese Änderungen wurden wir vorher leider nicht informiert. In unserem Wartungsvertrag ist aber festgelegt, dass größere Updates mindestens zwei Wochen vorher angekündigt werden.\n\nIch bitte Sie daher, die verschwundenen Termine wiederherzustellen, sofern das möglich ist. Außerdem wünschen wir uns eine kurze Schulung zur neuen Version für unser Team von sechs Personen, am liebsten bei uns vor Ort in der Kanzlei. Bitte teilen Sie mir mit, ob und wann das möglich ist und ob dafür zusätzliche Kosten entstehen.\n\nIch erwarte Ihre Antwort bis spätestens Freitag.\n\nMit freundlichen Grüßen\nRalf Engelke"
+      "subject": "Probleme mit FahrPlan Online seit dem letzten Update",
+      "body": "Sehr geehrte Damen und Herren,\n\nseit dem Update am vergangenen Montag funktioniert Ihr Buchungsprogramm FahrPlan Online in unserer Fahrschule nicht mehr richtig.\n\nEinige Fahrstunden erscheinen im Kalender doppelt, andere sind ganz verschwunden. Außerdem bekommen unsere Fahrschüler keine Erinnerung per SMS mehr. Diese Woche sind deshalb vier Schüler nicht zu ihrer Fahrstunde gekommen, und unsere Fahrlehrer haben umsonst gewartet. Ich habe zweimal bei Ihrer Hotline angerufen und um Rückruf gebeten, aber bis heute hat sich niemand gemeldet.\n\nIch erwarte, dass die Fehler bis Ende der Woche behoben werden. Außerdem bitte ich Sie, unsere sechs Fahrlehrer kostenlos bei uns vor Ort in der neuen Version zu schulen. Schließlich war das Update nicht unsere Idee.\n\nMit freundlichen Grüßen\nÖmer Aksoy\nInhaber, Fahrschule Aksoy"
     },
     "tasks": [
       {
         "nr": 19,
         "type": "mc",
-        "text": "Herr Engelke beschwert sich unter anderem darüber, dass ...",
+        "text": "Herr Aksoy beschwert sich unter anderem darüber, dass …",
         "options": {
-          "a": "seine Mitarbeiterinnen keine Arbeitszeiten mehr eintragen können.",
-          "b": "die neue Version zusätzliche Kosten verursacht.",
-          "c": "die Firma das Update nicht vorher angekündigt hat."
+          "a": "seine Fahrlehrer die neue Version nicht bedienen können.",
+          "b": "seine Fahrschüler zu viele SMS bekommen.",
+          "c": "der Support sich trotz seiner Bitte nicht bei ihm gemeldet hat."
         },
         "answer": "c",
-        "explain": "Herr Engelke schreibt: „Über diese Änderungen wurden wir vorher leider nicht informiert.“ Laut Vertrag müssen Updates zwei Wochen vorher angekündigt werden. Deshalb ist c richtig."
+        "explain": "Herr Aksoy schreibt: „Ich habe zweimal bei Ihrer Hotline angerufen und um Rückruf gebeten, aber bis heute hat sich niemand gemeldet.“ Die SMS kommen gar nicht mehr, und über die Bedienung durch die Fahrlehrer klagt er nicht."
       },
       {
         "nr": 20,
         "type": "mc",
-        "text": "Herr Engelke wünscht sich ...",
+        "text": "Die Firma Datenwerk …",
         "options": {
-          "a": "die Kündigung des Wartungsvertrags.",
-          "b": "eine Schulung für sein Team in der Kanzlei.",
-          "c": "die Rückkehr zur alten Version der Software."
+          "a": "schult die Fahrlehrer kostenlos in der neuen Version.",
+          "b": "bietet die gewünschte Schulung nur gegen Bezahlung an.",
+          "c": "verschiebt das Update auf den 15. Mai."
         },
         "answer": "b",
-        "explain": "Er schreibt: „... wünschen wir uns eine kurze Schulung ... am liebsten bei uns vor Ort in der Kanzlei.“ Deshalb ist b richtig."
+        "explain": "In der Notiz der Teamleiterin steht: Eine kostenlose Schulung vor Ort können wir nicht anbieten, ein solcher Termin kostet 290 Euro. Am 15. Mai wird nur der Fehler korrigiert."
       }
     ],
     "writing": {
       "nr": 21,
-      "task": "Schreiben Sie eine E-Mail an Herrn Engelke. Setzen Sie alle Punkte Ihrer Teamleiterin um. Achten Sie auf angemessene Sprache (Anrede, Höflichkeit, formelle Sprache).",
+      "task": "Schreiben Sie eine E-Mail an Herrn Aksoy. Setzen Sie alle Punkte Ihrer Teamleiterin um. Achten Sie auf angemessene Sprache (Anrede, Höflichkeit, formelle Sprache).",
       "points": [
-        "sich für die fehlende Ankündigung des Updates entschuldigen",
-        "Wiederherstellung der Termine aus der Datensicherung: Termin für die Fernwartung vorschlagen",
-        "kostenlose Schulung anbieten, aber nur online (ca. 2 Stunden)"
+        "sich für die Probleme und den fehlenden Rückruf entschuldigen",
+        "Ursache nennen: Fehler im letzten Update; Korrektur bis 15. Mai",
+        "kostenlose Schulung vor Ort freundlich ablehnen (nicht Teil des Vertrags)",
+        "Preis nennen: Schulung vor Ort kostet 290 Euro"
       ],
       "checklist": [
         "Betreff und passende Anrede",
-        "Dank für die E-Mail und Bezug auf das Problem",
-        "Entschuldigung für die fehlende Ankündigung",
-        "konkreter Terminvorschlag für die Fernwartung",
-        "Schulung: kostenlos, nur online, ca. 2 Stunden, Grund oder Bitte um Rückmeldung",
+        "Entschuldigung für die Fehler und den fehlenden Rückruf",
+        "Ursache (Update) und Termin für die Korrektur (15. Mai)",
+        "höfliche Absage: keine kostenlose Schulung, Preis 290 Euro",
+        "Nur die Punkte der Teamleitung umsetzen, nichts dazu erfinden (zum Beispiel keinen Rabatt, wenn er nicht genannt ist)",
         "Grußformel"
       ],
-      "modelAnswer": "Betreff: AW: Probleme nach dem Update von KanzleiPlan 4.0\n\nSehr geehrter Herr Engelke,\n\nvielen Dank für Ihre E-Mail. Es tut uns sehr leid, dass Sie und Ihr Team seit dem Update auf Version 4.0 Probleme mit KanzleiPlan haben. Besonders ärgerlich ist, dass wir Sie nicht rechtzeitig über das Update informiert haben. Dafür möchte ich mich im Namen unseres Teams entschuldigen. Wir werden in Zukunft darauf achten, dass größere Updates wie vereinbart zwei Wochen vorher angekündigt werden.\n\nIhre verschwundenen Termine können wir aus unserer Datensicherung von Freitag wiederherstellen. Dazu muss sich unser Techniker per Fernwartung mit Ihrem System verbinden. Ich schlage Ihnen dafür Donnerstag um 8 Uhr vor, also noch vor Ihrem Arbeitsbeginn. Würde Ihnen dieser Termin passen?\n\nGern bieten wir Ihrem Team auch eine Schulung zur neuen Version an. Diese Schulung ist für Sie selbstverständlich kostenlos. Allerdings können wir sie nur online durchführen. Sie dauert etwa zwei Stunden, und alle sechs Personen können von ihrem Arbeitsplatz aus teilnehmen. Bitte nennen Sie mir zwei oder drei Termine, die Ihnen passen.\n\nFür Rückfragen stehe ich Ihnen jederzeit gern zur Verfügung.\n\nMit freundlichen Grüßen\nMaria Schuster\nKundensupport, Datenwerk Solutions GmbH"
+      "modelAnswer": "Betreff: Ihre Probleme mit FahrPlan Online\n\nSehr geehrter Herr Aksoy,\n\nvielen Dank für Ihre Nachricht. Es tut uns sehr leid, dass FahrPlan Online seit dem Update nicht richtig funktioniert. Ebenso entschuldige ich mich dafür, dass Sie trotz Ihrer Anrufe keinen Rückruf bekommen haben.\n\nWir haben die Ursache inzwischen gefunden: Im letzten Update gibt es einen Fehler, der den Kalender und die SMS-Erinnerungen betrifft. Unsere Entwickler arbeiten bereits daran und werden den Fehler bis zum 15. Mai korrigieren.\n\nIhren Wunsch nach einer Schulung vor Ort kann ich gut verstehen. Leider können wir diese Schulung nicht kostenlos anbieten, weil sie nicht zu Ihrem Vertrag gehört. Ein Schulungstermin in Ihrer Fahrschule kostet 290 Euro. Wenn Sie Interesse haben, melden Sie sich gern bei mir.\n\nWir bitten Sie noch einmal um Entschuldigung für die Unannehmlichkeiten.\n\nMit freundlichen Grüßen\n\nMoritz Hähnel\nKundensupport\nDatenwerk Solutions GmbH"
     }
   },
   "hoeren": {
@@ -429,7 +410,7 @@ window.DTB_TESTS.push({
           "title": "Gespräch 1",
           "script": [
             {
-              "s": "Teamleiterin",
+              "s": "Carola",
               "g": "f",
               "t": "Jan, hast du kurz Zeit? Es geht um deinen Urlaubsantrag."
             },
@@ -439,80 +420,80 @@ window.DTB_TESTS.push({
               "t": "Ja, klar. Gibt's ein Problem?"
             },
             {
-              "s": "Teamleiterin",
+              "s": "Carola",
               "g": "f",
-              "t": "Na ja, ein kleines. Du hast ja die erste Augustwoche beantragt, also vom vierten bis zum achten. Und genau in dieser Woche geht die neue Version der Kunden-App live."
+              "t": "Na ja, ein kleines. Du hast ja die erste Augustwoche beantragt, also vom vierten bis zum achten. Und genau in dieser Woche möchte die Firma Weller den Workshop bei sich in Chemnitz haben. Wir sollen ihren Leuten das neue Bezahlmodul erklären."
             },
             {
               "s": "Jan",
               "g": "m",
-              "t": "Ach, wirklich? Ich dachte, das Release ist erst Ende August."
+              "t": "Ach, wirklich? Ich dachte, der Workshop ist erst im September."
             },
             {
-              "s": "Teamleiterin",
+              "s": "Carola",
               "g": "f",
-              "t": "Das war der alte Plan. Der Kunde hat gestern angerufen und möchte früher starten, weil er im August eine große Werbeaktion macht. Und du kennst das Bezahlmodul am besten. Wenn da am ersten Tag etwas nicht funktioniert, brauche ich dich."
+              "t": "Das war der alte Plan. Der Kunde hat gestern angerufen, weil er im August mit dem Modul starten will. Und du kennst das Bezahlmodul am besten. Wenn die Leute dort Fragen haben, brauche ich dich. Deshalb wollte ich erst mit dir reden, bevor ich etwas entscheide."
             },
             {
               "s": "Jan",
               "g": "m",
-              "t": "Hm. Das ist blöd. Ich wollte mit meiner Familie an die Ostsee fahren. Die Ferienwohnung ist aber noch nicht gebucht, zum Glück."
+              "t": "Hm. Das ist blöd. Ich wollte mit meiner Familie an die Ostsee. Die Ferienwohnung ist aber noch nicht gebucht, zum Glück."
             },
             {
-              "s": "Teamleiterin",
+              "s": "Carola",
               "g": "f",
               "t": "Okay, das ist ja schon mal gut. Könntest du dir vorstellen, eine Woche später zu fahren? Also vom elften bis zum fünfzehnten?"
             },
             {
               "s": "Jan",
               "g": "m",
-              "t": "Lass mich kurz überlegen ... Die Schulferien gehen bei uns bis Mitte August, das würde also noch passen. Ich muss das aber erst mit meiner Frau besprechen."
+              "t": "Lass mich kurz überlegen ... Die Schulferien gehen bei uns bis Mitte August, das würde also passen. Aber ich muss das erst mit meiner Frau besprechen."
             },
             {
-              "s": "Teamleiterin",
+              "s": "Carola",
               "g": "f",
-              "t": "Natürlich. Und wenn es gar nicht geht, suchen wir eine andere Lösung. Dann müsste sich Mehmet in das Modul einarbeiten. Aber ehrlich gesagt hat der gerade mit dem anderen Projekt genug zu tun."
+              "t": "Natürlich. Und wenn es gar nicht geht, finden wir eine andere Lösung. Dann müsste sich Mehmet in das Modul einarbeiten. Aber ehrlich gesagt hat der mit dem anderen Projekt gerade genug zu tun."
             },
             {
               "s": "Jan",
               "g": "m",
-              "t": "Nee, das muss nicht sein. Der hat wirklich genug Stress. Ich glaube, die Woche später ist okay. Ich sage dir heute Abend Bescheid, ja?"
+              "t": "Nee, das muss nicht sein. Ich glaube, die Woche später ist okay. Ich sag dir heute Abend Bescheid, ja?"
             },
             {
-              "s": "Teamleiterin",
+              "s": "Carola",
               "g": "f",
-              "t": "Super, danke dir. Dann stell einfach einen neuen Antrag im Portal, und ich genehmige ihn sofort. Den alten lehne ich dann ab, damit es kein Durcheinander gibt."
+              "t": "Super, danke dir. Dann stell einfach einen neuen Antrag im Portal, und ich genehmige ihn sofort. Den alten löschst du dann."
             },
             {
               "s": "Jan",
               "g": "m",
-              "t": "Alles klar. Ach, und noch was: Kann ich nach dem Release einen Tag Überstunden abbauen? Das wird bestimmt stressig."
+              "t": "Alles klar. Ach, und noch was: Kann ich nach dem Workshop einen Tag Überstunden abbauen? Das wird bestimmt anstrengend, mit der Fahrt und allem."
             },
             {
-              "s": "Teamleiterin",
+              "s": "Carola",
               "g": "f",
-              "t": "Klar, nimm dir den Freitag nach dem Release frei. Das hast du dann wirklich verdient."
+              "t": "Klar, nimm dir den Freitag danach frei. Das hast du dann wirklich verdient."
             }
           ],
           "tasks": [
             {
               "nr": 22,
               "type": "rf",
-              "text": "Jan hat die Ferienwohnung an der Ostsee schon gebucht.",
+              "text": "Carola lehnt Jans Urlaubsantrag ab.",
               "answer": false,
-              "explain": "Jan sagt: „Die Ferienwohnung ist aber noch nicht gebucht, zum Glück.“ Die Aussage ist also falsch."
+              "explain": "Carola fragt Jan, ob er eine Woche später fahren kann, und will den neuen Antrag sofort genehmigen. Sie lehnt den Urlaub also nicht ab. Die Aussage ist falsch."
             },
             {
               "nr": 23,
               "type": "mc",
-              "text": "Was vereinbaren Jan und seine Teamleiterin?",
+              "text": "Jan ...",
               "options": {
-                "a": "Jan fährt wahrscheinlich eine Woche später in den Urlaub.",
-                "b": "Jan bekommt nach dem Release eine ganze Woche frei.",
-                "c": "Mehmet übernimmt Jans Aufgaben beim Release."
+                "a": "fährt voraussichtlich später an die Ostsee als geplant.",
+                "b": "bekommt für den Workshop zwei zusätzliche Urlaubstage.",
+                "c": "gibt seine Aufgaben beim Workshop an Mehmet ab."
               },
               "answer": "a",
-              "explain": "Die Teamleiterin fragt, ob Jan eine Woche später fahren kann. Jan sagt: „Ich glaube, die Woche später ist okay.“ Mehmet hat keine Zeit, und Jan bekommt nur einen Tag frei. Deshalb ist a richtig."
+              "explain": "Carola fragt, ob Jan eine Woche später fahren kann, und Jan sagt: Ich glaube, die Woche später ist okay. Nach dem Workshop baut er nur einen Tag Überstunden ab, und Mehmet übernimmt den Workshop nicht. Deshalb ist a richtig."
             }
           ]
         },
@@ -520,80 +501,85 @@ window.DTB_TESTS.push({
           "title": "Gespräch 2",
           "script": [
             {
-              "s": "Frau Demir",
+              "s": "Frau Winkler",
               "g": "f",
-              "t": "Personalabteilung, Demir, guten Morgen."
+              "t": "Praxisnet Support, Sie sprechen mit Ayla Winkler. Was kann ich für Sie tun?"
             },
             {
               "s": "Herr Becker",
               "g": "m",
-              "t": "Guten Morgen, Frau Demir, hier ist Felix Becker aus der Entwicklung. Ich hätte eine Frage. Meine Tochter ist heute Nacht krank geworden, sie hat hohes Fieber, und ich kann sie nicht in die Kita bringen. Meine Frau ist diese Woche auf Dienstreise. Wie mache ich das jetzt am besten?"
+              "t": "Guten Morgen, Becker hier, von der Physiotherapie Becker in Lüneburg. Bei uns ist heute Nacht eingebrochen worden. Die Polizei ist gerade da. Und es fehlt der Laptop vom Empfang. Auf dem ist Ihr Programm, mit allen Terminen und Patientendaten."
             },
             {
-              "s": "Frau Demir",
+              "s": "Frau Winkler",
               "g": "f",
-              "t": "Oh, das tut mir leid. Gute Besserung für Ihre Tochter! Also, in so einem Fall können Sie Kinderkrankentage nehmen. Dafür brauchen Sie aber eine Bescheinigung vom Kinderarzt, und zwar schon ab dem ersten Tag."
+              "t": "Oh nein, das tut mir sehr leid. Gut, dass Sie sofort anrufen. Zuerst die gute Nachricht: Die Patientendaten liegen nicht auf dem Laptop selbst, sondern verschlüsselt auf unserem Server. Wer den Laptop hat, kommt ohne Ihr Passwort nicht ins Programm."
             },
             {
               "s": "Herr Becker",
               "g": "m",
-              "t": "Ah, okay. Wir haben sowieso heute um elf einen Termin beim Arzt. Und die Bescheinigung schicke ich dann an Sie?"
+              "t": "Na ja, das Passwort ... ehrlich gesagt klebte das auf einem Zettel unter der Tastatur."
             },
             {
-              "s": "Frau Demir",
+              "s": "Frau Winkler",
               "g": "f",
-              "t": "Nein, nicht ganz. Das Original geht an Ihre Krankenkasse, denn die zahlt Ihnen für diese Tage das Kinderkrankengeld. Von uns bekommen Sie für diese Tage kein Gehalt. Uns schicken Sie bitte nur eine Kopie, oder einfach ein Foto per E-Mail, damit wir die Fehlzeit eintragen können."
+              "t": "Hm, okay. Dann machen wir das jetzt sofort. Ich sehe hier in Ihrem Konto drei Geräte. Welches ist der Laptop am Empfang?"
             },
             {
               "s": "Herr Becker",
               "g": "m",
-              "t": "Verstehe. Und wie lange darf ich zu Hause bleiben?"
+              "t": "Der heißt, glaube ich, Empfang eins."
             },
             {
-              "s": "Frau Demir",
+              "s": "Frau Winkler",
               "g": "f",
-              "t": "Das hängt davon ab, was der Arzt aufschreibt. Pro Kind und Jahr gibt es eine bestimmte Zahl an Tagen. Die genaue Zahl schicke ich Ihnen gern per Mail."
+              "t": "Genau. Den sperre ich jetzt ... So, erledigt. Ab sofort kann sich von diesem Gerät niemand mehr anmelden, auch nicht mit dem richtigen Passwort."
             },
             {
               "s": "Herr Becker",
               "g": "m",
-              "t": "Das wäre nett. Ach, noch eine Frage: Könnte ich nicht einfach im Homeoffice arbeiten? Meine Tochter schläft ja viel, und ich habe gerade ein wichtiges Projekt."
+              "t": "Puh, da bin ich erleichtert. Und was muss ich jetzt noch tun?"
             },
             {
-              "s": "Frau Demir",
+              "s": "Frau Winkler",
               "g": "f",
-              "t": "Das geht grundsätzlich, wenn Ihr Kind nicht die ganze Zeit Betreuung braucht. Aber dann sind das eben normale Arbeitstage und keine Kinderkrankentage. Das müssten Sie bitte mit Ihrem Teamleiter absprechen."
+              "t": "Ändern Sie bitte heute noch alle Passwörter in der Praxis. Und sprechen Sie mit Ihrem Datenschutzbeauftragten. Es kann sein, dass Sie den Vorfall bei der Datenschutzbehörde melden müssen."
             },
             {
               "s": "Herr Becker",
               "g": "m",
-              "t": "Gut. Dann nehme ich heute und morgen Kinderkrankentage, und danach sehen wir weiter. Ich rufe Herrn Schulte gleich an."
+              "t": "Und wie arbeiten wir heute am Empfang? Die ersten Patienten kommen um acht."
             },
             {
-              "s": "Frau Demir",
+              "s": "Frau Winkler",
               "g": "f",
-              "t": "Prima. Und melden Sie sich einfach, wenn noch etwas ist."
+              "t": "Sie können sich an jedem anderen Computer anmelden. Wenn Sie einen neuen Laptop haben, rufen Sie einfach an, dann richten wir ihn zusammen ein. Ich schicke Ihnen eine Bestätigung über die Sperrung per Mail. Die brauchen Sie vielleicht für die Polizei oder die Versicherung."
+            },
+            {
+              "s": "Herr Becker",
+              "g": "m",
+              "t": "Sehr gut. Vielen Dank, Frau Winkler."
             }
           ],
           "tasks": [
             {
               "nr": 24,
               "type": "rf",
-              "text": "Herr Becker soll die Bescheinigung vom Kinderarzt im Original an seine Krankenkasse schicken.",
+              "text": "Herr Becker ruft an, weil ein Gerät mit Zugang zum Programm gestohlen wurde.",
               "answer": true,
-              "explain": "Frau Demir sagt: „Das Original geht an Ihre Krankenkasse.“ Die Personalabteilung bekommt nur eine Kopie. Die Aussage ist also richtig."
+              "explain": "Herr Becker sagt: Bei uns ist heute Nacht eingebrochen worden, und es fehlt der Laptop vom Empfang. Auf dem ist das Programm. Die Aussage ist richtig."
             },
             {
               "nr": 25,
               "type": "mc",
-              "text": "Was sagt Frau Demir über das Arbeiten im Homeoffice?",
+              "text": "Frau Winkler ...",
               "options": {
-                "a": "Es ist möglich, wenn Herr Becker es mit seinem Teamleiter abspricht.",
-                "b": "Herr Becker darf an Kinderkrankentagen stundenweise zu Hause arbeiten.",
-                "c": "Herr Becker bekommt dann zusätzlich Kinderkrankengeld."
+                "a": "sorgt dafür, dass man mit dem verschwundenen Gerät nicht mehr ins Programm kommt.",
+                "b": "meldet den Vorfall bei der Datenschutzbehörde.",
+                "c": "schickt der Praxis heute noch einen neuen Laptop."
               },
               "answer": "a",
-              "explain": "Frau Demir sagt: „Das geht grundsätzlich ... Das müssten Sie bitte mit Ihrem Teamleiter absprechen.“ Dann sind es aber keine Kinderkrankentage. Deshalb ist a richtig."
+              "explain": "Frau Winkler sperrt den Laptop im Konto der Praxis. Die Meldung an die Behörde ist vielleicht Sache der Praxis, und einen neuen Laptop schickt Frau Winkler nicht, sie hilft nur beim Einrichten. Deshalb ist a richtig."
             }
           ]
         },
@@ -603,114 +589,124 @@ window.DTB_TESTS.push({
             {
               "s": "Ines",
               "g": "f",
-              "t": "Hallo Lukas, gut, dass ich dich treffe. Hast du schon die Mail zum neuen Ticketsystem gelesen?"
+              "t": "Lukas, hast du kurz Zeit? Kerstin und ich kommen gerade aus einem Gespräch mit dem Kulturhaus Elbtal, wegen ihrer Ticket-App."
             },
             {
               "s": "Lukas",
               "g": "m",
-              "t": "Ja, heute Morgen. Ab dem ersten März arbeiten wir also mit „HelpBase“, richtig?"
+              "t": "Die haben wir doch vor zwei Jahren gebaut. Gibt es Probleme?"
+            },
+            {
+              "s": "Kerstin",
+              "g": "f",
+              "t": "Leider ja. Letzte Woche hat der Vorverkauf für die Weihnachtsshow begonnen. Um zehn Uhr wollten fast zehntausend Leute gleichzeitig Karten kaufen, und die App ist sofort abgestürzt. Erst nach zwei Stunden lief sie wieder. Das Kulturhaus möchte, dass wir die App so verbessern, dass so etwas nicht noch einmal passiert."
+            },
+            {
+              "s": "Lukas",
+              "g": "m",
+              "t": "Also keine neue App, sondern die alte verbessern?"
+            },
+            {
+              "s": "Kerstin",
+              "g": "f",
+              "t": "Genau. Eine neue App wäre dem Kunden viel zu teuer. Das hat er ganz klar gesagt."
             },
             {
               "s": "Ines",
               "g": "f",
-              "t": "Genau. Und ich wollte dich fragen, wie das Support-Team darauf reagiert hat."
+              "t": "Und ich hätte gern, dass du das übernimmst. Du kennst den Code am besten."
             },
             {
               "s": "Lukas",
               "g": "m",
-              "t": "Na ja, ehrlich gesagt sind einige ziemlich nervös. Wir haben gerade sehr viele Anfragen, und jetzt kommt noch ein neues System dazu. Wäre es nicht möglich, die Umstellung um einen Monat zu verschieben?"
+              "t": "Hm. Ehrlich gesagt weiß ich darüber nicht viel. Die App selbst kenne ich gut, aber wie man die Server für so viele Leute gleichzeitig einrichtet, habe ich nie gelernt."
             },
             {
               "s": "Ines",
               "g": "f",
-              "t": "Das habe ich mir schon gedacht. Aber das geht leider nicht. Die Lizenz für das alte System läuft Ende März aus, und wir brauchen ein paar Wochen, in denen beide Systeme parallel laufen."
+              "t": "Das dachte ich mir. Deshalb machst du zuerst eine Schulung. Es gibt einen Online-Kurs, zwei Tage, nächste Woche Mittwoch und Donnerstag. Den bezahlen wir."
             },
             {
               "s": "Lukas",
               "g": "m",
-              "t": "Okay. Und was passiert mit den alten Tickets? Wir müssen ja manchmal nachsehen, was ein Kunde vor einem halben Jahr gemeldet hat."
+              "t": "Gut, das ist sinnvoll. Und danach teste ich die App selbst?"
             },
             {
               "s": "Ines",
               "g": "f",
-              "t": "Die offenen Tickets werden automatisch übertragen. Die abgeschlossenen bleiben im alten System, und das kann man noch ein Jahr lang lesen. Neue Einträge sind dort aber nicht mehr möglich."
+              "t": "Ja, zuerst du, mit kleineren Tests. Und im Februar macht eine externe Firma einen großen Lasttest. Die simuliert dann zwanzigtausend Leute, die alle in derselben Minute Karten kaufen wollen."
             },
             {
-              "s": "Lukas",
-              "g": "m",
-              "t": "Gut, das reicht uns. Gibt es denn Schulungen?"
-            },
-            {
-              "s": "Ines",
+              "s": "Kerstin",
               "g": "f",
-              "t": "Ja, zwei Termine, nächsten Dienstag und Donnerstag, jeweils drei Stunden. Jeder aus dem Support soll an einem der beiden teilnehmen."
+              "t": "Den Termin mit der Firma organisiere ich. Ich bin ja sowieso die Ansprechpartnerin für das Kulturhaus."
             },
             {
               "s": "Lukas",
               "g": "m",
-              "t": "Drei Stunden sind nicht viel. Weißt du was? Ich könnte nach der Schulung eine kurze Anleitung schreiben, so eine Seite mit den wichtigsten Funktionen. Die kann sich jeder neben den Bildschirm legen."
+              "t": "Das finde ich gut. Allein merken wir ja gar nicht, wo die Schwachstellen sind. Bis wann muss alles fertig sein?"
             },
             {
-              "s": "Ines",
+              "s": "Kerstin",
               "g": "f",
-              "t": "Das ist eine super Idee! Das würde vielen helfen. Ach, und die Kunden musst du nicht informieren. Darum kümmert sich das Marketing mit dem nächsten Newsletter."
+              "t": "Das Kulturhaus möchte bis Ende März eine Liste mit allen Problemen und einen Zeitplan. Die Änderungen selbst machen wir dann im Sommer, vor dem Vorverkauf für die neue Saison."
             },
             {
               "s": "Lukas",
               "g": "m",
-              "t": "Sehr gut. Dann schreibe ich die Anleitung bis Ende nächster Woche."
+              "t": "Okay. Dann melde ich mich gleich für den Kurs an."
             }
           ],
           "tasks": [
             {
               "nr": 26,
               "type": "rf",
-              "text": "Alle alten Tickets werden automatisch in das neue System übertragen.",
+              "text": "Ines bittet Lukas, für einen Kunden eine neue App zu entwickeln.",
               "answer": false,
-              "explain": "Ines sagt: „Die offenen Tickets werden automatisch übertragen. Die abgeschlossenen bleiben im alten System.“ Die Aussage ist also falsch."
+              "explain": "Es geht um eine App, die es schon gibt. Kerstin sagt: Eine neue App wäre dem Kunden viel zu teuer. Lukas soll die alte App so verbessern, dass sie viele Nutzer gleichzeitig aushält. Die Aussage ist falsch."
             },
             {
               "nr": 27,
               "type": "mc",
-              "text": "Was wird Lukas bis Ende nächster Woche machen?",
+              "text": "Lukas ...",
               "options": {
-                "a": "Er informiert die Kunden über das neue System.",
-                "b": "Er schreibt eine kurze Anleitung für das Team.",
-                "c": "Er organisiert eine zusätzliche Schulung."
+                "a": "testet die App zuerst zusammen mit einer externen Firma.",
+                "b": "bereitet sich mit einem Kurs auf die neue Aufgabe vor.",
+                "c": "baut die App bis Ende März komplett um."
               },
               "answer": "b",
-              "explain": "Lukas sagt: „Dann schreibe ich die Anleitung bis Ende nächster Woche.“ Die Kunden informiert das Marketing. Deshalb ist b richtig."
+              "explain": "Ines sagt: Deshalb machst du zuerst eine Schulung. Der Lasttest mit der externen Firma ist erst im Februar, und bis März gibt es nur eine Liste und einen Zeitplan. Deshalb ist b richtig."
             }
           ]
         }
       ]
     },
     "teil2": {
-      "topic": "Arbeiten im Homeoffice",
+      "topic": "KI-Werkzeuge im Job",
       "statements": [
         {
           "key": "a",
-          "text": "Die Person hat zu Hause nicht genug Platz zum Arbeiten."
+          "text": "Die Firma sollte allen Beschäftigten eine Schulung zu KI-Werkzeugen anbieten."
         },
         {
           "key": "b",
-          "text": "Die Person möchte wieder jeden Tag im Büro arbeiten."
+          "text": "In der Softwareentwicklung werden durch KI bald viele Stellen wegfallen."
         },
         {
           "key": "c",
-          "text": "Die Person gewinnt durch das Homeoffice viel Zeit."
+          "text": "Wenn ein Programm lästige Routinearbeit übernimmt, bleibt mehr Raum für anspruchsvolle Aufgaben."
         },
         {
           "key": "d",
-          "text": "Die Person arbeitet zu Hause mehr Stunden als im Büro."
+          "text": "Was eine KI liefert, sollte man nie ungeprüft weitergeben."
         },
         {
           "key": "e",
-          "text": "Die Person vermisst den persönlichen Kontakt zu den Kolleginnen und Kollegen."
+          "text": "Wer sich zu früh auf Hilfsmittel verlässt, lernt die Grundlagen nicht richtig."
         },
         {
           "key": "f",
-          "text": "Die Person hat zu Hause Probleme mit der Technik."
+          "text": "Vertrauliche Unterlagen haben in frei zugänglichen Online-Diensten nichts zu suchen."
         }
       ],
       "dialogues": [
@@ -720,42 +716,42 @@ window.DTB_TESTS.push({
             {
               "s": "Anna",
               "g": "f",
-              "t": "Hey Daniel, du siehst aber müde aus. Alles okay?"
+              "t": "Daniel, du siehst gestresst aus. Was ist los?"
             },
             {
               "s": "Daniel",
               "g": "m",
-              "t": "Ach, geht so. Seit ich drei Tage die Woche zu Hause arbeite, mache ich irgendwie nie richtig Feierabend."
+              "t": "Ach, ich hatte gerade ein unangenehmes Telefonat mit einem Kunden. Ich hab ihm gestern eine Anleitung für unsere Schnittstelle geschickt. Die hatte ich mit dem Chatbot geschrieben, ging ja superschnell. Und jetzt stellt sich raus: Zwei Befehle darin gibt es gar nicht. Die hat sich das Programm einfach ausgedacht."
             },
             {
               "s": "Anna",
               "g": "f",
-              "t": "Wie meinst du das?"
+              "t": "Oh. Aber das kann doch mal passieren. Ich lass mir auch viele Texte schreiben und schick sie meistens direkt raus. Das spart so viel Zeit."
             },
             {
               "s": "Daniel",
               "g": "m",
-              "t": "Na ja, im Büro gehe ich um fünf, und dann ist Schluss. Aber zu Hause steht der Laptop ja immer da. Ich will nur noch schnell eine Mail beantworten, und plötzlich ist es acht Uhr. Gestern habe ich um halb zehn noch einen Fehler im Code gesucht."
+              "t": "Ja, das dachte ich auch. Aber der Kunde hat drei Stunden gesucht, warum nichts funktioniert. Jetzt glaubt er, wir kennen unsere eigene Software nicht."
             },
             {
               "s": "Anna",
               "g": "f",
-              "t": "Oh je. Und merkt das jemand?"
+              "t": "Na ja, beim nächsten Mal sagt er bestimmt nichts mehr."
             },
             {
               "s": "Daniel",
               "g": "m",
-              "t": "Nein, das ist ja das Problem. Ich trage die Zeit oft gar nicht ein, weil ich denke, das war ja nur kurz. Am Ende sind es pro Woche bestimmt sechs, sieben Stunden mehr als im Büro."
+              "t": "Darum geht es nicht. Ab jetzt lese ich alles Zeile für Zeile, bevor es rausgeht. Und die Befehle probiere ich selbst aus. Lieber zehn Minuten länger."
             },
             {
               "s": "Anna",
               "g": "f",
-              "t": "Du solltest dir feste Zeiten setzen. Und den Laptop nach der Arbeit in den Schrank legen."
+              "t": "Dann bist du aber auch nicht mehr schneller als vorher."
             },
             {
               "s": "Daniel",
               "g": "m",
-              "t": "Ja, das hat mein Teamleiter auch gesagt. Ich probiere es ab nächster Woche."
+              "t": "Doch, immer noch. Nur nicht mehr so peinlich."
             }
           ]
         },
@@ -763,39 +759,39 @@ window.DTB_TESTS.push({
           "nr": 29,
           "script": [
             {
+              "s": "Herr Krüger",
+              "g": "m",
+              "t": "Frau Simon, Sie waren gestern schon um drei mit dem Protokoll fertig? Das hat bei mir früher immer den ganzen Nachmittag gedauert."
+            },
+            {
               "s": "Frau Simon",
               "g": "f",
-              "t": "Herr Krüger, Sie sind doch auch zweimal pro Woche im Homeoffice, oder? Wie gefällt Ihnen das?"
+              "t": "Ja, das macht jetzt das Programm. Es hört im Meeting mit und schreibt mir danach eine Zusammenfassung. Ich lese sie noch mal durch, fertig. Und die Testdaten für unsere Software erzeugt es mir auch."
             },
             {
               "s": "Herr Krüger",
               "g": "m",
-              "t": "Ehrlich gesagt: sehr gut. Sie wissen ja, ich wohne in Grimma. Mit Regionalzug und Straßenbahn brauche ich bis hierher fast anderthalb Stunden. Für eine Strecke!"
+              "t": "Also, ich schreibe meine Protokolle lieber selbst. Dabei denke ich noch mal über alles nach, was besprochen wurde."
             },
             {
               "s": "Frau Simon",
               "g": "f",
-              "t": "Puh, das ist lang."
+              "t": "Das verstehe ich. Aber für mich war das immer nur langweilig. Jetzt habe ich jede Woche ungefähr fünf Stunden mehr. Und die nutze ich für die Planung der neuen Architektur. Darauf hatte ich schon lange Lust, aber es war nie Zeit dafür."
             },
             {
               "s": "Herr Krüger",
               "g": "m",
-              "t": "Eben. An den Tagen zu Hause habe ich also jeweils drei Stunden mehr. Das sind sechs Stunden pro Woche! Die nutze ich jetzt für Sport, und morgens frühstücke ich in Ruhe mit meinen Kindern."
+              "t": "Hm. Und der Chef findet das gut?"
             },
             {
               "s": "Frau Simon",
               "g": "f",
-              "t": "Und die Arbeit leidet nicht darunter?"
+              "t": "Sehr. Er hat mich sogar gefragt, ob ich das Projekt leiten möchte."
             },
             {
               "s": "Herr Krüger",
               "g": "m",
-              "t": "Nein, gar nicht. Ich bin morgens sogar entspannter, weil ich mich nicht über verspätete Züge ärgern muss."
-            },
-            {
-              "s": "Frau Simon",
-              "g": "f",
-              "t": "Das klingt wirklich gut. Vielleicht frage ich auch mal meine Chefin."
+              "t": "Na ja. Ich bleibe trotzdem bei meinem Kugelschreiber."
             }
           ]
         },
@@ -803,39 +799,39 @@ window.DTB_TESTS.push({
           "nr": 30,
           "script": [
             {
-              "s": "Jonas",
+              "s": "Florian",
               "g": "m",
-              "t": "Petra, schön, dich mal wieder im Büro zu sehen! Wie lange ist das her?"
+              "t": "Petra, du siehst genervt aus. Ärger mit dem Azubi?"
             },
             {
               "s": "Petra",
               "g": "f",
-              "t": "Bestimmt drei Wochen. Ich war die ganze Zeit zu Hause, wegen des großen Projekts. Da konnte ich mich einfach besser konzentrieren."
+              "t": "Ein bisschen. Tim hat heute eine Funktion abgegeben, die richtig gut läuft. Dann hab ich ihn gefragt, wie sie funktioniert. Er konnte es mir nicht erklären. Die KI hat alles geschrieben."
             },
             {
-              "s": "Jonas",
+              "s": "Florian",
               "g": "m",
-              "t": "Und? Willst du jetzt ganz im Homeoffice bleiben?"
+              "t": "Und? Hauptsache, es läuft. Wir haben früher auch Code aus Foren kopiert. Das ist doch nur ein Werkzeug, wie ein Taschenrechner."
             },
             {
               "s": "Petra",
               "g": "f",
-              "t": "Nein, eigentlich nicht. Die Arbeit läuft zu Hause zwar super, aber mir fehlen die Leute. Die kurzen Gespräche in der Küche, der Kaffee nach dem Mittagessen. In den Videokonferenzen redet man nur über Aufgaben und Termine, und danach sitzt man wieder allein da."
+              "t": "Mit dem Taschenrechner fängt man aber auch erst an, wenn man rechnen kann. Tim ist im ersten Lehrjahr. Wenn er jetzt nicht versteht, wie eine Schleife funktioniert, findet er später keinen einzigen Fehler."
             },
             {
-              "s": "Jonas",
+              "s": "Florian",
               "g": "m",
-              "t": "Das kenne ich. Man bekommt auch weniger mit, was in den anderen Teams passiert."
+              "t": "Ach, das lernt er schon nebenbei."
             },
             {
               "s": "Petra",
               "g": "f",
-              "t": "Genau. Jeden Tag ins Büro will ich aber auch nicht, das nicht. Ich habe mir vorgenommen, wenigstens zweimal pro Woche herzukommen. Kommst du mit in die Kantine?"
+              "t": "Glaube ich nicht. Ich lasse ihn die nächsten Wochen ohne das Programm arbeiten. Danach darf er es wieder benutzen."
             },
             {
-              "s": "Jonas",
+              "s": "Florian",
               "g": "m",
-              "t": "Gern!"
+              "t": "Da wird er sich aber freuen."
             }
           ]
         },
@@ -843,34 +839,44 @@ window.DTB_TESTS.push({
           "nr": 31,
           "script": [
             {
-              "s": "Melanie",
-              "g": "f",
-              "t": "Sven, du warst heute in der Videokonferenz plötzlich weg. Was war denn los?"
-            },
-            {
               "s": "Sven",
               "g": "m",
-              "t": "Ach, wieder mal mein Internet. Ich wohne ja auf dem Land, und die Verbindung bricht ständig ab. Vor allem nachmittags, wenn die Kinder aus der Nachbarschaft aus der Schule kommen und alle online sind."
+              "t": "Melanie, was machst du da? Ist das der Vertrag mit der Firma Hollmann?"
             },
             {
               "s": "Melanie",
               "g": "f",
-              "t": "Das ist ärgerlich."
+              "t": "Ja. Der hat vierzig Seiten. Ich lasse ihn mir gerade von dem kostenlosen Chatbot zusammenfassen. In zwei Minuten weiß ich, was drinsteht."
             },
             {
               "s": "Sven",
               "g": "m",
-              "t": "Ja. Und über das VPN dauert es ewig, bis eine größere Datei geladen ist. Im Büro geht das in ein paar Sekunden. Platz habe ich zu Hause übrigens mehr als genug, ein eigenes Arbeitszimmer mit großem Schreibtisch. Daran liegt es nicht."
+              "t": "Moment mal. Du lädst den ganzen Vertrag da hoch? Mit Preisen und Namen und allem?"
             },
             {
               "s": "Melanie",
               "g": "f",
-              "t": "Hast du schon mal mit der IT gesprochen? Vielleicht gibt es einen mobilen Router für dich."
+              "t": "Ja, und? Das machen doch alle. Und die Lösung von unserer IT ist so langsam."
             },
             {
               "s": "Sven",
               "g": "m",
-              "t": "Gute Idee, da frage ich morgen mal nach."
+              "t": "Aber du weißt nicht, wo die Daten landen. Manche Anbieter speichern die Texte und trainieren damit ihre Programme. Wenn Hollmann das erfährt, verlieren wir den Kunden. Und ein Problem mit dem Datenschutz haben wir dann auch noch."
+            },
+            {
+              "s": "Melanie",
+              "g": "f",
+              "t": "Jetzt übertreibst du aber. Wer soll das denn erfahren?"
+            },
+            {
+              "s": "Sven",
+              "g": "m",
+              "t": "Das ist egal. Kundendaten gehören nicht in irgendein Programm im Internet. Nimm bitte das Tool von unserer IT, auch wenn es langsamer ist."
+            },
+            {
+              "s": "Melanie",
+              "g": "f",
+              "t": "Na gut, wenn du meinst. Aber das kostet mich eine halbe Stunde."
             }
           ]
         }
@@ -882,150 +888,135 @@ window.DTB_TESTS.push({
         "31": "f"
       },
       "explain": {
-        "28": "Daniel sagt, dass er zu Hause nie richtig Feierabend macht: „pro Woche bestimmt sechs, sieben Stunden mehr als im Büro“. Also d.",
-        "29": "Herr Krüger spart an jedem Homeoffice-Tag drei Stunden Fahrzeit, „sechs Stunden pro Woche“. Also c.",
-        "30": "Petra sagt: „mir fehlen die Leute“. Jeden Tag ins Büro will sie aber nicht, deshalb passt b nicht. Also e.",
-        "31": "Svens Internetverbindung bricht ab, und das VPN ist langsam. Platz hat er genug, deshalb passt a nicht. Also f."
+        "28": "Daniel hat eine Anleitung vom Chatbot direkt an einen Kunden geschickt, und zwei Befehle waren falsch. Jetzt liest er alles Zeile für Zeile, bevor es rausgeht. Anna schickt die Texte meistens direkt raus.",
+        "29": "Frau Simon lässt Protokolle und Testdaten vom Programm machen. Mit den gewonnenen Stunden plant sie die neue Architektur. Herr Krüger schreibt lieber selbst.",
+        "30": "Petra findet: Der Azubi muss zuerst selbst verstehen, wie Code funktioniert, sonst findet er später keine Fehler. Florian sieht die KI nur als Werkzeug.",
+        "31": "Sven sagt: Kundendaten gehören nicht in irgendein Programm im Internet. Melanie lädt den Vertrag beim kostenlosen Chatbot hoch, weil es schneller geht."
       }
     },
     "teil3": {
       "title": "„Gut ankommen“ - das neue Konzept für die Einarbeitung",
       "slides": [
         "Warum ein neues Konzept?",
-        "Die ersten 100 Tage",
-        "Patenschaften",
-        "Feedback und nächste Schritte"
+        "Vor dem ersten Tag und die ersten 100 Tage",
+        "Patinnen und Paten",
+        "Pilotphase und nächste Schritte"
       ],
       "script": [
         {
-          "s": "Referentin",
-          "g": "f",
-          "t": "Guten Morgen, liebe Kolleginnen und Kollegen. Schön, dass so viele gekommen sind. Mein Name ist Claudia Hartwig, ich bin in der Personalentwicklung, und ich möchte Ihnen heute unser neues Konzept für die Einarbeitung vorstellen. Wir nennen es intern einfach „Gut ankommen“."
-        },
-        {
-          "s": "Referentin",
-          "g": "f",
-          "t": "Zuerst kurz zur Frage: Warum brauchen wir überhaupt ein neues Konzept? Wir haben im letzten Jahr zwanzig neue Kolleginnen und Kollegen eingestellt, und wir haben alle nach drei Monaten befragt. Das Ergebnis war, na ja, nicht so schön. Fast die Hälfte hat gesagt, dass sie sich in den ersten Wochen schlecht informiert gefühlt hat. Viele wussten zum Beispiel nicht, wen sie bei welchen Fragen ansprechen können."
-        },
-        {
-          "s": "Referentin",
-          "g": "f",
-          "t": "Und drei Personen haben sogar noch in der Probezeit wieder gekündigt. Ich möchte aber betonen: Das lag nicht an den Teamleitungen. Die haben sich wirklich viel Mühe gegeben. Es gab einfach keinen klaren Plan, und jedes Team hat es anders gemacht."
-        },
-        {
-          "s": "Referentin",
-          "g": "f",
-          "t": "Damit komme ich zum zweiten Punkt, den ersten hundert Tagen. Die Einarbeitung beginnt bei uns jetzt schon vor dem ersten Arbeitstag. Etwa eine Woche vorher ruft die Teamleitung die neue Person an und bespricht mit ihr den Ablauf der ersten Woche. Am ersten Tag sind der Laptop und alle Zugänge fertig eingerichtet. Das klingt selbstverständlich, war es aber leider nicht immer."
-        },
-        {
-          "s": "Referentin",
-          "g": "f",
-          "t": "Außerdem gibt es jeden ersten Montag im Monat einen gemeinsamen Einführungstag für alle Neuen. Da stellt sich die Geschäftsführung vor, und es gibt die Pflichtschulung zur IT-Sicherheit."
-        },
-        {
-          "s": "Mitarbeiter",
+          "s": "Herr Rehm",
           "g": "m",
-          "t": "Entschuldigung, darf ich kurz etwas fragen? Wir haben im Support zwei Kollegen, die fast nur remote arbeiten. Einer wohnt zum Beispiel in Hamburg. Was ist mit solchen Leuten? Machen die den Einführungstag dann online?"
+          "t": "Hallo zusammen, schön, dass ihr alle da seid, auch die Kolleginnen und Kollegen, die online zugeschaltet sind. Ich bin Tobias Rehm aus dem People-Team. In den nächsten zwanzig Minuten stelle ich euch unser neues Konzept für die Einarbeitung vor. Es heißt „Gut ankommen“. Wenn ihr zwischendurch Fragen habt, meldet euch einfach."
         },
         {
-          "s": "Referentin",
-          "g": "f",
-          "t": "Gute Frage. Nein, das wollen wir bewusst nicht. Wer hauptsächlich remote arbeitet, verbringt die erste Woche komplett bei uns hier im Büro in Leipzig. Die Reise- und Hotelkosten übernimmt natürlich die Firma. Wir glauben, dass die Zusammenarbeit später viel leichter ist, wenn man die Kolleginnen und Kollegen einmal persönlich kennengelernt hat."
-        },
-        {
-          "s": "Referentin",
-          "g": "f",
-          "t": "Gut, dann zum dritten Punkt, und der ist für mich der wichtigste: die Patenschaften. Jede neue Person bekommt für die ersten sechs Monate eine Patin oder einen Paten. Und zwar ganz bewusst aus einem anderen Team."
-        },
-        {
-          "s": "Mitarbeiterin",
-          "g": "f",
-          "t": "Warum denn aus einem anderen Team? Jemand aus dem eigenen Team kennt sich doch mit den Aufgaben viel besser aus."
-        },
-        {
-          "s": "Referentin",
-          "g": "f",
-          "t": "Ja, das stimmt. Aber für fachliche Fragen ist ja das eigene Team da. Die Patin oder der Pate soll etwas anderes leisten. Neue Mitarbeitende haben oft Fragen, die sie im eigenen Team nicht so gern stellen. Zum Beispiel: Wie funktioniert das mit den Gleittagen? Oder: Ist es normal, dass mein Teamleiter so selten Feedback gibt? Und außerdem lernt man so schneller Leute aus anderen Abteilungen kennen."
-        },
-        {
-          "s": "Mitarbeiterin",
-          "g": "f",
-          "t": "Und wer wird Pate? Wird man dafür bestimmt?"
-        },
-        {
-          "s": "Referentin",
-          "g": "f",
-          "t": "Nein, das ist freiwillig. Wer Interesse hat, meldet sich einfach bei mir. Alle Paten bekommen vorher eine halbtägige Schulung. Und ganz wichtig: Die Zeit für die Patenschaft ist Arbeitszeit. Sie dürfen sich dafür bis zu zwei Stunden pro Woche nehmen und buchen das im Zeiterfassungssystem auf ein eigenes Projekt."
-        },
-        {
-          "s": "Referentin",
-          "g": "f",
-          "t": "Damit komme ich schon zum letzten Punkt: Feedback und die nächsten Schritte. Nach dreißig, sechzig und neunzig Tagen gibt es jeweils ein kurzes Gespräch zwischen der neuen Person und der Teamleitung. Da geht es darum, was gut läuft und wo noch Unterstützung nötig ist."
-        },
-        {
-          "s": "Mitarbeiter",
+          "s": "Herr Rehm",
           "g": "m",
-          "t": "Und ab wann gilt das alles?"
+          "t": "Zuerst: Warum brauchen wir überhaupt ein neues Konzept? In den letzten zwei Jahren haben wir dreißig Leute eingestellt. Sieben davon haben uns schon in den ersten sechs Monaten wieder verlassen. Das ist viel zu viel. In den Abschlussgesprächen haben fast alle das Gleiche gesagt: Sie haben sich am Anfang allein gelassen gefühlt. Der Laptop war am ersten Tag nicht fertig, niemand wusste, dass sie kommen, und Fragen wollten sie nicht stellen, weil alle so beschäftigt waren. Das wollen wir ändern."
         },
         {
-          "s": "Referentin",
-          "g": "f",
-          "t": "Wir starten im April, aber zuerst nur als Pilotprojekt in zwei Abteilungen, nämlich in der Entwicklung und im Support. Dort fangen in den nächsten Monaten die meisten neuen Leute an. Nach einem halben Jahr schauen wir uns die Ergebnisse an. Und wenn alles gut läuft, führen wir das Konzept im ganzen Unternehmen ein."
+          "s": "Herr Rehm",
+          "g": "m",
+          "t": "Was ist neu? Erstens: Vor dem ersten Arbeitstag bekommt jede neue Person ein Willkommenspaket nach Hause. Da sind Infos zur Firma drin und natürlich ein paar Kleinigkeiten wie Tasse und T-Shirt. Der Laptop wird eine Woche vorher eingerichtet, und alle Zugänge sind am ersten Tag freigeschaltet. Darum kümmert sich die IT, die Teams müssen da nichts mehr machen."
         },
         {
-          "s": "Referentin",
+          "s": "Herr Rehm",
+          "g": "m",
+          "t": "Zweitens: der Einführungstag. Der findet immer am Ersten des Monats hier in Leipzig statt. Die neuen Leute lernen die Geschäftsführung kennen, bekommen eine Führung durchs Haus und essen mittags mit ihrem Team. Außerdem bekommen sie einen Plan für die ersten zwei Wochen. Da steht genau drin, wen sie wann treffen und welche Aufgaben sie schon selbst übernehmen."
+        },
+        {
+          "s": "Herr Rehm",
+          "g": "m",
+          "t": "Drittens: die Gespräche mit der Teamleitung. Bisher gab es ja nur ein einziges Gespräch, am Ende der Probezeit. Jetzt gibt es eins nach dreißig Tagen, eins nach sechzig und eins nach hundert Tagen. Alle drei sind verbindlich. So merken wir früh, wenn etwas nicht gut läuft."
+        },
+        {
+          "s": "Frau Kaya (Support)",
           "g": "f",
-          "t": "So, das war's von meiner Seite. Wenn Sie Lust haben, Patin oder Pate zu werden, schreiben Sie mir einfach eine Mail. Vielen Dank für Ihre Aufmerksamkeit!"
+          "t": "Darf ich kurz was fragen? Kaya aus dem Support. Bei uns arbeiten zwei Kollegen fast nur von zu Hause, einer wohnt zum Beispiel in Hamburg. Was ist mit solchen Leuten? Machen die den Einführungstag dann online?"
+        },
+        {
+          "s": "Herr Rehm",
+          "g": "m",
+          "t": "Gute Frage, Frau Kaya. Nein, den Einführungstag machen alle vor Ort, auch wenn sie danach fast nur remote arbeiten. Wir glauben, dass dieser erste persönliche Kontakt sehr wichtig ist. Die Firma übernimmt natürlich die Fahrt und, wenn nötig, eine Nacht im Hotel. Danach kann jeder so arbeiten, wie es im Vertrag steht."
+        },
+        {
+          "s": "Herr Rehm",
+          "g": "m",
+          "t": "Jetzt zum wichtigsten Punkt, den Patinnen und Paten. Jede neue Person bekommt eine Patin oder einen Paten. Und zwar bewusst aus einem anderen Team, nicht aus dem eigenen. So lernen die Neuen gleich Leute aus anderen Bereichen kennen. Und sie trauen sich eher, auch mal eine einfache Frage zu stellen. Die Paten haben dafür zwei Stunden pro Woche, und zwar in der Arbeitszeit. Das ist mit allen Teamleitungen abgesprochen."
+        },
+        {
+          "s": "Frau Ehlers (Entwicklung)",
+          "g": "f",
+          "t": "Ehlers, Entwicklung. Ich hätte Lust, Patin zu werden. Ist das freiwillig? Und gibt es dafür eigentlich auch etwas extra?"
+        },
+        {
+          "s": "Herr Rehm",
+          "g": "m",
+          "t": "Ja, das ist komplett freiwillig, und wir freuen uns über jede Bewerbung. Vorher gibt es eine Schulung von einem halben Tag. Ob es für die Paten auch eine Prämie gibt, wird gerade noch diskutiert. Das entscheidet die Geschäftsführung im Januar. Versprechen kann ich also noch nichts."
+        },
+        {
+          "s": "Herr Rehm",
+          "g": "m",
+          "t": "Im Moment haben wir neun Paten. Für die Einstellungen, die nächstes Jahr geplant sind, brauchen wir aber mindestens zwölf. Also, wer Interesse hat wie Frau Ehlers, schreibt mir einfach eine kurze Mail."
+        },
+        {
+          "s": "Herr Rehm",
+          "g": "m",
+          "t": "Zum Schluss: Wie geht es weiter? Wir starten im Februar mit einer Pilotphase. Erst mal machen nur der Support und die Entwicklung mit, weil dort die meisten neuen Leute anfangen. Ein Beispiel aus dem Support: Früher hat ein neuer Kollege dort oft zwei Monate gebraucht, bis er allein Tickets bearbeiten konnte. Unser Ziel ist, dass das künftig nach vier Wochen klappt. Nach sechs Monaten schauen wir uns die Ergebnisse an. Wir fragen die Neuen, die Paten und die Teamleitungen, was gut war und was nicht. Wenn es klappt, gilt das Konzept ab dem Herbst für die ganze Firma."
+        },
+        {
+          "s": "Herr Rehm",
+          "g": "m",
+          "t": "Gut, das war's von meiner Seite. Die Folien und eine kurze Checkliste für die Teamleitungen findet ihr ab morgen im Wiki. Danke fürs Zuhören!"
         }
       ],
       "tasks": [
         {
           "nr": 32,
           "type": "mc",
-          "text": "Warum hat die Firma ein neues Konzept für die Einarbeitung entwickelt?",
+          "text": "Das neue Einarbeitungskonzept ...",
           "options": {
-            "a": "Weil sie im nächsten Jahr deutlich mehr Personal einstellen will.",
-            "b": "Weil sich viele neue Mitarbeitende am Anfang schlecht informiert fühlten.",
-            "c": "Weil sich die Teamleitungen zu wenig um neue Kollegen gekümmert haben."
+            "a": "ist eine Reaktion auf Beschwerden von Kunden.",
+            "b": "soll verhindern, dass neue Leute bald wieder kündigen.",
+            "c": "wurde von den Teamleitungen selbst entwickelt."
           },
           "answer": "b",
-          "explain": "Frau Hartwig sagt: „Fast die Hälfte hat gesagt, dass sie sich in den ersten Wochen schlecht informiert gefühlt hat.“ An den Teamleitungen lag es ausdrücklich nicht. Deshalb ist b richtig."
+          "explain": "Sieben von dreißig neuen Leuten haben die Firma in den ersten sechs Monaten verlassen. Herr Rehm sagt: Das wollen wir ändern."
         },
         {
           "nr": 33,
           "type": "mc",
           "text": "Die Patinnen und Paten ...",
           "options": {
-            "a": "kommen aus dem gleichen Team wie die neue Person.",
-            "b": "werden von der Personalentwicklung bestimmt.",
-            "c": "dürfen die Zeit für die Patenschaft als Arbeitszeit buchen."
+            "a": "kommen aus dem Team der neuen Person.",
+            "b": "bekommen für ihre Aufgabe eine Prämie.",
+            "c": "dürfen sich während der Dienstzeit um die Neuen kümmern."
           },
           "answer": "c",
-          "explain": "Frau Hartwig sagt: „Die Zeit für die Patenschaft ist Arbeitszeit. Sie dürfen sich dafür bis zu zwei Stunden pro Woche nehmen.“ Paten kommen aus einem anderen Team und melden sich freiwillig. Deshalb ist c richtig."
+          "explain": "Die Paten haben zwei Stunden pro Woche in der Arbeitszeit. Sie kommen aus einem anderen Team, und über eine Prämie entscheidet die Geschäftsführung erst im Januar."
         },
         {
           "nr": 34,
           "type": "mc",
-          "text": "Was gilt für neue Mitarbeitende, die hauptsächlich remote arbeiten?",
+          "text": "Neue Beschäftigte, die fast nur von zu Hause arbeiten, ...",
           "options": {
-            "a": "Sie nehmen nur online am Einführungstag teil.",
-            "b": "Sie bekommen eine Patin aus ihrer Region.",
-            "c": "Sie verbringen die erste Woche im Büro in Leipzig."
+            "a": "nehmen am Einführungstag online teil.",
+            "b": "müssen die Kosten für die Fahrt selbst tragen.",
+            "c": "reisen für den ersten Tag an den Firmensitz."
           },
           "answer": "c",
-          "explain": "Frau Hartwig sagt: „Wer hauptsächlich remote arbeitet, verbringt die erste Woche komplett bei uns hier im Büro in Leipzig.“ Deshalb ist c richtig."
+          "explain": "Herr Rehm sagt: Den Einführungstag machen alle vor Ort in Leipzig. Die Fahrt und das Hotel bezahlt die Firma."
         },
         {
           "nr": 35,
           "type": "mc",
-          "text": "Wie geht es mit dem Konzept weiter?",
+          "text": "Die Gespräche mit der Teamleitung ...",
           "options": {
-            "a": "Es wird zuerst in zwei Abteilungen getestet.",
-            "b": "Es gilt ab April im ganzen Unternehmen.",
-            "c": "Die Mitarbeitenden stimmen nach sechs Monaten darüber ab."
+            "a": "gibt es in der Anfangszeit in regelmäßigen Abständen.",
+            "b": "führt künftig die Patin oder der Pate.",
+            "c": "finden nur einmal am Ende der Probezeit statt."
           },
           "answer": "a",
-          "explain": "Frau Hartwig sagt: „Wir starten im April, aber zuerst nur als Pilotprojekt in zwei Abteilungen.“ Deshalb ist a richtig."
+          "explain": "Es gibt jetzt ein Gespräch nach dreißig, nach sechzig und nach hundert Tagen. Nur ein Gespräch am Ende der Probezeit gab es früher."
         }
       ]
     },
@@ -1037,35 +1028,30 @@ window.DTB_TESTS.push({
             {
               "s": "Herr Brandl",
               "g": "m",
-              "t": "Hallo Frau Wagner, hier ist Timo Brandl vom IT-Support. Ich rufe wegen Ihres neuen Laptops an. Der ist gestern gekommen, und wir haben ihn schon komplett eingerichtet."
+              "t": "Grüß Gott, Brandl hier, ich bin Ihr externer Datenschutzbeauftragter. Nächsten Monat steht ja wieder die jährliche Prüfung bei Ihnen an."
             },
             {
               "s": "Herr Brandl",
               "g": "m",
-              "t": "Sie können ihn morgen ab neun Uhr bei uns in Raum null zwölf abholen. Bringen Sie dann bitte Ihren alten Laptop mit."
+              "t": "Dafür brauche ich vorher zwei Sachen: eine Liste aller Programme, mit denen Sie Kundendaten bearbeiten, und die Verträge mit Ihren Dienstleistern, also zum Beispiel mit dem Rechenzentrum. Schicken Sie mir das bitte bis zum 15."
             },
             {
               "s": "Herr Brandl",
               "g": "m",
-              "t": "Wichtig ist: Speichern Sie vorher alle Ihre Dateien im Cloudspeicher der Firma. Wir setzen den alten Laptop nämlich noch am selben Tag zurück, und dann sind alle lokalen Daten weg."
-            },
-            {
-              "s": "Herr Brandl",
-              "g": "m",
-              "t": "Wenn Sie Fragen haben, erreichen Sie mich unter der Durchwahl drei null fünf. Danke und bis morgen!"
+              "t": "Die Schulung für Ihre neuen Mitarbeitenden habe ich ja letzte Woche schon gemacht, das ist erledigt. Den Termin vor Ort machen wir dann noch aus. Danke!"
             }
           ],
           "task": {
             "nr": 36,
             "type": "mc",
-            "text": "Was soll Frau Wagner vor der Abholung machen?",
+            "text": "Herr Brandl ...",
             "options": {
-              "a": "ihren alten Laptop selbst zurücksetzen",
-              "b": "einen Termin mit dem IT-Support vereinbaren",
-              "c": "ihre Dateien im Cloudspeicher sichern"
+              "a": "hat die Unterlagen für die Prüfung schon bekommen.",
+              "b": "möchte von der Firma zu einer Schulung angemeldet werden.",
+              "c": "bittet um Unterlagen, um eine Kontrolle vorzubereiten."
             },
             "answer": "c",
-            "explain": "Herr Brandl sagt: „Speichern Sie vorher alle Ihre Dateien im Cloudspeicher der Firma.“ Den Laptop setzt die IT zurück. Deshalb ist c richtig."
+            "explain": "Herr Brandl braucht vor der jährlichen Prüfung eine Liste der Programme und die Verträge. Die Schulung hat er selbst gehalten."
           }
         },
         {
@@ -1074,35 +1060,30 @@ window.DTB_TESTS.push({
             {
               "s": "Frau Haug",
               "g": "f",
-              "t": "Guten Tag, hier spricht Sandra Haug vom Tagungshotel Am Seepark, Veranstaltungsbüro. Es geht um Ihre Buchung für den Strategieworkshop am vierzehnten November."
+              "t": "Guten Tag, Haug von den Stadtwerken Kempten. Es geht um die Vorführung der neuen Kundensoftware am 18. Unser IT-Leiter, Herr Moser, ist leider für zwei Wochen krankgeschrieben, und ohne ihn macht das keinen Sinn."
             },
             {
               "s": "Frau Haug",
               "g": "f",
-              "t": "Leider haben wir ein Problem: Im Raum „Ahorn“, den Sie gebucht haben, gab es einen Wasserschaden, und er wird bis dahin nicht fertig."
+              "t": "Ginge es vielleicht Anfang nächsten Monats? Mir würde der 4. oder der 5. gut passen, jeweils ab zehn Uhr."
             },
             {
               "s": "Frau Haug",
               "g": "f",
-              "t": "Wir können Ihnen aber den Raum „Linde“ im zweiten Stock anbieten. Der ist sogar etwas größer und hat eine Terrasse. Und Sie zahlen natürlich nicht mehr als vereinbart."
-            },
-            {
-              "s": "Frau Haug",
-              "g": "f",
-              "t": "Bitte bestätigen Sie mir bis Mittwoch, ob das für Sie in Ordnung ist. Vielen Dank!"
+              "t": "Wenn einer der Termine passt, könnten Sie dann bitte bei Ihnen wieder einen Raum reservieren? Vielen Dank, und melden Sie sich bitte kurz."
             }
           ],
           "task": {
             "nr": 37,
             "type": "mc",
-            "text": "Was bietet das Hotel an?",
+            "text": "Frau Haug ...",
             "options": {
-              "a": "einen größeren Raum ohne zusätzliche Kosten",
-              "b": "einen Rabatt auf den Preis für den Workshop",
-              "c": "einen anderen Termin für den Workshop"
+              "a": "möchte eine Präsentation auf einen späteren Tag legen.",
+              "b": "ist wegen Krankheit nicht im Büro.",
+              "c": "hat den Besprechungsraum bereits neu gebucht."
             },
             "answer": "a",
-            "explain": "Frau Haug bietet den Raum „Linde“ an: „Der ist sogar etwas größer ... Und Sie zahlen natürlich nicht mehr als vereinbart.“ Deshalb ist a richtig."
+            "explain": "Weil Herr Moser krank ist, schlägt Frau Haug für die Vorführung den 4. oder 5. des nächsten Monats vor. Den Raum soll die Firma noch reservieren."
           }
         },
         {
@@ -1111,30 +1092,30 @@ window.DTB_TESTS.push({
             {
               "s": "Malte",
               "g": "m",
-              "t": "Hallo Kerstin, hier ist Malte. Du, ich stehe auf der A9 im Stau, da ist ein Unfall passiert. Ich schaffe es wohl erst so vierzig Minuten später zu unserem Termin bei Hoffmann Elektrotechnik."
+              "t": "Hey Jana, hier ist Malte. Ich sitz gerade beim Kunden in Erfurt und merke, dass mir die Präsentation für morgen fehlt. Die liegt im Teamordner unter Kunden, Ordner Erfurt."
             },
             {
               "s": "Malte",
               "g": "m",
-              "t": "Kannst du bitte schon ohne mich mit der Präsentation anfangen? Die Folien liegen im Teamordner. Nimm bitte Version drei, nicht die zwei, da sind noch die alten Preise drin."
+              "t": "Ich komm von hier aber nicht ran, das VPN funktioniert nicht. Die IT hab ich schon angerufen, die kümmern sich drum. Aber das kann dauern."
             },
             {
               "s": "Malte",
               "g": "m",
-              "t": "Die Live-Demo mache ich dann, wenn ich da bin. Den Termin verschieben möchte ich nicht, der Kunde hat extra seinen Einkaufsleiter eingeladen. Bis später!"
+              "t": "Kannst du mir die Datei bitte per Mail schicken? Das wär super. Danke dir!"
             }
           ],
           "task": {
             "nr": 38,
             "type": "mc",
-            "text": "Was soll Kerstin tun?",
+            "text": "Malte ...",
             "options": {
-              "a": "die Präsentation ohne Malte beginnen",
-              "b": "den Termin beim Kunden verschieben",
-              "c": "die Live-Demo vorbereiten"
+              "a": "braucht von Jana eine Datei, auf die er gerade keinen Zugriff hat.",
+              "b": "bittet Jana, die IT wegen des VPN anzurufen.",
+              "c": "schickt Jana die Präsentation für den Kunden."
             },
             "answer": "a",
-            "explain": "Malte sagt: „Kannst du bitte schon ohne mich mit der Präsentation anfangen?“ Die Live-Demo macht er selbst, und den Termin will er nicht verschieben. Deshalb ist a richtig."
+            "explain": "Malte kommt nicht an den Teamordner und bittet Jana, ihm die Präsentation zu mailen. Die IT hat er schon selbst angerufen."
           }
         },
         {
@@ -1143,30 +1124,30 @@ window.DTB_TESTS.push({
             {
               "s": "Frau Fuchs",
               "g": "f",
-              "t": "Guten Tag, Herr Nowak, hier ist Andrea Fuchs von der Personalabteilung der Softhaus Weber GmbH. Vielen Dank für Ihre Bewerbung als Backend-Entwickler. Wir würden Sie gern näher kennenlernen."
+              "t": "Hallo, hier ist Bettina Fuchs. Ich bin die Trainerin für Ihr Seminar „Agiles Arbeiten“ nächste Woche. Ich bereite gerade die Unterlagen vor und hätte noch zwei Fragen."
             },
             {
               "s": "Frau Fuchs",
               "g": "f",
-              "t": "Das erste Gespräch führen wir per Video, und zwar mit unserem Teamleiter, Herrn Dietz, und mit mir. Dabei bekommen Sie auch eine kleine Programmieraufgabe, die Sie direkt lösen. Keine Sorge, das dauert nur etwa zwanzig Minuten."
+              "t": "Wie viele Personen kommen denn jetzt genau? Ich hatte mal zwölf gehört, aber eine Liste habe ich noch nicht bekommen. Und gibt es in Ihrem Raum einen Beamer, oder soll ich meinen eigenen mitbringen?"
             },
             {
               "s": "Frau Fuchs",
               "g": "f",
-              "t": "Wir würden Donnerstag um zehn Uhr vorschlagen. Bitte rufen Sie mich kurz zurück, ob das passt. Den Link schicke ich Ihnen dann per E-Mail. Auf Wiederhören!"
+              "t": "Schreiben Sie mir einfach eine kurze Mail. Danke schön!"
             }
           ],
           "task": {
             "nr": 39,
             "type": "mc",
-            "text": "Wie findet das erste Gespräch mit Herrn Nowak statt?",
+            "text": "Frau Fuchs ...",
             "options": {
-              "a": "in der Firma mit dem Teamleiter",
-              "b": "am Telefon nur mit der Personalabteilung",
-              "c": "online mit einer kurzen praktischen Aufgabe"
+              "a": "hat die Liste mit den Namen schon erhalten.",
+              "b": "möchte selbst an dem Seminar teilnehmen.",
+              "c": "braucht noch Angaben, um den Kurs zu planen."
             },
             "answer": "c",
-            "explain": "Frau Fuchs sagt: „Das erste Gespräch führen wir per Video ... Dabei bekommen Sie auch eine kleine Programmieraufgabe.“ Deshalb ist c richtig."
+            "explain": "Frau Fuchs ist die Trainerin und möchte wissen, wie viele Personen kommen und ob es einen Beamer gibt. Eine Liste hat sie noch nicht bekommen."
           }
         },
         {
@@ -1175,92 +1156,106 @@ window.DTB_TESTS.push({
             {
               "s": "Herr Lehmann",
               "g": "m",
-              "t": "Hallo zusammen, hier ist Jörg Lehmann vom Betriebsrat. Eine kurze Information für alle, die sich für den Kurs „Gesunder Rücken“ angemeldet haben: Der Termin am Donnerstag fällt leider aus, weil die Trainerin krank ist."
+              "t": "Guten Tag, Lehmann von der Haustechnik. Am 9. wird die Klimaanlage im Serverraum gewartet. Wir müssen sie dafür von acht bis ungefähr elf Uhr ausschalten."
             },
             {
               "s": "Herr Lehmann",
               "g": "m",
-              "t": "Wir haben überlegt, ob jemand anderes den Kurs übernehmen kann, aber das hat so kurzfristig nicht geklappt. Online wollten wir den Kurs auch nicht machen, die Trainerin muss ja die Übungen korrigieren."
+              "t": "Ich weiß nicht, ob Ihre Server das so lange ohne Kühlung schaffen. Das müssen Sie selbst entscheiden. Wenn Sie etwas herunterfahren wollen, machen Sie das bitte vor acht."
             },
             {
               "s": "Herr Lehmann",
               "g": "m",
-              "t": "Wir holen den Termin deshalb am Dienstag nächste Woche nach, zur gleichen Uhrzeit und im gleichen Raum. Wer da nicht kann, sagt mir bitte Bescheid."
+              "t": "Wenn der Termin gar nicht geht, rufen Sie mich bis Mittwoch an. Danke."
             }
           ],
           "task": {
             "nr": 40,
             "type": "mc",
-            "text": "Was passiert mit dem Kurs vom Donnerstag?",
+            "text": "Herr Lehmann ...",
             "options": {
-              "a": "Eine andere Trainerin übernimmt ihn.",
-              "b": "Er wird auf Dienstag nächste Woche verschoben.",
-              "c": "Er findet online statt."
+              "a": "möchte die Server am 9. selbst herunterfahren.",
+              "b": "informiert über Arbeiten, bei denen der Raum eine Zeit lang nicht gekühlt wird.",
+              "c": "hat die Wartung der Klimaanlage schon abgeschlossen."
             },
             "answer": "b",
-            "explain": "Herr Lehmann sagt: „Wir holen den Termin deshalb am Dienstag nächste Woche nach.“ Eine Vertretung und ein Online-Kurs waren nicht möglich. Deshalb ist b richtig."
+            "explain": "Die Klimaanlage im Serverraum ist bei der Wartung drei Stunden aus. Ob Server heruntergefahren werden, entscheidet die IT selbst, und die Wartung kommt erst am 9."
           }
         }
       ]
     }
   },
   "hoerenSchreiben": {
-    "situation": "Sie arbeiten im Vertrieb der Datenwerk Solutions GmbH. Sie hören eine telefonische Mitteilung auf dem Anrufbeantworter. Informieren Sie Ihre Kollegin. Notieren Sie die Informationen.",
+    "situation": "Sie arbeiten bei einer Softwarefirma im Vertrieb. Sie hören eine telefonische Mitteilung. Informieren Sie Ihren Kollegen. Notieren Sie die Informationen.",
     "script": [
       {
-        "s": "Frau Reinholz",
-        "g": "f",
-        "t": "Guten Tag, hier spricht Monika Reinholz von der Firma Brandner Logistik in Kassel. Ich möchte gern zusätzliche Lizenzen für Ihre Lagersoftware „StockPilot“ bestellen."
+        "s": "Herr Kowalke",
+        "g": "m",
+        "t": "Guten Tag, Stefan Kowalke von der Steuerkanzlei Dahlke und Brendel in Erfurt. Kowalke, ich buchstabiere: K, O, W, A, L, K, E."
       },
       {
-        "s": "Frau Reinholz",
-        "g": "f",
-        "t": "Also, wir brauchen fünfzehn weitere Benutzerlizenzen, weil wir im Januar ein neues Lager eröffnen. Die Lizenzen sollten ab dem zweiten Januar freigeschaltet sein."
+        "s": "Herr Kowalke",
+        "g": "m",
+        "t": "Wir arbeiten ja schon mit Ihrem Programm DocuMax. Jetzt möchte ich gern zwölf weitere Lizenzen bestellen, weil im Februar neue Kolleginnen bei uns anfangen."
       },
       {
-        "s": "Frau Reinholz",
-        "g": "f",
-        "t": "Außerdem hätten wir gern für die neuen Kollegen eine Online-Schulung, am besten in der zweiten Januarwoche."
+        "s": "Herr Kowalke",
+        "g": "m",
+        "t": "Die Lizenzen brauchen wir dann ab dem ersten Februar. Ach so, und wir hätten gern auch das Zusatzmodul für die Lohnabrechnung, aber nur für drei Arbeitsplätze."
       },
       {
-        "s": "Frau Reinholz",
-        "g": "f",
-        "t": "Könnten Sie mir bitte die Bestellung schriftlich bestätigen und mir einen Schulungstermin vorschlagen? Sie erreichen mich unter null fünf sechs eins, vier sieben acht, zwei zwei null neun. Ich wiederhole: null fünf sechs eins, vier sieben acht, zwei zwei null neun. Vielen Dank und auf Wiederhören!"
+        "s": "Herr Kowalke",
+        "g": "m",
+        "t": "Bitte rufen Sie mich bis Donnerstag zurück und bestätigen Sie mir die Bestellung. Meine Nummer ist null drei sechs eins, fünf null, zwei acht, sieben drei. Ich wiederhole: null drei sechs eins, fünf null, zwei acht, sieben drei. Vielen Dank."
       }
     ],
     "task41": {
       "nr": 41,
       "answer": "b",
-      "explain": "Frau Reinholz sagt: „Ich möchte gern zusätzliche Lizenzen ... bestellen.“ Es geht also um eine Bestellung."
+      "explain": "Herr Kowalke sagt: „Jetzt möchte ich gern zwölf weitere Lizenzen bestellen.“ Er gibt also eine Bestellung auf, deshalb ist b richtig."
     },
     "note": {
-      "anrede": "Frau",
-      "name": "Reinholz",
-      "firma": "Brandner Logistik, Kassel",
-      "telefon": "0561 4782209",
+      "anrede": "Herr",
+      "name": "Kowalke",
+      "firma": "Steuerkanzlei Dahlke und Brendel, Erfurt",
+      "telefon": "0361 502873",
       "infos": [
-        "15 zusätzliche Benutzerlizenzen für StockPilot (neues Lager im Januar)",
-        "Lizenzen ab 2. Januar freischalten",
-        "Online-Schulung für neue Kollegen, am besten in der 2. Januarwoche"
+        "12 weitere Lizenzen für DocuMax",
+        "ab 1. Februar",
+        "Zusatzmodul Lohnabrechnung für 3 Arbeitsplätze"
       ],
-      "todo": "Bestellung schriftlich bestätigen und einen Schulungstermin vorschlagen."
+      "todo": "Bis Donnerstag zurückrufen und die Bestellung bestätigen."
     },
     "keywords": {
       "name": [
-        "reinholz"
+        "kowalke"
       ],
       "telefon": [
-        "4782209"
+        "502873"
       ],
       "infos": [
-        "15",
-        "lizenz",
-        "januar",
-        "schulung"
+        [
+          "12 lizenzen",
+          "12 weitere",
+          "12 neue",
+          "zwölf"
+        ],
+        [
+          "1. februar",
+          "01.02",
+          "1. feb",
+          "anfang februar"
+        ],
+        [
+          "lohnabrechnung",
+          "zusatzmodul",
+          "3 arbeitsplätze",
+          "drei arbeitsplätze"
+        ]
       ],
       "todo": [
-        "bestätig",
-        "schulungstermin"
+        "rückruf",
+        "bestätig"
       ]
     }
   },
@@ -1268,18 +1263,18 @@ window.DTB_TESTS.push({
     "teil1": {
       "situation": "Lesen Sie den Text. Welche Wörter a-j passen in die Lücken 46-51? Jedes Wort nur einmal. Nicht alle Wörter passen.",
       "words": {
-        "a": "DAMIT",
-        "b": "WORÜBER",
-        "c": "DAFÜR",
-        "d": "WOBEI",
-        "e": "DAVON",
-        "f": "DARAUF",
-        "g": "WORAN",
-        "h": "DARÜBER",
-        "i": "WOFÜR",
-        "j": "WOMIT"
+        "a": "SONDERN",
+        "b": "LEIDER",
+        "c": "DANACH",
+        "d": "ABER",
+        "e": "WONACH",
+        "f": "MIR",
+        "g": "SEIT",
+        "h": "ZUR VERFÜGUNG",
+        "i": "MICH",
+        "j": "BIS"
       },
-      "text": "Betreff: Unser Teamtag am 12. Juni\n\nLiebe Kolleginnen und Kollegen,\n\nwie jedes Jahr findet auch in diesem Sommer unser gemeinsamer Teamtag statt. Diesmal möchten wir uns vor allem mit der Zusammenarbeit zwischen Entwicklung und Support beschäftigen. In der Mitarbeiterbefragung haben uns viele von Ihnen offen geschrieben, {{46}} Sie sich im Arbeitsalltag am meisten ärgern: unklare Zuständigkeiten, zu viele Meetings und Informationen, die zu spät ankommen. Ich möchte mich bei Ihnen allen herzlich {{47}} bedanken, dass Sie so ehrlich geantwortet haben.\n\nAm Vormittag arbeiten wir in kleinen Gruppen, {{48}} jede Gruppe aus Kolleginnen und Kollegen beider Abteilungen besteht. Eine externe Moderatorin wird uns dabei unterstützen. Bitte überlegen Sie sich schon vorher, {{49}} Sie in unserer Zusammenarbeit zufrieden sind und was Sie gern ändern würden.\n\nNach dem Mittagessen fahren wir gemeinsam in den Kletterpark am Auensee. Bitte achten Sie {{50}}, bequeme Kleidung und feste Schuhe mitzubringen. Wer nicht klettern möchte, kann an einer Führung durch den Park teilnehmen.\n\nDamit wir besser planen können, informieren Sie bitte Frau Ahrens bis zum 30. Mai {{51}}, ob Sie am Nachmittag dabei sind.\n\nViele Grüße\nThomas Wendt\nAbteilungsleitung",
+      "text": "Betreff: Bewerbung als Junior-Softwareentwickler, Kennziffer IT-2291\n\nSehr geehrte Frau Lindqvist,\n\nvor fünf Wochen habe ich Ihnen über Ihr Online-Portal meine Bewerbung als Junior-Softwareentwickler geschickt. Die automatische Eingangsbestätigung kam sofort. {{46}} habe ich seitdem keine weitere Nachricht von Ihnen erhalten. Deshalb möchte ich mich höflich {{47}} erkundigen, wie weit das Auswahlverfahren ist.\n\nInzwischen hat mir eine Agentur in Leipzig eine Stelle angeboten, {{48}} Ihre Ausschreibung interessiert mich deutlich mehr. Besonders die Arbeit an Ihrer App für Handwerksbetriebe passt gut zu meinem Studienschwerpunkt. In meiner Bachelorarbeit habe ich selbst eine kleine Termin-App für Handwerker programmiert. Die Agentur erwartet meine Entscheidung {{49}} Ende Mai.\n\nKönnten Sie {{50}} bitte kurz mitteilen, ob ich noch mit einer Einladung zum Gespräch rechnen kann? Für Fragen stehe ich Ihnen jederzeit telefonisch {{51}}.\n\nMit freundlichen Grüßen\nJonathan Ehrenfeld",
       "answers": {
         "46": "b",
         "47": "c",
@@ -1289,77 +1284,77 @@ window.DTB_TESTS.push({
         "51": "h"
       },
       "explain": {
-        "46": "„sich ärgern über etwas“. Nach „geschrieben“ folgt ein Nebensatz mit Fragewort: worüber Sie sich ärgern.",
-        "47": "„sich bedanken für etwas“. Der „dass“-Satz wird mit „dafür“ vorbereitet: sich dafür bedanken, dass ...",
-        "48": "„wobei“ leitet einen Nebensatz ein, der einen Umstand genauer erklärt: in Gruppen, wobei jede Gruppe ...",
-        "49": "„zufrieden sein mit etwas“. Im indirekten Fragesatz steht „womit“: womit Sie zufrieden sind.",
-        "50": "„achten auf etwas“. Der Infinitivsatz wird mit „darauf“ vorbereitet: achten Sie darauf, ... mitzubringen.",
-        "51": "„jemanden über etwas informieren“. Der „ob“-Satz wird mit „darüber“ vorbereitet."
+        "46": "Er hat keine Antwort bekommen und findet das schade: „Leider habe ich ... keine Nachricht erhalten“.",
+        "47": "Es heißt „sich nach etwas erkundigen“: „mich danach erkundigen, wie weit ...“. „Wonach“ ist ein Fragewort und passt hier nicht.",
+        "48": "Gegensatz zwischen zwei Hauptsätzen: anderes Angebot, aber mehr Interesse an dieser Stelle. „Sondern“ braucht vorher eine Verneinung.",
+        "49": "„bis Ende Mai“ nennt das Ende einer Frist. „Seit“ passt nicht, denn Ende Mai liegt in der Zukunft.",
+        "50": "„mitteilen“ braucht den Dativ: „Könnten Sie mir mitteilen ...“. „Mich“ ist Akkusativ.",
+        "51": "Feste Wendung: „jemandem zur Verfügung stehen“ = für jemanden bereit sein."
       }
     },
     "teil2": {
       "situation": "Lesen Sie den Text. Welcher Ausdruck (a, b oder c) passt in die Lücken 52-57?",
-      "text": "Betreff: Ihr Angebot für eine Inhouse-Schulung Datenschutz\n\nSehr geehrte Frau Lorenz,\n\nvielen Dank für Ihr Angebot, {{52}} wir am vergangenen Montag erhalten haben. Wir interessieren uns sehr für eine Inhouse-Schulung zum Thema Datenschutz, {{53}} für die Mitarbeitenden aus Entwicklung und Support. Bevor wir uns endgültig entscheiden, hätten wir allerdings noch einige Fragen.\n\nIn Ihrem Angebot ist von einem ganztägigen Seminar die Rede. {{54}} unser Support im Schichtbetrieb arbeitet, wäre es für uns besser, die Schulung auf zwei halbe Tage zu verteilen. So könnten alle Kolleginnen und Kollegen teilnehmen, ohne dass unsere Kunden uns schlechter erreichen. Wäre das grundsätzlich möglich, und würde sich der Preis dadurch ändern?\n\nAußerdem möchten wir gern wissen, ob die Teilnehmenden am Ende eine Bescheinigung {{55}}. Das ist für uns wichtig, weil die Schulung {{56}} unserer jährlichen Datenschutzunterweisung stattfinden soll und wir die Teilnahme dokumentieren müssen.\n\nAls Termin kämen für uns der 10. oder der 17. März in Frage. Die Schulung könnte in unserem großen Besprechungsraum stattfinden, der Platz für bis zu 25 Personen bietet. Beamer und Whiteboard sind vorhanden.\n\nIch würde mich freuen, wenn Sie uns bis Ende des Monats ein angepasstes Angebot {{57}} könnten.\n\nMit freundlichen Grüßen\nStefanie Kraus\nPersonalentwicklung, Datenwerk Solutions GmbH",
+      "text": "Betreff: Verlängerung Ihres Wartungsvertrags für „LagerPilot“\n\nSehr geehrter Herr Yilmaz,\n\nIhr Wartungsvertrag für unsere Software „LagerPilot“ {{52}} am 31. März aus. Wir möchten die gute Zusammenarbeit gern {{53}} und bieten Ihnen eine Verlängerung um zwei Jahre an.\n\nDer neue Vertrag {{54}} wie bisher alle Updates, die Behebung von Fehlern und den Support per Telefon und E-Mail. Neu ist: Bei dringenden Störungen {{55}} wir Ihnen jetzt eine Reaktionszeit von vier Stunden. So können Ihre Mitarbeitenden im Lager schneller weiterarbeiten.\n\nDie monatliche Gebühr bleibt mit 380 Euro netto gleich. Wenn Sie den Vertrag bis zum 28. Februar verlängern, erhalten Sie außerdem einen {{56}} von 5 % auf die Gebühren des ersten Jahres.\n\nDen Vertragsentwurf finden Sie im Anhang. Für Rückfragen {{57}} Ihnen Ihre Ansprechpartnerin, Frau Marx, gern zur Verfügung.\n\nMit freundlichen Grüßen\nMatthias Reinhardt\nVertrieb, Datenwerk Solutions GmbH",
       "gaps": [
         {
           "nr": 52,
           "options": {
-            "a": "den",
-            "b": "das",
-            "c": "dem"
+            "a": "geht",
+            "b": "läuft",
+            "c": "fällt"
           },
           "answer": "b",
-          "explain": "Relativpronomen im Akkusativ Neutrum: „das Angebot“ - wir haben es erhalten, also „das“."
+          "explain": "Ein Vertrag, der endet, „läuft aus“. „Geht aus“ sagt man zum Beispiel vom Licht, „fällt aus“ von einem Termin oder einem Gerät."
         },
         {
           "nr": 53,
           "options": {
-            "a": "insbesondere",
-            "b": "trotzdem",
-            "c": "außerdem"
+            "a": "fortsetzen",
+            "b": "festsetzen",
+            "c": "voraussetzen"
           },
           "answer": "a",
-          "explain": "„insbesondere“ hebt eine Gruppe besonders hervor: vor allem für Entwicklung und Support."
+          "explain": "„Die Zusammenarbeit fortsetzen“ heißt: weiter zusammenarbeiten. Einen Preis „setzt man fest“, und „voraussetzen“ bedeutet „als Bedingung haben“."
         },
         {
           "nr": 54,
           "options": {
-            "a": "Obwohl",
-            "b": "Trotz",
-            "c": "Da"
+            "a": "verfasst",
+            "b": "befasst",
+            "c": "umfasst"
           },
           "answer": "c",
-          "explain": "Der Nebensatz nennt einen Grund (Schichtbetrieb). Deshalb passt die Konjunktion „Da“."
+          "explain": "„Der Vertrag umfasst ...“ heißt: Diese Leistungen gehören zum Vertrag. „Verfassen“ bedeutet „schreiben“, und „befassen“ braucht „sich mit“."
         },
         {
           "nr": 55,
           "options": {
-            "a": "erhaltet",
-            "b": "erhalten",
-            "c": "erhält"
+            "a": "beweisen",
+            "b": "garantieren",
+            "c": "beantragen"
           },
           "answer": "b",
-          "explain": "Das Subjekt „die Teilnehmenden“ steht im Plural, also „erhalten“."
+          "explain": "Die Firma verspricht verbindlich eine Reaktionszeit: Sie „garantiert“ sie. Eine Reaktionszeit kann man nicht beweisen oder beantragen."
         },
         {
           "nr": 56,
           "options": {
-            "a": "im Auftrag",
-            "b": "im Rahmen",
-            "c": "im Falle"
+            "a": "Zuschlag",
+            "b": "Rabatt",
+            "c": "Zuschuss"
           },
           "answer": "b",
-          "explain": "„im Rahmen + Genitiv“ bedeutet „als Teil von“: Die Schulung ist Teil der jährlichen Unterweisung."
+          "explain": "Der Kunde zahlt bei früher Verlängerung weniger, er bekommt also einen „Rabatt“. Ein Zuschlag macht den Preis höher, ein Zuschuss ist Geld vom Staat oder vom Arbeitgeber."
         },
         {
           "nr": 57,
           "options": {
-            "a": "zuschickt",
-            "b": "geschickt",
-            "c": "zuschicken"
+            "a": "liegt",
+            "b": "stellt",
+            "c": "steht"
           },
           "answer": "c",
-          "explain": "Nach dem Modalverb „könnten“ steht der Infinitiv: zuschicken könnten."
+          "explain": "Die feste Wendung heißt „jemandem zur Verfügung stehen“. „Zur Verfügung stellen“ braucht ein Objekt (etwas zur Verfügung stellen), „liegt“ passt hier nicht."
         }
       ]
     }
@@ -1370,154 +1365,243 @@ window.DTB_TESTS.push({
     "themes": [
       {
         "key": "A",
-        "title": "Mehr Präsenz im Büro",
-        "text": "Die Geschäftsführung plant, dass alle Mitarbeitenden ab dem nächsten Jahr an mindestens drei festen Tagen pro Woche im Büro arbeiten. Bisher konnte jedes Team selbst entscheiden."
+        "title": "Chat statt interner E-Mails",
+        "text": "Ab Januar sollen alle internen Nachrichten nur noch über den Firmenchat laufen, E-Mails gibt es nur noch für Kunden. Dafür soll jede und jeder die Chat-App auch auf dem Smartphone installieren."
       },
       {
         "key": "B",
-        "title": "Weiterbildung nach Feierabend",
-        "text": "Die Firma möchte Online-Weiterbildungen künftig stärker fördern. Die Kurse sollen aber abends oder am Wochenende stattfinden, damit die Projektarbeit nicht leidet."
+        "title": "Großraumbüro statt Einzelbüros",
+        "text": "Beim Umbau im Sommer sollen die Zwei- und Dreierbüros zu einem großen offenen Büro werden. Für Telefonate und konzentriertes Arbeiten soll es dafür drei kleine Ruheräume geben."
       }
     ],
     "checklist": [
       "Einleitung mit Bezug zum Thema",
+      "Vorteile nennen",
+      "Nachteile nennen",
       "eigene Meinung mit Begründung",
-      "Vorteile und Nachteile nennen",
       "mindestens ein Beispiel aus dem Arbeitsalltag",
-      "Vorschlag oder Kompromiss",
-      "Schluss"
+      "Schluss (z. B. Vorschlag oder Frage an die Kolleginnen und Kollegen) und Gruß",
+      "eine Anredeform im ganzen Text (du/ihr oder Sie)"
     ],
     "modelAnswers": {
-      "A": "Liebe Kolleginnen und Kollegen,\n\nich habe gelesen, dass wir ab dem nächsten Jahr an drei festen Tagen pro Woche im Büro arbeiten sollen. Dazu möchte ich gern meine Meinung sagen.\n\nZunächst verstehe ich den Wunsch der Geschäftsführung. Wenn wir uns persönlich treffen, klären sich viele Fragen schneller. Besonders neue Kolleginnen und Kollegen lernen im Büro mehr, weil sie einfach kurz nachfragen können. Auch für spontane Ideen ist ein gemeinsamer Raum oft besser als eine Videokonferenz.\n\nTrotzdem halte ich eine feste Regel für alle Teams nicht für sinnvoll. Unsere Teams arbeiten sehr unterschiedlich. In der Entwicklung brauchen viele Kolleginnen und Kollegen lange Phasen, in denen sie konzentriert und ohne Störung programmieren. Das gelingt zu Hause oft besser als im Großraumbüro. Außerdem haben einige von uns einen langen Arbeitsweg. Drei Tage pro Woche im Büro bedeuten für sie mehrere Stunden Fahrzeit zusätzlich.\n\nMein Vorschlag wäre deshalb ein Kompromiss: Jedes Team legt einen oder zwei gemeinsame Bürotage fest, an denen alle da sind. Diese Tage nutzen wir für Besprechungen, Planung und Austausch. An den anderen Tagen kann jeder selbst entscheiden.\n\nSo bleiben wir flexibel und sehen uns trotzdem regelmäßig. Wie seht ihr das?\n\nViele Grüße\nAlex",
-      "B": "Liebe Kolleginnen und Kollegen,\n\nim Intranet stand, dass die Firma Online-Weiterbildungen stärker fördern möchte, die Kurse aber abends oder am Wochenende stattfinden sollen. Ich möchte dazu meine Meinung äußern.\n\nGrundsätzlich finde ich es sehr gut, dass die Firma mehr in Weiterbildung investiert. In der IT-Branche ändern sich Technologien sehr schnell. Wer nicht regelmäßig lernt, kann bald mit den Anforderungen der Kunden nicht mehr mithalten. Online-Kurse sind außerdem praktisch, weil man keine Reisezeit hat.\n\nDass die Kurse aber nur in der Freizeit stattfinden sollen, sehe ich kritisch. Die Weiterbildung nützt ja vor allem der Firma. Deshalb sollte sie auch zumindest teilweise Arbeitszeit sein. Viele Kolleginnen und Kollegen haben Kinder oder pflegen Angehörige. Für sie ist es kaum möglich, nach einem langen Arbeitstag noch zwei Stunden konzentriert zu lernen. Ich befürchte, dass dann gerade diese Personen weniger Chancen bekommen.\n\nIch schlage deshalb vor, dass jeder pro Monat zum Beispiel vier Stunden während der Arbeitszeit für Online-Kurse nutzen darf. Wer mehr lernen möchte, kann das zusätzlich in der Freizeit tun. Die Projektplanung kann diese Stunden von Anfang an berücksichtigen.\n\nIch bin gespannt auf eure Meinungen.\n\nViele Grüße\nSamira"
+      "A": "Hallo zusammen,\n\nab Januar sollen wir intern nur noch über den Chat kommunizieren. Mein Team nutzt den Chat schon seit einem Jahr, deshalb möchte ich meine Erfahrungen teilen.\n\nDas Positive zuerst: Kurze Fragen sind im Chat viel schneller geklärt. Statt einer langen Mail mit Anrede und Gruß schreibe ich nur eine Zeile, und oft habe ich nach zwei Minuten eine Antwort. Außerdem landen nicht mehr so viele Mails in Kopie in meinem Postfach.\n\nTrotzdem sehe ich auch Risiken. Im Chat geht Wichtiges schnell unter. Letzten Monat hat ein Kollege einen neuen Termin für eine Kundenpräsentation nur im Gruppenchat gepostet, und die Hälfte des Teams hat ihn nicht gesehen. Und die App auf dem privaten Handy gefällt mir gar nicht. Dann bekomme ich auch abends und im Urlaub Nachrichten.\n\nMeine Meinung: Chat ja, aber mit klaren Regeln. Entscheidungen sollten immer in einem festen Kanal stehen, und die App auf dem Handy muss freiwillig sein.\n\nWie seht ihr das?\n\nViele Grüße\nFelix aus der Entwicklung",
+      "B": "Hallo zusammen,\n\nnach dem Umbau sollen wir alle in einem großen offenen Büro sitzen. Ich habe früher fünf Jahre in einem Großraumbüro gearbeitet und weiß deshalb, wie das sein kann.\n\nEs gibt durchaus Vorteile. Man bekommt viel mehr mit, was in den anderen Teams passiert. Wenn ich eine Frage an das Design-Team habe, gehe ich einfach hinüber und muss keinen Termin ausmachen. Neue Kolleginnen und Kollegen lernen so auch schneller alle kennen.\n\nDer größte Nachteil ist aber der Lärm. Programmieren braucht Ruhe. In meiner alten Firma haben ständig Leute telefoniert oder sich am Nachbartisch unterhalten. Viele haben deshalb den ganzen Tag Kopfhörer getragen, und dann war die offene Kommunikation auch wieder weg. Drei Ruheräume für etwa vierzig Leute sind außerdem zu wenig.\n\nIch bin nicht grundsätzlich dagegen. Ich wünsche mir aber mehr Ruheräume und eine Zone, in der man nicht telefonieren darf. Dann kann das Konzept funktionieren.\n\nWas meint ihr? Hat jemand schon gute Erfahrungen gemacht?\n\nGrüße\nMarija aus dem Backend-Team"
     }
   },
   "sprechen": {
     "teil1": {
       "topics": [
         {
-          "title": "Beschreiben Sie Ihren beruflichen Werdegang.",
-          "hints": "(z. B. Ausbildung oder Studium, bisherige Stellen, wichtige Erfahrungen, Pläne für die Zukunft)"
+          "title": "Beschreiben Sie einen Arbeitgeber, den Sie gut kennen.",
+          "hints": "(z. B. was die Firma anbietet, Größe und Standorte, Arbeitsbedingungen, Stärken und Schwächen)",
+          "questions": [
+            "Warum haben Sie gerade diesen Arbeitgeber gewählt?",
+            "Was würden Sie in dieser Firma ändern, wenn Sie die Chefin oder der Chef wären?",
+            "Sind die Arbeitsbedingungen in Ihrem Herkunftsland ähnlich? Was ist anders?"
+          ],
+          "modelMonologue": "Ich möchte über meinen jetzigen Arbeitgeber sprechen. Das ist eine kleine Softwarefirma in Leipzig, sie heißt Quellwerk.\n\nZuerst: Was bietet die Firma an? Wir entwickeln Programme für Arztpraxen, also für Termine, Rezepte und die Abrechnung mit den Krankenkassen. Unsere Kunden sind ungefähr 1.200 Praxen in ganz Deutschland. Außerdem haben wir eine Hotline, wo die Praxen anrufen können, wenn etwas nicht funktioniert.\n\nZur Größe: Wir sind etwa sechzig Leute. Es gibt nur einen Standort, aber viele Kollegen arbeiten zwei oder drei Tage pro Woche von zu Hause. Ich selbst bin im Team für die Tests, ich prüfe also neue Versionen, bevor sie zu den Kunden gehen.\n\nDie Arbeitsbedingungen finde ich gut. Wir haben Gleitzeit, das heißt, ich kann zwischen sieben und zehn Uhr anfangen. Es gibt dreißig Urlaubstage, und die Firma bezahlt einen Teil vom Deutschlandticket.\n\nWas sind die Stärken? Ganz klar die kurzen Wege. Wenn ich eine Frage habe, gehe ich direkt zum Entwickler, und das Problem ist oft in zehn Minuten gelöst. Eine Schwäche ist das Gehalt. Große Konzerne zahlen in der IT deutlich mehr. Und manchmal ist die Planung ein bisschen chaotisch, weil eine Person mehrere Rollen hat.\n\nAlles in allem arbeite ich aber gern dort. Für den Anfang in Deutschland war das genau die richtige Firma für mich."
         },
         {
-          "title": "Beschreiben Sie einen typischen Arbeitstag.",
-          "hints": "(z. B. Aufgaben, Arbeitszeiten, Zusammenarbeit im Team, eingesetzte Programme oder Geräte)"
+          "title": "Erzählen Sie, warum Sie sich für Ihren Beruf entschieden haben.",
+          "hints": "(z. B. Interessen in der Schulzeit, Rat von anderen Menschen, Alternativen, wichtige Erfahrungen)",
+          "questions": [
+            "Welche andere Berufswahl wäre für Sie auch in Frage gekommen? Warum haben Sie sich dagegen entschieden?",
+            "Wer hatte den größten Einfluss auf Ihre Entscheidung?",
+            "Welche Berufe sind bei jungen Leuten in Ihrem Herkunftsland gerade besonders beliebt?"
+          ],
+          "modelMonologue": "Ich bin Fachinformatikerin für Systemintegration, und ich erzähle gern, wie es dazu gekommen ist.\n\nIn der Schule in Vietnam war ich eigentlich gut in Sprachen, nicht in Informatik. Aber ich habe schon mit zwölf Jahren die Computer der ganzen Familie repariert. Wenn bei meiner Tante das Internet nicht ging, hat sie mich angerufen. Das hat mir Spaß gemacht, weil man ein Problem Schritt für Schritt lösen muss.\n\nDann der Rat von anderen. Meine Eltern wollten, dass ich Lehrerin werde. Das ist in Vietnam ein sicherer und angesehener Beruf. Mein älterer Cousin hat aber gesagt: Mach etwas mit Technik, da hast du überall auf der Welt Chancen. Das hat mich nachdenklich gemacht.\n\nEs gab auch eine Alternative. Ich habe ein Jahr lang Englisch an der Universität studiert. Aber ich habe schnell gemerkt, dass ich lieber praktisch arbeite, als Texte zu analysieren.\n\nDie wichtigste Erfahrung war dann ein Praktikum bei einer Firma in Hanoi, die Netzwerke für Hotels einrichtet. Ich durfte Router konfigurieren und Kabel verlegen, und am Ende hat der Chef gesagt, dass ich Talent habe. Danach war die Entscheidung klar. Ich bin nach Deutschland gekommen und habe hier die Ausbildung gemacht.\n\nZusammenfassend kann ich sagen: Es war ein Umweg über die Sprachen, aber heute bin ich sicher, dass ich den richtigen Beruf habe. Und die Sprachen helfen mir trotzdem jeden Tag."
         },
         {
-          "title": "Berichten Sie über Ihre Erfahrungen mit dem Homeoffice.",
-          "hints": "(z. B. Vorteile, Nachteile, Ausstattung, Kommunikation mit dem Team)"
+          "title": "Beschreiben Sie, wie man sich in einem Land Ihrer Wahl auf ein Vorstellungsgespräch vorbereitet und wie es abläuft.",
+          "hints": "(z. B. Einladung, Informationen über die Firma, Fragen im Gespräch, nach dem Gespräch)",
+          "questions": [
+            "Welcher Teil des Gesprächs ist für Bewerber am wichtigsten? Warum?",
+            "Was ist in diesem Land anders als in Ihrem Herkunftsland?",
+            "Finden Sie Online-Vorstellungsgespräche gut oder sind Ihnen Gespräche vor Ort lieber? Warum?"
+          ],
+          "modelMonologue": "Ich spreche über Vorstellungsgespräche in Deutschland, vor allem in der IT-Branche, weil ich hier gerade drei Gespräche hatte.\n\nZuerst die Einladung. Sie kommt meistens per E-Mail, oft mit einem Link, über den man selbst einen Termin auswählen kann. Das erste Gespräch ist heute häufig online und dauert nur dreißig Minuten. Erst das zweite Gespräch findet dann in der Firma statt.\n\nDann die Vorbereitung. Man sollte die Internetseite der Firma gut kennen und wissen, welche Produkte sie hat. Ich schaue mir auch immer die Bewertungen von Mitarbeitern im Internet an. Außerdem überlege ich mir zwei, drei Fragen, die ich selbst stellen möchte, zum Beispiel zur Einarbeitung.\n\nIm Gespräch selbst gibt es normalerweise drei Teile. Zuerst stellt sich die Firma vor. Dann muss man über den eigenen Lebenslauf sprechen und erklären, warum man die Stelle möchte. In der IT kommt oft noch ein fachlicher Teil dazu. Einmal musste ich zum Beispiel live einen Fehler in einem kleinen Programm finden. Das war ziemlich stressig.\n\nNach dem Gespräch sagt man meistens, wann man eine Antwort bekommt, oft nach einer oder zwei Wochen. Ich schicke dann noch eine kurze E-Mail und bedanke mich für das Gespräch.\n\nMein Tipp ist also: Termine ernst nehmen, gut über die Firma informiert sein und eigene Fragen mitbringen. Pünktlichkeit ist in Deutschland natürlich auch online sehr wichtig."
         },
         {
-          "title": "Erzählen Sie von einer Weiterbildung, die Sie gemacht haben oder machen möchten.",
-          "hints": "(z. B. Thema, Dauer, Kosten, Nutzen für den Beruf)"
+          "title": "Stellen Sie eine Dienstleistung vor, die Sie regelmäßig nutzen.",
+          "hints": "(z. B. was angeboten wird, wie man sie nutzt, Kosten, Vor- und Nachteile)",
+          "questions": [
+            "Warum nutzen Sie gerade diese Dienstleistung und nicht eine andere?",
+            "Was müsste der Anbieter verbessern?",
+            "Gibt es diese Dienstleistung auch in Ihrem Herkunftsland? Wie wird sie dort genutzt?"
+          ],
+          "modelMonologue": "Ich möchte eine Dienstleistung vorstellen, die ich fast jede Woche nutze, nämlich die Paketstation.\n\nWas wird da angeboten? Eine Paketstation ist ein großer Automat mit vielen Fächern. Sie steht zum Beispiel bei einem Supermarkt oder an einem Bahnhof. Wenn ich etwas online bestelle, gebe ich nicht meine Wohnadresse an, sondern die Nummer der Station. Der Bote legt das Paket in ein Fach.\n\nWie nutzt man das? Man braucht eine App auf dem Handy. Sobald das Paket da ist, bekomme ich eine Nachricht. Dann gehe ich zur Station, scanne einen Code, und das Fach öffnet sich. Man kann dort auch Pakete abgeben, zum Beispiel wenn man etwas zurückschicken will.\n\nZu den Kosten: Für mich als Kunde ist das kostenlos. Ich bezahle nur das normale Porto, wenn ich selbst etwas verschicke.\n\nDer größte Vorteil ist, dass ich nicht zu Hause warten muss. Ich arbeite oft bis sechs, und früher lag dann immer ein Zettel im Briefkasten, und das Paket war bei einem Nachbarn, den ich nicht kenne. Jetzt hole ich es abends auf dem Heimweg ab. Die Station ist rund um die Uhr geöffnet.\n\nNachteile gibt es aber auch. Manchmal ist die Station voll, und dann landet das Paket doch in einer Filiale. Und sehr große Pakete passen nicht in die Fächer.\n\nTrotzdem finde ich die Paketstation sehr praktisch, gerade für Berufstätige. Ich kann sie nur empfehlen."
         }
       ],
-      "examinerQuestions": [
-        "Was gefällt Ihnen an Ihrer Arbeit am besten?",
-        "Wie haben Sie Ihre jetzige Stelle gefunden?",
-        "Wie sorgen Sie im Homeoffice dafür, dass Sie Arbeit und Freizeit trennen?",
-        "Welche Rolle spielen Datenschutz und IT-Sicherheit in Ihrem Arbeitsalltag?",
-        "Wer bezahlt bei Ihnen Weiterbildungen?",
-        "Was möchten Sie in fünf Jahren beruflich machen?"
-      ],
       "usefulPhrases": [
-        "Ich möchte Ihnen kurz etwas über ... erzählen.",
-        "Nach meiner Ausbildung habe ich zunächst bei ... gearbeitet.",
-        "Zu meinen Hauptaufgaben gehört es, ...",
-        "Ein großer Vorteil ist meiner Meinung nach, dass ...",
-        "Ein Nachteil ist allerdings, dass ...",
-        "Das hat mir beruflich sehr geholfen, weil ...",
-        "In Zukunft würde ich gern ..."
-      ]
+        "Mein Thema ist ... Ich habe es gewählt, weil ...",
+        "Ich gehe die Punkte der Reihe nach durch.",
+        "Zum ersten Punkt: ...",
+        "Das möchte ich an einem Beispiel zeigen: ...",
+        "Auf der einen Seite ..., auf der anderen Seite ...",
+        "Zusammenfassend kann ich sagen, dass ...",
+        "Könnten Sie die Frage bitte noch einmal wiederholen?",
+        "Wenn ich das mit meinem Herkunftsland vergleiche, ..."
+      ],
+      "partner": {
+        "topic": "Eine eigene Geschäftsidee: ein Foodtruck",
+        "script": [
+          {
+            "s": "Herr Mendoza",
+            "g": "m",
+            "t": "Meine Geschäftsidee ist ein Foodtruck mit Empanadas, das sind gefüllte Teigtaschen aus Südamerika. Meine Mutter hat sie früher in Kolumbien verkauft, und ich kenne die Rezepte seit meiner Kindheit."
+          },
+          {
+            "s": "Herr Mendoza",
+            "g": "m",
+            "t": "Warum ein Foodtruck und kein Restaurant? Ganz einfach: Ein Lokal in der Innenstadt kostet hier mindestens 3.000 Euro Miete im Monat. Ein gebrauchter Foodtruck kostet einmal ungefähr 40.000 Euro, und dann zahle ich nur noch Standgebühren."
+          },
+          {
+            "s": "Herr Mendoza",
+            "g": "m",
+            "t": "Außerdem kann ich dahin fahren, wo die Kunden sind. Mittags stehe ich in Gewerbegebieten, wo es keine Kantine gibt. Am Wochenende fahre ich zu Märkten und Festen."
+          },
+          {
+            "s": "Herr Mendoza",
+            "g": "m",
+            "t": "Ich habe das schon getestet. Letzten Sommer habe ich auf einem Stadtfest an einem Leihstand verkauft, und nach drei Stunden waren 400 Empanadas weg. Das hat mir Mut gemacht."
+          },
+          {
+            "s": "Herr Mendoza",
+            "g": "m",
+            "t": "Ein Problem sind die Genehmigungen. Man braucht für jeden Standort eine Erlaubnis von der Stadt, und das dauert manchmal Wochen. Und im Winter kommen natürlich weniger Leute."
+          },
+          {
+            "s": "Herr Mendoza",
+            "g": "m",
+            "t": "Deshalb möchte ich im Winter auch Catering für Firmenfeiern anbieten. So hätte ich das ganze Jahr Einnahmen."
+          }
+        ],
+        "question": "Ihr Partner hat über seine Geschäftsidee gesprochen. Erklären Sie bitte, warum er einen Foodtruck und kein Restaurant eröffnen möchte.",
+        "modelAnswer": "Er hat gesagt, dass ein Restaurant in der Innenstadt zu teuer ist, weil die Miete mindestens 3.000 Euro im Monat kostet. Den Foodtruck muss er nur einmal kaufen, und danach bezahlt er nur Standgebühren. Außerdem kann er mit dem Truck dorthin fahren, wo die Kunden sind, zum Beispiel mittags in Gewerbegebiete ohne Kantine."
+      }
     },
     "teil2": {
       "prompts": [
-        "Du arbeitest doch seit Kurzem zwei Tage pro Woche im Homeoffice, oder? Wie klappt das bei dir?",
-        "Ich überlege, im nächsten Jahr eine Weiterbildung zu machen. Hast du da schon mal etwas gemacht? Was würdest du mir empfehlen?"
+        "Ab nächstem Monat gibt es bei uns freitags keine Meetings mehr. Der Tag soll nur für konzentrierte Arbeit sein. Was hältst du davon?",
+        "Unser Teamevent im Herbst ist dieses Jahr ein Escape Room mit Abendessen danach. Machst du mit?"
+      ],
+      "modelReplies": [
+        "Ich finde das eine richtig gute Idee. Bei mir ist der Kalender manchmal so voll, dass ich erst am Abend zum Programmieren komme. Letzte Woche hatte ich zum Beispiel am Donnerstag sechs Termine hintereinander und habe keine einzige Zeile Code geschrieben. Ein Tag ohne Unterbrechungen hilft da bestimmt. Ich frage mich nur, was passiert, wenn ein Kunde am Freitag dringend ein Gespräch braucht. Dafür muss es wohl Ausnahmen geben. Glaubst du, dass sich wirklich alle an die Regel halten?",
+        "Klar, da bin ich dabei! Ich war noch nie in einem Escape Room, aber ich habe schon viel Gutes darüber gehört. Ich finde, so ein Spiel passt gut zu uns, weil wir ja auch bei der Arbeit ständig Rätsel lösen. Außerdem lernt man die anderen mal von einer neuen Seite kennen. Bei meinem letzten Arbeitgeber gab es nur ein Essen im Restaurant, und da saß jeder neben seinen Freunden. Im Escape Room müssen alle zusammenarbeiten. Hast du so etwas schon mal gemacht?"
       ],
       "usefulPhrases": [
-        "Ach, das läuft eigentlich ganz gut. Am Anfang war es aber ...",
-        "Ehrlich gesagt finde ich ...",
-        "Bei mir ist das ein bisschen anders: ...",
-        "Und wie ist das bei dir?",
-        "An deiner Stelle würde ich ...",
-        "Hast du schon mal überlegt, ...?",
-        "Das kann ich gut verstehen."
+        "Ich finde das eine richtig gute Idee.",
+        "Klar, da bin ich dabei!",
+        "Ich frage mich nur, ob ...",
+        "Bei meinem letzten Arbeitgeber war das so: ...",
+        "Das hat den Vorteil, dass ...",
+        "Glaubst du, dass ...?",
+        "Hast du so etwas schon mal gemacht?"
       ]
     },
     "teil3": {
-      "situation": "Sie arbeiten in der IT-Abteilung einer Softwarefirma. Am Montag fangen acht neue Kolleginnen und Kollegen an. Heute (Donnerstag) erfahren Sie, dass sich die Lieferung der neuen Laptops bis Mittwoch verspätet. Ihre Kollegin, die die Einführung organisiert, ist außerdem bis Ende nächster Woche krank.",
-      "task": "Überlegen Sie gemeinsam, wie Sie das Problem lösen können. Sprechen Sie darüber, was zu tun ist und wer was übernimmt.",
+      "situation": "Sie arbeiten bei einem kleinen IT-Systemhaus. Für ein Architekturbüro mit 40 Beschäftigten sollen Sie alle Arbeitsplätze mit neuen Laptops ausstatten, weil das Büro in zehn Tagen in neue Räume umzieht. Der Großhändler hat aber nur 25 der 40 Laptops geliefert, und zehn davon haben eine englische Tastatur. Die restlichen Geräte sollen erst in drei Wochen kommen.",
+      "task": "Überlegen Sie gemeinsam, wie Sie den Auftrag trotzdem gut abschließen können. Sprechen Sie über die Punkte unten und einigen Sie sich, wer was übernimmt.",
       "points": [
-        "Übergangslösung für die Geräte",
-        "Programm der ersten Tage anpassen",
-        "neue Kolleginnen und Kollegen und ihre Teams informieren",
-        "Vertretung für die Organisation der Einführung"
+        "Großhändler: Was fordern? Wer kümmert sich?",
+        "Übergangslösung: Womit arbeiten die Beschäftigten nach dem Umzug?",
+        "Kunde: Wann und wie informieren?",
+        "Langfristig: Wie solche Probleme früher bemerken?"
       ],
       "usefulPhrases": [
-        "Was hältst du davon, wenn wir ...?",
-        "Wir könnten doch ...",
-        "Das ist eine gute Idee, aber ...",
-        "Ich schlage vor, dass ...",
-        "Dann kümmere ich mich um ..., und du übernimmst ...",
-        "Bis wann schaffst du das?",
-        "Gut, dann machen wir das so."
+        "Lass uns zuerst klären, ...",
+        "Ich hätte folgenden Vorschlag: ...",
+        "Das ist zwar richtig, aber ...",
+        "Ich bin skeptisch, ob ...",
+        "Da habe ich Bedenken, weil ...",
+        "Gut, das machen wir so.",
+        "Lass uns kurz festhalten, wer was macht."
       ],
       "modelDialogue": [
         {
           "s": "A",
           "g": "f",
-          "t": "Hast du schon gehört? Die neuen Laptops kommen erst am Mittwoch. Und am Montag fangen acht Leute an."
+          "t": "Ich habe gerade die Lieferung für das Büro Kessler kontrolliert, die seit einer Woche im Lager liegt. Statt 40 Laptops sind nur 25 gekommen, und zehn haben eine englische Tastatur."
         },
         {
           "s": "B",
           "g": "m",
-          "t": "Ja, das ist wirklich schlecht. Was machen wir jetzt? Wir haben doch noch ein paar alte Geräte im Lager, oder?"
+          "t": "Und der Rest kommt erst in drei Wochen. Dabei zieht das Büro in zehn Tagen um. Lass uns zuerst klären, was wir vom Großhändler verlangen."
         },
         {
           "s": "A",
           "g": "f",
-          "t": "Stimmt, ungefähr zehn Stück. Die sind zwar langsam, aber für die ersten zwei Tage reicht das. Wir müssten sie nur bis Freitag neu einrichten."
+          "t": "Auf jeden Fall müssen sie die zehn Geräte mit der falschen Tastatur sofort umtauschen. Und für die fehlenden 15 brauchen wir einen verbindlichen Termin."
         },
         {
           "s": "B",
           "g": "m",
-          "t": "Das kann ich übernehmen. Morgen Vormittag habe ich Zeit. Aber dann sollten wir auch das Programm ändern."
+          "t": "Das ist zwar richtig, aber ich bin skeptisch, ob ein Termin reicht. Ich hätte folgenden Vorschlag: Wir fragen, ob sie ein ähnliches Modell sofort liefern können, auch wenn es etwas teurer ist."
         },
         {
           "s": "A",
           "g": "f",
-          "t": "Genau. Wir könnten am Montag und Dienstag mehr Einführungen machen, zum Beispiel die Sicherheitsschulung und das Kennenlernen der Teams. Die eigentliche Arbeit mit den Entwicklungsprogrammen beginnt dann erst am Mittwoch."
+          "t": "Gute Idee. Den Preisunterschied sollten sie aber selbst tragen, denn sie haben den Liefertermin nicht gehalten. Das klärst du, oder? Du kennst unseren Ansprechpartner am besten."
         },
         {
           "s": "B",
           "g": "m",
-          "t": "Gute Idee. Und wer informiert die Neuen? Ich finde, sie sollten das schon vorher wissen."
+          "t": "Okay, das mache ich. Trotzdem brauchen wir einen Plan B, falls es nicht klappt. Womit sollen die Leute nach dem Umzug arbeiten?"
         },
         {
           "s": "A",
           "g": "f",
-          "t": "Ich schreibe ihnen heute noch eine kurze Mail. Die Teamleitungen informiere ich auch, damit sie ihre Pläne anpassen können."
+          "t": "Wir haben doch noch fünfzehn Leihgeräte im Lager. Die sind nicht neu, aber für E-Mails und normale Büroarbeit reichen sie."
         },
         {
           "s": "B",
           "g": "m",
-          "t": "Prima. Bleibt noch die Frage, wer die Einführung organisiert, solange Sabine krank ist."
+          "t": "Für die Verwaltung ja. Aber die Architekten brauchen starke Rechner für ihre Zeichenprogramme. Was hältst du davon, wenn die Architekten die neuen Laptops zuerst bekommen und die Verwaltung die Leihgeräte?"
         },
         {
           "s": "A",
           "g": "f",
-          "t": "Was hältst du davon, wenn wir Herrn Yilmaz aus der Personalabteilung fragen? Er hat letztes Jahr auch schon die Einführung gemacht."
+          "t": "Das finde ich logisch. Und die alten Computer im Büro? Ein paar Leute könnten sie doch noch zwei, drei Wochen weiter benutzen, bis alles da ist."
         },
         {
           "s": "B",
           "g": "m",
-          "t": "Das ist gut. Ich rufe ihn gleich an. Dann kümmere ich mich um ihn und die alten Laptops, und du um die Mails."
+          "t": "Da habe ich Bedenken, weil die alten Computer sehr langsam sind. Außerdem müssten wir sie im neuen Büro aufbauen und später wieder abbauen."
         },
         {
           "s": "A",
           "g": "f",
-          "t": "Einverstanden. Morgen Mittag sprechen wir noch einmal kurz, ob alles geklappt hat."
+          "t": "Stimmt, das lohnt sich nicht. Aber die zehn Laptops mit englischer Tastatur können wir erst einmal mit externen deutschen Tastaturen benutzen, bis der Umtausch klappt. Dann reicht es für alle 40. Jetzt die wichtigste Frage: Wann sagen wir es dem Kunden? Ich würde gern warten, bis wir wissen, was der Großhändler sagt."
+        },
+        {
+          "s": "B",
+          "g": "m",
+          "t": "Ich sehe das anders. Frau Kessler plant gerade den Umzug und sollte es so früh wie möglich wissen. Ich würde sie heute noch anrufen und gleich die Übergangslösung vorschlagen."
+        },
+        {
+          "s": "A",
+          "g": "f",
+          "t": "Okay, du hast recht. Ich rufe sie heute Nachmittag an. Und langfristig?"
+        },
+        {
+          "s": "B",
+          "g": "m",
+          "t": "Wir sollten große Bestellungen viel früher machen, mindestens sechs Wochen vor dem Termin. Und wir sollten uns die Liefertermine schriftlich bestätigen lassen."
+        },
+        {
+          "s": "A",
+          "g": "f",
+          "t": "Und jede Lieferung am ersten Tag kontrollieren, nicht erst kurz vor der Installation. Diesmal haben wir eine Woche verloren."
+        },
+        {
+          "s": "B",
+          "g": "m",
+          "t": "Gut, das machen wir so. Lass uns kurz festhalten, wer was macht: Ich spreche heute mit dem Großhändler über den Umtausch und ein Ersatzmodell. Du rufst Frau Kessler an und bereitest die Leihgeräte und die Tastaturen vor."
+        },
+        {
+          "s": "A",
+          "g": "f",
+          "t": "Genau. Und die neuen Regeln für Bestellungen schreibe ich bis Freitag auf."
         }
       ]
     }
