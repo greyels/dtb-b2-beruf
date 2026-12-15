@@ -28,6 +28,10 @@ The file must pass with **0 errors**. Fix warnings when they are about length or
 - Every closed task has exactly **one** correct answer that is clearly supported by the text or
   script. Distractors must be plausible: they use words from the text but change the meaning
   (wrong person, wrong time, negation, "only" vs "also", future vs past, etc.).
+- **Paraphrase the correct answer.** The correct option (or the matching text) must not repeat
+  the key words of the task. The wrong options should share *more* words with the text or the
+  task than the correct one. A learner who only matches words must fail. See
+  "Task style per part" below for the rules of each part.
 - Mix the correct letters. Over the whole test, no letter (a/b/c) should be correct in more than
   about 45 % of the a/b/c tasks. Richtig/falsch: about half true, half false.
 - Every closed task has an `explain` field: 1-2 short German sentences that quote or point to
@@ -49,9 +53,9 @@ The file must pass with **0 errors**. Fix warnings when they are about length or
 | Lesen Teil 1 | 1-5 | match 5 persons to 8 texts a-h (3 texts unused) |
 | Lesen Teil 2 | 6-9 | 2 texts; per text 1 richtig/falsch (6, 8) + 1 a/b/c (7, 9) |
 | Lesen Teil 3 | 10-13 | match 4 forum questions to 6 answers a-f; exactly ONE question has no answer -> "x" |
-| Lesen Teil 4 | 14-18 | 1 long document, 5 a/b/c |
-| Lesen und Schreiben | 19-20 | 2 a/b/c about a forwarded email |
-| Lesen und Schreiben | 21 | write a reply email |
+| Lesen Teil 4 | 14-18 | 1 meeting record (Protokoll), 5 a/b/c |
+| Lesen und Schreiben | 19-20 | 2 a/b/c about a forwarded customer complaint |
+| Lesen und Schreiben | 21 | write a reply email to the complaint |
 | Hoeren Teil 1 | 22-27 | 3 dialogues; per dialogue 1 richtig/falsch (22, 24, 26) + 1 a/b/c (23, 25, 27) |
 | Hoeren Teil 2 | 28-31 | 4 short dialogues, match to 6 statements a-f (2 unused) |
 | Hoeren Teil 3 | 32-35 | 1 presentation with questions from the audience, 4 a/b/c |
@@ -67,23 +71,154 @@ The file must pass with **0 errors**. Fix warnings when they are about length or
 
 ## Target lengths (words, approximate)
 
+These targets follow the real exam tasks (word counts of the variants that exam takers
+reported, compared in December 2026). The validator warns when a text is more than 15 % below
+or 20 % above the target.
+
 | Item | Words |
 |---|---|
-| Lesen T1: each person line | 12-25 |
-| Lesen T1: each text a-h | 40-70 |
-| Lesen T2: each text | 200-280 |
-| Lesen T3: each question post | 40-70 |
-| Lesen T3: each answer post | 40-70 |
-| Lesen T4: document | 380-480 |
-| L+S: original customer email | 150-220 |
+| Lesen T1: each person line | 8-14 |
+| Lesen T1: each text a-h | 35-50 |
+| Lesen T2: each text | 160-220 |
+| Lesen T3: each question post | 30-45 |
+| Lesen T3: each answer post | 30-50 |
+| Lesen T4: Protokoll (text of the TOPs, without the header) | 460-540 |
+| L+S: original customer email | 110-160 |
 | Hoeren T1: each dialogue | 200-320 |
-| Hoeren T2: each dialogue | 100-170 |
-| Hoeren T3: presentation (with audience questions) | 550-750 |
+| Hoeren T2: each dialogue | 120-190 |
+| Hoeren T3: presentation (with audience questions) | 620-750 |
 | Hoeren T4: each message | 60-110 |
-| H+S: message | 70-110 |
-| Sprachbausteine T1 text | 150-220 |
-| Sprachbausteine T2 text | 160-240 |
-| Model answers (21, 58 A/B) | 150-220 each |
+| H+S: message | 60-130 |
+| Sprachbausteine T1 text | 120-160 |
+| Sprachbausteine T2 text | 120-160 |
+| Model answer 21 | 130-180 |
+| Model answers 58 A/B | 140-180 each |
+
+---
+
+## Task style per part
+
+These rules come from a comparison of the app tests with real exam tasks. The real tasks are
+harder mainly because the answers are paraphrased and because some task types differ. Use them
+only for the *type* of task. All content stays original.
+
+### Lesen
+
+- **Teil 1 (1-5):** short person lines ("Name + what they need", one sentence). The texts a-h
+  are teasers about general working life (labour law, applications, working abroad, starting a
+  business, conflicts at work, further training), often ending with a question. They are not
+  only about the sector of the test. The matching text shares at most one content word with
+  the person line. At least two other texts share more words with it: the same topic from the
+  employer's view, another target group, or another step of the same process.
+- **Teil 2 (6-9):** each text is one continuous text with one title, for example
+  "Willkommensmappe: Arbeitszeit". No subheadings. Formal style: Passiv, "sein + zu"
+  ("Anträge sind ... einzureichen"), "sofern", noun style. MC stems are sentence beginnings
+  ("Neue Mitarbeitende ..."), not questions.
+- **Teil 3 (10-13):** topics from general working life (sick leave, parental leave, holidays,
+  working time, the way to work, pension, side jobs, internships). Some answers are indirect
+  ("Schau mal in deinen Arbeitsvertrag"). The "x" question has a near-miss post: the same key
+  words, but a different condition or group (for example the post is about employees, the
+  question is about interns). Do not reuse an "x" topic from another test.
+- **Teil 4 (14-18):** always a Protokoll. Header (`meta`): date, place, Protokoll, and 6-9
+  participants with initials and role, for example `["Anwesend", "Karin Lenz (KL, Leitung
+  Vertrieb), ..."]`. Sections: TOP 1 Begrüßung / Genehmigung des letzten Protokolls, 4 topic
+  TOPs, TOP 6 Sonstiges. In the text, people appear only with their initials ("KL und TR
+  erarbeiten ein Konzept"). The tasks use full names, so the learner must use the header.
+  Stems are short subjects in TOP order ("Das Jobticket ...", "Frau Lenz ..."). Sometimes a
+  TOP is moved forward or postponed. No long case stems.
+
+### Lesen und Schreiben (19-21)
+
+- The original email is always a **complaint** from a customer or partner to your company.
+- The forward note of the team leader is prose (3-4 sentences), not a list. It has 3-4
+  instructions. Use this mix across the tests: apologize; explain the reason (in about 4 of 12
+  tests the reason is *not* given and the learner must invent a plausible one); offer a
+  solution with a date; offer compensation **or** politely refuse a demand (for example "not
+  our fault", "the demanded 60 % is too much", "only for an extra fee").
+- Item 20 sometimes asks about the company's position, which is only in the forward note.
+- Checklist for 21: include "Nur die Punkte der Teamleitung umsetzen, nichts dazu erfinden
+  (zum Beispiel keinen Rabatt, wenn er nicht genannt ist)".
+
+### Hören
+
+- **Teil 1 (22-27):** the richtig/falsch items (22, 24, 26) test the gist: topic, purpose or
+  roles ("In dem Gespräch geht es um ...", "Frau X nimmt eine Reklamation entgegen"). Make a
+  false item with a small shift (wrong role, "neue" instead of existing rules, "umtauschen"
+  instead of "ersetzen"). The a/b/c stems are sentence beginnings with a subject. In the real
+  exam about one dialogue in three has 3 or more speakers (see "Voices" below).
+- **Teil 2 (28-31):** the statements a-f are general opinions ("Man sollte ...", "Für manche
+  ist ... selbstverständlich"), not "Die Person ...". The correct statement sums up the
+  conversation. The speakers do not agree.
+- **Teil 3 (32-35):** presenter plus people from the audience (2-4 in the real exam). Stems are noun phrases
+  ("Die Begehung der Fluchtwege ..."), not "Was antwortet X auf die Frage nach ...". Use
+  distractors about status (decided vs still open), frequency, who does it, and simple
+  counting (3 trained first-aiders vs 5 required).
+- **Teil 4 (36-40):** the stem is only the caller's name ("Frau Hartmann ..."); the options
+  describe the purpose of the call. Each message has one role-swap distractor (caller,
+  listener and a third person swapped) and, if possible, one "already done vs still to do"
+  distractor. Paraphrase the correct option.
+- **Voices:** the app picks a voice by `g` only, so two speakers of the same gender sound the
+  same. For now, a dialogue has one male and one female speaker. Use 3 or more speakers only
+  after the app gives each speaker an own voice (see "Planned format changes").
+
+### Hören und Schreiben (41-45)
+
+- Across the 12 tests, the reason for the call (41) is about 4 × a Angebot (a supplier answers
+  your request with an offer: price, delivery time, conditions), 4 × b Bestellung/Buchung and
+  4 × c Beschwerde.
+- The caller always spells the name, with commas: "Malchow, ich buchstabiere: M, A, L, C, H,
+  O, W." The phone number is read in digit groups and repeated once.
+- `note.infos` has 3-4 facts, mostly numbers, dates and names.
+- `keywords.infos` has **one entry per fact**, in the same order as `note.infos`. An entry is a
+  list of alternative keywords; the fact counts as found when one of them is in the notes.
+  Item 44 gives 4 points × (facts found / all facts), rounded down to 0.5. Do not use a keyword
+  that also fits another fact, and do not use a single digit alone.
+- `keywords.todo`: use "rückruf", not "zurückruf". The check looks for the keyword inside the
+  learner's text, so "rückruf" matches both "Rückruf" and "zurückrufen".
+
+### Sprachbausteine (46-57)
+
+- **Teil 1 (46-51):** a first-person letter from an applicant or employee (application, contract
+  questions, resignation, trial day, further training). The word box mixes word types:
+  connectors (about 3), prepositions (2), adverbs or adjectives (BESTIMMT, SICHER), da-/wo-words,
+  pronouns or articles, and particles or set phrases. Not only one word type per test.
+- **Teil 2 (52-57):** a business-to-business letter (cancellation, reply to a complaint,
+  payment reminder, offer, order confirmation, wrong or late delivery). At least 4 of the 6
+  gaps test noun-verb pairs or fixed business phrases, with options of 1-4 words that have the
+  same grammar but a different meaning ("Skonto gewähren / Rabatt wünschen / Ermäßigung
+  bezahlen", "in Höhe von", "Zahlung ist eingegangen"). Not mainly verb endings.
+- No text type and no first sentence may repeat across the 12 tests.
+
+### Schreiben (58)
+
+- Each forum topic is used at most once in the 12 tests. Typical topics: perks that cost
+  something, bans, working time models, further training, office space, team events, the
+  environment. A theme states a plan and its condition ("Alle sollen ... Dafür ...").
+- The model answers use one register (Du or Sie) for the whole post.
+
+### Sprechen
+
+- **Teil 1:** the real exam uses one fixed set of general topic types. Cover these types across
+  the 12 tests, with new wording: an employer or company, a good working environment, career
+  choice, a professional role model, job search or applications in a country, a job interview
+  in a country, a product or service (features, benefit, pros and cons), an own business idea.
+  Use "Weiterbildung" in at most 3 tests. At least one examiner question per topic asks for a
+  reason or a comparison ("Warum gerade ...?", "Wie ist das in Ihrem Land?").
+- **Teil 2:** include prompts about a company rule ("Findest du das fair?", "Was hältst du
+  davon?") and about company events, not only "how was it" questions.
+- **Teil 3:** most situations are a customer complaint, a supplier or delivery failure, or
+  broken equipment; at most 2 of 12 tests are about sick colleagues. The points are short
+  questions ("Kunden: Wie informieren? Was anbieten?", "Lieferant: Was fordern?") and most
+  tests have a "Langfristig: ...?" point. Do not give the solution in the points. The model
+  dialogue has 14-20 lines and 350-450 words (about 4 minutes).
+
+### Planned format changes (not yet supported by the app or the validator)
+
+- Sprechen Teil 1: examiner questions per topic (`topics[i].questions`) instead of one list.
+- Sprechen Teil 1C: a partner monologue (`teil1.partner`) with a 1C question and a model answer.
+- Sprechen: model monologues for Teil 1 and model replies for Teil 2.
+- Sprechen Teil 3: 3-5 points instead of exactly 4.
+- Hören: an own voice per speaker name, so that dialogues can have 3-5 speakers.
 
 ---
 
@@ -128,10 +263,10 @@ Below is the complete structure. `...` marks repeated items. Counts are fixed.
       "explain": { "10": "...", "11": "...", "12": "...", "13": "..." }
     },
     "teil4": {
-      "situation": "Lesen Sie das Protokoll / den Vertrag / die Hausordnung ...",
+      "situation": "Lesen Sie das Protokoll ...",
       "doc": {
         "title": "Protokoll der Teambesprechung",
-        "meta": [ ["Datum", "12. März"], ["Ort", "Raum 3.14"], ["Anwesend", "..."] ],
+        "meta": [ ["Datum", "12. März"], ["Ort", "Raum 3.14"], ["Protokoll", "TR"], ["Anwesend", "Karin Lenz (KL, Leitung Vertrieb), ... 6-9 people"] ],
         "sections": [ { "heading": "TOP 1: Begrüßung", "text": "..." }, ... ]
       },
       "tasks": [ { "nr": 14, "type": "mc", "text": "...", "options": {...}, "answer": "c", "explain": "..." }, ... nr 14-18 ]
@@ -201,7 +336,7 @@ Below is the complete structure. `...` marks repeated items. Counts are fixed.
     "keywords": {                       // for automatic checking of the learner's notes (lower case, short)
       "name": [ "schmidtbauer" ],
       "telefon": [ "25345222" ],        // digits only
-      "infos": [ "kaffeeautomat", "s 120", "2", "399" ],
+      "infos": [ ["kaffeeautomat", "s 120"], ["2 stück", "zwei"], ["399"] ],   // one list of alternatives per fact of note.infos
       "todo": [ "bestätig", "liefertermin" ]
     }
   },
