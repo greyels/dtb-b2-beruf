@@ -262,47 +262,55 @@ window.DTB_TESTS.push({
       }
     },
     "teil4": {
-      "situation": "Sie arbeiten ab nächster Woche auf einer Baustelle der Wiegand Hochbau GmbH. Lesen Sie die Unterweisung zum Arbeitsschutz. Welche Lösung (a, b oder c) passt am besten?",
+      "situation": "Sie arbeiten für eine Elektrofirma auf der Baustelle Ärztehaus Mühlenstraße. Sie lesen das Protokoll der letzten Baubesprechung. Welche Lösung (a, b oder c) passt am besten?",
       "doc": {
-        "title": "Unterweisung Arbeitsschutz - Baustelle Wohnquartier Am Lindenhof",
+        "title": "Protokoll der Baubesprechung Nr. 14 - Neubau Ärztehaus Mühlenstraße",
         "meta": [
           [
-            "Firma",
-            "Wiegand Hochbau GmbH"
+            "Datum",
+            "14. Oktober, 8:00-9:30 Uhr"
           ],
           [
-            "Baustelle",
-            "Neubau von drei Mehrfamilienhäusern, Am Lindenhof 4-8, Celle"
+            "Ort",
+            "Baucontainer auf der Baustelle"
           ],
           [
-            "Verantwortlich",
-            "Bauleiterin Frauke Ostendorf, Sicherheitsfachkraft Jens Rademacher"
+            "Protokoll",
+            "RS"
+          ],
+          [
+            "Anwesend",
+            "Ralf Sommer (RS, Bauleitung), Ines Hellwig (IH, Architektin), Kemal Arslan (KA, Polier), Bernd Gruber (BG, Elektro Gruber GmbH), Sven Lindqvist (SL, Sanitär und Heizung), Carina Fehr (CF, Vertretung der Bauherrin), Waldemar Klein (WK, Fensterbau Klein)"
+          ],
+          [
+            "Entschuldigt",
+            "Dr. Peter Ostwald (PO, Statik)"
           ]
         ],
         "sections": [
           {
-            "heading": "1. Geltungsbereich",
-            "text": "Diese Unterweisung gilt für alle Personen, die auf der Baustelle arbeiten, also für eigene Beschäftigte ebenso wie für Mitarbeitende von Subunternehmen und für Leiharbeitskräfte. Jede Person muss vor dem ersten Arbeitstag auf der Baustelle unterwiesen werden. Die Unterweisung wird alle sechs Monate wiederholt und zusätzlich immer dann, wenn sich die Arbeitsbedingungen deutlich ändern, zum Beispiel wenn ein Kran aufgebaut wird. Wer die Unterweisung nicht mit seiner Unterschrift bestätigt hat, darf die Baustelle nicht betreten."
+            "heading": "TOP 1: Begrüßung und Genehmigung des letzten Protokolls",
+            "text": "RS begrüßt die Teilnehmenden. Das Protokoll der Baubesprechung vom 30. September wird genehmigt. Da PO heute fehlt, werden die Fragen zur Statik der Dachterrasse auf die nächste Besprechung vertagt. Die Tagesordnung wird um einen Punkt zu Änderungswünschen eines künftigen Mieters ergänzt (TOP 5)."
           },
           {
-            "heading": "2. Persönliche Schutzausrüstung",
-            "text": "Auf dem gesamten Baustellengelände sind Schutzhelm, Sicherheitsschuhe der Klasse S3 und eine Warnweste Pflicht. Das gilt auch für kurze Wege, etwa zum Baucontainer. Gehörschutz und Schutzbrille tragen Sie immer dann, wenn Sie mit Trennschleifern, Bohrhämmern oder anderen lauten Maschinen arbeiten. Die Schutzausrüstung stellt die Firma kostenlos zur Verfügung. Beschädigte Teile tauschen Sie im Magazin gegen neue um. Bitte reparieren Sie nichts selbst. Besucherinnen und Besucher erhalten Helm und Weste im Baubüro."
+            "heading": "TOP 2: Bauzeitenplan und Fenster",
+            "text": "WK teilt mit, dass sich die Lieferung der Fenster für das erste und zweite Obergeschoss um etwa drei Wochen verzögert, weil beim Hersteller Glas fehlt. Die Fenster im Erdgeschoss sind bereits eingebaut. WK sagt zu, die Fenster für das erste Obergeschoss zuerst zu liefern, damit dort früher weitergearbeitet werden kann. Ohne Fenster kann in den Obergeschossen nicht mit dem Innenputz begonnen werden. Beschluss: Die Öffnungen werden vorübergehend mit Folie verschlossen, damit die Elektro- und Sanitärinstallation weiterlaufen kann. Der Innenputz wird in die Zeit nach dem Fenstereinbau verschoben. RS passt den Bauzeitenplan an und schickt ihn bis Freitag an alle Gewerke."
           },
           {
-            "heading": "3. Gerüste und Arbeiten in der Höhe",
-            "text": "Gerüste dürfen erst benutzt werden, wenn der Gerüstbauer sie freigegeben hat. Die Freigabe erkennen Sie an der grünen Kennzeichnung am Gerüstaufgang. Ein rotes Schild bedeutet: Betreten verboten. Verändern Sie niemals selbst Teile des Gerüsts, auch nicht für kurze Zeit. Wenn ein Geländer oder eine Bohle bei Ihrer Arbeit im Weg ist, informieren Sie den Polier. Er beauftragt dann den Gerüstbauer. An offenen Deckenkanten ohne Geländer darf nur mit Auffanggurt gearbeitet werden."
+            "heading": "TOP 3: Betonarbeiten im Winter",
+            "text": "KA berichtet, dass die Betonarbeiten an der Einfahrt zur Tiefgarage möglichst vor dem ersten Frost abgeschlossen werden sollen. Bei Temperaturen unter 5 Grad darf nur mit besonderen Schutzmaßnahmen betoniert werden. Dafür müssten Heizgeräte und Abdeckmatten gemietet werden. CF fragt nach den Mehrkosten. RS schätzt sie auf rund 6.000 Euro und legt der Bauherrin bis zum 24. Oktober ein Nachtragsangebot vor. Die Bauherrin entscheidet dann, ob die Arbeiten im November mit Schutzmaßnahmen ausgeführt oder ins Frühjahr verschoben werden. KA empfiehlt die Ausführung im November, weil die Einfahrt im Frühjahr für Anlieferungen gebraucht wird. Eine Verschiebung hätte aber keine Folgen für den Innenausbau."
           },
           {
-            "heading": "4. Maschinen und elektrische Geräte",
-            "text": "Elektrische Geräte dürfen nur an den Baustromverteilern angeschlossen werden, nicht an Steckdosen in den Rohbauten. Prüfen Sie vor jeder Benutzung Kabel und Stecker auf Schäden. Verlegen Sie Kabel nie durch Pfützen oder quer über Verkehrswege. Geräte ohne gültige Prüfplakette werden sofort aus dem Verkehr gezogen. Den Minibagger und den Teleskoplader dürfen nur Beschäftigte fahren, die von der Bauleitung schriftlich dazu beauftragt wurden. Ein Führerschein allein reicht dafür nicht aus."
+            "heading": "TOP 4: Ordnung und Abfall auf der Baustelle",
+            "text": "KA weist darauf hin, dass auf der Baustelle zu viel Abfall herumliegt, besonders Verpackungen und Kabelreste. Bei einer Begehung durch die Berufsgenossenschaft wurde das bereits kritisiert. Ab sofort muss jedes Gewerk seinen Abfall am Ende des Arbeitstages selbst in die richtigen Container bringen. Für Folien, Holz und Bauschutt stehen getrennte Container an der Einfahrt. Gemischte Abfälle sind bei der Entsorgung deutlich teurer. Die Kosten dafür werden dem Betrieb in Rechnung gestellt, der den Abfall verursacht hat. BG und SL sagen zu, ihre Mitarbeitenden entsprechend zu informieren."
           },
           {
-            "heading": "5. Erste Hilfe und Verhalten bei Unfällen",
-            "text": "Verbandkästen befinden sich im Baubüro und im Aufenthaltscontainer. Ersthelfer auf dieser Baustelle sind Polier Marco Lindner und Vorarbeiterin Aylin Demir. Ihre Namen hängen auch am Schwarzen Brett. Bei einem schweren Unfall rufen Sie zuerst den Notruf 112 und informieren danach die Bauleitung. Jeder Unfall, auch eine kleine Schnittverletzung, wird im Verbandbuch eingetragen. Notieren Sie dabei Datum, Uhrzeit, Ort und die Namen von Zeugen. Das ist wichtig, falls später Folgeschäden auftreten und die Berufsgenossenschaft einen Nachweis braucht."
+            "heading": "TOP 5: Änderungswünsche eines Mieters",
+            "text": "CF berichtet, dass eine Zahnarztpraxis, die im ersten Obergeschoss einziehen wird, in zwei Behandlungsräumen zusätzliche Wasser- und Stromanschlüsse wünscht. SL und BG halten das für machbar, wenn die Planung bis Ende Oktober feststeht, weil danach die Wände geschlossen werden. IH prüft, ob die Änderung Folgen für den Brandschutz hat. BG weist darauf hin, dass für die zusätzlichen Geräte eventuell ein größerer Stromverteiler nötig ist. Eine Entscheidung wird erst getroffen, wenn die Kosten bekannt sind. SL und BG schicken ihre Angebote bis zum 21. Oktober an CF."
           },
           {
-            "heading": "6. Gefahren melden und Fragen",
-            "text": "Wenn Sie eine Gefahr bemerken, zum Beispiel ein loses Brett oder eine ungesicherte Öffnung im Boden, melden Sie das sofort dem Polier oder der Bauleitung. Fragen zum Arbeitsschutz beantwortet die Sicherheitsfachkraft jeden Montag von 7 bis 8 Uhr im Baubüro."
+            "heading": "TOP 6: Sonstiges",
+            "text": "IH informiert, dass die Bemusterung der Bodenbeläge am 28. Oktober um 11 Uhr in ihrem Büro stattfindet. Dort werden die Muster vorgestellt und die Beläge für Flure und Praxisräume ausgewählt. CF nimmt teil. KA bittet darum, Lieferungen nicht mehr vor 7 Uhr anzumelden, weil sich Anwohner über Lärm am frühen Morgen beschwert haben. RS erinnert alle Firmen daran, die Stundenzettel ihrer Mitarbeitenden jeden Freitag im Baucontainer abzugeben. Die nächste Baubesprechung findet am 28. Oktober um 8 Uhr im Baucontainer statt."
           }
         ]
       },
@@ -310,122 +318,124 @@ window.DTB_TESTS.push({
         {
           "nr": 14,
           "type": "mc",
-          "text": "Wann wird die Unterweisung wiederholt?",
+          "text": "In den Obergeschossen ...",
           "options": {
-            "a": "Nur wenn ein neues Subunternehmen auf die Baustelle kommt.",
-            "b": "Einmal im Jahr vor Beginn der Bauarbeiten.",
-            "c": "Zweimal im Jahr und wenn sich auf der Baustelle viel ändert."
+            "a": "können die Leitungen trotz der fehlenden Fenster weiter verlegt werden.",
+            "b": "sind die Fenster bereits eingebaut.",
+            "c": "wird sofort mit dem Innenputz begonnen."
           },
-          "answer": "c",
-          "explain": "Im Text steht: „Die Unterweisung wird alle sechs Monate wiederholt und zusätzlich immer dann, wenn sich die Arbeitsbedingungen deutlich ändern.“ Deshalb ist c richtig."
+          "answer": "a",
+          "explain": "Unter TOP 2 steht: Die Öffnungen werden mit Folie verschlossen, „damit die Elektro- und Sanitärinstallation weiterlaufen kann“. Die Fenster sind nur im Erdgeschoss eingebaut. Deshalb ist a richtig."
         },
         {
           "nr": 15,
           "type": "mc",
-          "text": "Was gilt für die persönliche Schutzausrüstung?",
+          "text": "Herr Sommer ...",
           "options": {
-            "a": "Kleine Schäden soll man selbst reparieren.",
-            "b": "Gehörschutz muss man auf dem ganzen Gelände tragen.",
-            "c": "Auch auf dem Weg zum Baucontainer braucht man Helm und Weste."
+            "a": "hat bereits Heizgeräte und Abdeckmatten gemietet.",
+            "b": "entscheidet über den Termin der Betonarbeiten.",
+            "c": "legt der Bauherrin bald eine Berechnung der zusätzlichen Kosten vor."
           },
           "answer": "c",
-          "explain": "Helm, Schuhe und Weste sind Pflicht: „Das gilt auch für kurze Wege, etwa zum Baucontainer.“ Gehörschutz braucht man nur bei lauten Maschinen. Deshalb ist c richtig."
+          "explain": "Herr Sommer ist laut Teilnehmerliste RS. Unter TOP 3 steht: „RS ... legt der Bauherrin bis zum 24. Oktober ein Nachtragsangebot vor.“ Entscheiden muss die Bauherrin. Deshalb ist c richtig."
         },
         {
           "nr": 16,
           "type": "mc",
-          "text": "Wenn ein Geländer am Gerüst bei der Arbeit stört,",
+          "text": "Die Firmen auf der Baustelle ...",
           "options": {
-            "a": "muss man zusätzlich einen Auffanggurt anlegen.",
-            "b": "muss man dem Polier Bescheid sagen.",
-            "c": "darf man es kurz abbauen und danach wieder befestigen."
+            "a": "bringen ihren Abfall einmal pro Woche zur Einfahrt.",
+            "b": "müssen für schlecht getrennten Müll selbst zahlen.",
+            "c": "werden ab sofort von der Berufsgenossenschaft kontrolliert."
           },
           "answer": "b",
-          "explain": "Im Text steht: „Wenn ein Geländer oder eine Bohle bei Ihrer Arbeit im Weg ist, informieren Sie den Polier.“ Selbst verändern darf man das Gerüst nicht. Deshalb ist b richtig."
+          "explain": "Unter TOP 4 steht: Gemischte Abfälle sind teurer, „die Kosten dafür werden dem Betrieb in Rechnung gestellt, der den Abfall verursacht hat“. Den Abfall bringt jedes Gewerk täglich weg. Deshalb ist b richtig."
         },
         {
           "nr": 17,
           "type": "mc",
-          "text": "Wer darf den Teleskoplader fahren?",
+          "text": "Die zusätzlichen Anschlüsse für die Zahnarztpraxis ...",
           "options": {
-            "a": "Nur Beschäftigte mit einem schriftlichen Auftrag der Bauleitung.",
-            "b": "Alle Beschäftigten mit einem gültigen Führerschein.",
-            "c": "Nur die Ersthelfer der Baustelle."
+            "a": "sind bereits von der Bauherrin genehmigt worden.",
+            "b": "werden erst nach dem Schließen der Wände eingebaut.",
+            "c": "sind nur möglich, wenn bald darüber entschieden wird."
           },
-          "answer": "a",
-          "explain": "Im Text steht: Nur Beschäftigte, „die von der Bauleitung schriftlich dazu beauftragt wurden“. „Ein Führerschein allein reicht dafür nicht aus.“ Deshalb ist a richtig."
+          "answer": "c",
+          "explain": "Unter TOP 5 steht: SL und BG halten das für machbar, „wenn die Planung bis Ende Oktober feststeht“. Eine Entscheidung gibt es noch nicht. Deshalb ist c richtig."
         },
         {
           "nr": 18,
           "type": "mc",
-          "text": "Warum soll man auch kleine Verletzungen ins Verbandbuch eintragen?",
+          "text": "Frau Hellwig ...",
           "options": {
-            "a": "Weil die Bauleitung sonst den Notruf nicht rufen kann.",
-            "b": "Damit es einen Nachweis gibt, wenn später gesundheitliche Probleme auftreten.",
-            "c": "Weil die Ersthelfer jeden Monat einen Bericht schreiben müssen."
+            "a": "beschwert sich über Lärm am frühen Morgen.",
+            "b": "lädt zu einem Termin ein, bei dem Materialien für die Böden ausgesucht werden.",
+            "c": "leitet die nächste Baubesprechung am 28. Oktober."
           },
           "answer": "b",
-          "explain": "Im Text steht: Das ist wichtig, „falls später Folgeschäden auftreten und die Berufsgenossenschaft einen Nachweis braucht“. Deshalb ist b richtig."
+          "explain": "Frau Hellwig ist laut Teilnehmerliste IH. Unter TOP 6 steht: „IH informiert, dass die Bemusterung der Bodenbeläge am 28. Oktober ... stattfindet.“ Über Lärm haben sich Anwohner beschwert. Deshalb ist b richtig."
         }
       ]
     }
   },
   "lesenSchreiben": {
-    "situation": "Sie arbeiten bei der Sanitärtechnik Ohlendorf GmbH. Ihr Chef leitet Ihnen diese E-Mail weiter und bittet Sie zu antworten.",
+    "situation": "Sie arbeiten im Kundendienst der Sanitärtechnik Ohlendorf GmbH. Ihr Teamleiter leitet Ihnen eine Beschwerde weiter und bittet Sie, der Kundin zu antworten.",
     "forward": {
-      "from": "Uwe Ohlendorf (Geschäftsführer)",
-      "subject": "FW: Badsanierung Wohnung 3, Gartenstraße 17",
-      "body": "Hallo, kannst du bitte Frau Brückner antworten?\n\n1. Der neue Termin passt uns: Wir können am 18. November anfangen.\n2. Eine bodengleiche Dusche ist dort wahrscheinlich möglich, aber wir müssen uns das vorher vor Ort ansehen. Bitte schlag ihr einen Besichtigungstermin vor. Danach schicken wir das schriftliche Angebot.\n3. Sag ihr bitte zu, dass die lauten Arbeiten erst ab 9 Uhr beginnen.\n\nDanke! Uwe"
+      "from": "Jens Kröger (Teamleitung Kundendienst)",
+      "subject": "FW: Erneuter Wasserschaden in unserem Lagerraum",
+      "body": "Hallo,\n\nbitte entschuldigen Sie sich bei Frau Rosendahl für den erneuten Schaden und für den Schmutz. Erklären Sie ihr bitte auch, wie es dazu kommen konnte. Unser Monteur kommt am 6. März um 7 Uhr und repariert die Leitung kostenlos. Für das nasse Mehl soll sie uns bitte Fotos und die Einkaufsrechnung schicken, dann übernimmt unsere Versicherung den Schaden.\n\nDanke!\nJens Kröger"
     },
     "original": {
-      "from": "Helga Brückner, Hausverwaltung Brückner & Partner",
-      "to": "Uwe Ohlendorf, Sanitärtechnik Ohlendorf GmbH",
-      "subject": "Badsanierung Wohnung 3, Gartenstraße 17 - Terminverschiebung und Zusatzarbeiten",
-      "body": "Sehr geehrter Herr Ohlendorf,\n\nvielen Dank für Ihr Angebot vom 2. Oktober für die Sanierung des Badezimmers in der Wohnung 3 in der Gartenstraße 17. Wir hatten vereinbart, dass Ihre Mitarbeiter am 4. November mit den Arbeiten beginnen. Leider muss ich Sie bitten, den Beginn um zwei Wochen zu verschieben. Die Mieterin, Frau Akgün, liegt zurzeit im Krankenhaus und kommt erst Mitte November zurück. Sie möchte bei Arbeitsbeginn unbedingt zu Hause sein.\n\nAußerdem hat Frau Akgün mich gebeten zu prüfen, ob statt der Badewanne eine bodengleiche Dusche eingebaut werden kann. Sie ist nach ihrer Operation nicht mehr so beweglich. Können Sie mir sagen, ob das in diesem Bad technisch möglich ist und mit welchen Mehrkosten ich ungefähr rechnen muss? Für eine Entscheidung brauche ich die Zustimmung des Eigentümers. Deshalb wäre ein schriftliches Angebot sehr hilfreich.\n\nZum Schluss noch eine Bitte: Im Haus wohnt eine junge Familie mit einem Baby. Wäre es möglich, mit den besonders lauten Arbeiten, also dem Abschlagen der alten Fliesen, nicht vor 9 Uhr zu beginnen?\n\nFür eine kurze Rückmeldung bis Ende der Woche wäre ich Ihnen dankbar.\n\nMit freundlichen Grüßen\nHelga Brückner\nHausverwaltung Brückner & Partner"
+      "from": "Sabine Rosendahl, Bäckerei Rosendahl",
+      "to": "Kundendienst, Sanitärtechnik Ohlendorf GmbH",
+      "subject": "Erneuter Wasserschaden in unserem Lagerraum",
+      "body": "Sehr geehrte Damen und Herren,\n\nvor zwei Wochen haben Ihre Mitarbeiter in unserem Lagerraum eine undichte Wasserleitung repariert. Ich war froh, dass alles so schnell ging. Heute Morgen stand dort aber wieder Wasser auf dem Boden, und zwar an derselben Stelle.\n\nDabei sind zwölf Säcke Mehl nass geworden, die wir nun wegwerfen müssen. Außerdem ärgert es mich, dass Ihre Monteure beim letzten Mal die alten Rohre und viel Schmutz im Lager zurückgelassen haben. Das mussten meine Mitarbeiterinnen vor Arbeitsbeginn wegräumen. In einer Bäckerei ist Sauberkeit sehr wichtig.\n\nIch erwarte, dass Sie die Leitung umgehend und ohne weitere Kosten für uns in Ordnung bringen. Den Schaden am Mehl möchte ich ebenfalls ersetzt bekommen.\n\nMit freundlichen Grüßen\nSabine Rosendahl\nBäckerei Rosendahl"
     },
     "tasks": [
       {
         "nr": 19,
         "type": "mc",
-        "text": "Warum soll der Arbeitsbeginn verschoben werden?",
+        "text": "Frau Rosendahl beschwert sich darüber, dass …",
         "options": {
-          "a": "Weil im Haus eine Familie mit einem Baby wohnt.",
-          "b": "Weil der Eigentümer noch nicht zugestimmt hat.",
-          "c": "Weil die Mieterin im Krankenhaus ist und bei Arbeitsbeginn zu Hause sein will."
+          "a": "die Reparatur vor zwei Wochen zu lange gedauert hat.",
+          "b": "ihre Mitarbeiterinnen das Lager nicht sauber halten.",
+          "c": "dasselbe Problem nach kurzer Zeit wieder aufgetreten ist."
         },
         "answer": "c",
-        "explain": "Frau Brückner schreibt: Die Mieterin „liegt zurzeit im Krankenhaus“ und „möchte bei Arbeitsbeginn unbedingt zu Hause sein“. Deshalb ist c richtig."
+        "explain": "In der E-Mail steht: Heute Morgen stand wieder Wasser auf dem Boden, und zwar an derselben Stelle. Mit der Dauer der Reparatur war sie dagegen zufrieden."
       },
       {
         "nr": 20,
         "type": "mc",
-        "text": "Was möchte Frau Brückner von der Firma bekommen?",
+        "text": "Frau Rosendahl verlangt, dass die Firma Ohlendorf …",
         "options": {
-          "a": "Eine Rechnung für die Arbeiten im Oktober.",
-          "b": "Die Zustimmung des Eigentümers zum Umbau.",
-          "c": "Ein schriftliches Angebot für den Einbau einer Dusche."
+          "a": "ihre Mitarbeiterinnen für das Aufräumen bezahlt.",
+          "b": "die Kosten für die erste Reparatur zurückzahlt.",
+          "c": "für die verdorbene Ware aufkommt."
         },
         "answer": "c",
-        "explain": "Sie schreibt: „Deshalb wäre ein schriftliches Angebot sehr hilfreich.“ Die Zustimmung des Eigentümers holt sie selbst ein. Deshalb ist c richtig."
+        "explain": "Frau Rosendahl schreibt: „Den Schaden am Mehl möchte ich ebenfalls ersetzt bekommen.“ Geld für das Aufräumen oder für die erste Reparatur verlangt sie nicht."
       }
     ],
     "writing": {
       "nr": 21,
-      "task": "Schreiben Sie eine E-Mail an Frau Brückner. Setzen Sie alle Punkte Ihres Chefs um. Achten Sie auf angemessene Sprache (Anrede, Höflichkeit, formelle Sprache).",
+      "task": "Schreiben Sie eine E-Mail an Frau Rosendahl. Setzen Sie alle Punkte Ihres Teamleiters um. Achten Sie auf angemessene Sprache (Anrede, Höflichkeit, formelle Sprache).",
       "points": [
-        "den neuen Arbeitsbeginn am 18. November bestätigen",
-        "erklären, dass eine bodengleiche Dusche wahrscheinlich möglich ist, und einen Besichtigungstermin vorschlagen; danach folgt das schriftliche Angebot",
-        "zusagen, dass die lauten Arbeiten erst ab 9 Uhr beginnen"
+        "sich für den erneuten Schaden und den Schmutz entschuldigen",
+        "erklären, wie es zu dem Schaden kommen konnte (Grund selbst finden)",
+        "kostenlose Reparatur am 6. März um 7 Uhr",
+        "um Fotos und die Einkaufsrechnung für das Mehl bitten; die Versicherung zahlt den Schaden"
       ],
       "checklist": [
         "Betreff und passende Anrede",
-        "Dank für die E-Mail und Bezug auf das Anliegen",
-        "neuer Termin 18. November bestätigt",
-        "Dusche: wahrscheinlich möglich, Besichtigungstermin vorgeschlagen, Angebot danach",
-        "Zusage: laute Arbeiten erst ab 9 Uhr",
-        "höflicher Schluss und Grußformel"
+        "Entschuldigung für den Schaden und den Schmutz",
+        "ein passender Grund für die erneute Undichtigkeit",
+        "kostenlose Reparatur am 6. März um 7 Uhr",
+        "Bitte um Fotos und Rechnung, Hinweis auf die Versicherung",
+        "Nur die Punkte der Teamleitung umsetzen, nichts dazu erfinden (zum Beispiel keinen Rabatt, wenn er nicht genannt ist)",
+        "Grußformel"
       ],
-      "modelAnswer": "Betreff: AW: Badsanierung Wohnung 3, Gartenstraße 17\n\nSehr geehrte Frau Brückner,\n\nvielen Dank für Ihre E-Mail. Wir wünschen Frau Akgün gute Besserung.\n\nDie Verschiebung ist für uns kein Problem. Wir können am 18. November mit den Arbeiten beginnen. Bitte teilen Sie uns kurz mit, ob dieser Termin auch für Frau Akgün passt.\n\nEine bodengleiche Dusche statt der Badewanne ist in diesem Bad wahrscheinlich möglich. Bevor wir Ihnen ein schriftliches Angebot schicken, müssen wir uns die Leitungen und den Fußboden aber vor Ort ansehen. Ich schlage deshalb einen Besichtigungstermin am 12. November um 10 Uhr vor. Frau Akgün muss dafür nicht anwesend sein, wenn Sie uns die Wohnung aufschließen können. Falls der Termin nicht passt, nennen Sie mir gern einen anderen. Direkt nach der Besichtigung erstellen wir das Angebot, damit Sie es dem Eigentümer vorlegen können.\n\nSelbstverständlich nehmen wir Rücksicht auf die Familie mit dem Baby. Die lauten Arbeiten, also das Abschlagen der Fliesen, beginnen jeden Tag erst ab 9 Uhr.\n\nFür Rückfragen stehe ich Ihnen gern zur Verfügung.\n\nMit freundlichen Grüßen\nAnna Becker\nSanitärtechnik Ohlendorf GmbH"
+      "modelAnswer": "Betreff: Ihr Wasserschaden im Lagerraum\n\nSehr geehrte Frau Rosendahl,\n\nvielen Dank für Ihre Nachricht. Es tut mir sehr leid, dass schon wieder Wasser in Ihrem Lager stand. Ebenso entschuldige ich mich dafür, dass unsere Monteure beim letzten Mal Schmutz und alte Rohre zurückgelassen haben.\n\nWir haben den Auftrag noch einmal geprüft. Bei der Reparatur wurde leider eine Dichtung verwendet, die nicht richtig zu Ihrer alten Leitung passt. Deshalb ist die Stelle nach kurzer Zeit wieder undicht geworden.\n\nUnser Monteur kommt am 6. März um 7 Uhr zu Ihnen und repariert die Leitung. Für Sie entstehen dabei selbstverständlich keine Kosten.\n\nDen Schaden am Mehl übernimmt unsere Versicherung. Bitte schicken Sie uns dafür Fotos der nassen Säcke und die Einkaufsrechnung.\n\nWir bitten Sie noch einmal um Entschuldigung.\n\nMit freundlichen Grüßen\n\nTim Wagner\nKundendienst\nSanitärtechnik Ohlendorf GmbH"
     }
   },
   "hoeren": {
@@ -1181,61 +1191,81 @@ window.DTB_TESTS.push({
     }
   },
   "hoerenSchreiben": {
-    "situation": "Sie arbeiten im Büro des Malerbetriebs Friedrichs. Sie hören eine telefonische Mitteilung auf dem Anrufbeantworter. Informieren Sie Ihre Kollegin. Notieren Sie die Informationen.",
+    "situation": "Sie arbeiten im Büro eines Handwerksbetriebs. Sie hören eine telefonische Mitteilung. Informieren Sie Ihren Kollegen. Notieren Sie die Informationen.",
     "script": [
       {
-        "s": "Frau Wendland",
+        "s": "Frau Bertram",
         "g": "f",
-        "t": "Guten Tag, hier spricht Ilse Wendland von der Pension Heidegarten in Bergen. Ich rufe an, weil ich mit den Malerarbeiten von letzter Woche leider gar nicht zufrieden bin."
+        "t": "Guten Tag, hier ist Anja Bertram von der Zahnarztpraxis Doktor Seiler in Göttingen. Bertram, ich buchstabiere: B, E, R, T, R, A, M."
       },
       {
-        "s": "Frau Wendland",
+        "s": "Frau Bertram",
         "g": "f",
-        "t": "In zwei Gästezimmern, in Zimmer vier und Zimmer sieben, sind überall weiße Farbflecken auf dem neuen Teppich. Und im Flur sieht man an einer Wand deutliche Streifen."
+        "t": "Ihre Firma hat ja letzte Woche bei uns den neuen Vinylboden verlegt. Und ehrlich gesagt bin ich sehr enttäuscht."
       },
       {
-        "s": "Frau Wendland",
+        "s": "Frau Bertram",
         "g": "f",
-        "t": "Am Freitag kommt eine Reisegruppe, da brauche ich alle Zimmer. Bitte schicken Sie spätestens am Donnerstag jemanden vorbei, der das in Ordnung bringt."
+        "t": "Im Behandlungsraum drei, äh nein, zwei, da löst sich der Boden an der Tür jetzt schon. Im Wartezimmer fehlen noch die Fußleisten. Und im Hof liegt immer noch Bauschutt."
       },
       {
-        "s": "Frau Wendland",
+        "s": "Frau Bertram",
         "g": "f",
-        "t": "Und rufen Sie mich bitte heute noch zurück, unter null fünf eins vier eins, zweiundvierzig, achtzehn, sechsundneunzig. Danke."
+        "t": "Wir öffnen die Praxis am Montag wieder. Bis Samstag muss also alles fertig sein."
+      },
+      {
+        "s": "Frau Bertram",
+        "g": "f",
+        "t": "Rufen Sie mich bitte heute noch zurück. Meine Nummer ist null fünf fünf eins, vier neun, null sieben, eins fünf. Ich wiederhole: null fünf fünf eins, vier neun, null sieben, eins fünf."
       }
     ],
     "task41": {
       "nr": 41,
       "answer": "c",
-      "explain": "Frau Wendland ist „mit den Malerarbeiten ... gar nicht zufrieden“: Farbflecken auf dem Teppich und Streifen an der Wand. Das ist eine Beschwerde, also c."
+      "explain": "Frau Bertram ist „sehr enttäuscht“ und nennt drei Mängel nach den Bodenarbeiten. Sie beschwert sich, deshalb ist c richtig."
     },
     "note": {
       "anrede": "Frau",
-      "name": "Wendland",
-      "firma": "Pension Heidegarten",
-      "telefon": "05141 421896",
+      "name": "Bertram",
+      "firma": "Zahnarztpraxis Dr. Seiler, Göttingen",
+      "telefon": "0551 490715",
       "infos": [
-        "weiße Farbflecken auf dem neuen Teppich in Zimmer 4 und 7",
-        "deutliche Streifen an einer Wand im Flur",
-        "Freitag kommt eine Reisegruppe, alle Zimmer werden gebraucht"
+        "Behandlungsraum 2: Vinylboden löst sich an der Tür",
+        "Wartezimmer: Fußleisten fehlen",
+        "im Hof liegt noch Bauschutt",
+        "Praxis öffnet am Montag, alles muss bis Samstag fertig sein"
       ],
-      "todo": "Heute noch zurückrufen und spätestens am Donnerstag jemanden zum Ausbessern schicken."
+      "todo": "Heute noch zurückrufen."
     },
     "keywords": {
       "name": [
-        "wendland"
+        "bertram"
       ],
       "telefon": [
-        "421896"
+        "490715"
       ],
       "infos": [
-        ["flecken", "teppich"],
-        ["streifen", "flur", "wand"],
-        ["freitag", "reisegruppe"]
+        [
+          "raum 2",
+          "löst sich"
+        ],
+        [
+          "fußleiste",
+          "leisten",
+          "wartezimmer"
+        ],
+        [
+          "bauschutt",
+          "schutt"
+        ],
+        [
+          "montag",
+          "samstag"
+        ]
       ],
       "todo": [
         "rückruf",
-        "donnerstag"
+        "heute"
       ]
     }
   },
@@ -1420,73 +1450,103 @@ window.DTB_TESTS.push({
       ]
     },
     "teil3": {
-      "situation": "Sie arbeiten in einem Malerbetrieb. In den Sommerferien soll Ihr Team in drei Wochen alle Klassenräume einer Grundschule streichen. Jetzt sind zwei Kollegen krank geworden, und der Lieferant meldet, dass ein Teil der Farbe erst eine Woche später kommt.",
-      "task": "Überlegen Sie gemeinsam, wie Sie den Auftrag trotzdem rechtzeitig schaffen. Sprechen Sie darüber, was zu tun ist und wer was übernimmt.",
+      "situation": "Sie arbeiten in einem Sanitär- und Heizungsbetrieb. Vor drei Wochen hat Ihr Team bei Familie Özdemir ein neues Badezimmer eingebaut. Jetzt hat sich Herr Özdemir beschwert: Die Fuge in der Dusche löst sich, an der Wand zum Flur ist ein feuchter Fleck, und das Treppenhaus wurde nach der Arbeit nicht sauber gemacht. Er will die letzte Rechnung erst bezahlen, wenn alles in Ordnung ist.",
+      "task": "Überlegen Sie gemeinsam, was Sie tun können. Besprechen Sie die Punkte unten und einigen Sie sich auf eine Lösung.",
       "points": [
-        "Personal: Aushilfen, Überstunden, Kollegen aus anderen Teams",
-        "Material: anderer Lieferant, Reihenfolge der Räume ändern",
-        "Kunde: Schulleitung oder Stadt informieren",
-        "Arbeitsplan: wer macht was bis wann"
+        "Feuchter Fleck: Wie schnell reagieren? Wer fährt hin?",
+        "Herr Özdemir: Wer ruft an? Was sagen?",
+        "Rechnung und Entschädigung: Was vorschlagen?",
+        "Langfristig: Wie Qualität und Sauberkeit sichern?"
       ],
       "usefulPhrases": [
-        "Was hältst du davon, wenn wir ...?",
-        "Ich schlage vor, dass ...",
-        "Das ist eine gute Idee, aber ...",
-        "Ich bin nicht sicher, ob das funktioniert.",
-        "Dann übernehme ich ... und du kümmerst dich um ...",
-        "Lass uns zuerst klären, ...",
-        "Also, fassen wir zusammen: ..."
+        "Mir ist besonders wichtig, dass ...",
+        "Ich hätte eine andere Idee: ...",
+        "Das sehe ich auch so.",
+        "Ja, schon, aber ...",
+        "Wäre es nicht sinnvoller, wenn ...?",
+        "Damit bin ich einverstanden, aber ...",
+        "Habe ich das richtig verstanden: ...?"
       ],
       "modelDialogue": [
         {
           "s": "A",
           "g": "f",
-          "t": "Also, wir haben ein Problem. Zwei Kollegen fehlen, und die Farbe kommt zum Teil eine Woche später. Was machen wir?"
+          "t": "Herr Özdemir hat heute Morgen angerufen, und er war ziemlich laut am Telefon. Bei ihm löst sich die Fuge in der Dusche, und an der Wand zum Flur ist ein feuchter Fleck."
         },
         {
           "s": "B",
           "g": "m",
-          "t": "Zuerst brauchen wir mehr Leute. Ich könnte den Chef fragen, ob zwei Kollegen aus dem Team von Herrn Brückmann für eine Woche zu uns kommen."
+          "t": "Ein feuchter Fleck? Das klingt nicht gut. Wenn da Wasser in die Wand läuft, wird der Schaden jeden Tag größer. Wir sollten nicht bis nächste Woche warten."
         },
         {
           "s": "A",
           "g": "f",
-          "t": "Gute Idee. Und wir könnten in der ersten Woche auch samstags arbeiten. Ich frage im Team, wer bereit ist, Überstunden zu machen."
+          "t": "Das sehe ich auch so. Mir ist besonders wichtig, dass morgen früh jemand hinfährt. Kann nicht Jonas fahren? Er hat das Bad ja eingebaut."
         },
         {
           "s": "B",
           "g": "m",
-          "t": "Einverstanden. Und was machen wir mit der Farbe? Vielleicht hat ein anderer Händler die gleiche Farbe auf Lager."
+          "t": "Ja, schon, aber Jonas ist diese Woche auf der Baustelle in der Schulstraße. Ich hätte eine andere Idee: Ich fahre selbst hin und nehme das Messgerät für Feuchtigkeit mit. Dann sehen wir sofort, wie schlimm es ist."
         },
         {
           "s": "A",
           "g": "f",
-          "t": "Das prüfe ich heute Nachmittag. Falls nicht, ändern wir einfach die Reihenfolge. Wir fangen mit den Räumen an, für die wir die Farbe schon haben."
+          "t": "Gut, das ist vielleicht sogar besser. Dann bekommt Herr Özdemir eine zweite Meinung. Bis dahin sollte die Familie die Dusche lieber nicht benutzen, oder?"
         },
         {
           "s": "B",
           "g": "m",
-          "t": "Genau, zum Beispiel mit den Fluren und dem Lehrerzimmer. Die Klassenräume mit der neuen Farbe machen wir dann in der zweiten Woche."
+          "t": "Genau, das müssen wir ihm heute noch sagen. Und wer ruft ihn zurück? Ich finde, das solltest du machen, du hast ja schon mit ihm gesprochen."
         },
         {
           "s": "A",
           "g": "f",
-          "t": "Sollten wir die Schulleitung informieren? Die wollen bestimmt wissen, ob wir rechtzeitig fertig werden."
+          "t": "In Ordnung. Ich entschuldige mich zuerst für die Probleme und sage ihm, dass du morgen um acht kommst. Das mit dem Treppenhaus war übrigens auch peinlich. Die Nachbarn haben sich bei ihm beschwert."
         },
         {
           "s": "B",
           "g": "m",
-          "t": "Ja, unbedingt. Ich rufe morgen früh die Schulleiterin an und erkläre ihr den neuen Plan."
+          "t": "Ja, das ärgert mich auch. So etwas darf nicht passieren. Und was ist mit der Rechnung? Er will die letzte Rate erst bezahlen, wenn alles repariert ist."
         },
         {
           "s": "A",
           "g": "f",
-          "t": "Gut. Dann schreibe ich bis morgen einen Arbeitsplan, wer welchen Raum bis wann streicht."
+          "t": "Ich finde, das ist sein gutes Recht. Wir sollten ihm sagen, dass das für uns in Ordnung ist. Und als Entschuldigung könnten wir eine Reinigungsfirma für das Treppenhaus bezahlen."
         },
         {
           "s": "B",
           "g": "m",
-          "t": "Prima. Also, fassen wir zusammen: Ich frage nach Kollegen und rufe die Schule an, du kümmerst dich um Farbe, Überstunden und den Plan."
+          "t": "Wäre es nicht sinnvoller, wenn wir selbst putzen? Das kostet weniger, und es zeigt besser, dass wir den Fehler ernst nehmen. Wenn ich morgen sowieso dort bin, kann ich das gleich erledigen."
+        },
+        {
+          "s": "A",
+          "g": "f",
+          "t": "Okay, aber dann bitte gründlich. Und falls die Wand neu verputzt und gestrichen werden muss, sollten wir ihm einen Rabatt anbieten. Vielleicht zehn Prozent auf die letzte Rate."
+        },
+        {
+          "s": "B",
+          "g": "m",
+          "t": "Damit bin ich einverstanden, aber das muss der Chef entscheiden. Ich spreche heute Nachmittag mit ihm. Und langfristig? Ich glaube, das Problem ist, dass niemand die fertigen Bäder kontrolliert."
+        },
+        {
+          "s": "A",
+          "g": "f",
+          "t": "Richtig. Wir könnten eine Checkliste für die Abnahme einführen. Bevor das Team geht, prüft ein zweiter Kollege alle Fugen und Anschlüsse und macht Fotos."
+        },
+        {
+          "s": "B",
+          "g": "m",
+          "t": "Und auf die Checkliste kommt auch der Punkt Sauberkeit: Treppenhaus und Eingang kontrollieren. Dann vergisst das keiner mehr."
+        },
+        {
+          "s": "A",
+          "g": "f",
+          "t": "Sehr gut. Habe ich das richtig verstanden: Ich rufe Herrn Özdemir heute an. Du fährst morgen um acht hin, misst die Feuchtigkeit und putzt das Treppenhaus. Und du sprichst mit dem Chef über den Rabatt."
+        },
+        {
+          "s": "B",
+          "g": "m",
+          "t": "Genau. Die Checkliste schreiben wir am Freitag zusammen und zeigen sie dann dem ganzen Team."
         }
       ]
     }

@@ -252,51 +252,51 @@ window.DTB_TESTS.push({
       }
     },
     "teil4": {
-      "situation": "Lesen Sie das Rundschreiben der Geschäftsleitung an alle Filialen. Welche Lösung (a, b oder c) ist jeweils richtig?",
+      "situation": "Sie arbeiten im Frischmarkt Brenner in Neustadt-Süd. Sie konnten an der Filialbesprechung nicht teilnehmen und lesen jetzt das Protokoll. Welche Lösung (a, b oder c) ist richtig?",
       "doc": {
-        "title": "Rundschreiben: Neue Regeln für Umtausch und Reklamation",
+        "title": "Protokoll der Filialbesprechung",
         "meta": [
           [
-            "Von",
-            "Geschäftsleitung Hagedorn Haushaltswaren GmbH"
-          ],
-          [
-            "An",
-            "alle Filialleitungen und Mitarbeitenden in den Filialen"
-          ],
-          [
             "Datum",
-            "3. November"
+            "6. November, 7:00-8:15 Uhr (vor Ladenöffnung)"
           ],
           [
-            "Hinweis",
-            "Bitte im Pausenraum aushängen und im Team besprechen"
+            "Ort",
+            "Pausenraum der Filiale Neustadt-Süd"
+          ],
+          [
+            "Protokoll",
+            "HK"
+          ],
+          [
+            "Anwesend",
+            "Sandra Wolff (SW, Filialleitung), Holger Kaiser (HK, stellvertretende Filialleitung), Elif Kaya (EK, Obst und Gemüse), Bernd Hoffmeister (BH, Leitung Kasse), Natalia Kurz (NK, Frischetheke), Dennis Brück (DB, Warenannahme), Petra Simon (PS, Betriebsrat)"
           ]
         ],
         "sections": [
           {
-            "heading": "",
-            "text": "Liebe Kolleginnen und Kollegen,\n\nbei unserer Kundenbefragung im Sommer haben viele Kundinnen und Kunden Ihre Beratung sehr gut bewertet. Dafür möchten wir uns herzlich bei Ihnen bedanken. Kritik gab es allerdings beim Umtausch: Viele Befragte haben sich darüber geärgert, dass jede Filiale anders entscheidet. In der einen Filiale bekommen sie ihr Geld zurück, in der anderen nur einen Gutschein. Ab dem 1. Dezember gelten deshalb in allen 38 Filialen dieselben Regeln. Zur Erinnerung: Der Umtausch von einwandfreier Ware ist gesetzlich nicht vorgeschrieben. Er ist ein freiwilliger Service, mit dem wir unsere Kundschaft langfristig an uns binden möchten."
+            "heading": "TOP 1: Begrüßung und Genehmigung des letzten Protokolls",
+            "text": "SW begrüßt die Anwesenden. Das Protokoll vom 2. Oktober wird ohne Änderungen genehmigt. Da PS erst um 7:45 Uhr dazukommen kann, wird TOP 4 nach TOP 5 behandelt. Unter Sonstiges wird zusätzlich ein kurzer Bericht von NK zur Frischetheke aufgenommen."
           },
           {
-            "heading": "1. Umtausch",
-            "text": "Unbenutzte Ware in der Originalverpackung nehmen wir künftig innerhalb von 30 Tagen statt bisher 14 Tagen zurück. Legt die Kundin oder der Kunde den Kassenbon vor, wird der Kaufpreis bar oder auf die Karte zurückerstattet. Ohne Kassenbon bieten Sie bitte einen Gutschein an, sofern der Artikel noch in unserem Sortiment ist. Für das Weihnachtsgeschäft gilt eine Sonderregel: Alles, was zwischen dem 1. November und dem 24. Dezember gekauft wurde, kann bis zum 15. Januar umgetauscht werden."
+            "heading": "TOP 2: Selbstbedienungskassen",
+            "text": "BH berichtet, dass am 1. Dezember vier Selbstbedienungskassen in Betrieb gehen. Dafür fallen zwei der bisher sechs normalen Kassen weg. An den neuen Kassen muss immer eine Mitarbeiterin oder ein Mitarbeiter anwesend sein, um bei Problemen zu helfen und beim Kauf von Alkohol das Alter zu prüfen. Bezahlt wird dort nur mit Karte oder Smartphone, nicht mit Bargeld. Durch die Umstellung verliert niemand seinen Arbeitsplatz; die Kolleginnen und Kollegen werden zum Teil in anderen Abteilungen eingesetzt. Die Schulung für alle Kassenkräfte findet in der letzten Novemberwoche statt. Die Termine hängt BH bis Montag im Pausenraum aus."
           },
           {
-            "heading": "2. Reklamationen",
-            "text": "Ist ein Artikel defekt, dürfen Sie bis zu einem Warenwert von 50 Euro selbst entscheiden und die Ware sofort ersetzen oder den Betrag erstatten. Bei teureren Artikeln entscheidet die Filialleitung oder ihre Vertretung. Füllen Sie in jedem Fall das Reklamationsformular im Kassensystem aus. Nur so kann der Einkauf in der Zentrale die Lieferanten informieren und die Kosten zurückfordern."
+            "heading": "TOP 3: Umbau der Obst- und Gemüseabteilung",
+            "text": "EK stellt die Pläne der Zentrale für den Umbau der Obst- und Gemüseabteilung vor. Die Abteilung wird direkt an den Eingang verlegt und bekommt neue Kühlregale mit Sprühnebel, damit die Ware länger frisch bleibt. Der Umbau findet im Januar statt und wird in fünf Nächten durchgeführt, sodass der Markt tagsüber geöffnet bleiben kann. In dieser Zeit wird Obst und Gemüse in einem provisorischen Bereich neben den Getränken verkauft. EK bittet um zwei zusätzliche Kolleginnen oder Kollegen für die Nachtarbeit. SW klärt mit der Zentrale, ob dafür Aushilfen eingestellt werden können."
           },
           {
-            "heading": "3. Digitaler Kassenbon",
-            "text": "Ab dem 15. November können Kundinnen und Kunden an allen Kassen einen digitalen Kassenbon bekommen. Dazu scannen sie mit unserer Kunden-App einen QR-Code auf dem Kassendisplay. Bitte fragen Sie beim Bezahlen aktiv, ob ein digitaler Bon gewünscht ist, aber drängen Sie niemanden. Wer einen Papierbon möchte, bekommt ihn selbstverständlich weiterhin. Helfen Sie an der Kasse bitte nicht bei der Installation der App, damit keine langen Schlangen entstehen. Für Fragen zur App ist unsere Kundenhotline zuständig."
+            "heading": "TOP 4: Öffnungszeiten im Advent",
+            "text": "SW informiert, dass der Markt an den vier Adventssamstagen bis 22 Uhr statt bis 20 Uhr geöffnet sein soll. PS erklärt, dass der Betriebsrat zugestimmt hat, allerdings nur unter der Bedingung, dass niemand zu den späten Schichten verpflichtet wird. Für die Stunden nach 20 Uhr gibt es einen Zuschlag von 30 Prozent. Wer an diesen Abenden arbeiten möchte, trägt sich bis zum 15. November in die Liste im Pausenraum ein. Falls sich nicht genug Freiwillige finden, wird die längere Öffnungszeit auf zwei Samstage begrenzt."
           },
           {
-            "heading": "4. Schulung",
-            "text": "Damit alle zum Start gut vorbereitet sind, haben wir ein kurzes Schulungsvideo erstellt. Es dauert etwa 20 Minuten und steht im Intranet unter „Kasse aktuell“. Bitte sehen Sie es sich bis zum 14. November während Ihrer Arbeitszeit an. Die Filialleitungen planen dafür Zeit im Schichtplan ein und melden der Zentrale bis zum 15. November, dass ihr Team die Schulung abgeschlossen hat."
+            "heading": "TOP 5: Lebensmittel für die Tafel",
+            "text": "DB berichtet, dass immer noch zu viele Lebensmittel weggeworfen werden, vor allem Brot und Joghurt kurz vor dem Mindesthaltbarkeitsdatum. Ab dem 10. November holt die örtliche Tafel montags, mittwochs und freitags Waren ab. DB stellt die Kisten dafür bis 9 Uhr im Lager bereit. Fleisch und Fisch dürfen aus hygienischen Gründen nicht abgegeben werden. NK fragt, ob auch Salate von der Frischetheke abgeholt werden können. Das wird mit der Tafel geklärt. Ob Kundinnen und Kunden reduzierte Ware außerdem in einer günstigen „Rettertüte“ kaufen können, wird bei der nächsten Besprechung entschieden."
           },
           {
-            "heading": "5. Fragen",
-            "text": "Bei Fragen zu diesem Rundschreiben wenden Sie sich bitte an Ihre Regionalleitung. Vielen Dank für Ihre Unterstützung!\n\nMit freundlichen Grüßen\nKarin Hagedorn und Stefan Pohl\nGeschäftsleitung"
+            "heading": "TOP 6: Sonstiges",
+            "text": "HK weist darauf hin, dass in letzter Zeit Paletten mit Ware zu lange in den Gängen gestanden haben. Die Gänge müssen spätestens um 9 Uhr frei sein, damit Kundinnen und Kunden mit Kinderwagen oder Rollstuhl gut durchkommen. PS informiert, dass die Betriebsversammlung am 20. November um 18 Uhr stattfindet. Die Teilnahme gilt als Arbeitszeit. NK berichtet, dass die Frischetheke ab Dezember auch samstags Platten mit Wurst und Käse für Feiern anbietet. Bestellungen werden bis Donnerstag angenommen. Die nächste Filialbesprechung ist am 4. Dezember."
           }
         ]
       },
@@ -304,122 +304,124 @@ window.DTB_TESTS.push({
         {
           "nr": 14,
           "type": "mc",
-          "text": "Warum gibt es neue Regeln?",
+          "text": "Die neuen Selbstbedienungskassen ...",
           "options": {
-            "a": "Die Beratung in den Filialen hat bei der Kundenbefragung schlechte Noten bekommen.",
-            "b": "Ein neues Gesetz schreibt einheitliche Regeln für den Umtausch vor.",
-            "c": "Kunden haben kritisiert, dass die Filialen beim Umtausch unterschiedlich entscheiden."
+            "a": "ersetzen alle bisherigen Kassen.",
+            "b": "werden ständig von Personal betreut.",
+            "c": "führen dazu, dass zwei Stellen wegfallen."
           },
-          "answer": "c",
-          "explain": "Im Text steht: Viele Befragte haben sich darüber geärgert, dass jede Filiale anders entscheidet. Der Umtausch ist gesetzlich nicht vorgeschrieben, und die Beratung wurde sehr gut bewertet."
+          "answer": "b",
+          "explain": "Unter TOP 2 steht: „An den neuen Kassen muss immer eine Mitarbeiterin oder ein Mitarbeiter anwesend sein.“ Es fallen nur zwei Kassen weg, aber keine Arbeitsplätze. Deshalb ist b richtig."
         },
         {
           "nr": 15,
           "type": "mc",
-          "text": "Eine Kundin hat am 20. November mit Kassenbon ein Geschenk gekauft. Sie kann es ...",
+          "text": "Frau Kaya ...",
           "options": {
-            "a": "nur gegen einen Gutschein umtauschen.",
-            "b": "noch bis zum 15. Januar umtauschen.",
-            "c": "nur innerhalb von 30 Tagen, also bis zum 20. Dezember, zurückgeben."
+            "a": "klärt mit der Zentrale, ob Aushilfen kommen dürfen.",
+            "b": "möchte den Markt im Januar für fünf Tage schließen.",
+            "c": "wünscht sich mehr Unterstützung für den Umbau in der Nacht."
           },
-          "answer": "b",
-          "explain": "Im Text steht: Alles, was zwischen dem 1. November und dem 24. Dezember gekauft wurde, kann bis zum 15. Januar umgetauscht werden."
+          "answer": "c",
+          "explain": "Frau Kaya ist laut Teilnehmerliste EK. Unter TOP 3 steht: „EK bittet um zwei zusätzliche Kolleginnen oder Kollegen für die Nachtarbeit.“ Mit der Zentrale spricht SW. Deshalb ist c richtig."
         },
         {
           "nr": 16,
           "type": "mc",
-          "text": "Ein Kunde reklamiert eine defekte Kaffeemaschine für 89 Euro. Was gilt?",
+          "text": "An den Samstagen im Advent ...",
           "options": {
-            "a": "Der Kunde muss sich direkt an den Lieferanten wenden.",
-            "b": "Die Filialleitung oder ihre Vertretung entscheidet.",
-            "c": "Die Verkäuferin darf ihm den Kaufpreis sofort erstatten."
+            "a": "müssen alle Beschäftigten bis 22 Uhr arbeiten.",
+            "b": "ist der Markt auf jeden Fall bis 22 Uhr geöffnet.",
+            "c": "bekommt man für die Arbeit am späten Abend mehr Geld."
           },
-          "answer": "b",
-          "explain": "Mitarbeitende entscheiden nur bis 50 Euro selbst. Im Text steht: Bei teureren Artikeln entscheidet die Filialleitung oder ihre Vertretung."
+          "answer": "c",
+          "explain": "Unter TOP 4 steht: „Für die Stunden nach 20 Uhr gibt es einen Zuschlag von 30 Prozent.“ Die Arbeit ist freiwillig, und die Öffnung kann auf zwei Samstage begrenzt werden. Deshalb ist c richtig."
         },
         {
           "nr": 17,
           "type": "mc",
-          "text": "Was sollen die Mitarbeitenden beim digitalen Kassenbon tun?",
+          "text": "Herr Brück ...",
           "options": {
-            "a": "Sie sollen den digitalen Bon anbieten, ohne die Kunden zu drängen.",
-            "b": "Sie sollen den Kunden an der Kasse bei der Installation der App helfen.",
-            "c": "Sie sollen Papierbons nur noch an Kunden ohne App ausgeben."
+            "a": "holt dreimal pro Woche Lebensmittel bei der Tafel ab.",
+            "b": "bereitet die Waren für die Abholung vor.",
+            "c": "hat beschlossen, Rettertüten zu verkaufen."
           },
-          "answer": "a",
-          "explain": "Im Text steht: Bitte fragen Sie aktiv, ob ein digitaler Bon gewünscht ist, aber drängen Sie niemanden. Bei der Installation sollen sie nicht helfen."
+          "answer": "b",
+          "explain": "Herr Brück ist laut Teilnehmerliste DB. Unter TOP 5 steht: „DB stellt die Kisten dafür bis 9 Uhr im Lager bereit.“ Die Tafel holt die Waren ab, und über die Rettertüte wird erst später entschieden. Deshalb ist b richtig."
         },
         {
           "nr": 18,
           "type": "mc",
-          "text": "Was gilt für die Schulung?",
+          "text": "Die Betriebsversammlung ...",
           "options": {
-            "a": "Die Mitarbeitenden sehen das Video in ihrer Freizeit an.",
-            "b": "Die Regionalleitung meldet der Zentrale, wer teilgenommen hat.",
-            "c": "Die Mitarbeitenden sollen das Video vor dem Start des digitalen Kassenbons ansehen."
+            "a": "wird den Teilnehmenden wie normale Arbeit angerechnet.",
+            "b": "findet am 4. Dezember statt.",
+            "c": "wird von Herrn Kaiser organisiert."
           },
-          "answer": "c",
-          "explain": "Der digitale Bon startet am 15. November, das Video soll man bis zum 14. November ansehen, und zwar während der Arbeitszeit. Die Meldung an die Zentrale macht die Filialleitung."
+          "answer": "a",
+          "explain": "Unter TOP 6 steht: „Die Teilnahme gilt als Arbeitszeit.“ Am 4. Dezember ist die nächste Filialbesprechung. Deshalb ist a richtig."
         }
       ]
     }
   },
   "lesenSchreiben": {
-    "situation": "Sie arbeiten im Geschäftskundenservice des Möbelhauses Brinkmann. Ihre Teamleiterin leitet Ihnen diese E-Mail weiter und bittet Sie zu antworten.",
+    "situation": "Sie arbeiten im Geschäftskundenservice des Möbelhauses Brinkmann. Ihre Teamleiterin leitet Ihnen eine Beschwerde weiter und bittet Sie, der Kundin zu antworten.",
     "forward": {
-      "from": "Sandra Kowalski (Leitung Geschäftskundenservice)",
-      "subject": "WG: Unvollständige und beschädigte Lieferung - Bestellung 4471-GK",
-      "body": "Hallo,\n\nbitte antworten Sie Herrn Remmers heute noch und entschuldigen Sie sich für unsere Fehler.\n\n- Die sechs fehlenden Stühle und zwei neue Tische liefern wir am Donnerstag, 13. März, zwischen 8 und 12 Uhr mit unserem eigenen Fahrzeug. Die beschädigten Tische nehmen wir dabei gleich mit.\n- Als Entschuldigung bekommt er 10 % Rabatt auf die ganze Bestellung. Das Geld überweisen wir ihm bis Ende März zurück.\n\nDanke!\nSandra Kowalski"
+      "from": "Sandra Kowalski (Teamleitung Geschäftskundenservice)",
+      "subject": "FW: Neue Einrichtung für unsere Praxis - Auftrag 7716",
+      "body": "Hallo,\n\nbitte entschuldigen Sie sich bei Frau Lessing für die Verspätung und für den Kratzer. Die neue Vorderseite bauen wir am 18. März zwischen 7 und 8 Uhr ein, also bevor die Praxis öffnet. 25 % auf den gesamten Auftrag sind leider zu viel, das lehnen Sie bitte freundlich ab. Wir können ihr aber 10 % vom Preis der Empfangstheke zurückzahlen.\n\nViele Grüße\nSandra Kowalski"
     },
     "original": {
-      "from": "Tobias Remmers, Café Remmers",
+      "from": "Frauke Lessing, Physiotherapie Lessing",
       "to": "Möbelhaus Brinkmann, Geschäftskundenservice",
-      "subject": "Unvollständige und beschädigte Lieferung - Bestellung 4471-GK",
-      "body": "Sehr geehrte Damen und Herren,\n\nam 20. Februar habe ich bei Ihnen für mein neues Café 24 Bistrostühle und sechs Tische aus der Serie „Lago“ bestellt und den vollen Betrag von 4.380 Euro im Voraus überwiesen. Die Lieferung war für gestern, den 10. März, vereinbart. Der Lkw kam auch pünktlich, aber leider war die Lieferung nicht vollständig: Statt 24 Stühlen wurden nur 18 geliefert. Außerdem haben zwei der sechs Tische tiefe Kratzer auf der Tischplatte. Ich habe die Schäden zusammen mit dem Fahrer auf dem Lieferschein notiert und Fotos gemacht, die ich an diese E-Mail anhänge.\n\nIch eröffne mein Café am Samstag, den 15. März. Für mich ist entscheidend, dass bis dahin alles vollständig und in einwandfreiem Zustand ist. Die Bestellung stornieren möchte ich nicht, denn die Möbel passen sehr gut zu meinem Café, und ich habe keine Zeit, etwas anderes zu suchen.\n\nBitte teilen Sie mir möglichst schnell mit, wann Sie die fehlenden Stühle liefern und die beschädigten Tische austauschen können. Da ich die Ware vollständig im Voraus bezahlt habe, finde ich außerdem, dass Sie mir für den Ärger und den zusätzlichen Aufwand entgegenkommen sollten.\n\nMit freundlichen Grüßen\nTobias Remmers\nCafé Remmers, Oldenburg"
+      "subject": "Neue Einrichtung für unsere Praxis - Auftrag 7716",
+      "body": "Sehr geehrte Damen und Herren,\n\nam Dienstag wurde die neue Einrichtung für den Empfangsbereich unserer Praxis geliefert. Leider bin ich mit Ihrer Leistung überhaupt nicht zufrieden.\n\nIhr Montageteam sollte um 7 Uhr kommen, damit alles vor der ersten Behandlung um 9 Uhr fertig ist. Die beiden Monteure kamen aber erst um 10 Uhr und haben vorher nicht angerufen. Unsere Patienten mussten deshalb zwischen Kartons und Werkzeug warten. Außerdem hat die neue Empfangstheke an der Vorderseite einen langen, tiefen Kratzer. So kann ich sie meinen Patienten nicht zeigen.\n\nIch erwarte, dass Sie die beschädigte Vorderseite schnell austauschen. Außerdem verlange ich wegen des Ärgers einen Nachlass von 25 % auf den gesamten Auftrag.\n\nMit freundlichen Grüßen\nFrauke Lessing\nPhysiotherapie Lessing"
     },
     "tasks": [
       {
         "nr": 19,
         "type": "mc",
-        "text": "Was ist das Problem von Herrn Remmers?",
+        "text": "Frau Lessing ärgert sich unter anderem darüber, dass …",
         "options": {
-          "a": "Er hat Möbel aus der falschen Serie bekommen.",
-          "b": "Es fehlen Stühle, und zwei Tische sind beschädigt.",
-          "c": "Die Möbel wurden zu spät geliefert."
+          "a": "die Monteure zu früh in die Praxis gekommen sind.",
+          "b": "sie über die Verspätung der Monteure nicht informiert wurde.",
+          "c": "die Patienten beim Aufbau helfen mussten."
         },
         "answer": "b",
-        "explain": "Herr Remmers schreibt: Statt 24 Stühlen wurden nur 18 geliefert, und zwei Tische haben tiefe Kratzer. Der Lkw kam pünktlich, deshalb ist c falsch."
+        "explain": "In der E-Mail steht: Die Monteure kamen erst um 10 Uhr „und haben vorher nicht angerufen“. Die Patienten mussten nur zwischen Kartons und Werkzeug warten."
       },
       {
         "nr": 20,
         "type": "mc",
-        "text": "Was möchte Herr Remmers?",
+        "text": "Das Möbelhaus ist bereit, …",
         "options": {
-          "a": "Er möchte die beschädigten Tische behalten und weniger bezahlen.",
-          "b": "Er möchte die Bestellung stornieren und sein Geld zurückbekommen.",
-          "c": "Bis zur Eröffnung seines Cafés soll alles vollständig und in Ordnung sein."
+          "a": "25 % vom Preis des gesamten Auftrags zu erstatten.",
+          "b": "die Empfangstheke komplett zurückzunehmen.",
+          "c": "einen Teil des Preises für die Theke zurückzuzahlen."
         },
         "answer": "c",
-        "explain": "Er schreibt: Für mich ist entscheidend, dass bis dahin, also bis zur Eröffnung am 15. März, alles vollständig und in einwandfreiem Zustand ist. Stornieren möchte er nicht."
+        "explain": "In der Notiz der Teamleiterin steht: 25 % auf den gesamten Auftrag sind zu viel, „wir können ihr aber 10 % vom Preis der Empfangstheke zurückzahlen“. Deshalb ist c richtig."
       }
     ],
     "writing": {
       "nr": 21,
-      "task": "Schreiben Sie eine E-Mail an Herrn Remmers. Setzen Sie alle Punkte Ihrer Teamleiterin um. Achten Sie auf angemessene Sprache (Anrede, Höflichkeit, formelle Sprache).",
+      "task": "Schreiben Sie eine E-Mail an Frau Lessing. Setzen Sie alle Punkte Ihrer Teamleiterin um. Achten Sie auf angemessene Sprache (Anrede, Höflichkeit, formelle Sprache).",
       "points": [
-        "sich für die unvollständige und beschädigte Lieferung entschuldigen",
-        "Liefertermin nennen: sechs Stühle und zwei neue Tische am Donnerstag, 13. März, 8-12 Uhr; die beschädigten Tische werden mitgenommen",
-        "10 % Rabatt auf die ganze Bestellung anbieten; Rücküberweisung bis Ende März"
+        "sich für die Verspätung und den Kratzer entschuldigen",
+        "neue Vorderseite am 18. März zwischen 7 und 8 Uhr einbauen",
+        "25 % Nachlass auf den gesamten Auftrag freundlich ablehnen",
+        "10 % vom Preis der Empfangstheke anbieten"
       ],
       "checklist": [
         "Betreff und passende Anrede",
-        "Dank für die E-Mail und Entschuldigung",
-        "Termin und Ablauf der Nachlieferung genau nennen",
-        "Rabatt und Rücküberweisung erklären",
-        "freundlicher Schluss mit Angebot für Rückfragen",
+        "Entschuldigung für die Verspätung und den Kratzer",
+        "Termin für die neue Vorderseite: 18. März, 7 bis 8 Uhr",
+        "höfliche Absage: keine 25 % auf den gesamten Auftrag",
+        "Angebot: 10 % vom Preis der Empfangstheke",
+        "Nur die Punkte der Teamleitung umsetzen, nichts dazu erfinden (zum Beispiel keinen Rabatt, wenn er nicht genannt ist)",
         "Grußformel"
       ],
-      "modelAnswer": "Betreff: Ihre Bestellung 4471-GK - Nachlieferung und Austausch\n\nSehr geehrter Herr Remmers,\n\nvielen Dank für Ihre E-Mail und die Fotos. Es tut uns sehr leid, dass Ihre Lieferung nicht vollständig war und dass zwei Tische beschädigt sind. Wir verstehen gut, dass Sie sich kurz vor der Eröffnung Ihres Cafés darüber ärgern.\n\nWir haben bereits eine Lösung für Sie organisiert: Am Donnerstag, dem 13. März, liefern wir Ihnen zwischen 8 und 12 Uhr mit unserem eigenen Fahrzeug die sechs fehlenden Stühle und zwei neue Tische. Die beiden beschädigten Tische nimmt unser Fahrer bei dieser Gelegenheit gleich mit. So ist vor Ihrer Eröffnung am Samstag alles vollständig. Bitte sorgen Sie dafür, dass an diesem Vormittag jemand im Café ist, der die Ware annehmen kann.\n\nAls Entschuldigung für den Ärger und den zusätzlichen Aufwand erhalten Sie außerdem einen Rabatt von 10 Prozent auf Ihre gesamte Bestellung. Den Betrag von 438 Euro überweisen wir Ihnen bis Ende März auf Ihr Konto zurück.\n\nWir wünschen Ihnen einen guten Start mit Ihrem Café. Bei Fragen erreichen Sie mich jederzeit gern.\n\nMit freundlichen Grüßen\n\nAlex Neumann\nMöbelhaus Brinkmann, Geschäftskundenservice"
+      "modelAnswer": "Betreff: Ihr Auftrag 7716 - Empfangstheke\n\nSehr geehrte Frau Lessing,\n\nvielen Dank für Ihre E-Mail. Es tut uns sehr leid, dass unsere Monteure so spät gekommen sind und Sie nicht informiert haben. Auch für den Kratzer an der Empfangstheke möchte ich mich bei Ihnen entschuldigen.\n\nUnsere Monteure bauen am 18. März zwischen 7 und 8 Uhr eine neue Vorderseite für die Theke ein. So ist alles fertig, bevor Ihre Praxis öffnet.\n\nIhren Ärger verstehe ich gut. Einen Nachlass von 25 % auf den gesamten Auftrag können wir Ihnen leider nicht gewähren. Wir möchten Ihnen aber 10 % vom Preis der Empfangstheke zurückzahlen. Ich hoffe, dass dies für Sie eine faire Lösung ist.\n\nFür weitere Fragen stehe ich Ihnen gern zur Verfügung.\n\nMit freundlichen Grüßen\n\nMartin Vogt\nGeschäftskundenservice\nMöbelhaus Brinkmann"
     }
   },
   "hoeren": {
@@ -1205,61 +1207,77 @@ window.DTB_TESTS.push({
     }
   },
   "hoerenSchreiben": {
-    "situation": "Sie arbeiten im Kundenservice eines Großhandels für Gastronomiebedarf. Sie hören eine telefonische Mitteilung. Informieren Sie Ihre Kollegin. Notieren Sie die Informationen.",
+    "situation": "Sie arbeiten im Kundenservice eines Fachgeschäfts für Kaffeemaschinen. Sie hören eine telefonische Mitteilung. Informieren Sie Ihre Kollegin. Notieren Sie die Informationen.",
     "script": [
       {
-        "s": "Herr Haberland",
+        "s": "Herr Fehling",
         "g": "m",
-        "t": "Guten Tag, hier spricht Jürgen Haberland von der Firma Gastro-Service Nord. Ich buchstabiere: H-A-B-E-R-L-A-N-D."
+        "t": "Hallo, hier spricht Marco Fehling vom Café Kornblume in Münster. Fehling, ich buchstabiere: F, E, H, L, I, N, G."
       },
       {
-        "s": "Herr Haberland",
+        "s": "Herr Fehling",
         "g": "m",
-        "t": "Wir haben letzte Woche bei Ihnen sechzig Weingläser bestellt. Die Lieferung ist heute gekommen, aber zwölf Gläser waren kaputt. Und auf der Rechnung stehen achtzig Gläser statt sechzig. So geht das wirklich nicht."
+        "t": "Wir haben vor drei Wochen bei Ihnen einen Kaffeevollautomaten gekauft, den Crema Pro 800. Und jetzt ist schon zum zweiten Mal der Milchschäumer kaputt. Das ist wirklich ärgerlich, wir verkaufen ja fast nur Cappuccino."
       },
       {
-        "s": "Herr Haberland",
+        "s": "Herr Fehling",
         "g": "m",
-        "t": "Wir brauchen die Gläser dringend für eine Hochzeit am Samstag. Bitte rufen Sie mich bis morgen um zwölf Uhr zurück."
+        "t": "Ihr Kundendienst sagt, ein Techniker kommt frühestens in zwei Wochen. Na ja, das ist viel zu spät. Ich möchte bis Freitag ein Ersatzgerät, sonst will ich mein Geld zurück."
       },
       {
-        "s": "Herr Haberland",
+        "s": "Herr Fehling",
         "g": "m",
-        "t": "Meine Nummer ist null vier zwei eins - sieben sieben drei neun - null vier eins acht. Danke."
+        "t": "Bitte rufen Sie mich heute bis siebzehn Uhr zurück. Meine Nummer ist null zwei fünf eins, acht drei, sechs zwei, vier null. Noch einmal: null zwei fünf eins, acht drei, sechs zwei, vier null."
       }
     ],
     "task41": {
       "nr": 41,
       "answer": "c",
-      "explain": "Herr Haberland beschwert sich: Zwölf Gläser waren kaputt, und die Rechnung ist falsch. Er sagt: So geht das wirklich nicht. Das ist eine Beschwerde."
+      "explain": "Herr Fehling hat die Maschine schon gekauft. Er sagt, sie ist zum zweiten Mal kaputt, und das ist „wirklich ärgerlich“. Er beschwert sich, deshalb ist c richtig."
     },
     "note": {
       "anrede": "Herr",
-      "name": "Haberland",
-      "firma": "Gastro-Service Nord",
-      "telefon": "0421 77390418",
+      "name": "Fehling",
+      "firma": "Café Kornblume, Münster",
+      "telefon": "0251 836240",
       "infos": [
-        "60 Weingläser bestellt, 12 Gläser kaputt",
-        "Rechnung falsch: 80 statt 60 Gläser",
-        "braucht die Gläser für eine Hochzeit am Samstag"
+        "Kaffeevollautomat Crema Pro 800, vor 3 Wochen gekauft",
+        "Milchschäumer zum 2. Mal kaputt",
+        "Techniker kommt erst in 2 Wochen",
+        "will bis Freitag ein Ersatzgerät, sonst Geld zurück"
       ],
-      "todo": "Herrn Haberland bis morgen 12 Uhr zurückrufen"
+      "todo": "Heute bis 17 Uhr zurückrufen."
     },
     "keywords": {
       "name": [
-        "haberland"
+        "fehling"
       ],
       "telefon": [
-        "77390418"
+        "836240"
       ],
       "infos": [
-        ["kaputt", "12", "weingläser"],
-        ["rechnung", "80"],
-        ["samstag", "hochzeit"]
+        [
+          "crema",
+          "800"
+        ],
+        [
+          "milchschäumer",
+          "milch"
+        ],
+        [
+          "techniker",
+          "2 wochen",
+          "zwei wochen"
+        ],
+        [
+          "ersatzgerät",
+          "freitag",
+          "geld zurück"
+        ]
       ],
       "todo": [
         "rückruf",
-        "morgen"
+        "17 uhr"
       ]
     }
   },
@@ -1444,73 +1462,104 @@ window.DTB_TESTS.push({
       ]
     },
     "teil3": {
-      "situation": "Sie arbeiten in der Filiale einer Drogeriemarktkette. Nächste Woche beginnt eine große Aktionswoche mit vielen Sonderangeboten. Zwei Kolleginnen sind krank, und die Filialleiterin ist im Urlaub. Außerdem kommt am Montag eine doppelte Warenlieferung.",
-      "task": "Überlegen Sie gemeinsam, wie Sie die Aktionswoche trotzdem gut organisieren können. Sprechen Sie darüber, was zu tun ist und wer was übernimmt.",
+      "situation": "Sie arbeiten im Kundenservice eines Elektrofachmarkts. Frau Hartmann hat vor drei Wochen eine Waschmaschine mit Lieferung und Anschluss gekauft. Der Liefertermin wurde schon zweimal kurzfristig abgesagt, und sie hatte beide Male extra Urlaub genommen. Heute steht sie wütend an Ihrem Schalter und hat schon eine schlechte Bewertung im Internet geschrieben.",
+      "task": "Überlegen Sie gemeinsam, wie Sie die Kundin wieder zufriedenstellen können. Sprechen Sie über die Punkte unten und einigen Sie sich auf eine Lösung.",
       "points": [
-        "Personal: Aushilfen fragen, Schichten tauschen?",
-        "Warenlieferung am Montag: Wer räumt wann ein?",
-        "Kasse und Beratung: Was hat Vorrang?",
-        "Information an die Regionalleitung"
+        "Frau Hartmann: Wie mit ihr sprechen?",
+        "Neuer Liefertermin: Wie sicherstellen, dass er klappt?",
+        "Entschädigung: Was anbieten?",
+        "Bewertung im Internet: Reagieren? Wie?",
+        "Langfristig: Wie Absagen vermeiden?"
       ],
       "usefulPhrases": [
-        "Was hältst du davon, wenn wir ...?",
-        "Ich schlage vor, dass ...",
-        "Das ist eine gute Idee, aber ...",
-        "Ich bin nicht sicher, ob das klappt, weil ...",
-        "Könntest du das übernehmen?",
-        "Dann kümmere ich mich um ...",
-        "Also, fassen wir zusammen: ..."
+        "Ich glaube, wir sollten zuerst ...",
+        "Da stimme ich dir zu.",
+        "Das hat den Vorteil, dass ...",
+        "Ein Nachteil ist aber, dass ...",
+        "Ich bin mir nicht sicher, ob das reicht.",
+        "Wir könnten auch beides vorschlagen.",
+        "Gut, dann einigen wir uns: ..."
       ],
       "modelDialogue": [
         {
           "s": "A",
-          "g": "f",
-          "t": "Du, wir müssen über die Aktionswoche sprechen. Mit zwei Kranken und ohne Chefin wird das schwierig."
+          "g": "m",
+          "t": "Frau Hartmann wartet vorne am Schalter. Sie ist wirklich wütend, und ich kann sie verstehen. Zweimal wurde die Lieferung ihrer Waschmaschine abgesagt, und beide Male hatte sie Urlaub genommen."
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Ja, das stimmt. Ich schlage vor, dass wir zuerst die Aushilfen anrufen. Vielleicht können Sara und Ben ein paar Stunden mehr machen."
+          "g": "f",
+          "t": "Ja, das ist richtig ärgerlich. Ich glaube, wir sollten zuerst in Ruhe mit ihr sprechen und uns entschuldigen, ohne Ausreden. Am besten setzen wir uns mit ihr in den Beratungsraum, nicht hier vor allen Kunden."
         },
         {
           "s": "A",
-          "g": "f",
-          "t": "Gute Idee. Das kann ich heute Nachmittag übernehmen. Und was machen wir mit der doppelten Lieferung am Montag?"
+          "g": "m",
+          "t": "Da stimme ich dir zu. Und dann braucht sie einen neuen Termin. Aber diesmal muss er wirklich klappen. Wie können wir das sicherstellen?"
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Ich finde, wir sollten am Montag früher anfangen, vielleicht schon um sechs. Dann ist die Ware vor der Öffnung im Regal."
+          "g": "f",
+          "t": "Ich rufe direkt bei der Spedition an und lasse mir den Termin schriftlich bestätigen. Am besten früh am Morgen, als ersten Auftrag des Tages. Dann ist die Gefahr kleiner, dass sich etwas verschiebt."
         },
         {
           "s": "A",
-          "g": "f",
-          "t": "Um sechs ist aber noch niemand im Lager. Wer hat denn einen Schlüssel?"
+          "g": "m",
+          "t": "Gut. Aber was ist, wenn die Spedition wieder absagt? Wäre es nicht besser, wenn unsere eigenen Leute liefern? Wir haben doch den kleinen Transporter."
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Ich habe einen. Dann komme ich um sechs, und du kommst um sieben dazu. Was meinst du?"
+          "g": "f",
+          "t": "Das hat den Vorteil, dass wir alles selbst in der Hand haben. Ein Nachteil ist aber, dass unsere Kollegen die Maschine nicht anschließen dürfen. Dafür braucht man einen Installateur."
         },
         {
           "s": "A",
-          "g": "f",
-          "t": "Einverstanden. Und während der Woche hat die Kasse Vorrang. Lange Schlangen ärgern die Kunden bei Sonderangeboten am meisten."
+          "g": "m",
+          "t": "Stimmt, daran habe ich nicht gedacht. Dann bleiben wir bei der Spedition, aber mit schriftlicher Bestätigung. Und was bieten wir ihr als Entschädigung an? Sie hat immerhin zwei Urlaubstage verloren."
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Stimmt. Die Beratung machen wir dann, wenn an der Kasse weniger los ist. Sollten wir nicht auch die Regionalleitung informieren?"
+          "g": "f",
+          "t": "Vielleicht einen Gutschein über fünfzig Euro, den sie bei uns einlösen kann?"
         },
         {
           "s": "A",
-          "g": "f",
-          "t": "Ja, unbedingt. Vielleicht kann eine andere Filiale jemanden schicken. Schreibst du die E-Mail?"
+          "g": "m",
+          "t": "Ich bin mir nicht sicher, ob das reicht. Wenn sie so sauer auf uns ist, will sie vielleicht gar nicht mehr bei uns einkaufen. Ich würde ihr lieber einen Teil des Kaufpreises zurückzahlen, zum Beispiel achtzig Euro."
         },
         {
           "s": "B",
+          "g": "f",
+          "t": "Hm, okay, das ist ehrlicher. Wir könnten auch beides vorschlagen und sie selbst entscheiden lassen. Und die Lieferkosten muss sie natürlich nicht bezahlen."
+        },
+        {
+          "s": "A",
           "g": "m",
-          "t": "Mache ich. Also, fassen wir zusammen: Du rufst die Aushilfen an, ich schreibe der Regionalleitung, und am Montag räumen wir ab sechs Uhr ein."
+          "t": "Einverstanden. Und was machen wir mit der Bewertung im Internet? Die haben bestimmt schon viele Leute gelesen."
+        },
+        {
+          "s": "B",
+          "g": "f",
+          "t": "Wir sollten öffentlich antworten, aber kurz und freundlich: dass es uns leidtut und dass wir mit der Kundin eine Lösung gefunden haben. Keine Diskussion darüber, wer schuld ist."
+        },
+        {
+          "s": "A",
+          "g": "m",
+          "t": "Genau. Vielleicht ändert sie die Bewertung ja auch selbst, wenn diesmal alles gut läuft. Langfristig müssen wir aber mit der Spedition reden. Das war diesen Monat nicht die erste Absage."
+        },
+        {
+          "s": "B",
+          "g": "f",
+          "t": "Richtig. Ich schlage vor, dass wir alle Absagen der letzten drei Monate sammeln und mit der Filialleitung besprechen. Vielleicht brauchen wir einen zweiten Lieferpartner."
+        },
+        {
+          "s": "A",
+          "g": "m",
+          "t": "Gut, dann einigen wir uns: Ich spreche jetzt mit Frau Hartmann und biete ihr den Gutschein oder das Geld an. Du rufst die Spedition an und holst die schriftliche Bestätigung. Und du antwortest auch auf die Bewertung."
+        },
+        {
+          "s": "B",
+          "g": "f",
+          "t": "Und die Liste mit den Absagen machen wir zusammen bis Ende der Woche. Okay, dann geh du schon mal zu ihr."
         }
       ]
     }

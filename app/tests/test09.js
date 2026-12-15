@@ -244,51 +244,51 @@ window.DTB_TESTS.push({
       }
     },
     "teil4": {
-      "situation": "Sie arbeiten in der Haustechnik der Druckerei Hollmann KG. Ihre Firma hat einen Wartungsvertrag für ihre neue Photovoltaikanlage abgeschlossen. Lesen Sie den Vertrag und die Aufgaben 14-18. Welche Antwort (a, b oder c) passt am besten?",
+      "situation": "Sie arbeiten bei der Sonnfeld Energie GmbH. Sie waren im Urlaub und lesen jetzt das Protokoll der letzten Teambesprechung. Welche Lösung (a, b oder c) passt am besten?",
       "doc": {
-        "title": "Wartungs- und Servicevertrag für eine Photovoltaikanlage mit Batteriespeicher",
+        "title": "Protokoll der Teambesprechung Projektierung und Service",
         "meta": [
           [
-            "Auftragnehmer",
-            "Helioplan Service GmbH, Am Umspannwerk 4, 34127 Kassel"
+            "Datum",
+            "7. März, 9:00-10:45 Uhr"
           ],
           [
-            "Auftraggeber",
-            "Druckerei Hollmann KG, Gewerbering 19, 34260 Kaufungen"
+            "Ort",
+            "Besprechungsraum „Windrose“"
           ],
           [
-            "Vertragsnummer",
-            "WV-2025-0318"
+            "Protokoll",
+            "TK"
+          ],
+          [
+            "Anwesend",
+            "Matthias Kröger (MK, Geschäftsführung), Tanja Kessler (TK, Projektassistenz), Florian Albrecht (FA, Projektleitung Solarparks), Lea Nguyen (LN, Elektroplanung), Robert Ziegler (RZ, Leitung Service), Hanna Böhm (HB, Genehmigungen und Umweltgutachten), Erik Sander (ES, Fuhrpark und Einkauf)"
           ]
         ],
         "sections": [
           {
-            "heading": "§ 1 Vertragsgegenstand",
-            "text": "Gegenstand dieses Vertrages ist die Wartung und Instandhaltung der Photovoltaikanlage auf dem Hallendach des Auftraggebers (Leistung 180 kWp) einschließlich der Wechselrichter und des Batteriespeichers im Technikraum. Eine Liste aller Anlagenteile befindet sich in Anlage 1 zu diesem Vertrag."
+            "heading": "TOP 1: Begrüßung und Genehmigung des letzten Protokolls",
+            "text": "MK begrüßt die Anwesenden. Er stellt ES vor, der seit Anfang März für Fuhrpark und Einkauf zuständig ist. Das Protokoll der Sitzung vom 7. Februar wird genehmigt. Auf Wunsch von HB wird TOP 3 vor TOP 2 behandelt, weil sie um 10 Uhr einen Termin bei der Naturschutzbehörde hat."
           },
           {
-            "heading": "§ 2 Leistungen des Auftragnehmers",
-            "text": "Der Auftragnehmer führt einmal jährlich eine vollständige Wartung durch, vorzugsweise im Frühjahr. Den Termin schlägt er dem Auftraggeber mindestens vier Wochen im Voraus vor. Zur Wartung gehören die Sichtprüfung der Module, die Prüfung aller elektrischen Verbindungen sowie ein Funktionstest des Speichers. Nach jeder Wartung erhält der Auftraggeber ein Prüfprotokoll. Außerdem überwacht der Auftragnehmer die Anlage das ganze Jahr über per Fernüberwachung und informiert den Auftraggeber bei auffälligen Werten."
+            "heading": "TOP 2: Netzanschluss Solarpark Hohenroth",
+            "text": "FA berichtet, dass der Solarpark Hohenroth technisch fast fertig ist. Der Netzbetreiber kann den Anschluss an das Umspannwerk aber erst im Juli herstellen und nicht wie geplant im April. Grund sind Lieferprobleme bei einem Transformator. Bis dahin kann kein Strom eingespeist werden. Das Gelände wird bis zur Inbetriebnahme weiter von einem Sicherheitsdienst bewacht. MK prüft mit der Rechtsabteilung, ob der Netzbetreiber für die entgangenen Einnahmen haftet. Die Bürgerinnen und Bürger, die sich finanziell an dem Park beteiligt haben, informiert FA in einem Brief über die Verzögerung. LN nutzt die Zeit, um die gesamte Anlage noch einmal zu prüfen."
           },
           {
-            "heading": "§ 3 Störungsdienst",
-            "text": "Bei einem Totalausfall der Anlage ist ein Techniker innerhalb von acht Stunden vor Ort. Diese Reaktionszeit gilt an Werktagen von Montag bis Freitag zwischen 7 und 18 Uhr. Geht eine Störungsmeldung außerhalb dieser Zeiten ein, beginnt die Frist am nächsten Werktag um 7 Uhr. Bei Teilausfällen erfolgt der Einsatz innerhalb von zwei Werktagen. Ein Notdienst an Wochenenden und Feiertagen ist nicht Bestandteil dieses Vertrages. Er kann jedoch gegen gesonderte Vergütung beauftragt werden."
+            "heading": "TOP 3: Artenschutz beim Solarpark Lindenau",
+            "text": "HB informiert, dass bei Untersuchungen auf der Fläche für den geplanten Solarpark Lindenau Brutplätze der Feldlerche gefunden wurden. Die Behörde verlangt deshalb eine Ausgleichsfläche von zwei Hektar in der Nähe. Ein Landwirt hat bereits Interesse gezeigt, eine passende Fläche zu verpachten. Außerdem dürfen die Bauarbeiten nicht während der Brutzeit von April bis Juli beginnen. HB führt die Gespräche mit dem Landwirt und berichtet in der nächsten Sitzung. Der Baubeginn wird auf August verschoben. Die Kosten für die Ausgleichsfläche sind im Budget des Projekts bereits eingeplant."
           },
           {
-            "heading": "§ 4 Pflichten des Auftraggebers",
-            "text": "Der Auftraggeber sorgt dafür, dass die Techniker die Anlage, insbesondere das Dach, frei und sicher erreichen können. Er nennt eine Ansprechperson, die während der Wartung vor Ort ist. Hebebühnen und Sicherungstechnik bringt der Auftragnehmer mit. Störungen meldet der Auftraggeber unverzüglich über das Online-Serviceportal oder die Service-Hotline. Änderungen an der Anlage, zum Beispiel Erweiterungen, darf der Auftraggeber nur nach Rücksprache mit dem Auftragnehmer vornehmen."
+            "heading": "TOP 4: Elektrofahrzeuge für den Service",
+            "text": "ES berichtet, dass sechs der zwölf Servicefahrzeuge im Herbst ersetzt werden müssen. Beschluss: Sie werden durch elektrische Transporter ersetzt. Die übrigen Fahrzeuge folgen, wenn ihre Leasingverträge enden. Auf dem Firmengelände werden dafür vier Ladepunkte gebaut. RZ gibt zu bedenken, dass die Reichweite für Einsätze in den Bergdörfern im Winter nicht immer ausreicht. Deshalb bleiben zwei Dieselfahrzeuge bis auf Weiteres im Bestand. Die Servicetechniker dürfen die Fahrzeuge auch zu Hause laden; die Stromkosten werden ihnen erstattet. ES holt bis Ende März Angebote von drei Herstellern ein."
           },
           {
-            "heading": "§ 5 Vergütung",
-            "text": "Für die jährliche Wartung und die Fernüberwachung zahlt der Auftraggeber eine Pauschale von 1.480 Euro netto pro Jahr. Reparaturen werden nach Aufwand mit 92 Euro pro Arbeitsstunde berechnet, Ersatzteile werden gesondert in Rechnung gestellt. Für jeden Einsatz außerhalb der Wartung fällt eine Anfahrtspauschale von 45 Euro an. Eine Reinigung der Module ist auf Wunsch möglich und kostet 3,20 Euro pro Modul."
+            "heading": "TOP 5: Wartezeiten im Kundendienst",
+            "text": "RZ berichtet, dass Kundinnen und Kunden mit Störungen an Batteriespeichern zurzeit bis zu drei Wochen auf einen Termin warten. Die Zahl der Anfragen hat sich im letzten Jahr verdoppelt. Um die Lage zu verbessern, wird ab April eine Fernwartung eingeführt: Viele Fehler können über das Internet erkannt und behoben werden, ohne dass jemand hinfahren muss. LN schult die Servicetechniker im März. Zusätzlich wird eine weitere Stelle im Service ausgeschrieben. Ob die Preise für Wartungsverträge erhöht werden, wird auf die Sitzung im April vertagt."
           },
           {
-            "heading": "§ 6 Laufzeit und Kündigung",
-            "text": "Der Vertrag beginnt am 1. März 2025 und läuft drei Jahre. Er verlängert sich jeweils um ein weiteres Jahr, wenn er nicht spätestens drei Monate vor Ablauf schriftlich gekündigt wird. Wird das Gebäude verkauft, kann der Auftraggeber den Vertrag mit einer Frist von einem Monat vorzeitig kündigen. Der Auftragnehmer darf die Pauschale einmal im Jahr um höchstens fünf Prozent erhöhen."
-          },
-          {
-            "heading": "§ 7 Haftung",
-            "text": "Der Auftragnehmer haftet für Schäden, die durch fehlerhafte Arbeiten seiner Techniker entstehen. Für geringere Erträge durch Schnee, Verschmutzung oder Schatten auf den Modulen übernimmt er keine Haftung. Änderungen und Ergänzungen dieses Vertrages müssen schriftlich erfolgen."
+            "heading": "TOP 6: Sonstiges",
+            "text": "TK teilt mit, dass am Vormittag des 20. März die neue Telefonanlage installiert wird. In dieser Zeit ist die Zentrale nur über eine Mobilnummer erreichbar, die auf der Website steht. MK informiert, dass das Unternehmen im Mai am Tag der offenen Tür im Gewerbegebiet teilnimmt. Freiwillige melden sich bei TK. ES erinnert daran, dass bei allen Firmenwagen bis Ende April die Sommerreifen montiert werden müssen; die Termine in der Werkstatt vergibt er. Die nächste Sitzung ist am 4. April."
           }
         ]
       },
@@ -296,122 +296,124 @@ window.DTB_TESTS.push({
         {
           "nr": 14,
           "type": "mc",
-          "text": "Den Termin für die jährliche Wartung",
+          "text": "Der Solarpark Hohenroth ...",
           "options": {
-            "a": "gibt es immer im März.",
-            "b": "legt die Druckerei im Serviceportal fest.",
-            "c": "schlägt die Firma Helioplan rechtzeitig vor."
+            "a": "liefert seit April Strom ins Netz.",
+            "b": "kann erst ein Vierteljahr später als geplant Energie liefern.",
+            "c": "wird erst im Juli fertig gebaut."
           },
-          "answer": "c",
-          "explain": "In § 2 steht: Den Termin schlägt der Auftragnehmer mindestens vier Wochen im Voraus vor. Das Frühjahr ist nur eine Empfehlung, kein fester Monat."
+          "answer": "b",
+          "explain": "Unter TOP 2 steht: Der Anschluss kommt „erst im Juli ... und nicht wie geplant im April“, bis dahin „kann kein Strom eingespeist werden“. Deshalb ist b richtig."
         },
         {
           "nr": 15,
           "type": "mc",
-          "text": "Wenn die Anlage an einem Samstag komplett ausfällt,",
+          "text": "Frau Böhm ...",
           "options": {
-            "a": "beginnt die Reaktionszeit erst am Montagmorgen.",
-            "b": "kommt ein Techniker innerhalb von acht Stunden.",
-            "c": "kann die Druckerei kostenlos den Notdienst rufen."
+            "a": "verhandelt mit einem Landwirt über ein Grundstück.",
+            "b": "hat bereits zwei Hektar Land gekauft.",
+            "c": "möchte mit dem Bau im April beginnen."
           },
           "answer": "a",
-          "explain": "In § 3 steht: Geht eine Meldung außerhalb der Zeiten (Montag bis Freitag) ein, beginnt die Frist am nächsten Werktag um 7 Uhr. Ein Notdienst am Wochenende kostet extra."
+          "explain": "Frau Böhm ist laut Teilnehmerliste HB. Unter TOP 3 steht: „HB führt die Gespräche mit dem Landwirt.“ Der Bau beginnt erst im August. Deshalb ist a richtig."
         },
         {
           "nr": 16,
           "type": "mc",
-          "text": "Die Druckerei muss",
+          "text": "Im Herbst ...",
           "options": {
-            "a": "für die Wartung eine Hebebühne bereitstellen.",
-            "b": "dafür sorgen, dass die Techniker sicher auf das Dach kommen.",
-            "c": "Änderungen an der Anlage beim Hersteller anmelden."
+            "a": "wird der gesamte Fuhrpark auf Elektroantrieb umgestellt.",
+            "b": "werden die zwei Dieselfahrzeuge abgegeben.",
+            "c": "wird jedes zweite Fahrzeug des Kundendienstes durch ein E-Modell ersetzt."
           },
-          "answer": "b",
-          "explain": "In § 4 steht: Der Auftraggeber sorgt dafür, dass die Techniker die Anlage, insbesondere das Dach, frei und sicher erreichen können. Die Hebebühnen bringt Helioplan mit."
+          "answer": "c",
+          "explain": "Unter TOP 4 steht: „... sechs der zwölf Servicefahrzeuge ... werden durch elektrische Transporter ersetzt.“ Zwei Dieselfahrzeuge bleiben. Deshalb ist c richtig."
         },
         {
           "nr": 17,
           "type": "mc",
-          "text": "Was ist in der Jahrespauschale enthalten?",
+          "text": "Herr Ziegler ...",
           "options": {
-            "a": "die Anfahrt zu Reparaturen",
-            "b": "die Reinigung der Module",
-            "c": "die Fernüberwachung der Anlage"
+            "a": "schult die Servicetechniker in der Fernwartung.",
+            "b": "hat beschlossen, die Wartungsverträge teurer zu machen.",
+            "c": "beklagt, dass der Service im Moment nicht schnell genug zu den Kunden kommt."
           },
           "answer": "c",
-          "explain": "In § 5 steht: Die Pauschale gilt für die jährliche Wartung und die Fernüberwachung. Reinigung und Anfahrtspauschale kosten extra."
+          "explain": "Herr Ziegler ist laut Teilnehmerliste RZ. Unter TOP 5 steht: „RZ berichtet, dass Kundinnen und Kunden ... bis zu drei Wochen auf einen Termin warten.“ Die Schulung macht LN, und die Preise sind vertagt. Deshalb ist c richtig."
         },
         {
           "nr": 18,
           "type": "mc",
-          "text": "Der Vertrag",
+          "text": "Am 20. März ...",
           "options": {
-            "a": "kann jederzeit mit einer Frist von einem Monat gekündigt werden.",
-            "b": "endet automatisch nach drei Jahren.",
-            "c": "kann vorzeitig gekündigt werden, wenn das Gebäude verkauft wird."
+            "a": "findet ein Tag der offenen Tür statt.",
+            "b": "kann man die Firma vormittags nicht über die normale Nummer anrufen.",
+            "c": "meldet sich Frau Kessler für den Tag der offenen Tür."
           },
-          "answer": "c",
-          "explain": "In § 6 steht: Wird das Gebäude verkauft, kann der Auftraggeber mit einer Frist von einem Monat vorzeitig kündigen. Sonst verlängert sich der Vertrag automatisch."
+          "answer": "b",
+          "explain": "Unter TOP 6 steht: Am Vormittag wird die Telefonanlage installiert, „in dieser Zeit ist die Zentrale nur über eine Mobilnummer erreichbar“. Der Tag der offenen Tür ist im Mai. Deshalb ist b richtig."
         }
       ]
     }
   },
   "lesenSchreiben": {
-    "situation": "Sie arbeiten im Kundenservice der Voltaris Ladetechnik GmbH. Ihre Firma plant und installiert Ladestationen für Elektroautos bei Unternehmen. Ihr Teamleiter leitet Ihnen diese E-Mail weiter und bittet Sie zu antworten.",
+    "situation": "Sie arbeiten im Kundenservice der Voltaris Ladetechnik GmbH. Ihre Firma plant und installiert Ladestationen für Elektroautos bei Unternehmen. Ihr Teamleiter leitet Ihnen eine Beschwerde weiter und bittet Sie, dem Kunden zu antworten.",
     "forward": {
-      "from": "Thorsten Weigand (Teamleiter Kundenservice)",
-      "subject": "FW: Probleme mit den Ladepunkten auf unserem Parkplatz",
-      "body": "Hallo, bitte antworten Sie Frau Lüdemann heute noch. Bitte entschuldigen Sie sich und schreiben Sie ihr, dass unser Techniker am Donnerstag um 9 Uhr vorbeikommt. Wahrscheinlich liegt es am Lastmanagement, das Software-Update ist für sie kostenlos (Gewährleistung). Wegen der Erweiterung: Wir schicken ein Angebot bis Ende nächster Woche. Schlagen Sie ihr vor, dass sich der Techniker am Donnerstag auch gleich die geplanten Stellplätze ansieht. Danke, Thorsten Weigand"
+      "from": "Thorsten Weigand (Teamleitung Kundenservice)",
+      "subject": "FW: Ladesäulen für Hotelgäste seit zehn Tagen außer Betrieb",
+      "body": "Hallo,\n\nbitte entschuldigen Sie sich bei Herrn Wiesner dafür, dass unser Techniker am Mittwoch nicht gekommen ist und niemand abgesagt hat. Ich habe die Säulen per Fernwartung geprüft: Sie sind in Ordnung, aber seit das Hotel einen neuen Internet-Router hat, haben sie keine Verbindung mehr. Unser Techniker kommt am 14. November um 10 Uhr und stellt die Verbindung kostenlos wieder her. Die Wartungsgebühr können wir aber nicht erstatten, weil der Fehler nicht bei uns liegt - erklären Sie ihm das bitte freundlich.\n\nGruß\nThorsten Weigand"
     },
     "original": {
-      "from": "Henrike Lüdemann, Kornmeyer Logistik GmbH",
-      "to": "Kundenservice Voltaris Ladetechnik GmbH",
-      "subject": "Probleme mit den Ladepunkten auf unserem Parkplatz",
-      "body": "Sehr geehrte Damen und Herren,\n\nim Juni haben Sie auf dem Mitarbeiterparkplatz unseres Logistikzentrums zwölf Ladepunkte für Elektroautos installiert. Am Anfang hat alles sehr gut funktioniert, und viele Mitarbeitende nutzen das Angebot gern.\n\nSeit etwa zwei Wochen gibt es aber ein Problem: Drei Ladepunkte in der hinteren Reihe brechen den Ladevorgang nach ungefähr 20 Minuten ab. Die Ladekarten funktionieren, die Säulen lassen sich auch ganz normal starten. Nach kurzer Zeit leuchtet dann aber eine rote Lampe, und das Laden ist beendet. Mehrere Kolleginnen und Kollegen aus dem Schichtdienst haben sich schon bei mir beschwert, weil ihre Autos nach der Schicht nicht geladen sind.\n\nIch bitte Sie deshalb, sich das Problem möglichst schnell anzusehen. Bitte teilen Sie mir auch mit, ob für die Reparatur Kosten auf uns zukommen. Die Anlage ist ja erst wenige Monate alt.\n\nAußerdem überlegen wir, im nächsten Jahr sechs weitere Ladepunkte auf dem Besucherparkplatz einbauen zu lassen. Könnten Sie uns dafür ein Angebot machen und mir sagen, was Sie dafür von uns brauchen?\n\nVielen Dank im Voraus.\n\nMit freundlichen Grüßen\nHenrike Lüdemann\nLeitung Facility Management\nKornmeyer Logistik GmbH"
+      "from": "Jörg Wiesner, Landhotel Birkenhof",
+      "to": "Kundenservice, Voltaris Ladetechnik GmbH",
+      "subject": "Ladesäulen für Hotelgäste seit zehn Tagen außer Betrieb",
+      "body": "Sehr geehrte Damen und Herren,\n\nvor einem halben Jahr hat Ihre Firma auf unserem Parkplatz vier Ladesäulen für Elektroautos installiert. Seit zehn Tagen können unsere Gäste dort aber nicht mehr bezahlen. Die Säulen zeigen nur die Meldung „Zahlung nicht möglich“, und das Laden startet nicht.\n\nIch habe deshalb bei Ihrer Hotline angerufen. Man hat mir versprochen, dass am vergangenen Mittwoch ein Techniker kommt. Leider ist niemand erschienen, und ich habe auch keine Absage bekommen. Inzwischen beschweren sich viele Gäste, zwei haben sogar ihre Buchung storniert.\n\nIch erwarte, dass die Ladesäulen innerhalb von zwei Tagen wieder funktionieren. Außerdem bitte ich Sie, uns die Wartungsgebühr für dieses Jahr in Höhe von 480 Euro zu erstatten.\n\nMit freundlichen Grüßen\nJörg Wiesner\nHoteldirektor\nLandhotel Birkenhof"
     },
     "tasks": [
       {
         "nr": 19,
         "type": "mc",
-        "text": "Was ist das Problem von Frau Lüdemann?",
+        "text": "Herr Wiesner beschwert sich unter anderem darüber, dass …",
         "options": {
-          "a": "Einige Ladepunkte beenden das Laden nach kurzer Zeit.",
-          "b": "Die Mitarbeitenden können ihre Ladekarten nicht benutzen.",
-          "c": "Die Ladesäulen lassen sich nicht mehr starten."
+          "a": "ein zugesagter Termin ohne Nachricht ausgefallen ist.",
+          "b": "seine Gäste an den Ladesäulen zu viel bezahlen müssen.",
+          "c": "die Ladesäulen erst vor zehn Tagen installiert wurden."
         },
         "answer": "a",
-        "explain": "In der E-Mail steht: Drei Ladepunkte brechen den Ladevorgang nach ungefähr 20 Minuten ab. Die Karten funktionieren, und die Säulen starten normal."
+        "explain": "Herr Wiesner schreibt: Ein Techniker sollte am Mittwoch kommen, aber „niemand ist erschienen, und ich habe auch keine Absage bekommen“. Die Säulen wurden vor einem halben Jahr installiert."
       },
       {
         "nr": 20,
         "type": "mc",
-        "text": "Was möchte Frau Lüdemann außerdem?",
+        "text": "Herr Wiesner verlangt, dass …",
         "options": {
-          "a": "ein Angebot für zusätzliche Ladepunkte",
-          "b": "eine Gutschrift für die Ausfallzeit",
-          "c": "einen neuen Wartungsvertrag"
+          "a": "die Firma ihm die Kosten für die Wartung zurückzahlt.",
+          "b": "die Firma die Kosten für die stornierten Buchungen übernimmt.",
+          "c": "am nächsten Mittwoch ein Techniker zu ihm kommt."
         },
         "answer": "a",
-        "explain": "Frau Lüdemann schreibt: Wir überlegen, sechs weitere Ladepunkte einbauen zu lassen. Könnten Sie uns dafür ein Angebot machen?"
+        "explain": "Er bittet darum, „uns die Wartungsgebühr für dieses Jahr in Höhe von 480 Euro zu erstatten“. Die stornierten Buchungen erwähnt er nur, Geld dafür verlangt er nicht."
       }
     ],
     "writing": {
       "nr": 21,
-      "task": "Schreiben Sie eine E-Mail an Frau Lüdemann. Setzen Sie alle Punkte Ihres Teamleiters um. Achten Sie auf angemessene Sprache (Anrede, Höflichkeit, formelle Sprache).",
+      "task": "Schreiben Sie eine E-Mail an Herrn Wiesner. Setzen Sie alle Punkte Ihres Teamleiters um. Achten Sie auf angemessene Sprache (Anrede, Höflichkeit, formelle Sprache).",
       "points": [
-        "sich entschuldigen und den Termin des Technikers nennen (Donnerstag, 9 Uhr)",
-        "die wahrscheinliche Ursache erklären und sagen, dass das Update kostenlos ist",
-        "das Angebot bis Ende nächster Woche zusagen und eine Besichtigung der Stellplätze am Donnerstag vorschlagen"
+        "sich für den ausgefallenen Termin ohne Absage entschuldigen",
+        "Ursache erklären: Säulen in Ordnung, aber keine Verbindung seit dem neuen Router des Hotels",
+        "Techniker am 14. November um 10 Uhr, kostenlos",
+        "Erstattung der Wartungsgebühr freundlich ablehnen (Fehler liegt nicht bei Voltaris)"
       ],
       "checklist": [
         "Betreff und passende Anrede",
-        "Bezug auf die E-Mail von Frau Lüdemann",
-        "Entschuldigung und Termin des Technikers",
-        "Ursache und Information zu den Kosten",
-        "Angebot und Vorschlag zur Besichtigung",
-        "höfliche, formelle Sprache und Grußformel"
+        "Entschuldigung für den ausgefallenen Termin",
+        "Ursache: neuer Internet-Router des Hotels",
+        "kostenloser Technikertermin am 14. November um 10 Uhr",
+        "höfliche Absage: keine Erstattung der Wartungsgebühr, mit Begründung",
+        "Nur die Punkte der Teamleitung umsetzen, nichts dazu erfinden (zum Beispiel keinen Rabatt, wenn er nicht genannt ist)",
+        "Grußformel"
       ],
-      "modelAnswer": "Betreff: AW: Probleme mit den Ladepunkten auf unserem Parkplatz\n\nSehr geehrte Frau Lüdemann,\n\nvielen Dank für Ihre E-Mail und Ihre genaue Beschreibung des Problems. Es tut uns sehr leid, dass drei Ladepunkte nicht richtig funktionieren und Ihre Mitarbeitenden deshalb Schwierigkeiten haben.\n\nUnser Techniker wird am Donnerstag um 9 Uhr zu Ihnen kommen und die Ladepunkte prüfen. Nach Ihrer Beschreibung liegt der Fehler wahrscheinlich am Lastmanagement, also an der Software, die den Strom auf die einzelnen Ladepunkte verteilt. Ein Update sollte das Problem lösen. Da Ihre Anlage noch in der Gewährleistung ist, entstehen Ihnen dafür selbstverständlich keine Kosten.\n\nAuch über Ihr Interesse an sechs weiteren Ladepunkten freuen wir uns sehr. Wir schicken Ihnen bis Ende nächster Woche ein Angebot. Damit wir genau planen können, schlage ich vor, dass sich unser Techniker am Donnerstag auch gleich die geplanten Stellplätze auf dem Besucherparkplatz ansieht. Wäre das für Sie in Ordnung? Es wäre schön, wenn jemand aus Ihrem Team ihm kurz den Platz zeigen könnte.\n\nFür Fragen stehe ich Ihnen gern zur Verfügung.\n\nMit freundlichen Grüßen\n\nAlex Berger\nKundenservice\nVoltaris Ladetechnik GmbH"
+      "modelAnswer": "Betreff: Ihre Ladesäulen im Landhotel Birkenhof\n\nSehr geehrter Herr Wiesner,\n\nvielen Dank für Ihre E-Mail. Es tut mir sehr leid, dass unser Techniker am Mittwoch nicht zu Ihnen gekommen ist und Sie keine Absage bekommen haben. Dafür entschuldige ich mich ausdrücklich. Ich kann gut verstehen, dass Sie und Ihre Gäste verärgert sind.\n\nWir haben Ihre Ladesäulen inzwischen per Fernwartung geprüft. Die Säulen selbst sind in Ordnung. Seit in Ihrem Hotel ein neuer Internet-Router installiert wurde, haben sie aber keine Verbindung mehr. Deshalb ist keine Zahlung möglich.\n\nUnser Techniker kommt am 14. November um 10 Uhr zu Ihnen und stellt die Verbindung wieder her. Dieser Einsatz ist für Sie kostenlos.\n\nDie Wartungsgebühr können wir Ihnen leider nicht erstatten, da der Fehler nicht an unseren Ladesäulen liegt. Ich hoffe auf Ihr Verständnis.\n\nMit freundlichen Grüßen\n\nDaniel Krüger\nKundenservice\nVoltaris Ladetechnik GmbH"
     }
   },
   "hoeren": {
@@ -1207,64 +1209,78 @@ window.DTB_TESTS.push({
     }
   },
   "hoerenSchreiben": {
-    "situation": "Sie arbeiten bei der Firma Thermowerk Nord, die Wärmepumpen verkauft und einbaut. Sie hören eine telefonische Mitteilung auf dem Anrufbeantworter. Informieren Sie Ihre Kollegin. Notieren Sie die Informationen.",
+    "situation": "Sie arbeiten in der Verwaltung einer mittelgroßen Firma. Sie hören eine telefonische Mitteilung. Informieren Sie Ihren Kollegen. Notieren Sie die Informationen.",
     "script": [
       {
-        "s": "Herr Krüger",
-        "g": "m",
-        "t": "Ja, guten Tag, hier spricht Bastian Krüger vom Hofgut Lindental. Ich rufe an wegen der Luftwärmepumpe, die Ihre Firma letzten Dienstag bei uns eingebaut hat."
+        "s": "Frau Pohlke",
+        "g": "f",
+        "t": "Ja, hallo, hier ist Lena Pohlke von Elektro Hummel in Freiburg. Pohlke, ich buchstabiere: P, O, H, L, K, E."
       },
       {
-        "s": "Herr Krüger",
-        "g": "m",
-        "t": "Also, die Heizung funktioniert, aber das Außengerät ist nachts extrem laut. Unsere Nachbarn haben sich schon zweimal beschwert. Und seit gestern zeigt das Display immer wieder die Fehlermeldung E 17."
+        "s": "Frau Pohlke",
+        "g": "f",
+        "t": "Es geht um Ihre Anfrage für Ladestationen auf Ihrem Firmenparkplatz. Also, wir können Ihnen sechs Wallboxen mit je elf Kilowatt anbieten, für zusammen neuntausendachthundert Euro. Da ist die Montage schon dabei."
       },
       {
-        "s": "Herr Krüger",
-        "g": "m",
-        "t": "Ihr Techniker hat mir am Freitag einen Rückruf versprochen, aber es hat sich niemand gemeldet. Das finde ich ehrlich gesagt nicht in Ordnung."
+        "s": "Frau Pohlke",
+        "g": "f",
+        "t": "Installieren könnten wir in der Kalenderwoche siebzehn, also Ende April. Und wenn Sie bis zum einunddreißigsten März bestellen, bekommen Sie drei Prozent Rabatt."
       },
       {
-        "s": "Herr Krüger",
-        "g": "m",
-        "t": "Bitte rufen Sie mich heute noch bis 16 Uhr zurück, damit wir einen Termin für diese Woche ausmachen. Meine Nummer ist null fünf eins eins, vier acht, drei sieben, zwei neun. Danke."
+        "s": "Frau Pohlke",
+        "g": "f",
+        "t": "Bitte rufen Sie mich bis nächsten Mittwoch zurück und sagen Sie mir, ob Sie das Angebot annehmen. Meine Nummer ist null sieben sechs eins, vier vier, acht eins, fünf neun. Noch mal: null sieben sechs eins, vier vier, acht eins, fünf neun."
       }
     ],
     "task41": {
       "nr": 41,
-      "answer": "c",
-      "explain": "Herr Krüger beschwert sich: Die Wärmepumpe ist nachts sehr laut, es gibt eine Fehlermeldung, und der versprochene Rückruf ist nicht gekommen. Das ist eine Beschwerde."
+      "answer": "a",
+      "explain": "Frau Pohlke antwortet auf „Ihre Anfrage“ und nennt Produkt, Preis, Termin und Rabatt. Sie macht ein Angebot, deshalb ist a richtig."
     },
     "note": {
-      "anrede": "Herr",
-      "name": "Krüger",
-      "firma": "Hofgut Lindental",
-      "telefon": "0511 483729",
+      "anrede": "Frau",
+      "name": "Pohlke",
+      "firma": "Elektro Hummel, Freiburg",
+      "telefon": "0761 448159",
       "infos": [
-        "Luftwärmepumpe letzten Dienstag eingebaut",
-        "Außengerät nachts sehr laut, Nachbarn haben sich beschwert",
-        "seit gestern Fehlermeldung E 17",
-        "versprochener Rückruf vom Techniker ist nicht gekommen"
+        "6 Wallboxen mit je 11 kW",
+        "Preis: 9.800 Euro inklusive Montage",
+        "Installation in KW 17 (Ende April)",
+        "3 Prozent Rabatt bei Bestellung bis 31. März"
       ],
-      "todo": "heute bis 16 Uhr zurückrufen und einen Termin für diese Woche vereinbaren"
+      "todo": "Bis nächsten Mittwoch zurückrufen und sagen, ob wir das Angebot annehmen."
     },
     "keywords": {
       "name": [
-        "krüger"
+        "pohlke"
       ],
       "telefon": [
-        "483729"
+        "448159"
       ],
       "infos": [
-        ["wärmepumpe", "dienstag"],
-        ["laut", "nachbar"],
-        ["e 17", "fehler"],
-        ["rückruf", "techniker"]
+        [
+          "wallbox",
+          "11 kw",
+          "ladestation"
+        ],
+        [
+          "9800"
+        ],
+        [
+          "kw 17",
+          "woche 17",
+          "ende april"
+        ],
+        [
+          "rabatt",
+          "31. märz",
+          "31.03",
+          "3 prozent"
+        ]
       ],
       "todo": [
         "rückruf",
-        "16",
-        "termin"
+        "mittwoch"
       ]
     }
   },
@@ -1449,78 +1465,103 @@ window.DTB_TESTS.push({
       ]
     },
     "teil3": {
-      "situation": "Sie arbeiten bei einer Firma, die Solaranlagen wartet. Nächste Woche ist die große Jahreswartung in einem Solarpark mit 4.000 Modulen geplant. Der Kunde hat den Termin schon vor Monaten bestätigt. Jetzt sind zwei Kollegen aus Ihrem Team für mindestens eine Woche krankgeschrieben.",
-      "task": "Überlegen Sie gemeinsam, wie Sie die Wartung trotzdem organisieren können. Sprechen Sie darüber, was zu tun ist und wer was übernimmt.",
+      "situation": "Sie arbeiten bei einer Firma, die Wärmepumpen verkauft und einbaut. Im Oktober hat Ihre Firma bei Familie Albers eine neue Wärmepumpe installiert. Seit es draußen kalt ist, wird das Haus nicht mehr richtig warm, obwohl schon zweimal ein Techniker da war. Die Familie hat ein Baby und droht jetzt mit einem Anwalt.",
+      "task": "Überlegen Sie gemeinsam, wie Sie das Problem lösen können. Sprechen Sie über die Punkte unten und einigen Sie sich auf eine Lösung.",
       "points": [
-        "Termin halten oder verschieben?",
-        "Unterstützung aus anderen Teams oder von einer Partnerfirma",
-        "den Kunden informieren",
-        "wichtige und weniger wichtige Arbeiten trennen"
+        "Familie Albers: Was tun, damit es sofort warm wird?",
+        "Ursache: Wer sucht den Fehler? Wer kann helfen?",
+        "Entschädigung: Was anbieten?",
+        "Langfristig: Wie Kunden vor dem Winter besser betreuen?"
       ],
       "usefulPhrases": [
-        "Was hältst du davon, wenn wir ...?",
-        "Ich schlage vor, dass ...",
-        "Das ist eine gute Idee, aber ...",
-        "Wir sollten auf jeden Fall zuerst ...",
-        "Wer kümmert sich um ...?",
-        "Das übernehme ich.",
-        "Dann machen wir das so."
+        "Ich würde gern zuerst über ... sprechen.",
+        "Was hältst du von der Idee, ...?",
+        "Damit habe ich nur ein Problem: ...",
+        "Das leuchtet mir ein.",
+        "Eine Alternative wäre, ...",
+        "Das klingt vernünftig.",
+        "Also, wir machen Folgendes: ..."
       ],
       "modelDialogue": [
         {
           "s": "A",
           "g": "f",
-          "t": "Hast du schon gehört? Jens und Markus sind beide krankgeschrieben. Und nächste Woche ist die Wartung im Solarpark."
+          "t": "Frau Albers hat schon wieder angerufen. In ihrem Haus sind morgens nur noch siebzehn Grad, und sie hat ein Baby. Jetzt spricht sie sogar von einem Anwalt."
         },
         {
           "s": "B",
           "g": "m",
-          "t": "Ja, das ist wirklich schlecht. Zu zweit schaffen wir 4.000 Module nie in einer Woche. Sollen wir den Termin verschieben?"
+          "t": "Das kann ich verstehen. Zweimal war schon ein Techniker da, und es ist immer noch kalt. Ich würde gern zuerst darüber sprechen, wie die Familie sofort eine warme Wohnung bekommt. Die Ursache suchen wir danach."
         },
         {
           "s": "A",
           "g": "f",
-          "t": "Ich weiß nicht. Der Kunde hat den Termin schon lange bestätigt. Was hältst du davon, wenn wir zuerst fragen, ob uns jemand aus dem Team Speichertechnik helfen kann?"
+          "t": "Einverstanden. Was hältst du von der Idee, ihnen Elektroheizgeräte zu bringen? Wir haben doch einige für solche Fälle im Lager."
         },
         {
           "s": "B",
           "g": "m",
-          "t": "Gute Idee. Die haben im Moment weniger zu tun. Ich rufe nachher die Teamleiterin an und frage, ob sie uns zwei Leute für drei Tage geben kann."
+          "t": "Ja, zwei oder drei Geräte für das Kinderzimmer und das Wohnzimmer. Damit habe ich nur ein Problem: Die brauchen viel Strom. Die Familie soll am Ende nicht auch noch eine hohe Stromrechnung bezahlen."
         },
         {
           "s": "A",
           "g": "f",
-          "t": "Prima. Außerdem könnten wir die Arbeiten aufteilen. Die Prüfung der Wechselrichter ist am wichtigsten, die machen wir auf jeden Fall nächste Woche."
+          "t": "Dann übernehmen wir die Stromkosten für die Heizgeräte. Mit einem kleinen Zähler am Gerät können wir das ungefähr berechnen."
         },
         {
           "s": "B",
           "g": "m",
-          "t": "Und die Sichtprüfung der Module? Die dauert am längsten."
+          "t": "Das leuchtet mir ein. Jetzt zur Ursache: Ich glaube, unsere Techniker haben bis jetzt immer nur die Einstellungen geändert. Vielleicht ist die Pumpe einfach zu klein für das Haus."
         },
         {
           "s": "A",
           "g": "f",
-          "t": "Die könnten wir notfalls auf die Woche danach legen. Aber das müssen wir natürlich mit dem Kunden besprechen."
+          "t": "Das kann sein. Das Haus ist alt und nicht besonders gut gedämmt. Eine Alternative wäre, den Hersteller um Hilfe zu bitten. Die haben Spezialisten, die die Daten der Anlage aus der Ferne auslesen können."
         },
         {
           "s": "B",
           "g": "m",
-          "t": "Stimmt. Wer ruft den Kunden an? Du kennst den Betriebsleiter doch besser als ich."
+          "t": "Gute Idee, aber das allein reicht nicht. Diesmal sollte unser erfahrenster Kollege hinfahren, also Herr Lorenz, zusammen mit dem Techniker vom Hersteller. Eine dritte Fehlersuche ohne Ergebnis darf es nicht geben."
         },
         {
           "s": "A",
           "g": "f",
-          "t": "Das übernehme ich. Ich erkläre ihm die Situation und schlage den neuen Plan vor. Ich glaube, er hat Verständnis dafür."
+          "t": "Das klingt vernünftig. Und wir sollten der Familie einen festen Termin nennen, am besten noch diese Woche. Was können wir ihnen als Entschädigung anbieten?"
         },
         {
           "s": "B",
           "g": "m",
-          "t": "Gut. Und wenn das andere Team niemanden hat, frage ich bei unserer Partnerfirma in Göttingen nach."
+          "t": "Wenn die Pumpe wirklich zu klein ist, haben wir bei der Planung einen Fehler gemacht. Dann müssen wir sie kostenlos gegen eine größere austauschen."
         },
         {
           "s": "A",
           "g": "f",
-          "t": "Einverstanden. Dann sprechen wir morgen früh noch einmal kurz und schauen, was wir erreicht haben."
+          "t": "Das ist richtig, aber das ist eine große Entscheidung, die muss die Geschäftsführung treffen. Bis dahin könnten wir die Kosten für die beiden Technikerbesuche zurückzahlen. Die hat die Familie nämlich selbst bezahlt."
+        },
+        {
+          "s": "B",
+          "g": "m",
+          "t": "Ja, das sollten wir sofort machen. Das zeigt, dass wir die Beschwerde ernst nehmen. Vielleicht ist dann auch kein Anwalt mehr nötig."
+        },
+        {
+          "s": "A",
+          "g": "f",
+          "t": "Hoffentlich. Und langfristig? Ich glaube, wir müssten bei der Planung genauer rechnen, besonders bei alten Häusern."
+        },
+        {
+          "s": "B",
+          "g": "m",
+          "t": "Und wir könnten allen Kunden, deren Anlage in diesem Jahr eingebaut wurde, vor dem ersten Winter einen kurzen Check anbieten. Dann merkt man Probleme früher und nicht erst bei minus fünf Grad."
+        },
+        {
+          "s": "A",
+          "g": "f",
+          "t": "Prima Idee. Also, wir machen Folgendes: Ich rufe Frau Albers heute an, entschuldige mich und sage ihr, dass morgen die Heizgeräte kommen und dass wir die Technikerkosten zurückzahlen. Du bringst die Geräte hin."
+        },
+        {
+          "s": "B",
+          "g": "m",
+          "t": "Und ich organisiere den Termin mit Herrn Lorenz und dem Hersteller. Den Vorschlag mit dem Wintercheck schreibe ich für die Geschäftsführung auf, zusammen mit der Frage nach dem Austausch der Pumpe."
         }
       ]
     }

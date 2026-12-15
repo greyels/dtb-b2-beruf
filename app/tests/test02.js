@@ -252,55 +252,51 @@ window.DTB_TESTS.push({
       }
     },
     "teil4": {
-      "situation": "Sie haben eine Stelle bei einem ambulanten Pflegedienst angetreten. Lesen Sie die Dienstanweisung zur Hygiene und lösen Sie die Aufgaben 14-18. Welche Antwort (a, b oder c) passt am besten?",
+      "situation": "Sie arbeiten als Pflegefachkraft auf Station 4B. Sie lesen das Protokoll der letzten Stationsbesprechung. Welche Lösung (a, b oder c) ist richtig?",
       "doc": {
-        "title": "Dienstanweisung: Hygiene im ambulanten Einsatz",
+        "title": "Protokoll der Stationsbesprechung Station 4B (Innere Medizin)",
         "meta": [
           [
-            "Einrichtung",
-            "Ambulanter Pflegedienst Haselbach GmbH"
+            "Datum",
+            "12. Februar, 14:00-15:15 Uhr"
           ],
           [
-            "Gültig ab",
-            "1. Januar"
+            "Ort",
+            "Aufenthaltsraum Station 4B"
           ],
           [
-            "Erstellt von",
-            "Ewa Kowalczyk, hygienebeauftragte Pflegefachkraft"
+            "Protokoll",
+            "AF"
           ],
           [
-            "Freigegeben von",
-            "Rüdiger Hamann, Pflegedienstleitung"
+            "Anwesend",
+            "Claudia Behrens (CB, Stationsleitung), Andreas Fuchs (AF, stellvertretende Stationsleitung), Dr. Miriam Sahin (MS, Oberärztin), Ewa Kowalczyk (EK, Praxisanleiterin), Lukas Hartmann (LH, Pflegefachkraft), Ingrid Seifert (IS, Pflegefachkraft), Yusuf Aydın (YA, Pflegeexperte Wundmanagement)"
           ]
         ],
         "sections": [
           {
-            "heading": "1. Ziel und Geltungsbereich",
-            "text": "Diese Dienstanweisung soll unsere Klientinnen und Klienten sowie alle Mitarbeitenden vor Infektionen schützen. Sie ergänzt den allgemeinen Hygieneplan und ist für alle Pflege- und Betreuungskräfte verbindlich. Neue Mitarbeitende bestätigen in ihrer ersten Arbeitswoche mit ihrer Unterschrift, dass sie die Anweisung gelesen haben. Bei Fragen wenden Sie sich an die Hygienebeauftragte."
+            "heading": "TOP 1: Begrüßung und Genehmigung des letzten Protokolls",
+            "text": "CB begrüßt die Anwesenden, besonders YA, der seit Februar als Pflegeexperte für Wundmanagement im Haus arbeitet und künftig regelmäßig an den Besprechungen teilnimmt. Das Protokoll der letzten Besprechung wird mit einer Korrektur genehmigt: Die Reanimationsübung findet am 4. März statt, nicht am 4. April. Da MS um 14:40 Uhr zu einer Visite muss, wird TOP 3 vor TOP 2 besprochen."
           },
           {
-            "heading": "2. Händedesinfektion",
-            "text": "Die Händedesinfektion ist die wichtigste Maßnahme gegen die Übertragung von Keimen. Desinfizieren Sie Ihre Hände vor und nach jedem direkten Kontakt mit Klientinnen und Klienten, vor dem Richten von Medikamenten, vor dem Anziehen und nach dem Ausziehen von Handschuhen sowie nach jedem Kontakt mit Körperflüssigkeiten. Das Mittel muss mindestens 30 Sekunden einwirken. Hände waschen mit Seife ist nur nötig, wenn die Hände sichtbar verschmutzt sind."
+            "heading": "TOP 2: Dienstplan-App",
+            "text": "AF stellt die neue Dienstplan-App vor, die ab April im ganzen Haus eingesetzt wird. Alle Pflegekräfte können dort bis zum 10. des Vormonats ihre Wunschdienste und freien Tage eintragen. Die Wünsche werden nach Möglichkeit berücksichtigt, eine Garantie gibt es aber nicht. Auch kurzfristige Tauschwünsche werden über die App gestellt. Ein Tausch gilt erst, wenn die Stationsleitung ihn bestätigt hat. LH fragt, ob man die App auf dem privaten Handy installieren muss. Das ist freiwillig; im Stationszimmer steht dafür ein Tablet zur Verfügung. Die Schulungen übernimmt AF im März in kleinen Gruppen."
           },
           {
-            "heading": "3. Schmuck, Fingernägel und Dienstkleidung",
-            "text": "Während des Dienstes dürfen an Händen und Unterarmen keine Ringe, Uhren oder Armbänder getragen werden. Fingernägel sind kurz und unlackiert, künstliche Nägel sind nicht erlaubt. Die Dienstkleidung stellt der Pflegedienst. Sie wird von einer Vertragswäscherei gewaschen und darf nicht zu Hause gewaschen werden. Getragene Kleidung geben Sie im Wäschesack in der Zentrale ab. Zwischen den Einsätzen tragen Sie Dienstkleidung. Den Weg von Ihrer Wohnung zur Zentrale legen Sie jedoch in privater Kleidung zurück."
+            "heading": "TOP 3: Sturzprävention",
+            "text": "MS berichtet, dass die Zahl der Stürze auf der Station im letzten Halbjahr gestiegen ist, vor allem nachts und bei Patientinnen und Patienten über 80 Jahre. Ab dem 1. März wird deshalb bei jeder Aufnahme das Sturzrisiko mit einem einheitlichen Bogen eingeschätzt. Bei hohem Risiko werden ein Niedrigbett und eine Sensormatte eingesetzt, die beim Aufstehen ein Signal gibt. Die Station erhält zunächst vier Sensormatten; weitere werden bestellt, wenn sich die Matten bewähren. Beschluss: Die Einschätzung übernimmt die aufnehmende Pflegekraft, nicht der ärztliche Dienst. Die Sturzprotokolle wertet IS einmal im Quartal aus."
           },
           {
-            "heading": "4. Handschuhe und Schutzkittel",
-            "text": "Einmalhandschuhe tragen Sie bei jedem möglichen Kontakt mit Körperflüssigkeiten, Wunden oder Schleimhäuten. Handschuhe werden nach jeder Tätigkeit gewechselt und dürfen nicht desinfiziert und weiterverwendet werden. Bei Klientinnen und Klienten mit multiresistenten Erregern, zum Beispiel MRSA, tragen Sie zusätzlich einen Einmal-Schutzkittel. Dieser wird direkt nach dem Einsatz im Haushalt in einem verschlossenen Müllbeutel entsorgt. Eine erneute Verwendung, auch beim nächsten Besuch derselben Person, ist nicht erlaubt."
+            "heading": "TOP 4: Praxisanleitung der Auszubildenden",
+            "text": "EK berichtet, dass im April drei neue Auszubildende auf die Station kommen. Jede und jeder Auszubildende bekommt eine feste Ansprechperson aus dem Team. Die vorgeschriebene Praxisanleitung von zehn Prozent der Einsatzzeit wurde im letzten Jahr nicht immer erreicht, weil Anleitungen bei Personalmangel ausgefallen sind. Deshalb werden die Anleitungszeiten ab sofort fest im Dienstplan eingetragen. Sie dürfen nur in Notfällen verschoben werden. EK erstellt bis Ende März einen Einarbeitungsplan für die ersten zwei Wochen. Wer gern Ansprechperson werden möchte, meldet sich bei EK."
           },
           {
-            "heading": "5. Pflegetasche",
-            "text": "Stellen Sie die Pflegetasche nie auf den Boden oder auf das Bett, sondern auf eine saubere, abwischbare Fläche oder auf eine Einmalunterlage. Nehmen Sie Material erst nach der Händedesinfektion heraus. Jede Pflegekraft reinigt ihre Tasche einmal pro Woche innen und außen mit Desinfektionstüchern und trägt dies in die Checkliste ein. Die Hygienebeauftragte kontrolliert die Checklisten einmal im Quartal."
+            "heading": "TOP 5: Informationsnachmittag für Angehörige",
+            "text": "CB schlägt vor, zweimal im Jahr einen Informationsnachmittag für Angehörige anzubieten, zum Beispiel zu den Themen Entlassung nach Hause und Antrag auf einen Pflegegrad. Der Sozialdienst hat bereits Unterstützung zugesagt. Da noch unklar ist, welcher Raum genutzt werden kann und wer die Einladungen verschickt, wird die Planung auf die nächste Besprechung vertagt. Als möglicher Zeitraum wird der Mai genannt. MS bietet an, bei der ersten Veranstaltung einen kurzen Vortrag über Medikamente nach der Entlassung zu halten. LH sammelt bis dahin Themenwünsche von Patientinnen, Patienten und Angehörigen."
           },
           {
-            "heading": "6. Stich- und Schnittverletzungen",
-            "text": "Haben Sie sich an einer benutzten Kanüle oder Lanzette verletzt, lassen Sie die Wunde kurz bluten und desinfizieren Sie sie gründlich. Informieren Sie sofort die Pflegedienstleitung, außerhalb der Bürozeiten über das Bereitschaftshandy. Weil es sich um einen Arbeitsunfall handelt, müssen Sie sich noch am selben Tag bei einer Durchgangsärztin oder einem Durchgangsarzt vorstellen. Ein Besuch in Ihrer Hausarztpraxis reicht nicht aus."
-          },
-          {
-            "heading": "7. Schulungen",
-            "text": "Alle Mitarbeitenden nehmen einmal im Jahr an einer Hygieneschulung teil. Die Termine werden zusammen mit dem Dienstplan bekannt gegeben. Wer an der Schulung nicht teilnehmen kann, holt sie innerhalb von drei Monaten nach. Die Teilnahme wird in der Personalakte vermerkt."
+            "heading": "TOP 6: Sonstiges",
+            "text": "IS weist darauf hin, dass der Medikamentenkühlschrank im Stationszimmer seit Tagen zu warm ist. Die Haustechnik ist informiert. Bis zur Reparatur werden die Medikamente auf der Nachbarstation 4A gelagert. Die Temperatur wird weiterhin zweimal täglich dokumentiert. AF erinnert daran, dass Fortbildungsanträge für das zweite Halbjahr bis zum 31. März bei der Stationsleitung abgegeben werden müssen. YA bietet an, neue Kolleginnen und Kollegen in die Dokumentation von Wunden einzuführen. Die nächste Besprechung findet am 12. März statt."
           }
         ]
       },
@@ -308,124 +304,124 @@ window.DTB_TESTS.push({
         {
           "nr": 14,
           "type": "mc",
-          "text": "Die Hände müssen desinfiziert werden, ...",
+          "text": "Die Dienstplan-App ...",
           "options": {
-            "a": "auch bevor man Handschuhe anzieht.",
-            "b": "nur wenn sie sichtbar schmutzig sind.",
-            "c": "immer zusätzlich zum Waschen mit Seife."
+            "a": "muss von allen Pflegekräften auf dem privaten Handy installiert werden.",
+            "b": "ermöglicht Dienstwechsel unter Kolleginnen und Kollegen, wenn die Leitung zustimmt.",
+            "c": "sorgt dafür, dass alle Wünsche der Pflegekräfte erfüllt werden."
           },
-          "answer": "a",
-          "explain": "In Punkt 2 steht: „vor dem Anziehen und nach dem Ausziehen von Handschuhen“. Waschen mit Seife ist nur bei sichtbarem Schmutz nötig, also sind b und c falsch."
+          "answer": "b",
+          "explain": "Unter TOP 2 steht: „Auch kurzfristige Tauschwünsche werden über die App gestellt. Ein Tausch gilt erst, wenn die Stationsleitung ihn bestätigt hat.“ Das private Handy ist freiwillig, und es gibt keine Garantie für Wünsche. Deshalb ist b richtig."
         },
         {
           "nr": 15,
           "type": "mc",
-          "text": "Was gilt für die Dienstkleidung?",
+          "text": "Frau Dr. Sahin ...",
           "options": {
-            "a": "Man darf sie auch auf dem Weg von der Wohnung zur Zentrale tragen.",
-            "b": "Die Mitarbeitenden waschen sie selbst zu Hause.",
-            "c": "Sie wird von einer externen Wäscherei gewaschen."
+            "a": "hat vier Sensormatten für die Station bestellt.",
+            "b": "schätzt bei jeder Aufnahme das Sturzrisiko ein.",
+            "c": "hat festgestellt, dass in letzter Zeit mehr Patienten gefallen sind."
           },
           "answer": "c",
-          "explain": "In Punkt 3 steht: „Sie wird von einer Vertragswäscherei gewaschen und darf nicht zu Hause gewaschen werden.“ Den Weg zur Zentrale macht man in privater Kleidung."
+          "explain": "Frau Dr. Sahin ist laut Teilnehmerliste MS. Unter TOP 3 steht: „MS berichtet, dass die Zahl der Stürze ... gestiegen ist.“ Die Einschätzung macht die Pflegekraft. Deshalb ist c richtig."
         },
         {
           "nr": 16,
           "type": "mc",
-          "text": "Bei Klientinnen und Klienten mit MRSA ...",
+          "text": "Die Anleitung der Auszubildenden ...",
           "options": {
-            "a": "trägt man einen Schutzkittel statt Handschuhen.",
-            "b": "bleibt der Schutzkittel bis zum nächsten Besuch in der Wohnung.",
-            "c": "wird der Schutzkittel nach dem Einsatz im Haushalt entsorgt."
+            "a": "bekommt in Zukunft feste Zeiten in der Schichtplanung.",
+            "b": "hat im letzten Jahr immer zehn Prozent der Einsatzzeit umfasst.",
+            "c": "darf ausfallen, wenn zu wenig Personal da ist."
           },
-          "answer": "c",
-          "explain": "In Punkt 4 steht: Der Kittel „wird direkt nach dem Einsatz im Haushalt in einem verschlossenen Müllbeutel entsorgt“. Man trägt ihn „zusätzlich“ zu den Handschuhen."
+          "answer": "a",
+          "explain": "Unter TOP 4 steht: „Deshalb werden die Anleitungszeiten ab sofort fest im Dienstplan eingetragen.“ Verschoben werden dürfen sie nur in Notfällen. Deshalb ist a richtig."
         },
         {
           "nr": 17,
           "type": "mc",
-          "text": "Die Pflegetasche ...",
+          "text": "Der Informationsnachmittag für Angehörige ...",
           "options": {
-            "a": "darf nicht auf das Bett gestellt werden.",
-            "b": "wird jede Woche von der Hygienebeauftragten gereinigt.",
-            "c": "muss nach jedem Einsatz desinfiziert werden."
+            "a": "findet ab sofort zweimal im Jahr statt.",
+            "b": "wird vom Sozialdienst organisiert.",
+            "c": "ist noch nicht fertig geplant."
           },
-          "answer": "a",
-          "explain": "In Punkt 5 steht: „Stellen Sie die Pflegetasche nie auf den Boden oder auf das Bett“. Die Pflegekraft reinigt sie selbst einmal pro Woche."
+          "answer": "c",
+          "explain": "Unter TOP 5 steht: „... wird die Planung auf die nächste Besprechung vertagt.“ Der Sozialdienst hat nur Unterstützung zugesagt. Deshalb ist c richtig."
         },
         {
           "nr": 18,
           "type": "mc",
-          "text": "Wer sich an einer benutzten Kanüle verletzt hat, ...",
+          "text": "Herr Fuchs ...",
           "options": {
-            "a": "informiert die Pflegedienstleitung am nächsten Arbeitstag.",
-            "b": "muss am selben Tag zu einem Durchgangsarzt gehen.",
-            "c": "geht in den nächsten Tagen zur Hausärztin oder zum Hausarzt."
+            "a": "hat den Medikamentenkühlschrank reparieren lassen.",
+            "b": "bittet darum, Wünsche für Weiterbildungen rechtzeitig einzureichen.",
+            "c": "führt neue Kollegen in die Dokumentation von Wunden ein."
           },
           "answer": "b",
-          "explain": "In Punkt 6 steht: Man muss sich „noch am selben Tag bei einer Durchgangsärztin oder einem Durchgangsarzt vorstellen“. Die Hausarztpraxis „reicht nicht aus“, und die Leitung informiert man „sofort“."
+          "explain": "Herr Fuchs ist laut Teilnehmerliste AF. Unter TOP 6 steht: „AF erinnert daran, dass Fortbildungsanträge ... bis zum 31. März ... abgegeben werden müssen.“ Die Wunddokumentation bietet YA an. Deshalb ist b richtig."
         }
       ]
     }
   },
   "lesenSchreiben": {
-    "situation": "Sie arbeiten in der Verwaltung der Sozialstation Am Kirchberg, einem ambulanten Pflegedienst. Ihre Pflegedienstleitung leitet Ihnen diese E-Mail weiter und bittet Sie zu antworten.",
+    "situation": "Sie arbeiten in der Verwaltung der Sozialstation Am Kirchberg, einem ambulanten Pflegedienst. Ihre Pflegedienstleiterin leitet Ihnen eine Beschwerde weiter und bittet Sie, der Kundin zu antworten.",
     "forward": {
       "from": "Tanja Brehm (Pflegedienstleitung)",
-      "subject": "FW: Ihre Bestellung Nr. 48213 - Lieferverzögerung",
-      "body": "Hallo,\n\nbitte antworten Sie Herrn Lindqvist heute noch:\n- Die Teillieferung nehmen wir an.\n- Das Ersatz-Desinfektionsmittel nehmen wir nur, wenn es VAH-gelistet ist. Bitte das Datenblatt anfordern.\n- Wir brauchen das Händedesinfektionsmittel spätestens am Freitag, unser Vorrat reicht nur bis dahin.\n- Für die Einführung in das Bestellportal schlagen Sie bitte einen Termin nächste Woche vor, am besten Dienstag oder Mittwoch ab 13 Uhr.\n\nDanke!\nTanja Brehm"
+      "subject": "FW: Unzuverlässige Einsatzzeiten in der Wohnanlage Lindengarten",
+      "body": "Hallo,\n\nbitte entschuldigen Sie sich in meinem Namen bei Frau Hartwig und erklären Sie ihr, wie es zu den späten Einsätzen gekommen ist. Teilen Sie ihr mit, dass ab dem 1. März wieder ein festes Team von drei Pflegekräften zwischen 7 und 8 Uhr in die Wohnanlage kommt. Für das Gespräch biete ich ihr den 26. Februar um 14 Uhr bei uns im Büro an.\n\nVielen Dank!\nTanja Brehm"
     },
     "original": {
-      "from": "Marco Lindqvist, Lindqvist Medizinbedarf GmbH",
+      "from": "Gisela Hartwig, Seniorenwohnanlage Lindengarten",
       "to": "Tanja Brehm, Sozialstation Am Kirchberg",
-      "subject": "Ihre Bestellung Nr. 48213 - Lieferverzögerung",
-      "body": "Sehr geehrte Frau Brehm,\n\nvielen Dank für Ihre Bestellung vom 3. November. Leider muss ich Ihnen mitteilen, dass wir nicht alle Artikel zum vereinbarten Termin liefern können. Die Einmalhandschuhe, die Inkontinenzartikel und das Verbandsmaterial haben wir auf Lager. Diese Artikel können wie geplant am Mittwoch geliefert werden. Beim Händedesinfektionsmittel „SeptoMed Gel“ hat der Hersteller jedoch Lieferschwierigkeiten. Nach unseren Informationen ist das Produkt erst in drei bis vier Wochen wieder verfügbar.\n\nWir können Ihnen stattdessen ein vergleichbares Händedesinfektionsmittel eines anderen Herstellers anbieten, das sofort lieferbar ist. Der Preis ist gleich. Bitte teilen Sie mir mit, ob Sie mit dem Ersatzprodukt einverstanden sind und ob wir die übrigen Artikel schon vorab als Teillieferung schicken sollen. Für die Teillieferung entstehen Ihnen keine zusätzlichen Versandkosten. Eine Lieferung am Samstag ist bei uns leider nicht möglich.\n\nAußerdem möchte ich Sie auf unser neues Bestellportal hinweisen. Ab Januar können Sie dort rund um die Uhr bestellen und den Lieferstatus verfolgen. Für Bestellungen über das Portal erhalten Sie 3 % Rabatt. Gern zeige ich Ihrem Team in einer kurzen Online-Einführung, wie das Portal funktioniert.\n\nMit freundlichen Grüßen\nMarco Lindqvist\nKundenbetreuung Pflegeeinrichtungen\nLindqvist Medizinbedarf GmbH"
+      "subject": "Unzuverlässige Einsatzzeiten in der Wohnanlage Lindengarten",
+      "body": "Sehr geehrte Frau Brehm,\n\nseit vielen Jahren betreut Ihr Pflegedienst zwölf Bewohnerinnen und Bewohner unserer Wohnanlage. Leider muss ich mich heute über die letzten drei Wochen beschweren.\n\nVereinbart ist, dass Ihre Pflegekräfte morgens zwischen 7 und 8 Uhr kommen. In letzter Zeit kamen sie aber oft erst gegen halb elf. Die älteren Menschen mussten so lange im Bett warten und konnten erst spät frühstücken. Niemand hat uns vorher angerufen. Außerdem kommt fast jeden Tag eine andere Pflegekraft, die die Bewohner nicht kennt. Das verunsichert besonders die Menschen mit Demenz.\n\nIch bitte Sie, die vereinbarten Zeiten wieder einzuhalten. Außerdem möchte ich die Situation gern in einem persönlichen Gespräch mit Ihnen klären.\n\nMit freundlichen Grüßen\nGisela Hartwig\nLeitung Seniorenwohnanlage Lindengarten"
     },
     "tasks": [
       {
         "nr": 19,
         "type": "mc",
-        "text": "Herr Lindqvist schreibt, weil ...",
+        "text": "Frau Hartwig ärgert sich vor allem darüber, dass …",
         "options": {
-          "a": "die ganze Lieferung am Mittwoch ausfallen muss.",
-          "b": "ein Produkt nicht rechtzeitig geliefert werden kann.",
-          "c": "die Bestellung der Sozialstation unvollständig war."
+          "a": "die Pflegekräfte zu früh am Morgen in die Wohnanlage kommen.",
+          "b": "die Bewohner morgens lange auf Hilfe warten müssen.",
+          "c": "die Bewohner mit Demenz nicht frühstücken wollen."
         },
         "answer": "b",
-        "explain": "Herr Lindqvist schreibt, dass das Händedesinfektionsmittel „erst in drei bis vier Wochen wieder verfügbar“ ist. Die anderen Artikel kommen wie geplant am Mittwoch."
+        "explain": "In der E-Mail steht: Die Pflegekräfte kamen oft erst gegen halb elf, und die älteren Menschen mussten so lange im Bett warten. Deshalb ist b richtig."
       },
       {
         "nr": 20,
         "type": "mc",
-        "text": "Was bietet Herr Lindqvist an?",
+        "text": "Frau Hartwig möchte, dass …",
         "options": {
-          "a": "eine Lieferung am Samstag",
-          "b": "3 % Rabatt auf die aktuelle Bestellung",
-          "c": "ein anderes Desinfektionsmittel zum gleichen Preis"
+          "a": "jeden Tag eine andere Pflegekraft in die Wohnanlage kommt.",
+          "b": "die Pflegekräfte vor jedem Besuch anrufen.",
+          "c": "sie mit der Leiterin des Pflegedienstes persönlich sprechen kann."
         },
         "answer": "c",
-        "explain": "Er bietet „ein vergleichbares Händedesinfektionsmittel eines anderen Herstellers“ an, und „der Preis ist gleich“. Den Rabatt gibt es nur für Bestellungen über das Portal ab Januar, und am Samstag liefert die Firma nicht."
+        "explain": "Frau Hartwig schreibt an Frau Brehm, die Pflegedienstleiterin: „Außerdem möchte ich die Situation gern in einem persönlichen Gespräch mit Ihnen klären.“ Dass niemand angerufen hat, kritisiert sie nur."
       }
     ],
     "writing": {
       "nr": 21,
-      "task": "Schreiben Sie eine E-Mail an Herrn Lindqvist. Setzen Sie alle Punkte Ihrer Pflegedienstleitung um. Achten Sie auf angemessene Sprache (Anrede, Höflichkeit, formelle Sprache).",
+      "task": "Schreiben Sie eine E-Mail an Frau Hartwig. Setzen Sie alle Punkte Ihrer Pflegedienstleiterin um. Achten Sie auf angemessene Sprache (Anrede, Höflichkeit, formelle Sprache).",
       "points": [
-        "Teillieferung annehmen",
-        "Ersatzprodukt nur mit VAH-Listung: Datenblatt anfordern",
-        "Händedesinfektionsmittel spätestens am Freitag nötig",
-        "Termin für die Einführung in das Bestellportal vorschlagen (Dienstag oder Mittwoch ab 13 Uhr)"
+        "sich im Namen der Pflegedienstleitung entschuldigen",
+        "erklären, wie es zu den späten Einsätzen gekommen ist (Grund selbst finden)",
+        "ab 1. März: festes Team von drei Pflegekräften, Einsatz zwischen 7 und 8 Uhr",
+        "Gesprächstermin anbieten: 26. Februar, 14 Uhr, im Büro der Sozialstation"
       ],
       "checklist": [
         "Betreff und passende Anrede",
-        "Dank für die Information",
-        "Teillieferung bestätigt",
-        "Bedingung für das Ersatzprodukt und Bitte um das Datenblatt",
-        "Frist Freitag mit Begründung",
-        "Terminvorschlag für die Portal-Einführung",
+        "Entschuldigung im Namen der Pflegedienstleitung",
+        "ein passender Grund für die späten Einsätze",
+        "festes Team ab 1. März, Einsatz zwischen 7 und 8 Uhr",
+        "Gesprächstermin am 26. Februar um 14 Uhr",
+        "Nur die Punkte der Teamleitung umsetzen, nichts dazu erfinden (zum Beispiel keinen Rabatt, wenn er nicht genannt ist)",
         "Grußformel"
       ],
-      "modelAnswer": "Betreff: AW: Ihre Bestellung Nr. 48213 - Lieferverzögerung\n\nSehr geehrter Herr Lindqvist,\n\nvielen Dank für Ihre schnelle Information über die Lieferverzögerung.\n\nGern nehmen wir die Teillieferung an. Bitte schicken Sie uns die Einmalhandschuhe, die Inkontinenzartikel und das Verbandsmaterial wie geplant am Mittwoch.\n\nIhr Angebot für das Ersatzprodukt interessiert uns grundsätzlich. In unserem Pflegedienst dürfen wir allerdings nur Händedesinfektionsmittel verwenden, die VAH-gelistet sind. Könnten Sie uns deshalb bitte das Datenblatt des Produkts zusenden? Wenn die Listung bestätigt ist, bestellen wir das Mittel sofort.\n\nDabei ist die Zeit leider knapp: Unser Vorrat reicht nur noch bis Ende dieser Woche. Wir benötigen das Desinfektionsmittel daher spätestens am Freitag. Bitte teilen Sie mir mit, ob Sie diesen Termin zusagen können.\n\nAn Ihrem neuen Bestellportal sind wir ebenfalls interessiert. Für die Online-Einführung schlage ich nächsten Dienstag oder Mittwoch vor, jeweils ab 13 Uhr. Zu dieser Zeit sind die meisten Kolleginnen und Kollegen von ihren Touren zurück.\n\nFür Rückfragen erreichen Sie mich gern telefonisch.\n\nMit freundlichen Grüßen\n\nAlex Neumann\nVerwaltung, Sozialstation Am Kirchberg"
+      "modelAnswer": "Betreff: Ihre Beschwerde über unsere Einsatzzeiten\n\nSehr geehrte Frau Hartwig,\n\nvielen Dank für Ihre offene Nachricht. Im Namen unserer Pflegedienstleiterin, Frau Brehm, möchte ich mich bei Ihnen und Ihren Bewohnern entschuldigen. Es tut uns sehr leid, dass die Menschen so lange warten mussten.\n\nIn den letzten Wochen waren mehrere Pflegekräfte gleichzeitig krank. Deshalb mussten wir die Touren fast jeden Tag neu planen, und die Einsätze haben sich verschoben. Leider haben wir Sie darüber nicht informiert.\n\nAb dem 1. März kommt wieder ein festes Team von drei Pflegekräften zu Ihnen. Die Kolleginnen sind jeden Morgen zwischen 7 und 8 Uhr in der Wohnanlage. So sehen Ihre Bewohner wieder bekannte Gesichter.\n\nFrau Brehm möchte gern persönlich mit Ihnen sprechen. Sie schlägt Ihnen den 26. Februar um 14 Uhr in unserem Büro vor. Bitte geben Sie mir kurz Bescheid, ob Ihnen der Termin passt.\n\nMit freundlichen Grüßen\n\nJana Seifert\nVerwaltung\nSozialstation Am Kirchberg"
     }
   },
   "hoeren": {
@@ -1211,63 +1207,83 @@ window.DTB_TESTS.push({
     }
   },
   "hoerenSchreiben": {
-    "situation": "Sie arbeiten im Büro eines ambulanten Pflegedienstes. Sie hören eine telefonische Mitteilung auf dem Anrufbeantworter. Informieren Sie Ihre Kollegin. Notieren Sie die Informationen.",
+    "situation": "Sie arbeiten in der Verwaltung eines Pflegeheims. Sie hören eine telefonische Mitteilung. Informieren Sie Ihre Kollegin. Notieren Sie die Informationen.",
     "script": [
       {
-        "s": "Herr Stratmann",
-        "g": "m",
-        "t": "Guten Tag, hier spricht Holger Stratmann von der Wohnanlage Lindenhof. Ich bin dort der Hausverwalter. Ich rufe wegen Frau Gehrke an, Wohnung vierzehn."
+        "s": "Frau Quandt",
+        "g": "f",
+        "t": "Guten Tag, hier spricht Sabine Quandt von Medivita Pflegebedarf in Bielefeld. Quandt, ich buchstabiere: Q, U, A, N, D, T."
       },
       {
-        "s": "Herr Stratmann",
-        "g": "m",
-        "t": "Also, Ihr Pflegedienst soll ja jeden Morgen um halb acht zu ihr kommen. Diese Woche kam die Pflegekraft aber schon dreimal erst nach halb zehn."
+        "s": "Frau Quandt",
+        "g": "f",
+        "t": "Sie hatten uns ja letzte Woche wegen neuer Pflegebetten angefragt. Also, für die acht elektrischen Betten, Modell Vita Comfort, kann ich Ihnen einen Preis von tausendvierhundertfünfzig Euro pro Bett anbieten."
       },
       {
-        "s": "Herr Stratmann",
-        "g": "m",
-        "t": "Das geht so nicht. Frau Gehrke braucht ihr Insulin vor dem Frühstück, und sie musste deshalb lange ohne Frühstück warten."
+        "s": "Frau Quandt",
+        "g": "f",
+        "t": "Lieferung und Aufbau sind da schon drin. Liefern könnten wir in der Woche ab dem zehnten März, und am selben Tag schulen wir auch Ihr Pflegepersonal."
       },
       {
-        "s": "Herr Stratmann",
-        "g": "m",
-        "t": "Bitte rufen Sie mich heute noch bis sechzehn Uhr zurück. Meine Nummer ist null sechs zwei eins, achtundvierzig, siebenunddreißig, neunzig. Ich wiederhole: null sechs zwei eins, vier acht, drei sieben, neun null. Danke."
+        "s": "Frau Quandt",
+        "g": "f",
+        "t": "Das Angebot gilt bis Ende Februar. Bitte rufen Sie mich bis Freitag zurück und sagen Sie mir, ob Sie es annehmen."
+      },
+      {
+        "s": "Frau Quandt",
+        "g": "f",
+        "t": "Meine Nummer ist null fünf zwei eins, sechs acht, vier vier, zwei sieben. Noch einmal: null fünf zwei eins, sechs acht, vier vier, zwei sieben. Vielen Dank!"
       }
     ],
     "task41": {
       "nr": 41,
-      "answer": "c",
-      "explain": "Herr Stratmann beschwert sich: Die Pflegekraft kam „dreimal erst nach halb zehn“, und er sagt: „Das geht so nicht.“ Es ist eine Beschwerde."
+      "answer": "a",
+      "explain": "Frau Quandt antwortet auf Ihre Anfrage und nennt Preis, Liefertermin und Gültigkeit („Das Angebot gilt bis Ende Februar“). Deshalb ist a richtig."
     },
     "note": {
-      "anrede": "Herr",
-      "name": "Stratmann",
-      "firma": "Wohnanlage Lindenhof",
-      "telefon": "0621 483790",
+      "anrede": "Frau",
+      "name": "Quandt",
+      "firma": "Medivita Pflegebedarf, Bielefeld",
+      "telefon": "0521 684427",
       "infos": [
-        "Frau Gehrke, Wohnung 14",
-        "Pflegedienst soll jeden Morgen um 7:30 Uhr kommen",
-        "diese Woche dreimal erst nach 9:30 Uhr gekommen",
-        "Frau Gehrke braucht Insulin vor dem Frühstück"
+        "8 elektrische Pflegebetten (Vita Comfort): 1.450 Euro pro Bett",
+        "Lieferung und Aufbau inklusive",
+        "Lieferung ab 10. März, am selben Tag Schulung für das Personal",
+        "Angebot gilt bis Ende Februar"
       ],
-      "todo": "Herrn Stratmann heute bis 16 Uhr zurückrufen."
+      "todo": "Bis Freitag zurückrufen und sagen, ob wir das Angebot annehmen."
     },
     "keywords": {
       "name": [
-        "stratmann"
+        "quandt"
       ],
       "telefon": [
-        "483790"
+        "684427"
       ],
       "infos": [
-        ["gehrke", "14"],
-        ["7:30", "halb acht", "jeden morgen"],
-        ["dreimal", "9:30", "halb zehn"],
-        ["insulin", "frühstück"]
+        [
+          "1450",
+          "pro bett"
+        ],
+        [
+          "aufbau",
+          "montage"
+        ],
+        [
+          "10. märz",
+          "10.03",
+          "10.3",
+          "schul"
+        ],
+        [
+          "ende feb",
+          "gültig",
+          "gilt bis"
+        ]
       ],
       "todo": [
         "rückruf",
-        "16"
+        "freitag"
       ]
     }
   },
@@ -1453,78 +1469,103 @@ window.DTB_TESTS.push({
       ]
     },
     "teil3": {
-      "situation": "Sie arbeiten in einem Seniorenheim. In zwei Wochen kommt die Heimaufsicht zu einer Hygienekontrolle. Die Hygienebeauftragte Ihres Wohnbereichs ist aber für vier Wochen krank.",
-      "task": "Überlegen Sie gemeinsam, wie Sie sich auf die Kontrolle vorbereiten. Sprechen Sie darüber, was zu tun ist und wer was übernimmt.",
+      "situation": "Sie arbeiten in einem Pflegeheim im Wohnbereich 2 mit 28 Bewohnerinnen und Bewohnern. Seit Montag fällt die Rufanlage in den Zimmern immer wieder für einige Stunden aus. Die Bewohner können dann nicht klingeln, wenn sie Hilfe brauchen, und der Techniker der Herstellerfirma kommt erst am Donnerstag.",
+      "task": "Überlegen Sie gemeinsam, was Sie bis zur Reparatur tun können. Sprechen Sie über die Punkte unten und einigen Sie sich auf eine Lösung.",
       "points": [
-        "Hygieneplan und Checklisten prüfen",
-        "Desinfektionsmittelspender und Vorräte kontrollieren",
-        "neue Kolleginnen und Auszubildende kurz schulen",
-        "Dokumentation vervollständigen"
+        "Sicherheit der Bewohner: Was tun, solange die Anlage nicht funktioniert?",
+        "Techniker: Früher bekommen? Wer kümmert sich?",
+        "Angehörige: Informieren oder nicht? Wie?",
+        "Langfristig: Was tun, wenn die Anlage wieder ausfällt?"
       ],
       "usefulPhrases": [
-        "Ich schlage vor, dass wir zuerst ...",
-        "Was hältst du davon, wenn ...?",
-        "Das kann ich übernehmen.",
-        "Könntest du dich um ... kümmern?",
-        "Bis wann sollten wir das erledigt haben?",
-        "Gut, dann machen wir es so.",
-        "Wir sollten auch die Leitung informieren."
+        "Mein Vorschlag wäre, dass ...",
+        "Das ist wichtig, aber ...",
+        "Ich habe da Bedenken, weil ...",
+        "Ich sehe das anders: ...",
+        "Das überzeugt mich.",
+        "Könnten wir nicht auch ...?",
+        "Also noch einmal: ..."
       ],
       "modelDialogue": [
         {
           "s": "A",
-          "g": "f",
-          "t": "Hast du schon gehört? In zwei Wochen kommt die Heimaufsicht, und Frau Weber ist noch vier Wochen krank. Wir müssen uns selbst vorbereiten."
+          "g": "m",
+          "t": "Die Rufanlage ist heute Nacht schon wieder drei Stunden ausgefallen. Frau Lindner hat erzählt, dass sie lange geklingelt hat und niemand gekommen ist. So darf das nicht weitergehen."
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Ja, ich hab's gehört. Ich schlage vor, dass wir zuerst den Hygieneplan durchgehen. Ist der überhaupt noch aktuell?"
+          "g": "f",
+          "t": "Nein, auf keinen Fall. Bis Donnerstag sind es noch zwei Tage, wir brauchen also eine Lösung für die Zeit bis dahin. Mein Vorschlag wäre, dass wir öfter Rundgänge machen, zum Beispiel jede halbe Stunde durch alle Zimmer."
         },
         {
           "s": "A",
-          "g": "f",
-          "t": "Ich glaube, er wurde im Frühjahr geändert. Das kann ich übernehmen. Ich prüfe auch die Checklisten für die Reinigung, ob alle unterschrieben sind."
+          "g": "m",
+          "t": "Das ist wichtig, aber in der Nacht sind wir nur zu zweit. Jede halbe Stunde in 28 Zimmer, das schaffen wir nicht. Ich würde zuerst schauen, welche Bewohner besonders gefährdet sind."
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Gut. Dann kümmere ich mich um die Desinfektionsmittelspender auf den Fluren und in den Zimmern. Ich kontrolliere auch, ob wir genug Handschuhe und Schutzkittel im Lager haben."
+          "g": "f",
+          "t": "Stimmt, du hast recht. Bei Herrn Kaya und Frau Lindner besteht zum Beispiel Sturzgefahr. Bei ihnen könnten wir öfter vorbeischauen, und bei den anderen reicht es vielleicht jede Stunde."
         },
         {
           "s": "A",
-          "g": "f",
-          "t": "Super. Und was ist mit den neuen Kolleginnen und den Auszubildenden? Die hatten ihre Hygieneschulung noch nicht."
+          "g": "m",
+          "t": "Genau. Und wir haben doch noch die alten Funkklingeln im Lager, die wir früher bei Ausflügen benutzt haben. Die könnten wir den Bewohnern geben, die selbst klingeln können."
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Stimmt. Was hältst du davon, wenn wir nächste Woche eine kurze Schulung machen, zum Beispiel eine halbe Stunde nach der Übergabe am Mittag?"
+          "g": "f",
+          "t": "Gute Idee, die habe ich ganz vergessen. Ich prüfe heute, ob die Batterien noch funktionieren. Aber was ist mit dem Techniker? Donnerstag finde ich ehrlich gesagt zu spät."
         },
         {
           "s": "A",
-          "g": "f",
-          "t": "Gute Idee. Das kann ich am Dienstag machen. Könntest du die Teilnehmenden informieren und eine Liste zum Unterschreiben vorbereiten?"
+          "g": "m",
+          "t": "Finde ich auch. Ich könnte bei der Firma anrufen und fragen, ob es einen Notdienst gibt. Wir haben doch einen Wartungsvertrag, oder?"
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Ja, mach ich. Und die Dokumentation? Ich habe gesehen, dass bei einigen Bewohnern die Wundbögen nicht vollständig sind."
+          "g": "f",
+          "t": "Ja, ich glaube schon. Sprich aber vorher kurz mit der Heimleitung. Wenn die Leitung selbst anruft, passiert vielleicht schneller etwas."
         },
         {
           "s": "A",
-          "g": "f",
-          "t": "Das sollten wir im Team ansprechen. Jede Bezugspflegekraft prüft ihre Bewohnerinnen und Bewohner bis Ende nächster Woche."
+          "g": "m",
+          "t": "Da hast du recht. Und sollen wir die Angehörigen informieren? Ich habe da Bedenken, weil ich nicht möchte, dass sich alle unnötig Sorgen machen."
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Einverstanden. Wir sollten auch die Pflegedienstleitung informieren, damit sie weiß, wer was macht."
+          "g": "f",
+          "t": "Ich sehe das anders. Wenn sie es von den Bewohnern hören, sind sie bestimmt verärgert, weil wir nichts gesagt haben. Ehrlichkeit ist besser."
         },
         {
           "s": "A",
+          "g": "m",
+          "t": "Okay, das überzeugt mich. Aber dann bitte keinen langen Brief, sondern eine kurze Nachricht: Was ist passiert, was tun wir, und wann kommt der Techniker."
+        },
+        {
+          "s": "B",
           "g": "f",
-          "t": "Gut, dann schreibe ich heute noch eine kurze Mail an sie. Am Freitag treffen wir uns und schauen, was noch fehlt."
+          "t": "Einverstanden, die schreibe ich heute Nachmittag. Und langfristig? Die Anlage ist ja schon über fünfzehn Jahre alt."
+        },
+        {
+          "s": "A",
+          "g": "m",
+          "t": "Eben. Wir sollten einen Notfallplan schreiben, damit jede Schicht sofort weiß, was zu tun ist, wenn die Anlage ausfällt. Und die Leitung sollte prüfen, ob eine neue Anlage möglich ist."
+        },
+        {
+          "s": "B",
+          "g": "f",
+          "t": "Das finde ich gut. Könnten wir den Plan nicht in der Teambesprechung am Freitag zusammen mit allen besprechen? Dann wissen alle Bescheid."
+        },
+        {
+          "s": "A",
+          "g": "m",
+          "t": "Ja, gern. Also noch einmal: Ab heute machen wir mehr Rundgänge, besonders bei den gefährdeten Bewohnern. Du prüfst die Funkklingeln und schreibst den Angehörigen. Ich spreche mit der Heimleitung wegen des Technikers und bereite den Notfallplan vor."
+        },
+        {
+          "s": "B",
+          "g": "f",
+          "t": "Genau so machen wir es. Ich hole die Funkklingeln gleich aus dem Lager."
         }
       ]
     }

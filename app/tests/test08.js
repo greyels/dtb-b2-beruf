@@ -266,47 +266,51 @@ window.DTB_TESTS.push({
       }
     },
     "teil4": {
-      "situation": "Sie arbeiten bei der Brandauer Personalservice GmbH und müssen bald zum ersten Mal eine Dienstreise machen. Lesen Sie die Reisekostenrichtlinie Ihrer Firma und lösen Sie die Aufgaben 14-18.",
+      "situation": "Sie arbeiten in der Personalabteilung der Tessmer Gruppe. Sie lesen das Protokoll der letzten Teambesprechung. Welche Lösung (a, b oder c) ist richtig?",
       "doc": {
-        "title": "Reisekostenrichtlinie der Brandauer Personalservice GmbH",
+        "title": "Protokoll der Teambesprechung Personal und Verwaltung",
         "meta": [
           [
-            "Gültig ab",
-            "1. Januar"
+            "Datum",
+            "19. Januar, 9:30-11:00 Uhr"
           ],
           [
-            "Verantwortlich",
-            "Finanzbuchhaltung"
+            "Ort",
+            "Besprechungsraum 2.08"
           ],
           [
-            "Ansprechpartnerin",
-            "Frau Ekberg, Durchwahl 305"
+            "Protokoll",
+            "CW"
+          ],
+          [
+            "Anwesend",
+            "Ulrike Haas (UH, Leitung Personal), Christian Wagner (CW, Personalreferent), Melanie Franke (MF, Lohn- und Gehaltsabrechnung), Kevin Schreiber (KS, Ausbildungsleitung), Sabine Kühn (SK, Assistenz Personal), Hakan Öztürk (HÖ, IT-Koordination), Gabriele Thiel (GT, Betriebsrat), Johanna Pfeiffer (JP, Recruiting)"
           ]
         ],
         "sections": [
           {
-            "heading": "1. Geltungsbereich",
-            "text": "Diese Richtlinie gilt für alle Beschäftigten der Brandauer Personalservice GmbH, auch für Auszubildende und Praktikanten. Eine Dienstreise ist jede Reise aus beruflichen Gründen außerhalb unseres Firmensitzes. Fahrten zwischen Wohnung und Arbeitsplatz gelten nicht als Dienstreise. Für die Mitglieder der Geschäftsführung gelten gesonderte Regeln."
+            "heading": "TOP 1: Begrüßung und Genehmigung des letzten Protokolls",
+            "text": "UH begrüßt die Anwesenden und wünscht allen ein gutes neues Jahr. Das Protokoll vom 15. Dezember wird ohne Änderungen genehmigt. HÖ muss um 10:15 Uhr zu einem anderen Termin, deshalb wird TOP 3 vor TOP 2 besprochen."
           },
           {
-            "heading": "2. Genehmigung",
-            "text": "Jede Dienstreise muss vorher im Reiseportal beantragt und von der direkten Führungskraft genehmigt werden. Reisen ins Ausland muss zusätzlich die Geschäftsführung genehmigen. Bitte stellen Sie den Antrag mindestens fünf Arbeitstage vor Reisebeginn. Bei sehr kurzfristigen Reisen genügt zunächst eine telefonische Zustimmung der Führungskraft. Den Antrag müssen Sie dann innerhalb von zwei Arbeitstagen nachreichen."
+            "heading": "TOP 2: Digitale Personalakte",
+            "text": "CW berichtet über den Stand der digitalen Personalakte. Seit Dezember werden alle neuen Unterlagen nur noch elektronisch abgelegt. Die rund 900 Papierakten werden bis Ende Juni von einem externen Dienstleister eingescannt. Danach werden sie nicht sofort vernichtet, sondern noch ein Jahr im Archiv aufbewahrt. Beschäftigte können ihre eigene Akte künftig nach Terminvereinbarung am Bildschirm einsehen. GT bittet darum, alle Beschäftigten über diese Möglichkeit schriftlich zu informieren. SK schreibt dazu einen Beitrag für das Intranet. Die Zugriffsrechte auf die digitalen Akten werden bis Ende Februar mit der Datenschutzbeauftragten abgestimmt."
           },
           {
-            "heading": "3. Verkehrsmittel",
-            "text": "Für Dienstreisen nutzen Sie grundsätzlich die Bahn in der 2. Klasse. Die Tickets buchen Sie ebenfalls im Reiseportal. Dauert die Fahrt in eine Richtung länger als vier Stunden, dürfen Sie die 1. Klasse buchen. Flüge sind nur erlaubt, wenn die Bahnfahrt länger als sechs Stunden dauern würde, und nur in der Economy Class. Mit dem privaten Pkw dürfen Sie nur fahren, wenn dies genehmigt wurde und kein Dienstwagen frei ist. Sie erhalten dann 0,30 Euro pro gefahrenem Kilometer. Parkgebühren werden erstattet, Bußgelder und Strafzettel dagegen nicht. Ein Taxi dürfen Sie nehmen, wenn es keine öffentlichen Verkehrsmittel gibt oder wenn Sie zwischen 22 und 6 Uhr unterwegs sind."
+            "heading": "TOP 3: Neue Zeiterfassung",
+            "text": "HÖ stellt das neue System zur Zeiterfassung vor. Ab dem 1. März ersetzen eine Smartphone-App und ein Terminal am Eingang die bisherigen Stundenzettel. Beschäftigte ohne Diensthandy buchen ihre Zeiten am Terminal oder am PC. Eine Ortung über GPS findet nicht statt; das ist in der Betriebsvereinbarung ausdrücklich ausgeschlossen. MF weist darauf hin, dass Korrekturen bisher oft erst am Monatsende kamen und die Abrechnung dadurch verzögert wurde. Künftig müssen fehlende Buchungen innerhalb von sieben Tagen nachgetragen werden. Für Fragen gibt es im Februar zwei offene Sprechstunden im Besprechungsraum 2.08. Die Pilotphase in der Buchhaltung läuft seit Anfang Januar ohne größere Probleme."
           },
           {
-            "heading": "4. Übernachtung",
-            "text": "Hotels buchen Sie bitte über das Reiseportal. Die Firma übernimmt bis zu 110 Euro pro Nacht inklusive Frühstück, in München, Frankfurt und Hamburg bis zu 140 Euro. Ist ein Hotel teurer, zum Beispiel während einer Messe, müssen Sie den höheren Preis im Antrag begründen. Ohne Begründung wird nur der Höchstbetrag erstattet. Wenn Sie privat bei Freunden oder Verwandten übernachten, erhalten Sie eine Pauschale von 20 Euro pro Nacht."
+            "heading": "TOP 4: Arbeitsplätze im neuen Gebäude",
+            "text": "UH informiert, dass die Abteilung im April in das neue Verwaltungsgebäude umzieht. Dort gibt es für 14 Beschäftigte nur zehn Schreibtische, weil viele Kolleginnen und Kollegen regelmäßig mobil arbeiten. Die Plätze werden über ein Buchungssystem reserviert. Jede Person erhält einen abschließbaren Schrank für persönliche Unterlagen. Für vertrauliche Gespräche steht ein kleiner Raum zur Verfügung, der ebenfalls gebucht werden muss. GT fragt, ob Beschäftigte mit Schwerbehinderung einen festen Platz bekommen können. UH sagt zu, das mit der Schwerbehindertenvertretung zu klären und in der nächsten Sitzung darüber zu berichten."
           },
           {
-            "heading": "5. Verpflegung",
-            "text": "Für die Verpflegung erhalten Sie eine Pauschale: 14 Euro bei mehr als acht Stunden Abwesenheit, 28 Euro für einen ganzen Reisetag. Wenn ein Kunde oder Gastgeber Mahlzeiten bezahlt, wird die Pauschale gekürzt. Belege für Ihre eigenen Mahlzeiten müssen Sie nicht einreichen. Laden Sie dagegen Kunden zum Essen ein, reichen Sie die Rechnung mit den Namen der Gäste und dem Anlass ein."
+            "heading": "TOP 5: Gewinnung von Auszubildenden",
+            "text": "KS berichtet, dass für den Ausbildungsstart im August bisher nur 35 Bewerbungen für sechs Plätze eingegangen sind, deutlich weniger als im Vorjahr. JP schlägt vor, den schriftlichen Einstellungstest abzuschaffen und stattdessen einen Kennenlerntag mit praktischen Aufgaben anzubieten. Die Idee wird von allen begrüßt. Beschluss: Der Test entfällt bereits in diesem Jahr. KS und JP planen den ersten Kennenlerntag für den 14. März. Außerdem sollen Auszubildende aus dem zweiten Lehrjahr kurze Videos über ihren Arbeitsalltag für die Karriereseite drehen. GT fragt, ob die Auszubildenden dafür freigestellt werden. KS bestätigt, dass die Aufnahmen während der Arbeitszeit stattfinden."
           },
           {
-            "heading": "6. Abrechnung",
-            "text": "Die Reisekosten rechnen Sie spätestens vier Wochen nach dem Ende der Reise im Reiseportal ab. Abrechnungen, die nach dieser Frist eingereicht werden, bearbeitet die Finanzbuchhaltung nur in Ausnahmefällen. Scannen Sie dafür alle Belege ein und bewahren Sie die Originale bis zur Auszahlung auf. Der Betrag wird mit der nächsten Gehaltsabrechnung auf Ihr Konto überwiesen. Bei Reisen, die länger als drei Tage dauern, können Sie einen Vorschuss beantragen. Er beträgt höchstens 80 Prozent der erwarteten Kosten."
+            "heading": "TOP 6: Sonstiges",
+            "text": "MF erinnert daran, dass die Lohnsteuerbescheinigungen Ende Februar verschickt werden. SK bittet alle, ihre Urlaubsanträge für die Sommerferien bis zum 31. März einzureichen. CW teilt mit, dass am 7. Februar die E-Mail-Server gewartet werden. Von 8 bis 14 Uhr können an diesem Tag keine E-Mails verschickt werden. GT erinnert daran, dass die Sprechstunde des Betriebsrats ab Februar montags und donnerstags von 12 bis 13 Uhr stattfindet. Die nächste Teambesprechung findet am 16. Februar statt."
           }
         ]
       },
@@ -314,122 +318,124 @@ window.DTB_TESTS.push({
         {
           "nr": 14,
           "type": "mc",
-          "text": "Eine Dienstreise ins Ausland",
+          "text": "Die alten Personalakten aus Papier ...",
           "options": {
-            "a": "kann man ohne Antrag im Reiseportal machen.",
-            "b": "muss auch die Geschäftsführung genehmigen.",
-            "c": "muss man mindestens vier Wochen vorher beantragen."
+            "a": "werden von Frau Kühn eingescannt.",
+            "b": "werden nach dem Scannen sofort vernichtet.",
+            "c": "bleiben nach der Digitalisierung noch eine Zeit lang erhalten."
           },
-          "answer": "b",
-          "explain": "In Abschnitt 2 steht: \"Reisen ins Ausland muss zusätzlich die Geschäftsführung genehmigen.\" Deshalb ist b richtig."
+          "answer": "c",
+          "explain": "Unter TOP 2 steht: Die Papierakten werden „nicht sofort vernichtet, sondern noch ein Jahr im Archiv aufbewahrt“. Das Scannen macht ein externer Dienstleister. Deshalb ist c richtig."
         },
         {
           "nr": 15,
           "type": "mc",
-          "text": "Man darf mit der Bahn in der 1. Klasse fahren, wenn",
+          "text": "Bei der neuen Zeiterfassung ...",
           "options": {
-            "a": "die Führungskraft am Telefon zustimmt.",
-            "b": "man ins Ausland reist.",
-            "c": "die Fahrt in eine Richtung mehr als vier Stunden dauert."
+            "a": "brauchen alle Beschäftigten ein Diensthandy.",
+            "b": "muss man vergessene Zeiten innerhalb einer Woche ergänzen.",
+            "c": "wird der Standort der Beschäftigten automatisch gespeichert."
           },
-          "answer": "c",
-          "explain": "In Abschnitt 3 steht: \"Dauert die Fahrt in eine Richtung länger als vier Stunden, dürfen Sie die 1. Klasse buchen.\" Deshalb ist c richtig."
+          "answer": "b",
+          "explain": "Unter TOP 3 steht: „Künftig müssen fehlende Buchungen innerhalb von sieben Tagen nachgetragen werden.“ GPS ist ausgeschlossen, und ohne Diensthandy bucht man am Terminal. Deshalb ist b richtig."
         },
         {
           "nr": 16,
           "type": "mc",
-          "text": "Wer mit dem eigenen Auto zu einem Termin fährt,",
+          "text": "Frau Haas ...",
           "options": {
-            "a": "bekommt auch Strafzettel für Falschparken erstattet.",
-            "b": "muss die Parkgebühren selbst bezahlen.",
-            "c": "bekommt Geld pro Kilometer, wenn kein Dienstwagen frei war."
+            "a": "will eine Frage zu festen Arbeitsplätzen mit einer anderen Stelle besprechen.",
+            "b": "möchte im neuen Gebäude für alle 14 Beschäftigten einen eigenen Schreibtisch.",
+            "c": "bucht die Plätze für die Beschäftigten im neuen Gebäude."
           },
-          "answer": "c",
-          "explain": "In Abschnitt 3 steht, dass man mit dem privaten Pkw fahren darf, wenn kein Dienstwagen frei ist, und dann 0,30 Euro pro Kilometer bekommt. Parkgebühren werden erstattet, Strafzettel nicht. Deshalb ist c richtig."
+          "answer": "a",
+          "explain": "Frau Haas ist laut Teilnehmerliste UH. Unter TOP 4 steht: „UH sagt zu, das mit der Schwerbehindertenvertretung zu klären.“ Es gibt nur zehn Schreibtische. Deshalb ist a richtig."
         },
         {
           "nr": 17,
           "type": "mc",
-          "text": "Wenn ein Hotel mehr kostet als der Höchstbetrag,",
+          "text": "Herr Schreiber und Frau Pfeiffer ...",
           "options": {
-            "a": "übernimmt die Firma den Preis nur in München, Frankfurt und Hamburg.",
-            "b": "muss man den Preis im Antrag begründen.",
-            "c": "muss man immer ein anderes Hotel buchen."
+            "a": "drehen Videos für die Karriereseite.",
+            "b": "wollen den Einstellungstest erst im nächsten Jahr abschaffen.",
+            "c": "organisieren im März eine Veranstaltung für Bewerberinnen und Bewerber."
           },
-          "answer": "b",
-          "explain": "In Abschnitt 4 steht: \"Ist ein Hotel teurer, ... müssen Sie den höheren Preis im Antrag begründen.\" Deshalb ist b richtig."
+          "answer": "c",
+          "explain": "Herr Schreiber ist KS und Frau Pfeiffer ist JP. Unter TOP 5 steht: „KS und JP planen den ersten Kennenlerntag für den 14. März.“ Die Videos drehen Auszubildende. Deshalb ist c richtig."
         },
         {
           "nr": 18,
           "type": "mc",
-          "text": "Das Geld für die Reisekosten",
+          "text": "Bis Ende März ...",
           "options": {
-            "a": "bekommt man bar in der Finanzbuchhaltung.",
-            "b": "bekommt man nur, wenn man die Abrechnung innerhalb einer Woche einreicht.",
-            "c": "wird zusammen mit dem nächsten Gehalt überwiesen."
+            "a": "werden die rund 900 Papierakten eingescannt.",
+            "b": "sollen die Beschäftigten ihre Urlaubswünsche für den Sommer abgeben.",
+            "c": "zieht die Abteilung in das neue Gebäude um."
           },
-          "answer": "c",
-          "explain": "In Abschnitt 6 steht: \"Der Betrag wird mit der nächsten Gehaltsabrechnung auf Ihr Konto überwiesen.\" Die Frist ist vier Wochen, nicht eine Woche. Deshalb ist c richtig."
+          "answer": "b",
+          "explain": "Unter TOP 6 steht: „SK bittet alle, ihre Urlaubsanträge für die Sommerferien bis zum 31. März einzureichen.“ Die Papierakten werden erst bis Ende Juni eingescannt, der Umzug ist im April. Deshalb ist b richtig."
         }
       ]
     }
   },
   "lesenSchreiben": {
-    "situation": "Sie arbeiten in der Kundenbetreuung der Brückner Personal GmbH, einer Firma für Zeitarbeit im Bürobereich. Ihre Teamleiterin leitet Ihnen eine E-Mail weiter und bittet Sie zu antworten.",
+    "situation": "Sie arbeiten in der Kundenbetreuung der Brückner Personal GmbH, einer Firma für Zeitarbeit im Bürobereich. Ihre Teamleiterin leitet Ihnen eine Beschwerde weiter und bittet Sie, der Kundin zu antworten.",
     "forward": {
-      "from": "Doris Feldkamp (Teamleiterin Kundenbetreuung)",
-      "subject": "FW: Einsatz Herr Yilmaz / Rechnung Oktober",
-      "body": "Hallo,\n\nbitte antworten Sie Frau Haberland heute noch. Bitte:\n- die Verlängerung für Herrn Yilmaz bis Ende März bestätigen; der neue Vertrag kommt bis Freitag per Post,\n- sich für den Fehler in der Rechnung entschuldigen; die korrigierte Rechnung schicken wir bis Mittwoch,\n- erklären, dass eine Vertretung für Frau Petrović erst ab Mittwoch möglich ist, nicht schon ab Montag, und fragen, ob das passt.\n\nDanke!\nDoris Feldkamp"
+      "from": "Doris Feldkamp (Teamleitung Kundenbetreuung)",
+      "subject": "FW: Urlaubsvertretung in unserer Buchhaltung",
+      "body": "Hallo,\n\nbitte entschuldigen Sie sich bei Frau Raschke für den schlechten Start. Erklären Sie ihr auch, wie es am Montag zu dem Problem gekommen ist. Ab dem 13. Januar arbeitet Herr Peters bei ihr, er hat fünf Jahre Erfahrung in der Buchhaltung. Den ersten Tag stellen wir ihr natürlich nicht in Rechnung.\n\nViele Grüße\nDoris Feldkamp"
     },
     "original": {
-      "from": "Annette Haberland, Kroll Medizintechnik AG",
+      "from": "Bettina Raschke, Holtkamp Immobilien GmbH",
       "to": "Brückner Personal GmbH, Kundenbetreuung",
-      "subject": "Einsatz Herr Yilmaz / Rechnung Oktober",
-      "body": "Sehr geehrte Damen und Herren,\n\nseit September arbeiten zwei Ihrer Mitarbeitenden bei uns am Empfang und im Sekretariat. Mit Herrn Yilmaz sind wir sehr zufrieden. Er ist zuverlässig, freundlich zu unseren Besuchern und hat sich schnell in unser Buchungssystem eingearbeitet. Wir möchten seinen Einsatz deshalb gern um drei Monate bis Ende März verlängern. Eine feste Übernahme ist für uns im Moment leider aus Budgetgründen nicht möglich.\n\nLeider muss ich Sie auch auf einen Fehler hinweisen: In der Rechnung für Oktober sind für Frau Petrović 152 Stunden berechnet. Laut unseren Stundenzetteln hat sie aber nur 140 Stunden gearbeitet. Der Stundensatz stimmt, aber die Stundenzahl ist zu hoch. Bitte schicken Sie uns eine korrigierte Rechnung.\n\nAußerdem hat Frau Petrović uns heute mitgeteilt, dass sie ab nächster Woche für etwa zwei Wochen ausfällt, weil sie operiert wird. Können Sie uns ab Montag eine Vertretung schicken? Die Arbeit im Sekretariat ist im Moment sehr umfangreich.\n\nIch freue mich auf Ihre baldige Antwort.\n\nMit freundlichen Grüßen\nAnnette Haberland\nAssistenz der Geschäftsleitung\nKroll Medizintechnik AG"
+      "subject": "Urlaubsvertretung in unserer Buchhaltung",
+      "body": "Sehr geehrte Damen und Herren,\n\nfür die Urlaubsvertretung in unserer Buchhaltung haben wir bei Ihnen eine Bürokraft für drei Wochen gebucht. Leider hat die Zusammenarbeit sehr schlecht angefangen.\n\nAm Montag ist um 8 Uhr niemand erschienen. Erst nach meinem Anruf haben Sie uns eine andere Mitarbeiterin geschickt, die gegen Mittag kam. Sie war freundlich, aber sie kennt sich mit Buchhaltungsprogrammen kaum aus. In Ihrem Angebot stand dagegen, dass die Vertretung „sichere Kenntnisse in Buchhaltungssoftware“ hat. Meine Kolleginnen mussten ihr deshalb fast alles erklären und konnten ihre eigene Arbeit nicht machen.\n\nIch bitte Sie, uns ab der nächsten Woche eine Person mit Erfahrung in der Buchhaltung zu schicken. Den ersten Tag werden wir außerdem nicht bezahlen.\n\nMit freundlichen Grüßen\nBettina Raschke\nLeitung Verwaltung\nHoltkamp Immobilien GmbH"
     },
     "tasks": [
       {
         "nr": 19,
         "type": "mc",
-        "text": "Was möchte Frau Haberland?",
+        "text": "Frau Raschke beschwert sich darüber, dass …",
         "options": {
-          "a": "Eine zusätzliche Kraft für den Empfang einstellen.",
-          "b": "Herrn Yilmaz fest in ihrer Firma anstellen.",
-          "c": "Den Einsatz von Herrn Yilmaz verlängern."
+          "a": "die Vertretung unfreundlich zu ihren Kolleginnen war.",
+          "b": "die Vertretung nur drei Wochen bleiben kann.",
+          "c": "die Vertretung nicht die versprochenen Kenntnisse hat."
         },
         "answer": "c",
-        "explain": "Frau Haberland schreibt: \"Wir möchten seinen Einsatz deshalb gern um drei Monate bis Ende März verlängern.\" Eine feste Übernahme ist nicht möglich. Deshalb ist c richtig."
+        "explain": "Im Angebot standen „sichere Kenntnisse in Buchhaltungssoftware“, aber die Mitarbeiterin kennt sich mit Buchhaltungsprogrammen kaum aus. Freundlich war sie, und drei Wochen waren so gebucht."
       },
       {
         "nr": 20,
         "type": "mc",
-        "text": "Was ist in der Rechnung für Oktober falsch?",
+        "text": "Frau Raschke möchte, dass …",
         "options": {
-          "a": "Es wurden zu viele Stunden berechnet.",
-          "b": "Die Rechnung wurde an die falsche Person geschickt.",
-          "c": "Der Stundensatz ist zu hoch."
+          "a": "ab der nächsten Woche eine erfahrene Fachkraft zu ihr kommt.",
+          "b": "ihre Kolleginnen die neue Mitarbeiterin einarbeiten.",
+          "c": "die Rechnung für alle drei Wochen reduziert wird."
         },
         "answer": "a",
-        "explain": "In der E-Mail steht: 152 Stunden wurden berechnet, aber Frau Petrović hat nur 140 Stunden gearbeitet. \"Der Stundensatz stimmt.\" Deshalb ist a richtig."
+        "explain": "Sie schreibt: „Ich bitte Sie, uns ab der nächsten Woche eine Person mit Erfahrung in der Buchhaltung zu schicken.“ Bezahlen will sie nur den ersten Tag nicht."
       }
     ],
     "writing": {
       "nr": 21,
-      "task": "Schreiben Sie eine E-Mail an Frau Haberland. Setzen Sie alle Punkte Ihrer Teamleiterin um. Achten Sie auf angemessene Sprache (Anrede, Höflichkeit, formelle Sprache).",
+      "task": "Schreiben Sie eine E-Mail an Frau Raschke. Setzen Sie alle Punkte Ihrer Teamleiterin um. Achten Sie auf angemessene Sprache (Anrede, Höflichkeit, formelle Sprache).",
       "points": [
-        "Verlängerung für Herrn Yilmaz bis Ende März bestätigen, neuer Vertrag kommt bis Freitag per Post",
-        "für den Fehler in der Rechnung entschuldigen, korrigierte Rechnung kommt bis Mittwoch",
-        "Vertretung für Frau Petrović erst ab Mittwoch möglich, nicht ab Montag; fragen, ob das passt"
+        "sich für den schlechten Start entschuldigen",
+        "erklären, wie es am Montag zu dem Problem gekommen ist (Grund selbst finden)",
+        "ab 13. Januar: Herr Peters, fünf Jahre Erfahrung in der Buchhaltung",
+        "der erste Tag wird nicht berechnet"
       ],
       "checklist": [
         "Betreff und passende Anrede",
-        "Dank für die E-Mail und das positive Feedback",
-        "Verlängerung bestätigt und Vertrag bis Freitag angekündigt",
-        "Entschuldigung und korrigierte Rechnung bis Mittwoch",
-        "Vertretung ab Mittwoch erklärt und nachgefragt, ob das passt",
-        "höflicher Schluss und Grußformel"
+        "Entschuldigung für den schlechten Start",
+        "ein passender Grund für das Problem am Montag",
+        "neue Vertretung ab 13. Januar: Herr Peters mit Erfahrung",
+        "erster Tag wird nicht berechnet",
+        "Nur die Punkte der Teamleitung umsetzen, nichts dazu erfinden (zum Beispiel keinen Rabatt, wenn er nicht genannt ist)",
+        "Grußformel"
       ],
-      "modelAnswer": "Betreff: AW: Einsatz Herr Yilmaz / Rechnung Oktober\n\nSehr geehrte Frau Haberland,\n\nvielen Dank für Ihre E-Mail und Ihre positive Rückmeldung zu Herrn Yilmaz. Wir freuen uns sehr, dass Sie mit seiner Arbeit zufrieden sind.\n\nGern bestätige ich Ihnen die Verlängerung seines Einsatzes bis Ende März. Den neuen Vertrag schicken wir Ihnen bis Freitag per Post zu.\n\nAußerdem möchte ich mich im Namen unseres Teams für den Fehler in der Rechnung für Oktober entschuldigen. Sie haben recht: Frau Petrović hat 140 Stunden gearbeitet und nicht 152. Eine korrigierte Rechnung erhalten Sie bis spätestens Mittwoch.\n\nEs tut uns leid, dass Frau Petrović ausfällt, und wir wünschen ihr gute Besserung. Leider können wir Ihnen eine Vertretung nicht schon ab Montag schicken. Ab Mittwoch steht Ihnen aber eine erfahrene Kollegin für das Sekretariat zur Verfügung. Bitte teilen Sie mir kurz mit, ob das für Sie passt. Dann kann ich alles Weitere organisieren.\n\nFür Rückfragen bin ich jederzeit gern für Sie da.\n\nMit freundlichen Grüßen\n\nLaura Simon\nKundenbetreuung\nBrückner Personal GmbH"
+      "modelAnswer": "Betreff: Ihre Urlaubsvertretung in der Buchhaltung\n\nSehr geehrte Frau Raschke,\n\nvielen Dank für Ihre offenen Worte. Es tut mir sehr leid, dass die Zusammenarbeit so schlecht begonnen hat. Dafür möchte ich mich im Namen unserer Firma entschuldigen.\n\nDie Mitarbeiterin, die wir für Sie geplant hatten, ist am Sonntagabend krank geworden. In der Eile hat unser Bereitschaftsdienst Ihren Auftrag dann leider mit einem anderen Einsatz verwechselt. Deshalb haben wir Ihnen eine Kollegin ohne Erfahrung in der Buchhaltung geschickt.\n\nAb dem 13. Januar wird Herr Peters Ihre Abteilung unterstützen. Er arbeitet seit fünf Jahren in der Buchhaltung und kann sich schnell in Ihre Aufgaben einarbeiten.\n\nSelbstverständlich stellen wir Ihnen den ersten Tag nicht in Rechnung.\n\nWir hoffen, dass die weitere Zusammenarbeit nun gut läuft. Bei Fragen erreichen Sie mich jederzeit.\n\nMit freundlichen Grüßen\n\nSarah Klein\nKundenbetreuung\nBrückner Personal GmbH"
     }
   },
   "hoeren": {
@@ -1190,59 +1196,74 @@ window.DTB_TESTS.push({
     }
   },
   "hoerenSchreiben": {
-    "situation": "Sie arbeiten bei der Brandauer Personalservice GmbH, die auch Schulungen für Firmen anbietet. Sie hören eine telefonische Mitteilung auf dem Anrufbeantworter. Informieren Sie Ihre Kollegin. Notieren Sie die Informationen.",
+    "situation": "Sie arbeiten bei einem Anbieter von Weiterbildungen für Firmen. Sie hören eine telefonische Mitteilung. Informieren Sie Ihre Kollegin. Notieren Sie die Informationen.",
     "script": [
       {
-        "s": "Herr Rosendahl",
+        "s": "Herr Thamm",
         "g": "m",
-        "t": "Ja, guten Tag, hier spricht Jan Rosendahl von der Firma Kemper Haustechnik. Ich rufe an wegen Ihrer Excel-Schulungen."
+        "t": "Guten Tag, Oliver Thamm hier, aus der Personalabteilung der Firma Grotefeld Versand in Krefeld. Thamm, ich buchstabiere: T, H, A, M, M."
       },
       {
-        "s": "Herr Rosendahl",
+        "s": "Herr Thamm",
         "g": "m",
-        "t": "Wir möchten gern den Kurs \"Excel für Fortgeschrittene\" buchen, und zwar für sechs Mitarbeiterinnen und Mitarbeiter aus unserer Buchhaltung. Als Termin hätten wir gern den 14. Januar."
+        "t": "Ich möchte gern Ihr Seminar „Konflikte im Team lösen“ buchen. Und zwar für vierzehn Führungskräfte, also unsere Teamleiterinnen und Teamleiter."
       },
       {
-        "s": "Herr Rosendahl",
+        "s": "Herr Thamm",
         "g": "m",
-        "t": "Und ganz wichtig: Wir möchten die Schulung als Inhouse-Schulung, also bei uns im Haus. Wir haben einen eigenen Schulungsraum mit Laptops."
+        "t": "Am liebsten am dreizehnten April, und zwar ganztags. Das Seminar soll bei Ihnen im Schulungszentrum stattfinden, wir haben leider keinen passenden Raum. Ach ja, und bitte mit Mittagessen für alle."
       },
       {
-        "s": "Herr Rosendahl",
+        "s": "Herr Thamm",
         "g": "m",
-        "t": "Bitte rufen Sie mich zurück und bestätigen Sie mir die Buchung. Meine Nummer ist null vier zwei eins, sieben sieben, drei neun, null fünf acht. Ich wiederhole: null vier zwei eins, sieben sieben, drei neun, null fünf acht. Vielen Dank und auf Wiederhören."
+        "t": "Rufen Sie mich bitte zurück und bestätigen Sie mir den Termin. Meine Nummer ist null zwei eins fünf eins, sechs drei, null neun, vier zwei. Ich wiederhole: null zwei eins fünf eins, sechs drei, null neun, vier zwei."
       }
     ],
     "task41": {
       "nr": 41,
       "answer": "b",
-      "explain": "Herr Rosendahl sagt: \"Wir möchten gern den Kurs 'Excel für Fortgeschrittene' buchen.\" Er möchte also eine Buchung machen. Deshalb ist b richtig."
+      "explain": "Herr Thamm sagt: „Ich möchte gern Ihr Seminar … buchen.“ Er nennt Teilnehmerzahl, Termin und Ort. Es ist eine Buchung, deshalb ist b richtig."
     },
     "note": {
       "anrede": "Herr",
-      "name": "Rosendahl",
-      "firma": "Kemper Haustechnik",
-      "telefon": "0421 7739058",
+      "name": "Thamm",
+      "firma": "Grotefeld Versand, Krefeld (Personalabteilung)",
+      "telefon": "02151 630942",
       "infos": [
-        "möchte den Kurs \"Excel für Fortgeschrittene\" buchen",
-        "für 6 Mitarbeitende aus der Buchhaltung",
-        "Termin: 14. Januar",
-        "Inhouse-Schulung bei Kemper (eigener Schulungsraum mit Laptops)"
+        "Seminar „Konflikte im Team lösen“ für 14 Führungskräfte",
+        "13. April, ganztags",
+        "im Schulungszentrum des Anbieters (kein eigener Raum)",
+        "mit Mittagessen für alle"
       ],
-      "todo": "Herrn Rosendahl zurückrufen und die Buchung bestätigen."
+      "todo": "Zurückrufen und den Termin bestätigen."
     },
     "keywords": {
       "name": [
-        "rosendahl"
+        "thamm"
       ],
       "telefon": [
-        "7739058"
+        "630942"
       ],
       "infos": [
-        ["excel", "fortgeschritten"],
-        ["6", "buchhaltung"],
-        ["14", "januar"],
-        ["inhouse", "laptop", "schulungsraum"]
+        [
+          "konflikt",
+          "14 führungskräfte",
+          "14 teilnehmer",
+          "14 personen"
+        ],
+        [
+          "13. april",
+          "13.04",
+          "ganztag"
+        ],
+        [
+          "schulungszentrum",
+          "schulungsraum"
+        ],
+        [
+          "mittagessen",
+          "essen"
+        ]
       ],
       "todo": [
         "rückruf",
@@ -1431,73 +1452,108 @@ window.DTB_TESTS.push({
       ]
     },
     "teil3": {
-      "situation": "Sie arbeiten zusammen in der Personalabteilung einer Firma mit 300 Beschäftigten. Ihre Kollegin, die für die Lohnabrechnung zuständig ist, ist plötzlich für zwei Wochen krank. Die Gehaltsabrechnungen müssen bis Freitag fertig sein. Außerdem sind für diese Woche drei Vorstellungsgespräche geplant.",
-      "task": "Überlegen Sie gemeinsam, wie Sie die Arbeit in dieser Woche schaffen können. Sprechen Sie darüber, was zu tun ist und wer was übernimmt.",
+      "situation": "Sie arbeiten in der Personalabteilung eines Unternehmens mit 250 Beschäftigten. Seit einem Software-Update vor neun Tagen speichern die Zeiterfassungsterminals an den Eingängen viele Buchungen nicht. Bei zahlreichen Beschäftigten fehlen deshalb Stunden auf dem Zeitkonto, und viele kommen verärgert zu Ihnen. In zwei Wochen müssen die Daten an die Lohnabrechnung gehen.",
+      "task": "Überlegen Sie gemeinsam, was Sie tun können. Sprechen Sie über die Punkte unten und einigen Sie sich, wer welche Aufgabe übernimmt.",
       "points": [
-        "Lohnabrechnung bis Freitag: Wer kann das?",
-        "Vorstellungsgespräche: verschieben oder durchführen?",
-        "Hilfe von außen (Lohnbüro, Kollegen aus anderen Abteilungen)",
-        "Information an die Abteilungsleitung"
+        "Terminals: Wer kümmert sich um die Reparatur?",
+        "Fehlende Stunden: Wie korrigieren?",
+        "Beschäftigte: Wie informieren?",
+        "Langfristig: Was tun bei künftigen Updates?"
       ],
       "usefulPhrases": [
-        "Was hältst du davon, wenn ...?",
-        "Ich schlage vor, dass ...",
-        "Das ist eine gute Idee, aber ...",
-        "Ich könnte ... übernehmen.",
-        "Wie wäre es, wenn wir ...?",
-        "Dann machen wir es so: ...",
-        "Wer kümmert sich um ...?"
+        "Ich würde es so machen: ...",
+        "Da hast du einen wichtigen Punkt angesprochen.",
+        "Das funktioniert meiner Meinung nach nicht, weil ...",
+        "Was würdest du vorschlagen?",
+        "Einverstanden, unter einer Bedingung: ...",
+        "Gut, dann ist das geklärt.",
+        "Zum Schluss noch einmal: ..."
       ],
       "modelDialogue": [
         {
           "s": "A",
-          "g": "f",
-          "t": "Oje, Frau Riedel ist zwei Wochen krank, und am Freitag muss das Gehalt raus. Was machen wir jetzt?"
+          "g": "m",
+          "t": "Heute waren schon wieder sechs Leute bei mir, weil Stunden auf ihrem Zeitkonto fehlen. Bei einem fehlten sogar zwölf Überstunden. Die Leute sind wirklich verärgert, und ich verstehe das."
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Das Wichtigste ist die Lohnabrechnung. Die Leute müssen pünktlich ihr Geld bekommen. Ich habe das Programm vor zwei Jahren schon mal benutzt. Ich könnte das übernehmen."
+          "g": "f",
+          "t": "Ich auch. Das Problem hat eindeutig mit dem Update vor neun Tagen angefangen. Seitdem speichern die Terminals viele Buchungen nicht. Hat sich die Herstellerfirma schon gemeldet?"
         },
         {
           "s": "A",
-          "g": "f",
-          "t": "Das wäre super. Aber schaffst du das allein? Das sind immerhin 300 Abrechnungen."
+          "g": "m",
+          "t": "Nur mit einer automatischen Antwort: Das Ticket ist in Bearbeitung. Das reicht nicht. Ich würde es so machen: Wir rufen dort an und verlangen, dass sie das alte Programm wieder installieren, bis der Fehler behoben ist."
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Die meisten laufen ja automatisch. Schwierig sind nur die Sonderfälle, zum Beispiel neue Kollegen oder Überstunden. Vielleicht könnten wir beim Lohnbüro anrufen, mit dem wir früher gearbeitet haben, und fragen, ob sie uns bei den Sonderfällen helfen."
+          "g": "f",
+          "t": "Da hast du einen wichtigen Punkt angesprochen. Das sollte aber unsere IT-Abteilung machen, die kennt sich technisch besser aus. Ich schreibe dem IT-Leiter gleich nach unserem Gespräch."
         },
         {
           "s": "A",
-          "g": "f",
-          "t": "Gute Idee, das mache ich gleich heute. Und was machen wir mit den Vorstellungsgesprächen?"
+          "g": "m",
+          "t": "Gut. Aber selbst wenn die Terminals morgen wieder funktionieren, fehlen die Stunden der letzten neun Tage. Wie bekommen wir die zurück?"
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Ich würde sie nicht absagen. Die Bewerber haben sich schon darauf eingestellt, und wir brauchen die neuen Leute dringend."
+          "g": "f",
+          "t": "Mein Vorschlag wäre, dass alle Beschäftigten ihre Zeiten auf einem Formular eintragen und die Vorgesetzten unterschreiben. Dann tragen wir sie per Hand ins System ein."
         },
         {
           "s": "A",
-          "g": "f",
-          "t": "Einverstanden. Dann führe ich die Gespräche. Ich frage aber Herrn Brück aus dem Vertrieb, ob er bei dem Gespräch für die Vertriebsstelle dabei sein kann."
+          "g": "m",
+          "t": "Das funktioniert meiner Meinung nach nicht, weil das viel zu viel Arbeit ist. 250 Formulare, und viele wissen ihre Zeiten von letzter Woche gar nicht mehr genau."
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Gut. Und wir sollten auch die Abteilungsleiterin informieren, damit sie Bescheid weiß, falls es Verzögerungen gibt."
+          "g": "f",
+          "t": "Hm. Was würdest du vorschlagen?"
         },
         {
           "s": "A",
-          "g": "f",
-          "t": "Stimmt. Ich schreibe ihr nach dem Telefonat mit dem Lohnbüro eine kurze E-Mail."
+          "g": "m",
+          "t": "Wir haben doch die Daten vom Zugangssystem an den Türen. Jeder, der mit seiner Karte ins Gebäude kommt, wird dort gespeichert. Die IT kann die Zeiten vergleichen, und wir korrigieren nur die Fälle, in denen etwas fehlt."
         },
         {
           "s": "B",
+          "g": "f",
+          "t": "Das ist clever. Einverstanden, unter einer Bedingung: Wer mit dem Ergebnis nicht einverstanden ist, kann trotzdem ein Formular abgeben. Es gibt ja auch Leute im Außendienst, die gar nicht durch die Tür gehen."
+        },
+        {
+          "s": "A",
           "g": "m",
-          "t": "Prima. Also: Ich mache die Lohnabrechnung, du kümmerst dich um das Lohnbüro, die Gespräche und die E-Mail. Am Donnerstag schauen wir dann noch einmal, wie weit wir sind."
+          "t": "Ja, das ist fair. Jetzt müssen wir noch alle informieren. Viele haben Angst, dass sie weniger Gehalt bekommen."
+        },
+        {
+          "s": "B",
+          "g": "f",
+          "t": "Ich würde heute eine Nachricht im Intranet schreiben: was passiert ist, dass keine Stunden verloren gehen und wie die Korrektur funktioniert. Und die Vorgesetzten sollten es in ihren Teams noch einmal erklären."
+        },
+        {
+          "s": "A",
+          "g": "m",
+          "t": "Gut, aber bitte auch mit Termin. Alle Korrekturen müssen fertig sein, bevor die Daten in zwei Wochen an die Lohnabrechnung gehen. Das sollte unbedingt drinstehen."
+        },
+        {
+          "s": "B",
+          "g": "f",
+          "t": "Klar. Und für die Zukunft? Ich finde, so ein Update darf nicht einfach ohne Test auf allen Terminals installiert werden."
+        },
+        {
+          "s": "A",
+          "g": "m",
+          "t": "Genau. Man könnte ein Update zuerst eine Woche lang an einem einzigen Terminal testen. Und wir sollten vorher informiert werden, damit wir die Zeitkonten danach kontrollieren können."
+        },
+        {
+          "s": "B",
+          "g": "f",
+          "t": "Gut, dann ist das geklärt. Zum Schluss noch einmal: Ich schreibe der IT wegen des Herstellers und der Türdaten, und ich mache die Nachricht im Intranet. Du sprichst mit den Vorgesetzten und bereitest das Formular für die Sonderfälle vor."
+        },
+        {
+          "s": "A",
+          "g": "m",
+          "t": "Und den Vorschlag mit dem Testterminal schicke ich der Abteilungsleitung. Dann fangen wir gleich an."
         }
       ]
     }

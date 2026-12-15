@@ -262,59 +262,51 @@ window.DTB_TESTS.push({
       }
     },
     "teil4": {
-      "situation": "Sie beginnen eine neue Stelle im Hotel Kranichhof. Lesen Sie den Auszug aus Ihrem Arbeitsvertrag mit den Zusatzvereinbarungen und die Aufgaben 14-18. Welche Antwort (a, b oder c) passt am besten?",
+      "situation": "Sie arbeiten im Seehotel Birkenau. Ihre Abteilungsleitung bittet Sie, das Protokoll der letzten Leitungssitzung zu lesen. Welche Lösung (a, b oder c) passt am besten?",
       "doc": {
-        "title": "Arbeitsvertrag (Auszug) mit Zusatzvereinbarungen",
+        "title": "Protokoll der Abteilungsleitersitzung",
         "meta": [
           [
-            "Arbeitgeber",
-            "Hotel Kranichhof GmbH, Am Sande 14, Lüneburg"
+            "Datum",
+            "3. März, 15:00-16:30 Uhr"
           ],
           [
-            "Arbeitnehmerin",
-            "Elena Marković"
+            "Ort",
+            "Konferenzraum „Ufer“"
           ],
           [
-            "Tätigkeit",
-            "Servicefachkraft Restaurant und Bankett"
+            "Protokoll",
+            "LS"
           ],
           [
-            "Beginn",
-            "1. März"
+            "Anwesend",
+            "Markus Engel (ME, Direktor), Laura Schuster (LS, Assistenz der Direktion), Henrik Voss (HV, Küchenchef), Svetlana Petrova (SP, Hausdame), Daniel Krämer (DK, Leitung Rezeption), Giulia Romano (GR, Restaurantleitung), Thomas Bergmann (TB, Haustechnik), Mia Lindner (ML, Bankett und Veranstaltungen)"
           ]
         ],
         "sections": [
           {
-            "heading": "§ 2 Probezeit und Kündigung",
-            "text": "Die ersten sechs Monate gelten als Probezeit. In dieser Zeit kann das Arbeitsverhältnis von beiden Seiten mit einer Frist von zwei Wochen gekündigt werden. Danach gelten die gesetzlichen Kündigungsfristen. Die Kündigung muss schriftlich erfolgen; eine Kündigung per E-Mail oder Messenger ist unwirksam."
+            "heading": "TOP 1: Begrüßung und Genehmigung des letzten Protokolls",
+            "text": "ME begrüßt alle Anwesenden. Das Protokoll der Sitzung vom 3. Februar wird ohne Änderungen genehmigt. TOP 4 wird vorgezogen und als erster Punkt behandelt, weil ML um 15:45 Uhr einen Termin mit einem Kunden hat."
           },
           {
-            "heading": "§ 3 Arbeitszeit",
-            "text": "Die regelmäßige wöchentliche Arbeitszeit beträgt 39 Stunden an fünf Tagen. Die Lage der Arbeitszeit richtet sich nach dem Dienstplan, der mindestens zwei Wochen im Voraus bekannt gegeben wird. Arbeit an Sonn- und Feiertagen gehört zu den üblichen Aufgaben im Hotel. Dafür hat die Arbeitnehmerin pro Monat Anspruch auf mindestens zwei freie Sonntage. Überstunden werden auf einem Arbeitszeitkonto erfasst. Es dürfen nicht mehr als 40 Plusstunden angesammelt werden; sie sind innerhalb von sechs Monaten durch Freizeit auszugleichen."
+            "heading": "TOP 2: Renovierung der Zimmer im zweiten Stock",
+            "text": "TB berichtet über den Stand der Planung. Die Arbeiten in den 16 Zimmern beginnen am 7. April und dauern etwa sechs Wochen. Gearbeitet wird nur werktags von 9 bis 17 Uhr, damit die Gäste in den anderen Etagen nicht gestört werden. Die Zimmer im zweiten Stock werden in dieser Zeit nicht verkauft. DK sorgt dafür, dass bereits gebuchte Gäste rechtzeitig informiert und in gleichwertige Zimmer umgebucht werden. SP weist darauf hin, dass die neuen Vorhänge erst Ende Mai geliefert werden. Beschluss: Die Zimmer werden trotzdem ab dem 19. Mai wieder vergeben, die Vorhänge werden nachträglich aufgehängt."
           },
           {
-            "heading": "§ 4 Vergütung",
-            "text": "Die Arbeitnehmerin erhält ein monatliches Bruttogehalt von 2.650 Euro. Für Arbeit zwischen 22 und 6 Uhr wird ein Zuschlag von 25 Prozent gezahlt, für Arbeit an Feiertagen ein Zuschlag von 100 Prozent. Trinkgelder stehen den Mitarbeitenden zu und werden nach der im Betrieb geltenden Regelung verteilt. Zuschläge werden mit dem Gehalt des folgenden Monats abgerechnet. Das Gehalt wird am letzten Werktag des Monats überwiesen."
+            "heading": "TOP 3: Frühlingskarte und Allergenkennzeichnung",
+            "text": "HV stellt die neue Frühlingskarte vor, die ab dem 1. April gilt. Sie enthält mehr vegetarische Gerichte und zwei vegane Hauptgerichte. Bei einer Kontrolle der Lebensmittelaufsicht im Januar wurde bemängelt, dass die Allergene auf der Tageskarte nicht vollständig angegeben waren. Künftig werden alle Allergene mit Buchstaben direkt hinter den Gerichten gekennzeichnet. Die Tageskarte wird nur noch von HV oder seiner Stellvertretung erstellt und nicht mehr vom Service. GR schult das Servicepersonal bis Ende März, damit es Fragen der Gäste zu Allergenen sicher beantworten kann. Die Weinkarte bleibt unverändert."
           },
           {
-            "heading": "§ 6 Urlaub",
-            "text": "Der Urlaubsanspruch beträgt 28 Arbeitstage pro Kalenderjahr. Der Urlaub für das laufende Jahr ist bis zum 31. Januar zu beantragen. In den Monaten Mai, September und Dezember wird Urlaub wegen der hohen Zahl an Gästen nur in Ausnahmefällen genehmigt."
+            "heading": "TOP 4: Firmenjubiläum am 17. Mai",
+            "text": "ML berichtet, dass die Firma Kranich Elektrotechnik am 17. Mai ihr 50-jähriges Jubiläum im Hotel feiert. Erwartet werden 180 Gäste. Der Saal reicht dafür nur, wenn die Terrasse dazugenommen wird. Damit bei schlechtem Wetter auch das Restaurant genutzt werden kann, wird es an diesem Abend auf jeden Fall für andere Gäste geschlossen. Der Kunde wünscht ein Buffet statt eines Menüs. Für die Gäste der Feier sind 40 Zimmer reserviert. ML klärt bis Ende März mit dem Kunden, wie viele Übernachtungen tatsächlich gebraucht werden. GR plant zusätzliches Aushilfspersonal für den Service ein."
           },
           {
-            "heading": "§ 8 Nebentätigkeit",
-            "text": "Eine Nebentätigkeit ist vor ihrem Beginn schriftlich anzuzeigen. Sie darf nur abgelehnt werden, wenn sie die Arbeitsleistung beeinträchtigt oder bei einem direkten Wettbewerber im Hotel- und Gastgewerbe in Lüneburg ausgeübt wird. Eine Ablehnung muss schriftlich begründet werden."
+            "heading": "TOP 5: Online-Bewertungen",
+            "text": "DK berichtet, dass die Zahl der Bewertungen auf Online-Portalen gestiegen ist. Die Durchschnittsnote ist leicht gesunken, vor allem wegen Kritik an langen Wartezeiten beim Check-in. Negative Bewertungen sollen innerhalb von 48 Stunden höflich beantwortet werden. Die Antworten schreibt ab sofort LS, bei Beschwerden über das Essen in Absprache mit HV. Außerdem wird geprüft, ob die Gäste ihre Daten schon vor der Anreise online eingeben können. Die Entscheidung darüber wird auf die Sitzung im April vertagt, weil noch ein Angebot des Softwareanbieters fehlt. GR schlägt vor, auch positive Bewertungen kurz zu beantworten. Dafür werden Mustertexte vorbereitet, die jeweils persönlich angepasst werden."
           },
           {
-            "heading": "Zusatzvereinbarung 1: Personalunterkunft",
-            "text": "Der Arbeitnehmerin wird für die ersten zwölf Monate ein möbliertes Zimmer im Personalhaus, Bardowicker Straße 3, zur Verfügung gestellt. Die Miete von 290 Euro einschließlich Nebenkosten wird direkt vom Nettogehalt abgezogen. Besuch darf höchstens drei Nächte hintereinander im Zimmer übernachten. Endet das Arbeitsverhältnis, ist das Zimmer innerhalb von zwei Wochen zu räumen."
-          },
-          {
-            "heading": "Zusatzvereinbarung 2: Dienstkleidung",
-            "text": "Das Hotel stellt drei Garnituren Dienstkleidung und lässt sie kostenlos reinigen. Schuhe sind nicht enthalten; dafür zahlt das Hotel einmal im Jahr einen Zuschuss von 60 Euro. Für normale Abnutzung muss die Arbeitnehmerin nicht aufkommen. Am Ende des Arbeitsverhältnisses ist die Dienstkleidung vollständig zurückzugeben."
-          },
-          {
-            "heading": "Zusatzvereinbarung 3: Weiterbildung",
-            "text": "Das Hotel übernimmt die Kosten für den Lehrgang „Barista und Getränkeservice“ in Höhe von 1.200 Euro. Die Kurstage gelten als Arbeitszeit. Kündigt die Arbeitnehmerin innerhalb von zwölf Monaten nach dem Ende des Lehrgangs selbst, zahlt sie die Kosten anteilig zurück: für jeden vollen Monat, der bis zum Ende der zwölf Monate fehlt, ein Zwölftel."
+            "heading": "TOP 6: Sonstiges",
+            "text": "TB informiert, dass die Sauna vom 10. bis 14. März wegen Wartungsarbeiten geschlossen ist. Die Gäste werden an der Rezeption und mit einem Aushang darauf hingewiesen. SP bittet darum, Fundsachen nicht mehr an der Rezeption, sondern im Büro der Hausdamen abzugeben, damit sie dort zentral erfasst werden können. DK erinnert daran, dass neue Beschäftigte an der Rezeption in der ersten Woche eine Brandschutzeinweisung bekommen müssen. ME bedankt sich beim Team für die gute Auslastung im Februar. Die nächste Sitzung ist am 7. April."
           }
         ]
       },
@@ -322,123 +314,124 @@ window.DTB_TESTS.push({
         {
           "nr": 14,
           "type": "mc",
-          "text": "Während der Probezeit ...",
+          "text": "Während der Renovierung ...",
           "options": {
-            "a": "gilt eine Kündigungsfrist von sechs Monaten.",
-            "b": "können beide Seiten mit kurzer Frist kündigen.",
-            "c": "kann Frau Marković auch per E-Mail kündigen."
+            "a": "wird auch am Wochenende gearbeitet.",
+            "b": "können für den zweiten Stock keine Buchungen angenommen werden.",
+            "c": "werden die gebuchten Gäste in ein anderes Hotel gebracht."
           },
           "answer": "b",
-          "explain": "In § 2 steht: In der Probezeit „kann das Arbeitsverhältnis von beiden Seiten mit einer Frist von zwei Wochen gekündigt werden“. Eine Kündigung per E-Mail ist unwirksam."
+          "explain": "Unter TOP 2 steht: „Die Zimmer im zweiten Stock werden in dieser Zeit nicht verkauft.“ Gearbeitet wird nur werktags, und die Gäste werden im Haus umgebucht. Deshalb ist b richtig."
         },
         {
           "nr": 15,
           "type": "mc",
-          "text": "Zur Arbeitszeit steht im Vertrag:",
+          "text": "Herr Voss ...",
           "options": {
-            "a": "Der Dienstplan wird jeweils eine Woche vorher veröffentlicht.",
-            "b": "Frau Marković hat jeden Monat Anspruch auf mindestens zwei freie Sonntage.",
-            "c": "Überstunden werden nach sechs Monaten ausgezahlt."
+            "a": "ist in Zukunft zusammen mit seiner Vertretung für das tägliche Angebot zuständig.",
+            "b": "schult das Servicepersonal zum Thema Allergene.",
+            "c": "hat im Januar die Allergene auf der Tageskarte kontrolliert."
           },
-          "answer": "b",
-          "explain": "In § 3 steht: „pro Monat Anspruch auf mindestens zwei freie Sonntage“. Der Dienstplan kommt zwei Wochen vorher, Überstunden werden durch Freizeit ausgeglichen."
+          "answer": "a",
+          "explain": "Herr Voss ist laut Teilnehmerliste HV. Unter TOP 3 steht: „Die Tageskarte wird nur noch von HV oder seiner Stellvertretung erstellt.“ Die Schulung macht GR. Deshalb ist a richtig."
         },
         {
           "nr": 16,
           "type": "mc",
-          "text": "Was regelt der Vertrag zum Urlaub?",
+          "text": "Am Abend des Firmenjubiläums ...",
           "options": {
-            "a": "Frau Marković hat 28 Kalendertage Urlaub.",
-            "b": "Im Dezember darf Frau Marković nie Urlaub nehmen.",
-            "c": "Der Urlaub für das ganze Jahr soll bis Ende Januar beantragt werden."
+            "a": "findet die Feier bei jedem Wetter auf der Terrasse statt.",
+            "b": "ist das Restaurant für die Hotelgäste wie gewohnt geöffnet.",
+            "c": "müssen andere Gäste des Hauses auf ein Abendessen im Restaurant verzichten."
           },
           "answer": "c",
-          "explain": "In § 6 steht: Der Urlaub „ist bis zum 31. Januar zu beantragen“. Im Dezember gibt es Urlaub nur in Ausnahmefällen, und es sind 28 Arbeitstage, nicht Kalendertage."
+          "explain": "Unter TOP 4 steht, dass das Restaurant „an diesem Abend auf jeden Fall für andere Gäste geschlossen“ wird. Deshalb ist c richtig."
         },
         {
           "nr": 17,
           "type": "mc",
-          "text": "Was gilt für das Zimmer im Personalhaus?",
+          "text": "Frau Schuster ...",
           "options": {
-            "a": "Die Miete wird vom Gehalt abgezogen.",
-            "b": "Frau Marković kann es so lange nutzen, wie sie im Hotel arbeitet.",
-            "c": "Besuch darf dort nicht übernachten."
+            "a": "entscheidet im April über einen Check-in im Internet.",
+            "b": "reagiert künftig auf die Kommentare der Gäste im Netz.",
+            "c": "beantwortet Beschwerden über das Essen ohne Rücksprache."
           },
-          "answer": "a",
-          "explain": "In Zusatzvereinbarung 1 steht: Die Miete „wird direkt vom Nettogehalt abgezogen“. Besuch darf bis zu drei Nächte bleiben, und das Zimmer gibt es nur für die ersten zwölf Monate."
+          "answer": "b",
+          "explain": "Frau Schuster ist laut Teilnehmerliste LS. Unter TOP 5 steht: „Die Antworten schreibt ab sofort LS“. Bei Beschwerden über das Essen spricht sie mit HV. Deshalb ist b richtig."
         },
         {
           "nr": 18,
           "type": "mc",
-          "text": "Frau Marković kündigt vier Monate nach dem Ende des Barista-Lehrgangs selbst. Was passiert?",
+          "text": "Gegenstände, die Gäste vergessen haben, ...",
           "options": {
-            "a": "Sie muss nichts zurückzahlen, weil die Kurstage Arbeitszeit waren.",
-            "b": "Sie muss die vollen 1.200 Euro zurückzahlen.",
-            "c": "Sie muss einen Teil der Kosten zurückzahlen."
+            "a": "werden ab sofort an der Rezeption gesammelt.",
+            "b": "werden mit einem Aushang bekannt gegeben.",
+            "c": "sollen in Zukunft zu den Hausdamen gebracht werden."
           },
           "answer": "c",
-          "explain": "In Zusatzvereinbarung 3 steht: Sie „zahlt die Kosten anteilig zurück“, also für jeden fehlenden Monat ein Zwölftel. Nach vier Monaten fehlen acht Monate, also nur ein Teil der Kosten."
+          "explain": "Unter TOP 6 steht: Fundsachen sollen „nicht mehr an der Rezeption, sondern im Büro der Hausdamen“ abgegeben werden. Deshalb ist c richtig."
         }
       ]
     }
   },
   "lesenSchreiben": {
-    "situation": "Sie arbeiten in der Bankettabteilung des Hotels Weserblick in Bremen. Ihr Teamleiter leitet Ihnen diese E-Mail weiter und bittet Sie zu antworten.",
+    "situation": "Sie arbeiten in der Bankettabteilung des Hotels Weserblick in Bremen. Ihr Teamleiter leitet Ihnen eine Beschwerde weiter und bittet Sie, der Kundin zu antworten.",
     "forward": {
-      "from": "Kai Römer (Leitung Bankett)",
-      "subject": "FW: Unsere Sommerfeier - Änderung des Termins",
-      "body": "Hallo,\n\nbitte antworten Sie Frau Albers heute noch. Der 13. Juni geht leider nicht, der Saal ist an diesem Tag belegt - bieten Sie ihr Samstag, den 14. Juni, an. Für 85 Personen ist der Saal „Hanse“ zu klein (höchstens 70 Personen). Wir können aber die Trennwand zum Saal „Weser“ öffnen, dann haben bis zu 110 Personen Platz. Vegane und glutenfreie Speisen sind kein Problem, wir kennzeichnen alles am Buffet. Zimmer: 15 Einzelzimmer zum Gruppenpreis von 89 Euro pro Nacht mit Frühstück, aber nur bei Buchung bis zum 15. Mai.\n\nDanke!\nKai"
+      "from": "Kai Römer (Teamleitung Bankett)",
+      "subject": "FW: Kundenseminar am 8. Oktober - Rechnung Nr. 2291",
+      "body": "Hallo,\n\nFrau Maibaum hat in beiden Punkten recht. Bitte entschuldigen Sie sich und erklären Sie ihr, dass an diesem Morgen die Heizung ausgefallen war und die Bestellung der vegetarischen Gerichte nicht in der Küche angekommen ist. Wir ziehen 20 % vom Rechnungsbetrag ab und schicken ihr bis zum 20. Oktober eine neue Rechnung. Bieten Sie ihr außerdem für ihr nächstes Seminar bei uns die Raummiete kostenlos an.\n\nGruß\nKai Römer"
     },
     "original": {
-      "from": "Doris Albers, Hensel Medizintechnik GmbH",
+      "from": "Kerstin Maibaum, Nordlicht Akustik GmbH",
       "to": "Bankettabteilung, Hotel Weserblick",
-      "subject": "Unsere Sommerfeier - Änderung des Termins",
-      "body": "Sehr geehrte Damen und Herren,\n\nim März haben wir bei Ihnen für unsere Sommerfeier am Freitag, 6. Juni, den Saal „Hanse“ mit Abendbuffet für 70 Personen reserviert. Leider müssen wir den Termin verschieben, weil an diesem Tag eine wichtige Fachmesse stattfindet, an der viele unserer Mitarbeitenden teilnehmen. Wäre es möglich, die Feier auf Freitag, den 13. Juni, zu legen? Ein Samstag käme notfalls auch infrage.\n\nAußerdem hat sich die Zahl der Gäste geändert: Da wir inzwischen auch die Kolleginnen und Kollegen aus unserer Niederlassung in Oldenburg einladen, rechnen wir jetzt mit etwa 85 Personen. Ist der Saal dafür groß genug?\n\nBeim Buffet bitten wir Sie, mindestens zwei vegane Gerichte einzuplanen. Einige Gäste vertragen außerdem kein Gluten. Können Sie die entsprechenden Speisen kennzeichnen?\n\nZuletzt noch eine organisatorische Frage: Für die Gäste aus Oldenburg bräuchten wir etwa 15 Einzelzimmer für die Nacht nach der Feier. Gibt es dafür einen Sonderpreis?\n\nFür eine baldige Antwort wäre ich Ihnen sehr dankbar, da wir die Einladungen nächste Woche verschicken möchten.\n\nMit freundlichen Grüßen\nDoris Albers\nAssistenz der Geschäftsführung\nHensel Medizintechnik GmbH"
+      "subject": "Kundenseminar am 8. Oktober - Rechnung Nr. 2291",
+      "body": "Sehr geehrte Damen und Herren,\n\nam 8. Oktober haben wir in Ihrem Haus ein Seminar für 40 Kunden durchgeführt. Leider war der Tag für uns eher peinlich.\n\nDer Seminarraum „Elbe“ war am Vormittag so kalt, dass viele Gäste ihre Jacken anbehalten haben. Beim Mittagessen fehlten außerdem die vegetarischen Gerichte, obwohl wir 15 Portionen schriftlich bestellt hatten. Ihre Mitarbeiter haben dann nach einer halben Stunde Nudeln mit Tomatensoße gebracht. Für ein Hotel Ihrer Klasse ist das zu wenig.\n\nGestern habe ich Ihre Rechnung über 3.850 Euro bekommen. Darin ist alles zum vollen Preis berechnet. Ich bitte Sie, die Rechnung zu prüfen und den Betrag angemessen zu reduzieren. Erst dann werden wir sie bezahlen.\n\nMit freundlichen Grüßen\nKerstin Maibaum\nMarketing\nNordlicht Akustik GmbH"
     },
     "tasks": [
       {
         "nr": 19,
         "type": "mc",
-        "text": "Warum möchte Frau Albers den Termin der Feier ändern?",
+        "text": "Frau Maibaum ist unzufrieden, weil …",
         "options": {
-          "a": "Weil viele Mitarbeitende an diesem Tag auf einer Messe sind.",
-          "b": "Weil die Gäste aus Oldenburg erst später kommen können.",
-          "c": "Weil der Saal am 6. Juni nicht frei ist."
+          "a": "ein Teil des bestellten Essens beim Seminar nicht da war.",
+          "b": "ihre Gäste ihre Jacken nicht abgeben konnten.",
+          "c": "das Seminar eine halbe Stunde später angefangen hat."
         },
         "answer": "a",
-        "explain": "Frau Albers schreibt: „an diesem Tag [findet] eine wichtige Fachmesse statt, an der viele unserer Mitarbeitenden teilnehmen“."
+        "explain": "In der E-Mail steht: Beim Mittagessen fehlten die vegetarischen Gerichte, obwohl 15 Portionen bestellt waren. Die Gäste haben die Jacken anbehalten, weil es kalt war, und nach einer halben Stunde kamen nur die Nudeln."
       },
       {
         "nr": 20,
         "type": "mc",
-        "text": "Was möchte Frau Albers außerdem wissen?",
+        "text": "Frau Maibaum möchte die Rechnung …",
         "options": {
-          "a": "Ob das Buffet ganz ohne Fleisch angeboten werden kann.",
-          "b": "Ob es für die Übernachtungen einen günstigeren Preis gibt.",
-          "c": "Ob das Hotel die Einladungen verschicken kann."
+          "a": "sofort in voller Höhe bezahlen.",
+          "b": "erst nach einer Korrektur begleichen.",
+          "c": "um genau 20 % kürzen lassen."
         },
         "answer": "b",
-        "explain": "Sie fragt nach 15 Einzelzimmern: „Gibt es dafür einen Sonderpreis?“ Die Einladungen verschickt die Firma selbst, und sie möchte nur zwei vegane Gerichte."
+        "explain": "Sie bittet darum, den Betrag zu reduzieren, und schreibt: „Erst dann werden wir sie bezahlen.“ Die 20 % schlägt erst der Teamleiter in seiner Notiz vor."
       }
     ],
     "writing": {
       "nr": 21,
-      "task": "Schreiben Sie eine E-Mail an Frau Albers. Setzen Sie alle Punkte Ihres Teamleiters um. Achten Sie auf angemessene Sprache (Anrede, Höflichkeit, formelle Sprache).",
+      "task": "Schreiben Sie eine E-Mail an Frau Maibaum. Setzen Sie alle Punkte Ihres Teamleiters um. Achten Sie auf angemessene Sprache (Anrede, Höflichkeit, formelle Sprache).",
       "points": [
-        "Termin: 13. Juni nicht möglich, Samstag, 14. Juni, anbieten",
-        "Saal: „Hanse“ zu klein, mit geöffneter Trennwand zum Saal „Weser“ bis 110 Personen",
-        "Buffet: vegane und glutenfreie Speisen möglich und gekennzeichnet",
-        "Zimmer: 15 Einzelzimmer für 89 Euro mit Frühstück bei Buchung bis 15. Mai"
+        "sich entschuldigen",
+        "Gründe erklären: Heizung am Morgen ausgefallen, Bestellung der vegetarischen Gerichte nicht in der Küche angekommen",
+        "20 % Abzug, neue Rechnung bis 20. Oktober",
+        "kostenlose Raummiete für das nächste Seminar anbieten"
       ],
       "checklist": [
         "Betreff und passende Anrede",
-        "Dank für die Anfrage und Bezug auf die E-Mail",
-        "alle vier Punkte des Teamleiters genannt",
-        "höfliche, formelle Sprache (Sie-Form, Konjunktiv bei Bitten)",
-        "Bitte um Rückmeldung oder Angebot weiterer Hilfe",
+        "Entschuldigung für die Probleme beim Seminar",
+        "beide Gründe (Heizung, vegetarische Bestellung)",
+        "20 % Abzug und neue Rechnung bis 20. Oktober",
+        "Angebot: Raummiete beim nächsten Seminar kostenlos",
+        "Nur die Punkte der Teamleitung umsetzen, nichts dazu erfinden (zum Beispiel keinen Rabatt, wenn er nicht genannt ist)",
         "Grußformel"
       ],
-      "modelAnswer": "Betreff: AW: Unsere Sommerfeier - Änderung des Termins\n\nSehr geehrte Frau Albers,\n\nvielen Dank für Ihre E-Mail. Gern helfen wir Ihnen, Ihre Sommerfeier neu zu planen.\n\nLeider ist unser Saal am Freitag, den 13. Juni, bereits belegt. Wir können Ihnen aber Samstag, den 14. Juni, anbieten. Bitte teilen Sie uns mit, ob dieser Termin für Sie passt.\n\nFür 85 Personen ist der Saal „Hanse“ leider zu klein, denn dort haben höchstens 70 Gäste Platz. Wir können jedoch die Trennwand zum Saal „Weser“ öffnen. Dann bietet der Raum Platz für bis zu 110 Personen, und Ihre Gäste können gemeinsam feiern.\n\nVegane und glutenfreie Speisen sind für unsere Küche kein Problem. Selbstverständlich kennzeichnen wir alle Gerichte am Buffet, damit Ihre Gäste sich gut orientieren können.\n\nFür Ihre Kolleginnen und Kollegen aus Oldenburg reservieren wir gern 15 Einzelzimmer zum Gruppenpreis von 89 Euro pro Nacht einschließlich Frühstück. Dieser Preis gilt allerdings nur, wenn Sie die Zimmer bis zum 15. Mai verbindlich buchen.\n\nWenn Sie noch Fragen haben, rufen Sie mich gern an. Ich freue mich auf Ihre Rückmeldung.\n\nMit freundlichen Grüßen\n\nAlex Neumann\nBankettabteilung\nHotel Weserblick"
+      "modelAnswer": "Betreff: Ihr Kundenseminar am 8. Oktober - Rechnung Nr. 2291\n\nSehr geehrte Frau Maibaum,\n\nvielen Dank für Ihre E-Mail. Es tut uns sehr leid, dass Ihr Seminar nicht so gelaufen ist, wie Sie es erwarten durften. Dafür möchte ich mich bei Ihnen entschuldigen.\n\nWir haben die Ursachen geprüft. An diesem Morgen ist leider die Heizung in unserem Tagungsbereich ausgefallen. Außerdem ist Ihre Bestellung der vegetarischen Gerichte nicht in unserer Küche angekommen.\n\nSelbstverständlich müssen Sie nicht den vollen Preis bezahlen. Wir ziehen 20 % vom Rechnungsbetrag ab und schicken Ihnen bis zum 20. Oktober eine neue Rechnung.\n\nAußerdem möchten wir Ihnen für Ihr nächstes Seminar in unserem Haus die Raummiete kostenlos anbieten.\n\nWir würden uns freuen, Sie und Ihre Kunden bald wieder bei uns begrüßen zu dürfen.\n\nMit freundlichen Grüßen\n\nLea Hoffmann\nBankettabteilung\nHotel Weserblick"
     }
   },
   "hoeren": {
@@ -1239,56 +1232,85 @@ window.DTB_TESTS.push({
     }
   },
   "hoerenSchreiben": {
-    "situation": "Sie arbeiten in der Tagungsabteilung des Hotels Weserblick. Sie hören eine Nachricht auf dem Anrufbeantworter. Ihre Kollegin, Frau Haas, ist für diese Kundin zuständig. Notieren Sie die Informationen für Frau Haas.",
+    "situation": "Sie arbeiten an der Rezeption eines Hotels. Sie hören eine telefonische Mitteilung. Informieren Sie Ihre Kollegin. Notieren Sie die Informationen.",
     "script": [
       {
-        "s": "Frau Brömmel",
-        "g": "f",
-        "t": "Guten Tag, hier spricht Katharina Brömmel von der Firma Ostwind Solartechnik. Wir hatten gestern bei Ihnen unser Vertriebsseminar im Raum Elbe, mit 24 Teilnehmern. Leider war ich mit einigen Dingen gar nicht zufrieden."
+        "s": "Herr Tiedtke",
+        "g": "m",
+        "t": "Moin, hier spricht Ralf Tiedtke vom Textilservice Hansawasch in Lübeck. Tiedtke, ich buchstabiere: T, I, E, D, T, K, E."
       },
       {
-        "s": "Frau Brömmel",
-        "g": "f",
-        "t": "Am Morgen hat der Beamer nicht funktioniert, und wir haben fast eine Stunde auf den Techniker gewartet. Und das Mittagessen kam vierzig Minuten zu spät. Dadurch ist unser ganzer Zeitplan durcheinandergekommen."
+        "s": "Herr Tiedtke",
+        "g": "m",
+        "t": "Sie hatten ja nach einem Angebot für Ihre Hotelwäsche gefragt. Also, Bettwäsche und Handtücher waschen wir Ihnen für zwei Euro dreißig pro Zimmer und Tag."
       },
       {
-        "s": "Frau Brömmel",
-        "g": "f",
-        "t": "Ich erwarte dafür einen Preisnachlass auf die Rechnung. Bitte rufen Sie mich bis Donnerstag zurück und machen Sie mir einen Vorschlag. Meine Nummer ist null vier zwei eins - fünf acht drei - neun zwei sieben null. Danke."
+        "s": "Herr Tiedtke",
+        "g": "m",
+        "t": "Wir holen die Wäsche zweimal pro Woche ab, immer montags und donnerstags. Starten könnten wir ab dem ersten April."
+      },
+      {
+        "s": "Herr Tiedtke",
+        "g": "m",
+        "t": "Und wenn Sie einen Vertrag über zwei Jahre machen, bekommen Sie fünf Prozent Rabatt. Bitte rufen Sie mich bis zum zwanzigsten März zurück."
+      },
+      {
+        "s": "Herr Tiedtke",
+        "g": "m",
+        "t": "Meine Nummer ist null vier fünf eins, sieben eins, drei drei, null acht. Ich wiederhole: null vier fünf eins, sieben eins, drei drei, null acht. Danke und tschüss!"
       }
     ],
     "task41": {
       "nr": 41,
-      "answer": "c",
-      "explain": "Frau Brömmel ist „gar nicht zufrieden“: Der Beamer war kaputt und das Essen kam zu spät. Sie erwartet einen Preisnachlass. Das ist eine Beschwerde."
+      "answer": "a",
+      "explain": "Herr Tiedtke reagiert auf Ihre Anfrage und nennt Preis, Abholtage, Starttermin und einen Rabatt. Er macht ein Angebot, deshalb ist a richtig."
     },
     "note": {
-      "anrede": "Frau",
-      "name": "Brömmel",
-      "firma": "Ostwind Solartechnik",
-      "telefon": "0421 5839270",
+      "anrede": "Herr",
+      "name": "Tiedtke",
+      "firma": "Textilservice Hansawasch, Lübeck",
+      "telefon": "0451 713308",
       "infos": [
-        "Vertriebsseminar gestern im Raum Elbe, 24 Teilnehmer",
-        "Beamer kaputt, fast 1 Stunde auf Techniker gewartet",
-        "Mittagessen 40 Minuten zu spät"
+        "Bettwäsche und Handtücher: 2,30 Euro pro Zimmer und Tag",
+        "Abholung 2x pro Woche (Montag und Donnerstag)",
+        "Start ab 1. April",
+        "Vertrag über 2 Jahre: 5 Prozent Rabatt"
       ],
-      "todo": "Bis Donnerstag zurückrufen und einen Vorschlag für einen Preisnachlass machen."
+      "todo": "Bis 20. März zurückrufen und sagen, ob wir das Angebot annehmen."
     },
     "keywords": {
       "name": [
-        "brömmel"
+        "tiedtke"
       ],
       "telefon": [
-        "5839270"
+        "713308"
       ],
       "infos": [
-        ["elbe", "24", "seminar"],
-        ["beamer", "techniker"],
-        ["mittagessen", "40"]
+        [
+          "2,30",
+          "pro zimmer"
+        ],
+        [
+          "montag",
+          "donnerstag",
+          "2x pro woche",
+          "zweimal"
+        ],
+        [
+          "1. april",
+          "01.04",
+          "april"
+        ],
+        [
+          "rabatt",
+          "5 prozent",
+          "2 jahre",
+          "zwei jahre"
+        ]
       ],
       "todo": [
-        "donnerstag",
-        "nachlass"
+        "rückruf",
+        "20. märz"
       ]
     }
   },
@@ -1474,78 +1496,103 @@ window.DTB_TESTS.push({
       ]
     },
     "teil3": {
-      "situation": "Sie arbeiten im Restaurant des Hotels Kranichhof. Am Samstag findet eine Hochzeit mit 120 Gästen statt. Heute ist Donnerstag. Zwei Servicekräfte haben sich krank gemeldet, und die Blumendekoration für die Tische ist noch nicht bestellt worden.",
-      "task": "Überlegen Sie gemeinsam, wie Sie die Hochzeit trotzdem gut vorbereiten können. Sprechen Sie darüber, was zu tun ist und wer was übernimmt.",
+      "situation": "Sie arbeiten an der Rezeption eines Tagungshotels. Seit gestern wohnt eine Firmengruppe mit 22 Personen für ein dreitägiges Seminar bei Ihnen. Heute Morgen hat sich der Leiter der Gruppe beschwert: Im Seminarraum funktioniert der Beamer nicht richtig, und wegen Bauarbeiten im Nebengebäude ist es ab 8 Uhr sehr laut. Er möchte einen Teil des Preises zurück.",
+      "task": "Überlegen Sie gemeinsam, wie Sie auf die Beschwerde reagieren können. Sprechen Sie über die Punkte unten und einigen Sie sich auf eine Lösung.",
       "points": [
-        "Personal: Wer kann einspringen?",
-        "Blumendekoration: Wo bestellen, bis wann?",
-        "Ablauf am Samstag: Wer macht Getränke, wer das Buffet?",
-        "Brautpaar informieren: ja oder nein?"
+        "Seminarraum: Was ist heute noch möglich?",
+        "Leiter der Gruppe: Wer spricht mit ihm?",
+        "Entschädigung: Was anbieten?",
+        "Langfristig: Wie Gäste in Zukunft informieren?"
       ],
       "usefulPhrases": [
-        "Was hältst du davon, wenn wir ...?",
-        "Ich schlage vor, dass ...",
-        "Das ist eine gute Idee, aber ...",
-        "Wäre es nicht besser, ...?",
-        "Ich kann mich um ... kümmern.",
-        "Übernimmst du ...?",
-        "Dann sind wir uns also einig: ..."
+        "Ich würde vorschlagen, dass ...",
+        "Was hältst du von ...?",
+        "Das wäre eine Möglichkeit, aber ...",
+        "Ich glaube nicht, dass ...",
+        "Lass uns lieber ...",
+        "Da hast du völlig recht.",
+        "Dann fasse ich kurz zusammen: ..."
       ],
       "modelDialogue": [
         {
           "s": "A",
-          "g": "f",
-          "t": "Also, wir haben ein Problem: Zwei Leute sind krank, und am Samstag kommen 120 Gäste. Was machen wir?"
+          "g": "m",
+          "t": "Herr Brunner von der Seminargruppe war gerade wieder hier. Er ist wirklich verärgert. Der Beamer flackert dauernd, und wegen der Bauarbeiten nebenan können sich seine Leute kaum konzentrieren."
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Ich schlage vor, dass wir zuerst die Aushilfen anrufen. Tim und Selin haben letzten Monat bei der Firmenfeier gut gearbeitet."
+          "g": "f",
+          "t": "Das verstehe ich gut. Die Bohrmaschinen hört man sogar hier an der Rezeption. Ich würde vorschlagen, dass die Gruppe heute in einen anderen Raum umzieht. Ist der Raum Lindenblick frei?"
         },
         {
           "s": "A",
-          "g": "f",
-          "t": "Gute Idee. Und wenn die nicht können, fragen wir im Frühstücksteam. Die haben am Samstagabend meistens frei."
+          "g": "m",
+          "t": "Bis morgen Mittag ja. Aber der ist ziemlich klein, für 22 Personen wird es eng. Was hältst du vom Wintergarten? Der liegt auf der anderen Seite des Hauses, da ist es ruhig."
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Okay. Ich kümmere mich heute noch um die Anrufe. Und was ist mit den Blumen?"
+          "g": "f",
+          "t": "Der Wintergarten wäre gut, aber dort frühstücken bis halb zehn noch Gäste. Wir könnten den Wintergarten nach dem Frühstück umbauen, und die Gruppe zieht ab halb elf um."
         },
         {
           "s": "A",
-          "g": "f",
-          "t": "Die müssen wir sofort bestellen. Ich rufe gleich das Blumengeschäft Rosenthal an. Die haben uns schon einmal kurzfristig beliefert."
+          "g": "m",
+          "t": "Das wäre eine Möglichkeit, aber dann müssen sie mitten im Seminar umziehen. Ich glaube nicht, dass Herr Brunner das gut findet. Lass uns lieber den Lindenblick nehmen und ein paar Stühle dazustellen."
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Und wenn die es bis Samstag nicht schaffen?"
+          "g": "f",
+          "t": "Na gut, für heute geht das. Ab morgen Nachmittag können sie dann in den Wintergarten. Und der Beamer? Mit einem flackernden Bild kann man nicht arbeiten."
         },
         {
           "s": "A",
-          "g": "f",
-          "t": "Dann nehmen wir Kerzen und die grünen Tischläufer aus dem Lager. Das sieht auch schön aus."
+          "g": "m",
+          "t": "Unser Haustechniker hat noch einen neuen Beamer im Lager. Ich sage ihm gleich, dass er ihn im Lindenblick aufbauen soll, bevor die Gruppe aus der Pause zurückkommt."
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Gut. Am Samstag selbst würde ich die Getränke übernehmen, und du organisierst das Buffet. Einverstanden?"
+          "g": "f",
+          "t": "Sehr gut. Und mit Herrn Brunner sollte jemand persönlich sprechen, nicht nur am Telefon. Am besten die Hotelleitung, das zeigt, dass wir die Beschwerde ernst nehmen."
         },
         {
           "s": "A",
-          "g": "f",
-          "t": "Ja, einverstanden. Sollen wir das Brautpaar informieren?"
+          "g": "m",
+          "t": "Einverstanden. Und was bieten wir ihm an? Er hat ja gesagt, dass er einen Teil des Preises zurückhaben möchte."
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Über das Personal nicht, das ist unsere Aufgabe. Aber wenn wir andere Blumen nehmen müssen, sollten wir sie vorher fragen."
+          "g": "f",
+          "t": "Ich finde, das ist berechtigt. Vielleicht zwanzig Prozent auf die Raummiete für alle drei Tage?"
         },
         {
           "s": "A",
+          "g": "m",
+          "t": "Hm, darüber muss die Hotelleitung entscheiden. Ich würde zusätzlich etwas anbieten, das die Gruppe sofort merkt. Zum Beispiel heute Nachmittag Kaffee und Kuchen gratis oder am Abend ein Getränk an der Bar."
+        },
+        {
+          "s": "B",
           "g": "f",
-          "t": "Stimmt. Dann sind wir uns einig: Du rufst die Aushilfen an, ich bestelle die Blumen, und morgen um zehn sprechen wir noch einmal."
+          "t": "Ja, so etwas kommt meistens gut an. Aber eigentlich hätten wir die Gäste schon bei der Buchung über die Bauarbeiten informieren müssen. Das war unser Fehler."
+        },
+        {
+          "s": "A",
+          "g": "m",
+          "t": "Da hast du völlig recht. In Zukunft sollten wir bei jeder Buchung prüfen, ob Bauarbeiten oder andere Störungen geplant sind, und die Gäste vorher informieren. Dann können sie selbst entscheiden."
+        },
+        {
+          "s": "B",
+          "g": "f",
+          "t": "Genau. Und wir sollten mit der Baufirma sprechen, ob sie die lautesten Arbeiten erst nach 16 Uhr machen kann, wenn die Seminare vorbei sind."
+        },
+        {
+          "s": "A",
+          "g": "m",
+          "t": "Gute Idee, das übernimmst du, oder? Dann fasse ich kurz zusammen: Die Gruppe zieht heute in den Lindenblick, und ich kümmere mich mit dem Techniker um den Beamer. Die Hotelleitung spricht mit Herrn Brunner über den Rabatt, und am Nachmittag gibt es Kaffee und Kuchen auf unsere Kosten."
+        },
+        {
+          "s": "B",
+          "g": "f",
+          "t": "Und ich rufe bei der Baufirma an und sage den Kollegen, dass die Gruppe morgen in den Wintergarten umzieht. Alles klar."
         }
       ]
     }

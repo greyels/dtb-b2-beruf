@@ -248,51 +248,51 @@ window.DTB_TESTS.push({
       }
     },
     "teil4": {
-      "situation": "Sie beginnen eine Stelle bei den Verkehrsbetrieben Talheim. Lesen Sie die Betriebsordnung für den Betriebshof und lösen Sie die Aufgaben 14-18.",
+      "situation": "Sie arbeiten als Busfahrerin oder Busfahrer bei Stadtbus Hallstedt. Sie lesen das Protokoll der letzten Besprechung von Fahrdienst und Disposition. Welche Lösung (a, b oder c) passt am besten?",
       "doc": {
-        "title": "Betriebsordnung für den Betriebshof Nord",
+        "title": "Protokoll der Besprechung Fahrdienst und Disposition",
         "meta": [
           [
-            "Herausgeber",
-            "Verkehrsbetriebe Talheim (VBT), Abteilung Betrieb"
+            "Datum",
+            "1. Oktober, 14:00-15:30 Uhr"
           ],
           [
-            "Gültig ab",
-            "1. Januar"
+            "Ort",
+            "Betriebshof West, Schulungsraum"
           ],
           [
-            "Gilt für",
-            "alle Beschäftigten und Fremdfirmen auf dem Betriebshof Nord"
+            "Protokoll",
+            "VS"
+          ],
+          [
+            "Anwesend",
+            "Gerd Hansen (GH, Betriebsleitung), Verena Stolz (VS, Disposition), Kai Möller (KM, Fahrdienstleitung), Aleksandra Wróbel (AW, Werkstattleitung), Thorsten Riedel (TR, Fahrer, Betriebsrat), Lina Gerber (LG, Kundenservice), Burak Demir (BD, Fahrschule und Ausbildung)"
           ]
         ],
         "sections": [
           {
-            "heading": "§ 1 Zutritt und Parken",
-            "text": "Der Betriebshof ist kein öffentliches Gelände. Beschäftigte tragen ihren Dienstausweis während der gesamten Anwesenheit gut sichtbar. Besucherinnen und Besucher sowie Mitarbeitende von Fremdfirmen melden sich an der Pforte an und warten dort, bis sie von ihrer Ansprechperson abgeholt werden. Der Parkplatz P2 ist ausschließlich für Beschäftigte mit Parkberechtigung reserviert; Gäste parken auf den Besucherplätzen vor dem Tor. Fahrräder werden im Fahrradraum neben der Kantine abgestellt."
+            "heading": "TOP 1: Begrüßung und Genehmigung des letzten Protokolls",
+            "text": "GH begrüßt die Anwesenden. Das Protokoll vom 3. September wird genehmigt. Die geplante Auswertung der Fahrgastbeschwerden wird auf die nächste Sitzung vertagt, weil die Zahlen noch nicht vollständig sind. Stattdessen wird als TOP 5 das neue Online-Fundbüro besprochen."
           },
           {
-            "heading": "§ 2 Übernahme der Fahrzeuge",
-            "text": "Vor jeder Ausfahrt führt das Fahrpersonal die Abfahrtskontrolle nach der Checkliste im Fahrer-Tablet durch. Geprüft werden insbesondere Beleuchtung, Reifen, Spiegel, Türen und Rampe. Mängel werden sofort im Tablet erfasst. Fahrzeuge mit sicherheitsrelevanten Mängeln dürfen den Betriebshof nicht verlassen. Ob ein Mangel sicherheitsrelevant ist, entscheidet während der Werkstattzeiten (5 bis 22 Uhr) die Werkstattmeisterin oder der Werkstattmeister, außerhalb dieser Zeiten die Leitstelle."
+            "heading": "TOP 2: Fahrplanwechsel im Dezember",
+            "text": "VS stellt die wichtigsten Änderungen zum Fahrplanwechsel am 14. Dezember vor. Die Linie 5 fährt künftig bis zum neuen Gewerbegebiet Am Mühlbach. Auf der Linie 3 gilt der 10-Minuten-Takt am Abend nicht mehr bis 21 Uhr, sondern nur noch bis 19 Uhr, weil abends nur wenige Fahrgäste mitfahren. Danach fährt der Bus alle 20 Minuten. Die Nachtbusse am Wochenende bleiben unverändert. Die neuen Fahrpläne werden ab dem 1. Dezember an allen Haltestellen ausgehängt. Für die neue Strecke der Linie 5 sind Einweisungsfahrten nötig. Alle Fahrerinnen und Fahrer, die dort eingesetzt werden, machen diese Fahrten bis Ende November. KM teilt sie dafür ein."
           },
           {
-            "heading": "§ 3 Fahren auf dem Gelände",
-            "text": "Auf dem gesamten Betriebshof gilt Schrittgeschwindigkeit, höchstens jedoch 10 km/h. Fußgänger haben immer Vorrang. Rückwärtsfahren ist nur erlaubt, wenn die Sicht nach hinten frei ist. Ist sie eingeschränkt, zum Beispiel in der Abstellhalle, muss eine zweite Person das Fahrzeug einweisen. In der Abstellhalle und an den Ladeplätzen ist eine Warnweste zu tragen."
+            "heading": "TOP 3: Elektrobusse",
+            "text": "AW berichtet, dass im Februar die ersten acht Elektrobusse geliefert werden. Die Werkstatt ist für die Wartung vorbereitet. Zwei Mechaniker haben bereits eine Schulung für Hochvolttechnik abgeschlossen, zwei weitere folgen im Januar. BD erklärt, dass alle Fahrerinnen und Fahrer vor ihrem ersten Einsatz auf einem Elektrobus eine halbtägige Schulung machen müssen. Dort lernen sie unter anderem, wie man energiesparend fährt und was bei einer Störung zu tun ist. Die Ladestationen auf dem Betriebshof werden ebenfalls im Januar fertig. Die Schulungen beginnen im Januar. TR fordert, dass sie während der Dienstzeit stattfinden. Das wird von GH zugesagt."
           },
           {
-            "heading": "§ 4 Laden und Tanken",
-            "text": "Elektrobusse werden nach Dienstende auf einem freien Ladeplatz abgestellt und an die Ladestation angeschlossen. Das Ladekabel dürfen nur Beschäftigte einstecken, die an der jährlichen Unterweisung „Laden von Elektrobussen“ teilgenommen haben. Wer noch nicht unterwiesen ist, stellt den Bus ab und informiert die Leitstelle; diese sorgt dafür, dass das Fahrzeug angeschlossen wird. Dieselbusse werden mit der Tankkarte des Fahrzeugs getankt, sobald der Tank weniger als ein Viertel voll ist."
+            "heading": "TOP 4: Schienenersatzverkehr im November",
+            "text": "GH informiert, dass die Bahnstrecke zwischen Hallstedt und Kirchrode vom 3. bis 23. November wegen Bauarbeiten gesperrt ist. Stadtbus Hallstedt übernimmt im Auftrag der Bahn den Ersatzverkehr mit sechs Bussen. Dafür werden Fahrerinnen und Fahrer gesucht, die bereit sind, zusätzliche Schichten zu übernehmen, auch am Wochenende. Die Bahn bezahlt dafür einen Zuschlag. VS weist darauf hin, dass im November ohnehin viele Beschäftigte Resturlaub nehmen. Interessierte melden sich bis zum 10. Oktober bei KM. Wenn sich nicht genug Freiwillige finden, wird ein privates Busunternehmen beauftragt."
           },
           {
-            "heading": "§ 5 Fundsachen und Sauberkeit",
-            "text": "Gegenstände, die Fahrgäste im Fahrzeug vergessen haben, geben Sie am Dienstende in der Fundbox an der Pforte ab. Notieren Sie dazu Linie, Fahrzeugnummer und ungefähre Uhrzeit des Fundes. Abfall aus den Fahrzeugen gehört in die Sammelbehälter an der Ausfahrt, nicht in die Mülleimer der Aufenthaltsräume."
+            "heading": "TOP 5: Online-Fundbüro",
+            "text": "LG berichtet, dass im Kundenservice jede Woche rund 60 Anrufe wegen verlorener Gegenstände eingehen. Ab November werden Fundsachen deshalb in einem Online-Fundbüro erfasst, in dem Fahrgäste selbst suchen können. Die Fahrerinnen und Fahrer geben Fundsachen wie bisher am Ende der Schicht in der Leitstelle ab. Sie müssen aber zusätzlich Linie und Uhrzeit auf einem Zettel notieren. Gegenstände werden sieben Tage im Betriebshof aufbewahrt und danach an das städtische Fundbüro weitergegeben. Wertsachen wie Geldbörsen und Handys gehen sofort dorthin. LG bittet darum, Fundsachen nie mit nach Hause zu nehmen, auch wenn die Schicht spät endet."
           },
           {
-            "heading": "§ 6 Alkohol, Medikamente und Rauchen",
-            "text": "Für alle Beschäftigten im Fahrdienst und in der Werkstatt gilt während des Dienstes 0,0 Promille. Wer Medikamente einnimmt, die die Fahrtüchtigkeit beeinträchtigen können, wendet sich vor Dienstbeginn an den betriebsärztlichen Dienst. Die Teamleitung erfährt danach nur, ob Sie einsatzfähig sind, nicht aber Ihre Diagnose. Geraucht werden darf nur in der gekennzeichneten Raucherzone hinter Halle B."
-          },
-          {
-            "heading": "§ 7 Schäden und Unfälle",
-            "text": "Jeder Schaden am Fahrzeug oder an Einrichtungen des Betriebshofs, auch ein kleiner Kratzer, ist sofort der Leitstelle zu melden. Machen Sie nach Möglichkeit Fotos. Das ausgefüllte Schadensformular muss innerhalb von 24 Stunden bei der Abteilung Betrieb eingehen. Verstöße gegen diese Betriebsordnung können arbeitsrechtliche Folgen haben."
+            "heading": "TOP 6: Sonstiges",
+            "text": "TR weist darauf hin, dass die Toiletten an der Endhaltestelle Waldfriedhof seit Wochen geschlossen sind. GH klärt das mit der Stadt. Bis dahin dürfen die Fahrerinnen und Fahrer der Linie 7 die Toiletten im nahen Seniorenheim benutzen; das ist mit der Leitung dort abgesprochen. AW bittet darum, Schäden an den Fahrzeugen sofort nach der Fahrt im Schadensbuch einzutragen. KM erinnert daran, dass die Dienstpläne für Dezember ab dem 15. November im Intranet stehen. Die nächste Besprechung ist am 5. November."
           }
         ]
       },
@@ -300,122 +300,124 @@ window.DTB_TESTS.push({
         {
           "nr": 14,
           "type": "mc",
-          "text": "Was gilt für Besucher des Betriebshofs?",
+          "text": "Ab dem Fahrplanwechsel ...",
           "options": {
-            "a": "Sie bekommen an der Pforte einen Dienstausweis.",
-            "b": "Sie dürfen auf dem Parkplatz P2 parken.",
-            "c": "Sie warten an der Pforte, bis man sie abholt."
+            "a": "fahren am Wochenende keine Nachtbusse mehr.",
+            "b": "gibt es auf der Linie 3 zwischen 19 und 21 Uhr weniger Fahrten.",
+            "c": "fährt die Linie 3 bis zum Gewerbegebiet Am Mühlbach."
           },
-          "answer": "c",
-          "explain": "In § 1 steht: Besucher „melden sich an der Pforte an und warten dort, bis sie … abgeholt werden“. P2 ist nur für Beschäftigte."
+          "answer": "b",
+          "explain": "Unter TOP 2 steht: Der 10-Minuten-Takt der Linie 3 gilt „nur noch bis 19 Uhr“, danach fährt der Bus alle 20 Minuten. Zum Gewerbegebiet fährt die Linie 5. Deshalb ist b richtig."
         },
         {
           "nr": 15,
           "type": "mc",
-          "text": "Um 23 Uhr bemerkt ein Busfahrer bei der Abfahrtskontrolle einen Schaden an der Rampe. Wer entscheidet, ob der Bus ausfahren darf?",
+          "text": "Herr Demir ...",
           "options": {
-            "a": "Der Busfahrer selbst, nachdem er den Mangel im Tablet eingetragen hat.",
-            "b": "Die Werkstattmeisterin am nächsten Morgen.",
-            "c": "Die Leitstelle."
+            "a": "hat eine Schulung für Hochvolttechnik abgeschlossen.",
+            "b": "liefert im Februar die ersten Elektrobusse.",
+            "c": "erklärt, dass niemand ohne vorherige Einweisung mit den neuen Bussen fahren darf."
           },
           "answer": "c",
-          "explain": "In § 2 steht: Außerhalb der Werkstattzeiten (5 bis 22 Uhr) entscheidet „die Leitstelle“. Um 23 Uhr ist die Werkstatt nicht mehr zuständig."
+          "explain": "Herr Demir ist laut Teilnehmerliste BD. Unter TOP 3 steht: „BD erklärt, dass alle Fahrerinnen und Fahrer vor ihrem ersten Einsatz ... eine halbtägige Schulung machen müssen.“ Deshalb ist c richtig."
         },
         {
           "nr": 16,
           "type": "mc",
-          "text": "Rückwärtsfahren auf dem Betriebshof …",
+          "text": "Für den Ersatzverkehr der Bahn ...",
           "options": {
-            "a": "ist bei eingeschränkter Sicht nur mit einer zweiten Person erlaubt, die einweist.",
-            "b": "ist in der Abstellhalle verboten.",
-            "c": "ist nur mit Warnweste erlaubt."
+            "a": "müssen alle Fahrerinnen und Fahrer im November auf ihren Urlaub verzichten.",
+            "b": "kann sich das Fahrpersonal für Extraschichten melden.",
+            "c": "wurde bereits ein privates Busunternehmen beauftragt."
           },
-          "answer": "a",
-          "explain": "In § 3 steht: Ist die Sicht eingeschränkt, „muss eine zweite Person das Fahrzeug einweisen“. Ein Verbot gibt es nicht."
+          "answer": "b",
+          "explain": "Unter TOP 4 steht: Es werden Fahrerinnen und Fahrer gesucht, „die bereit sind, zusätzliche Schichten zu übernehmen“. Ein privates Unternehmen kommt nur, wenn es nicht genug Freiwillige gibt. Deshalb ist b richtig."
         },
         {
           "nr": 17,
           "type": "mc",
-          "text": "Das Ladekabel eines Elektrobusses …",
+          "text": "Frau Gerber ...",
           "options": {
-            "a": "wird immer von der Leitstelle angeschlossen.",
-            "b": "muss vor Dienstbeginn geprüft werden.",
-            "c": "darf nur von Beschäftigten eingesteckt werden, die eine Unterweisung gemacht haben."
+            "a": "will erreichen, dass Fahrgäste seltener wegen vergessener Sachen anrufen.",
+            "b": "bewahrt Wertsachen sieben Tage im Betriebshof auf.",
+            "c": "sammelt die Fundsachen am Ende jeder Schicht ein."
           },
-          "answer": "c",
-          "explain": "In § 4 steht: Das Ladekabel „dürfen nur Beschäftigte einstecken, die an der jährlichen Unterweisung … teilgenommen haben“. Die Leitstelle hilft nur, wenn jemand nicht unterwiesen ist."
+          "answer": "a",
+          "explain": "Frau Gerber ist laut Teilnehmerliste LG. Unter TOP 5 steht: Es gibt „jede Woche rund 60 Anrufe“, „deshalb“ kommt ein Online-Fundbüro, in dem Fahrgäste selbst suchen. Wertsachen gehen sofort zum städtischen Fundbüro. Deshalb ist a richtig."
         },
         {
           "nr": 18,
           "type": "mc",
-          "text": "Wer Medikamente nimmt, die beim Fahren stören können, …",
+          "text": "An der Endhaltestelle Waldfriedhof ...",
           "options": {
-            "a": "muss die Teamleitung über die Diagnose informieren.",
-            "b": "muss sich vor dem Dienst beim betriebsärztlichen Dienst melden.",
-            "c": "darf an diesem Tag grundsätzlich nicht fahren."
+            "a": "werden die Toiletten nächste Woche wieder geöffnet.",
+            "b": "hat die Stadt neue Toiletten gebaut.",
+            "c": "gibt es zurzeit eine andere Lösung für das Fahrpersonal."
           },
-          "answer": "b",
-          "explain": "In § 6 steht: Man „wendet sich vor Dienstbeginn an den betriebsärztlichen Dienst“. Die Teamleitung erfährt die Diagnose nicht."
+          "answer": "c",
+          "explain": "Unter TOP 6 steht: Die Toiletten sind geschlossen, aber die Fahrerinnen und Fahrer „dürfen ... die Toiletten im nahen Seniorenheim benutzen“. Deshalb ist c richtig."
         }
       ]
     }
   },
   "lesenSchreiben": {
-    "situation": "Sie arbeiten in der Disposition der Busreisen Hollmann GmbH. Ihre Teamleiterin leitet Ihnen diese E-Mail weiter und bittet Sie zu antworten.",
+    "situation": "Sie arbeiten in der Disposition der Busreisen Hollmann GmbH. Ihre Teamleiterin leitet Ihnen eine Beschwerde weiter und bittet Sie, der Kundin zu antworten.",
     "forward": {
       "from": "Kerstin Wallner (Teamleitung Disposition)",
-      "subject": "FW: Transfer zur Tagung am 14. März - Änderungen",
-      "body": "Hallo,\n\nbitte antworten Sie Frau Lindqvist noch heute. Ich habe alles geprüft:\n\n1. Ein vierter Bus ist möglich, aber nur ein Reisebus mit 50 Plätzen. Mehrpreis: 480 Euro.\n2. Warten bis 23 Uhr geht nicht, weil unsere Fahrer ihre Ruhezeiten einhalten müssen. Wir können aber eine Rückfahrt mit anderen Fahrern anbieten. Das Angebot dafür schicken wir bis Freitag.\n3. Rollstühle: Einer der Busse wird unser Reisebus mit Hublift. Er hat zwei Rollstuhlplätze. Bitte fragen Sie nach, ob es Elektrorollstühle sind.\n\nDanke!\nKerstin Wallner"
+      "subject": "FW: Unser Betriebsausflug am 6. Juni",
+      "body": "Hallo,\n\nbitte entschuldigen Sie sich bei Frau Grothe für die defekte Klimaanlage. Die Verspätung war aber nicht unser Fehler: In ihrer Buchung steht die alte Adresse in der Lindenallee, und dorthin ist unser Fahrer gefahren. Die Hälfte des Preises können wir deshalb nicht erstatten, das lehnen Sie bitte freundlich ab. Für die Fahrt am 27. Juni setzen wir einen anderen Bus mit geprüfter Klimaanlage ein, und Frau Grothe soll uns bis zum 20. Juni die richtige Abholadresse bestätigen.\n\nDanke!\nKerstin Wallner"
     },
     "original": {
-      "from": "Petra Lindqvist, Lindqvist Eventservice",
+      "from": "Melanie Grothe, Fischer & Lohmann Steuerberatung",
       "to": "Kerstin Wallner, Busreisen Hollmann GmbH",
-      "subject": "Buchung HB-2291: Transfer am 14. März",
-      "body": "Sehr geehrte Frau Wallner,\n\nvielen Dank für Ihre Bestätigung vom 3. Februar (Buchungsnummer HB-2291). Wie vereinbart bringen Ihre drei Busse am 14. März die Teilnehmenden unserer Fachtagung „Zukunft der Pflege“ um 8:30 Uhr vom Hauptbahnhof (Ausgang Ost) zum Tagungszentrum Seeblick. Die Fahrzeit von etwa 40 Minuten ist für uns in Ordnung.\n\nNun hat sich eine Änderung ergeben: Statt der erwarteten 140 Personen haben sich inzwischen 175 angemeldet. Wir bräuchten also mehr Plätze. Ist es möglich, einen weiteren Bus zu buchen? Am Termin und an der Abfahrtszeit ändert sich nichts.\n\nAußerdem habe ich eine Frage zum Abend: Nach der Tagung gibt es ein gemeinsames Abendessen im Tagungszentrum. Könnten die Busse dort bis etwa 23 Uhr warten und die Gäste anschließend zum Hauptbahnhof zurückbringen? Bisher hatten wir ja nur die Hinfahrt gebucht.\n\nUnter den neuen Teilnehmenden sind auch zwei Personen, die einen Rollstuhl benutzen. Bitte teilen Sie mir mit, ob das in Ihren Bussen möglich ist.\n\nIch wäre Ihnen dankbar, wenn Sie mir bis Ende der Woche antworten könnten.\n\nMit freundlichen Grüßen\nPetra Lindqvist\nLindqvist Eventservice"
+      "subject": "Unser Betriebsausflug am 6. Juni",
+      "body": "Sehr geehrte Frau Wallner,\n\nfür unseren Betriebsausflug an die Nordsee am 6. Juni hatten wir bei Ihnen einen Bus mit Fahrer gebucht. Leider war dieser Tag für unser Team eine große Enttäuschung.\n\nDer Bus sollte uns um 7:30 Uhr vor unserem Büro abholen. Er kam aber erst um 8:20 Uhr, weil der Fahrer zuerst zu einer anderen Adresse gefahren war. Dadurch haben wir die gebuchte Hafenrundfahrt in Cuxhaven verpasst. Außerdem funktionierte die Klimaanlage im Bus nicht. Bei über 28 Grad war die Fahrt für alle sehr anstrengend.\n\nFür diese Leistung ist der Preis von 1.380 Euro eindeutig zu hoch. Ich bitte Sie, uns die Hälfte des Betrags zurückzuzahlen. Am 27. Juni haben wir eine weitere Fahrt bei Ihnen gebucht und hoffen, dass dann alles klappt.\n\nMit freundlichen Grüßen\nMelanie Grothe\nBüroleitung\nFischer & Lohmann Steuerberatung"
     },
     "tasks": [
       {
         "nr": 19,
         "type": "mc",
-        "text": "Warum schreibt Frau Lindqvist?",
+        "text": "Frau Grothe beschwert sich darüber, dass …",
         "options": {
-          "a": "Es haben sich mehr Personen angemeldet als geplant.",
-          "b": "Sie möchte einen der gebuchten Busse abbestellen.",
-          "c": "Die Tagung findet an einem anderen Tag statt."
+          "a": "ihr Team einen geplanten Programmpunkt nicht erreicht hat.",
+          "b": "der Fahrer zu schnell zur Nordsee gefahren ist.",
+          "c": "der Bus zu früh vor dem Büro gewartet hat."
         },
         "answer": "a",
-        "explain": "Sie schreibt: „Statt der erwarteten 140 Personen haben sich inzwischen 175 angemeldet.“ Am Termin ändert sich nichts."
+        "explain": "In der E-Mail steht: „Dadurch haben wir die gebuchte Hafenrundfahrt in Cuxhaven verpasst.“ Der Bus kam nicht zu früh, sondern 50 Minuten zu spät."
       },
       {
         "nr": 20,
         "type": "mc",
-        "text": "Was möchte Frau Lindqvist außerdem wissen?",
+        "text": "Frau Grothe möchte, dass …",
         "options": {
-          "a": "Ob die Busse am Abend auf die Gäste warten können.",
-          "b": "Ob die Busse eine Toilette haben.",
-          "c": "Wie lange die Fahrt zum Tagungszentrum dauert."
+          "a": "ihre Firma einen Teil des Preises zurückbekommt.",
+          "b": "die Fahrt am 27. Juni abgesagt wird.",
+          "c": "die Hafenrundfahrt nachgeholt wird."
         },
         "answer": "a",
-        "explain": "Sie fragt: „Könnten die Busse dort bis etwa 23 Uhr warten …?“ Die Fahrzeit kennt sie schon (etwa 40 Minuten)."
+        "explain": "Sie schreibt: „Ich bitte Sie, uns die Hälfte des Betrags zurückzuzahlen.“ Die Fahrt am 27. Juni möchte sie behalten, sie hofft nur, dass dann alles klappt."
       }
     ],
     "writing": {
       "nr": 21,
-      "task": "Schreiben Sie eine E-Mail an Frau Lindqvist. Setzen Sie alle Punkte Ihrer Teamleiterin um. Achten Sie auf angemessene Sprache (Anrede, Höflichkeit, formelle Sprache).",
+      "task": "Schreiben Sie eine E-Mail an Frau Grothe. Setzen Sie alle Punkte Ihrer Teamleiterin um. Achten Sie auf angemessene Sprache (Anrede, Höflichkeit, formelle Sprache).",
       "points": [
-        "einen vierten Bus anbieten: Reisebus mit 50 Plätzen, Mehrpreis 480 Euro",
-        "erklären, warum die Busse nicht bis 23 Uhr warten können, und eine Rückfahrt mit anderen Fahrern anbieten (Angebot bis Freitag)",
-        "einen Bus mit Hublift und zwei Rollstuhlplätzen zusagen und fragen, ob es Elektrorollstühle sind"
+        "sich für die defekte Klimaanlage entschuldigen",
+        "erklären: Verspätung wegen der alten Adresse in der Buchung (Lindenallee), nicht Fehler der Firma",
+        "Erstattung der Hälfte des Preises freundlich ablehnen",
+        "für den 27. Juni einen anderen Bus mit geprüfter Klimaanlage zusagen; um Bestätigung der Abholadresse bis 20. Juni bitten"
       ],
       "checklist": [
         "Betreff und passende Anrede",
-        "Dank für die E-Mail",
-        "vierter Bus mit Größe und Preis",
-        "Absage für das Warten mit Begründung und Angebot für die Rückfahrt",
-        "Zusage für die Rollstühle und Rückfrage zu Elektrorollstühlen",
-        "freundlicher Schluss und Grußformel"
+        "Entschuldigung für die Klimaanlage",
+        "Erklärung der Verspätung (alte Adresse in der Buchung)",
+        "höfliche Absage: keine Erstattung der Hälfte",
+        "anderer Bus am 27. Juni und Bitte um Bestätigung der Adresse bis 20. Juni",
+        "Nur die Punkte der Teamleitung umsetzen, nichts dazu erfinden (zum Beispiel keinen Rabatt, wenn er nicht genannt ist)",
+        "Grußformel"
       ],
-      "modelAnswer": "Betreff: Ihre Buchung HB-2291 - Transfer am 14. März\n\nSehr geehrte Frau Lindqvist,\n\nvielen Dank für Ihre E-Mail. Gern beantworte ich Ihre Fragen.\n\nEs freut mich, dass sich so viele Gäste für Ihre Tagung angemeldet haben. Für die zusätzlichen Teilnehmenden können wir Ihnen einen vierten Bus anbieten. Es handelt sich um einen Reisebus mit 50 Plätzen. Dafür berechnen wir einen Mehrpreis von 480 Euro.\n\nLeider können unsere Busse am Abend nicht bis 23 Uhr im Tagungszentrum warten. Unsere Fahrer müssen gesetzliche Ruhezeiten einhalten, und nach der Hinfahrt am Morgen wäre ihr Arbeitstag sonst zu lang. Wir bieten Ihnen aber gern eine Rückfahrt mit anderen Fahrern an. Ein Angebot dafür schicken wir Ihnen bis Freitag.\n\nDie Gäste im Rollstuhl können selbstverständlich mitfahren. Einer der Busse wird unser Reisebus mit Hublift, der zwei Rollstuhlplätze hat. Damit wir alles richtig planen können, teilen Sie mir bitte noch mit, ob es sich um Elektrorollstühle handelt.\n\nFür weitere Fragen stehe ich Ihnen gern zur Verfügung.\n\nMit freundlichen Grüßen\n\nAlex Berger\nDisposition\nBusreisen Hollmann GmbH"
+      "modelAnswer": "Betreff: Ihr Betriebsausflug am 6. Juni\n\nSehr geehrte Frau Grothe,\n\nvielen Dank für Ihre E-Mail. Es tut mir sehr leid, dass die Klimaanlage in unserem Bus nicht funktioniert hat. Ich kann gut verstehen, dass die Fahrt bei dieser Hitze sehr anstrengend war.\n\nDie Verspätung am Morgen haben wir genau geprüft. In Ihrer Buchung ist leider noch Ihre alte Adresse in der Lindenallee angegeben. Unser Fahrer ist deshalb zuerst dorthin gefahren. Aus diesem Grund können wir Ihnen die Hälfte des Preises nicht erstatten. Ich bitte Sie um Verständnis.\n\nFür Ihre Fahrt am 27. Juni setzen wir einen anderen Bus ein, dessen Klimaanlage vorher geprüft wird. Damit diesmal alles klappt, bestätigen Sie uns bitte die richtige Abholadresse bis zum 20. Juni.\n\nWir freuen uns, Sie bald wieder bei uns begrüßen zu dürfen.\n\nMit freundlichen Grüßen\n\nFlorian Meyer\nDisposition\nBusreisen Hollmann GmbH"
     }
   },
   "hoeren": {
@@ -1211,55 +1213,79 @@ window.DTB_TESTS.push({
     }
   },
   "hoerenSchreiben": {
-    "situation": "Sie arbeiten bei einem Busunternehmen und hören eine Nachricht auf dem Anrufbeantworter. Informieren Sie Ihre Kollegin. Notieren Sie die Informationen.",
+    "situation": "Sie arbeiten in der Disposition eines Busunternehmens. Sie hören eine telefonische Mitteilung. Informieren Sie Ihre Kollegin. Notieren Sie die Informationen.",
     "script": [
       {
-        "s": "Frau Strohmeier",
-        "g": "f",
-        "t": "Guten Tag, hier spricht Annika Strohmeier von der Firma Gartenbau Feldmann. Wir waren letztes Jahr schon mit Ihnen unterwegs. Deshalb möchte ich jetzt fest einen Bus für unseren Betriebsausflug buchen."
+        "s": "Herr Harbeck",
+        "g": "m",
+        "t": "Guten Tag, Sven Harbeck von der Firma Heldt Medizintechnik in Düsseldorf. Harbeck, ich buchstabiere: H, A, R, B, E, C, K."
       },
       {
-        "s": "Frau Strohmeier",
-        "g": "f",
-        "t": "Wir sind 45 Personen. Der Ausflug ist am Samstag, dem 17. Mai. Wir möchten um 8 Uhr bei uns in der Firma losfahren, in der Stuttgarter Straße 12. Es geht nach Meersburg an den Bodensee, und zurück fahren wir um 19 Uhr."
+        "s": "Herr Harbeck",
+        "g": "m",
+        "t": "Ich möchte einen Transfer für unsere Messegäste buchen. Wir brauchen zwei Kleinbusse für insgesamt sechzehn Personen."
       },
       {
-        "s": "Frau Strohmeier",
-        "g": "f",
-        "t": "Können Sie mir die Buchung bitte per E-Mail bestätigen und mir dabei auch den Preis mitteilen? Bei Fragen erreichen Sie mich unter null sieben eins eins, vier acht, neun drei, zwei sechs null. Vielen Dank!"
+        "s": "Herr Harbeck",
+        "g": "m",
+        "t": "Das ist am fünfzehnten März. Die Gäste kommen am Flughafen an, Terminal eins, und Sie müssten sie um halb elf dort abholen. Dann geht es direkt zum Messegelände, Eingang Nord."
+      },
+      {
+        "s": "Herr Harbeck",
+        "g": "m",
+        "t": "Bitte rufen Sie mich zurück, bestätigen Sie die Buchung und nennen Sie mir auch gleich den Preis. Meine Nummer ist null zwei eins eins, neun drei, sieben sieben, null vier. Ich wiederhole: null zwei eins eins, neun drei, sieben sieben, null vier."
       }
     ],
     "task41": {
       "nr": 41,
       "answer": "b",
-      "explain": "Frau Strohmeier sagt: „Deshalb möchte ich jetzt fest einen Bus für unseren Betriebsausflug buchen.“ Es ist eine Buchung."
+      "explain": "Herr Harbeck sagt: „Ich möchte einen Transfer … buchen.“ Er nennt Datum, Uhrzeit und Ziel. Deshalb ist b richtig."
     },
     "note": {
-      "anrede": "Frau",
-      "name": "Strohmeier",
-      "firma": "Gartenbau Feldmann",
-      "telefon": "0711 4893260",
+      "anrede": "Herr",
+      "name": "Harbeck",
+      "firma": "Heldt Medizintechnik, Düsseldorf",
+      "telefon": "0211 937704",
       "infos": [
-        "Bus für 45 Personen (Betriebsausflug)",
-        "Samstag, 17. Mai, Abfahrt 8 Uhr, Stuttgarter Straße 12",
-        "Ziel: Meersburg am Bodensee, Rückfahrt 19 Uhr"
+        "2 Kleinbusse für 16 Personen",
+        "15. März",
+        "Abholung 10:30 Uhr am Flughafen, Terminal 1",
+        "Fahrt zum Messegelände, Eingang Nord"
       ],
-      "todo": "Buchung per E-Mail bestätigen und den Preis mitteilen."
+      "todo": "Zurückrufen, die Buchung bestätigen und den Preis nennen."
     },
     "keywords": {
       "name": [
-        "strohmeier"
+        "harbeck"
       ],
       "telefon": [
-        "4893260"
+        "937704"
       ],
       "infos": [
-        ["45", "bus", "betriebsausflug"],
-        ["17. mai", "8 uhr", "abfahrt", "stuttgarter"],
-        ["meersburg", "bodensee", "19 uhr", "rückfahrt"]
+        [
+          "16 personen",
+          "16 gäste",
+          "sechzehn",
+          "2 kleinbus",
+          "zwei kleinbus"
+        ],
+        [
+          "15. märz",
+          "15.03",
+          "15.3"
+        ],
+        [
+          "10:30",
+          "10.30",
+          "halb elf"
+        ],
+        [
+          "messegelände",
+          "eingang nord"
+        ]
       ],
       "todo": [
-        "bestätig",
+        "rückruf",
         "preis"
       ]
     }
@@ -1445,78 +1471,98 @@ window.DTB_TESTS.push({
       ]
     },
     "teil3": {
-      "situation": "Sie arbeiten in der Disposition eines Busunternehmens. Am nächsten Montag beginnt in der Innenstadt eine Baustelle, die sechs Wochen dauert. Zwei Linien müssen umgeleitet werden, und drei Haltestellen fallen weg.",
-      "task": "Überlegen Sie gemeinsam, wie Sie die Umleitung vorbereiten und wie Sie Fahrpersonal und Fahrgäste informieren. Sprechen Sie darüber, was zu tun ist und wer was übernimmt.",
+      "situation": "Sie arbeiten in der Disposition eines Busunternehmens mit 40 Fahrerinnen und Fahrern. Für die Sommerferien wünschen sich fast alle Eltern unter ihnen Urlaub in denselben drei Wochen. Die Kolleginnen und Kollegen ohne Kinder beschweren sich, dass sie seit Jahren nie im Sommer frei bekommen, und im Pausenraum gibt es deshalb schon Streit. Der Urlaubsplan muss bis Ende des Monats fertig sein.",
+      "task": "Überlegen Sie gemeinsam, wie Sie den Urlaub fair verteilen und den Streit beenden können. Sprechen Sie über die Punkte unten und einigen Sie sich auf eine Lösung.",
       "points": [
-        "Information der Fahrgäste (Aushänge, App, Ansagen)",
-        "Einweisung des Fahrpersonals in die neue Strecke",
-        "Ersatzhaltestellen festlegen und markieren",
-        "Ansprechpartner für Rückfragen in der ersten Woche"
+        "Urlaubswünsche: Nach welchen Regeln verteilen?",
+        "Stimmung im Team: Wie mit beiden Seiten sprechen?",
+        "Fahrplan im Sommer: Woher zusätzliche Fahrer?",
+        "Langfristig: Wie in Zukunft planen?"
       ],
       "usefulPhrases": [
-        "Ich schlage vor, dass wir zuerst …",
-        "Was hältst du davon, wenn …?",
-        "Das ist eine gute Idee, aber …",
-        "Wer kümmert sich um …?",
-        "Das kann ich übernehmen.",
-        "Dann machen wir es so: …",
-        "Lass uns noch kurz zusammenfassen."
+        "Ich würde vorschlagen, dass ...",
+        "Das klingt gut, nur ...",
+        "Was spricht dagegen, wenn ...?",
+        "Aus meiner Sicht ist das Wichtigste, ...",
+        "Da bin ich anderer Meinung.",
+        "Darauf können wir uns einigen.",
+        "Ich fasse mal zusammen: ..."
       ],
       "modelDialogue": [
         {
           "s": "A",
-          "g": "f",
-          "t": "Also, die Baustelle beginnt am Montag. Wir haben nicht mehr viel Zeit. Womit fangen wir an?"
+          "g": "m",
+          "t": "Heute Morgen gab es im Pausenraum schon wieder Streit wegen der Sommerferien. Stefan hat gesagt, dass er seit sechs Jahren nicht im Sommer Urlaub hatte, weil immer die Kollegen mit Kindern frei bekommen."
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Ich finde, zuerst müssen die Ersatzhaltestellen klar sein. Sonst können wir weder die Fahrer noch die Fahrgäste informieren."
+          "g": "f",
+          "t": "Ich verstehe ihn. Aber die Eltern können eben nur in den Schulferien mit ihren Kindern wegfahren. Das Problem ist, dass sich fast alle für dieselben drei Wochen gemeldet haben."
         },
         {
           "s": "A",
-          "g": "f",
-          "t": "Stimmt. Ich kann heute Nachmittag mit der Stadt klären, wo genau die Ersatzhaltestellen hinkommen. Die Werkstatt könnte dann am Freitag die Schilder aufstellen."
+          "g": "m",
+          "t": "Genau. Ich würde vorschlagen, dass wir klare Regeln aufschreiben. Zum Beispiel: Eltern mit Schulkindern bekommen mindestens zwei Wochen in den Ferien, aber nicht alle in denselben Wochen."
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Gut. Dann kümmere ich mich um die Fahrer. Wir könnten am Donnerstag und Freitag kurze Einweisungen machen, vielleicht mit einer Probefahrt auf der neuen Strecke."
+          "g": "f",
+          "t": "Das klingt gut, nur müssen die anderen auch eine Chance haben. Was spricht dagegen, wenn jeder, egal ob mit oder ohne Kinder, mindestens eine Woche im Sommer frei bekommen kann?"
         },
         {
           "s": "A",
-          "g": "f",
-          "t": "Gute Idee. Und für die Fahrer, die da frei haben, sollten wir eine Karte mit der Umleitung ins Tablet stellen."
+          "g": "m",
+          "t": "Eigentlich nichts. Aber dann müssen die Eltern flexibler sein. Wenn sich zu viele für dieselbe Woche melden, könnten wir abwechseln: Wer letztes Jahr seinen Wunsch bekommen hat, ist dieses Jahr später dran."
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Ja, das mache ich auch. Und wie informieren wir die Fahrgäste? Aushänge an den Haltestellen reichen wahrscheinlich nicht."
+          "g": "f",
+          "t": "Das finde ich gerecht. Aus meiner Sicht ist das Wichtigste aber, dass die Stimmung wieder besser wird. Wenn alle nur übereinander schimpfen, hilft auch die beste Regel nichts."
         },
         {
           "s": "A",
-          "g": "f",
-          "t": "Nein, wir brauchen auch eine Meldung in der App und auf der Website. Außerdem sollten die Fahrer in der ersten Woche Ansagen im Bus machen."
+          "g": "m",
+          "t": "Stimmt. Was hältst du von einer Versammlung für alle Fahrerinnen und Fahrer? Dort könnten wir die Regeln vorstellen, und jeder darf seine Meinung sagen."
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Einverstanden. Was ist mit Rückfragen? In der ersten Woche rufen bestimmt viele Leute an."
+          "g": "f",
+          "t": "Da bin ich anderer Meinung. In einer großen Runde reden nur die Lautesten, und am Ende ist der Streit noch größer. Ich würde lieber zuerst mit zwei oder drei Leuten aus jeder Gruppe sprechen, zum Beispiel mit Stefan."
         },
         {
           "s": "A",
-          "g": "f",
-          "t": "Ich frage im Kundencenter, ob dort in der ersten Woche eine Person mehr am Telefon sein kann."
+          "g": "m",
+          "t": "Okay, das ist vielleicht besser. Zuerst ein Gespräch in kleiner Runde, und danach informieren wir alle schriftlich. Aber ein Problem bleibt: Selbst mit Regeln fehlen uns im Juli wahrscheinlich Fahrer."
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Prima. Dann fasse ich kurz zusammen: Du klärst die Haltestellen und das Kundencenter, ich übernehme die Fahrer und die Infos in der App."
+          "g": "f",
+          "t": "Ja. Im Sommer fahren zwar weniger Schulbusse, aber dafür haben wir die Ausflugsfahrten. Wir könnten wieder Rentner fragen, die früher bei uns gefahren sind. Zwei haben letztes Jahr gern ausgeholfen."
         },
         {
           "s": "A",
+          "g": "m",
+          "t": "Gute Idee. Und vielleicht kann das Partnerunternehmen in der Nachbarstadt ein paar Fahrten übernehmen. Ich rufe dort diese Woche an."
+        },
+        {
+          "s": "B",
           "g": "f",
-          "t": "Genau. Lass uns am Freitagmittag noch einmal kurz telefonieren, ob alles fertig ist."
+          "t": "Prima. Und für die Zukunft schlage ich vor, dass alle ihre Urlaubswünsche schon im Januar abgeben und nicht erst im April. Dann haben wir mehr Zeit zum Planen."
+        },
+        {
+          "s": "A",
+          "g": "m",
+          "t": "Und wir sollten jedes Jahr aufschreiben, wer wann Urlaub hatte. Dann sieht jeder, dass es gerecht zugeht."
+        },
+        {
+          "s": "B",
+          "g": "f",
+          "t": "Darauf können wir uns einigen. Ich fasse mal zusammen: Wir schreiben bis Freitag gemeinsam die Regeln auf. Ich spreche nächste Woche mit Leuten aus beiden Gruppen. Du rufst beim Partnerunternehmen an und fragst die ehemaligen Fahrer."
+        },
+        {
+          "s": "A",
+          "g": "m",
+          "t": "Genau. Und die Ideen mit dem Januar und der Liste stellen wir der Betriebsleitung vor, bevor der Plan Ende des Monats fertig ist."
         }
       ]
     }

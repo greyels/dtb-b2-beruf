@@ -252,51 +252,55 @@ window.DTB_TESTS.push({
       }
     },
     "teil4": {
-      "situation": "Sie arbeiten neu bei der Datenwerk Solutions GmbH. Lesen Sie die interne Richtlinie zu Datenschutz und IT-Sicherheit und lösen Sie die Aufgaben 14-18.",
+      "situation": "Sie arbeiten in einem Softwareunternehmen im Projekt „Kundenportal 3.0“. Sie lesen das Protokoll des letzten Projektmeetings. Welche Lösung (a, b oder c) passt am besten?",
       "doc": {
-        "title": "Richtlinie zu Datenschutz und IT-Sicherheit",
+        "title": "Protokoll des Projektmeetings „Kundenportal 3.0“",
         "meta": [
           [
-            "Gültig ab",
-            "1. Januar"
+            "Datum",
+            "9. Oktober, 10:00-11:30 Uhr"
           ],
           [
-            "Version",
-            "3.2"
+            "Ort",
+            "Raum „Turing“ und Videokonferenz"
           ],
           [
-            "Verantwortlich",
-            "Henrik Albers, IT-Sicherheitsbeauftragter"
+            "Protokoll",
+            "JM"
+          ],
+          [
+            "Anwesend",
+            "Stefanie Rauch (SR, Projektleitung), Jonas Meier (JM, Backend-Entwicklung), Aylin Demirci (AD, Frontend-Entwicklung), Patrick Lorenz (PL, Qualitätssicherung), Nina Hagedorn (NH, UX-Design), Oliver Brandt (OB, IT-Betrieb), Katrin Vogel (KV, Kundensupport)"
+          ],
+          [
+            "Entschuldigt",
+            "Marco Weiß (MW, Vertrieb)"
           ]
         ],
         "sections": [
           {
-            "heading": "§ 1 Geltungsbereich",
-            "text": "Diese Richtlinie gilt für alle Beschäftigten der Datenwerk Solutions GmbH, auch für Auszubildende, Praktikantinnen und Praktikanten sowie für externe Dienstleister, die Zugang zu unseren Systemen haben. Sie gilt unabhängig davon, ob Sie im Büro, im Homeoffice oder unterwegs arbeiten."
+            "heading": "TOP 1: Begrüßung und Genehmigung des letzten Protokolls",
+            "text": "SR begrüßt die Teilnehmenden, drei davon sind per Video zugeschaltet. Das Protokoll vom 25. September wird ohne Änderungen genehmigt. Auf Wunsch von KV wird ein zusätzlicher Punkt zum Ticketsystem als TOP 5 in die Tagesordnung aufgenommen."
           },
           {
-            "heading": "§ 2 Passwörter und Anmeldung",
-            "text": "Passwörter müssen mindestens 14 Zeichen lang sein. Einen regelmäßigen Passwortwechsel verlangen wir nicht mehr, da alle Konten zusätzlich durch eine Zwei-Faktor-Anmeldung geschützt sind. Ein neues Passwort ist nur dann nötig, wenn der Verdacht besteht, dass eine andere Person es kennt. Für die Verwaltung Ihrer Passwörter verwenden Sie ausschließlich den Passwortmanager der Firma. Passwörter dürfen weder notiert noch weitergegeben werden, auch nicht an Vorgesetzte. Der IT-Support wird Sie niemals nach Ihrem Passwort fragen."
+            "heading": "TOP 2: Release-Termin",
+            "text": "SR informiert, dass der geplante Release am 3. November nicht zu halten ist. Grund sind Verzögerungen bei der Schnittstelle zum Abrechnungssystem eines externen Partners. JM bestätigt, dass die Schnittstelle erst Mitte November vollständig getestet werden kann. Beschluss: Die neue Version wird am 1. Dezember veröffentlicht. Ein früherer Teil-Release ohne Abrechnungsfunktion wurde diskutiert, aber abgelehnt, weil die Kundinnen und Kunden sonst zweimal umstellen müssten. SR informiert die Geschäftsführung und MW über den neuen Termin. PL weist darauf hin, dass durch die Verschiebung auch die Schulungen für die Kundinnen und Kunden neu geplant werden müssen. Die Abstimmung der neuen Schulungstermine übernimmt KV."
           },
           {
-            "heading": "§ 3 Dienstliche Geräte",
-            "text": "Dienstliche Laptops und Smartphones sind für die berufliche Nutzung bestimmt. Eine private Nutzung in geringem Umfang, zum Beispiel eine kurze Recherche in der Pause, ist erlaubt. Private Software darf jedoch nicht installiert werden. Wenn Sie Ihren Arbeitsplatz verlassen, sperren Sie bitte den Bildschirm, auch bei kurzen Unterbrechungen. Private USB-Sticks und externe Festplatten dürfen nicht an Firmengeräte angeschlossen werden. Für den Austausch von Dateien nutzen Sie bitte den Cloudspeicher der Firma."
+            "heading": "TOP 3: Ergebnisse des Beta-Tests",
+            "text": "PL und NH stellen die Ergebnisse des Beta-Tests mit 40 Testpersonen vor. Insgesamt war die Rückmeldung positiv, besonders zur neuen Terminübersicht. Kritik gab es an der Lesbarkeit: Mehrere Testpersonen mit Sehbehinderung konnten die hellgraue Schrift auf weißem Hintergrund kaum erkennen. Außerdem lassen sich einige Schaltflächen mit Screenreadern nicht bedienen. NH überarbeitet bis zum 24. Oktober Farben und Kontraste. AD passt danach die Schaltflächen an. Zusätzlich wird ein externer Test der Barrierefreiheit beauftragt; das Angebot dafür holt PL ein. Die Testpersonen wünschen sich außerdem eine Erinnerung per SMS vor ihren Terminen. Diese Funktion wird erst in einer späteren Version umgesetzt."
           },
           {
-            "heading": "§ 4 Personenbezogene Daten",
-            "text": "Daten von Kundinnen, Kunden und Beschäftigten dürfen nur verarbeitet werden, soweit es für die jeweilige Aufgabe erforderlich ist. Für Tests in der Softwareentwicklung dürfen grundsätzlich keine echten Kundendaten verwendet werden. Stattdessen sind anonymisierte oder künstlich erzeugte Testdaten zu nutzen. Ausnahmen kann nur der Datenschutzbeauftragte genehmigen, und zwar schriftlich und zeitlich begrenzt. Personenbezogene Daten dürfen an externe Empfänger nur verschlüsselt per E-Mail gesendet werden."
+            "heading": "TOP 4: Rufbereitschaft nach dem Release",
+            "text": "OB erläutert, dass in den ersten vier Wochen nach dem Release mit mehr Störungen zu rechnen ist. Für diese Zeit wird deshalb eine Rufbereitschaft am Wochenende eingerichtet, jeweils samstags und sonntags von 8 bis 20 Uhr. Eingeteilt werden alle Entwicklerinnen und Entwickler sowie OB selbst, jede Person höchstens an zwei Wochenenden. Ein Wochenende in Bereitschaft wird mit einem freien Tag ausgeglichen; ein tatsächlicher Einsatz wird zusätzlich als Arbeitszeit erfasst. JM und AD weisen darauf hin, dass sie über Weihnachten Urlaub beantragt haben. OB berücksichtigt das und verschickt den Plan bis Mitte November."
           },
           {
-            "heading": "§ 5 Arbeiten außerhalb des Büros",
-            "text": "Im Homeoffice und auf Reisen verbinden Sie sich mit dem Firmennetz nur über das VPN. Öffentliche WLAN-Netze, etwa in Cafés, Zügen oder Hotels, dürfen Sie nur mit aktivem VPN nutzen. Bei Telefonaten und Videokonferenzen in öffentlichen Räumen sprechen Sie bitte nicht über vertrauliche Inhalte. Eine Blickschutzfolie für den Bildschirm erhalten Sie auf Wunsch bei der IT. Ausgedruckte Unterlagen mit personenbezogenen Daten entsorgen Sie bitte im Büro in den Datenschutzbehältern, nicht im Hausmüll."
+            "heading": "TOP 5: Neues Ticketsystem im Support",
+            "text": "KV berichtet, dass der Kundensupport ab Januar ein neues Ticketsystem nutzt. Kundinnen und Kunden können Fehler dann direkt im Portal melden, und die Meldungen landen automatisch beim zuständigen Team. Bisher wurden Fehlermeldungen per E-Mail weitergeleitet, was oft zu Verzögerungen geführt hat. Die Entwicklung soll Fehler künftig nur noch im Ticketsystem bearbeiten. Ob die Entwicklerinnen und Entwickler dort auch Zugriff auf Kundendaten bekommen, entscheidet die Datenschutzbeauftragte. Bis zu dieser Entscheidung wird die Frage zurückgestellt. KV bietet an, im Dezember eine einstündige Einführung in das neue System für die Entwicklung durchzuführen."
           },
           {
-            "heading": "§ 6 Sicherheitsvorfälle",
-            "text": "Verdächtige E-Mails, verlorene Geräte oder einen möglichen Angriff melden Sie bitte sofort, spätestens aber innerhalb von zwei Stunden, an die IT-Hotline (Durchwahl 999). Die Hotline ist rund um die Uhr erreichbar, also auch abends und am Wochenende. Wer versehentlich auf einen Link in einer Phishing-Mail geklickt hat, muss keine Konsequenzen befürchten, wenn er es sofort meldet. Versuchen Sie nicht, das Problem selbst zu lösen. Schalten Sie das Gerät nicht aus, trennen Sie es aber vom Netz."
-          },
-          {
-            "heading": "§ 7 Schulung und Verstöße",
-            "text": "Alle Beschäftigten nehmen einmal im Jahr an einer Online-Schulung zur IT-Sicherheit teil. Verstöße gegen diese Richtlinie können arbeitsrechtliche Folgen haben."
+            "heading": "TOP 6: Sonstiges",
+            "text": "AD fragt, ob sie im Februar an einer Entwicklerkonferenz in Hamburg teilnehmen kann. SR unterstützt den Wunsch, die Kosten muss aber die Abteilungsleitung genehmigen. OB informiert, dass die Testserver am 18. Oktober in ein neues Rechenzentrum umziehen und an diesem Tag nicht erreichbar sind. SR erinnert daran, dass die Arbeitszeiten für das Projekt ab sofort täglich im System erfasst werden müssen und nicht erst am Monatsende. Die nächste Projektsitzung findet am 23. Oktober statt."
           }
         ]
       },
@@ -304,122 +308,123 @@ window.DTB_TESTS.push({
         {
           "nr": 14,
           "type": "mc",
-          "text": "Was gilt für Passwörter?",
+          "text": "Die neue Version des Kundenportals ...",
           "options": {
-            "a": "Man muss sie alle drei Monate ändern.",
-            "b": "Man muss sie nur ändern, wenn der Verdacht besteht, dass jemand sie kennt.",
-            "c": "Man darf sie in Ausnahmefällen dem IT-Support nennen."
+            "a": "wird wie geplant am 3. November veröffentlicht.",
+            "b": "erscheint zunächst ohne Abrechnungsfunktion.",
+            "c": "kommt rund vier Wochen später heraus als ursprünglich vorgesehen."
           },
-          "answer": "b",
-          "explain": "In § 2 steht: „Ein neues Passwort ist nur dann nötig, wenn der Verdacht besteht, dass eine andere Person es kennt.“ Der IT-Support fragt nie nach dem Passwort. Deshalb ist b richtig."
+          "answer": "c",
+          "explain": "Unter TOP 2 steht: Der Release am 3. November ist „nicht zu halten“, die Version wird „am 1. Dezember veröffentlicht“. Ein Teil-Release ohne Abrechnung wurde abgelehnt. Deshalb ist c richtig."
         },
         {
           "nr": 15,
           "type": "mc",
-          "text": "Dienstliche Geräte ...",
+          "text": "Frau Hagedorn ...",
           "options": {
-            "a": "müssen auch bei einer kurzen Abwesenheit gesperrt werden.",
-            "b": "dürfen überhaupt nicht privat genutzt werden.",
-            "c": "dürfen mit privaten USB-Sticks verbunden werden, wenn diese geprüft wurden."
+            "a": "holt ein Angebot für einen externen Test ein.",
+            "b": "soll dafür sorgen, dass die Texte besser zu sehen sind.",
+            "c": "passt die Schaltflächen für Screenreader an."
           },
-          "answer": "a",
-          "explain": "In § 3 steht: „Wenn Sie Ihren Arbeitsplatz verlassen, sperren Sie bitte den Bildschirm, auch bei kurzen Unterbrechungen.“ Private Nutzung in geringem Umfang ist erlaubt, private USB-Sticks nie. Deshalb ist a richtig."
+          "answer": "b",
+          "explain": "Frau Hagedorn ist laut Teilnehmerliste NH. Unter TOP 3 steht: „NH überarbeitet bis zum 24. Oktober Farben und Kontraste.“ Das Angebot holt PL ein, die Schaltflächen ändert AD. Deshalb ist b richtig."
         },
         {
           "nr": 16,
           "type": "mc",
-          "text": "Für Softwaretests ...",
+          "text": "Für die Rufbereitschaft am Wochenende ...",
           "options": {
-            "a": "braucht man immer eine Genehmigung des Datenschutzbeauftragten.",
-            "b": "dürfen echte Kundendaten verwendet werden, wenn die Teamleitung zustimmt.",
-            "c": "sollen normalerweise anonymisierte oder künstliche Daten genutzt werden."
+            "a": "muss jede Entwicklerin und jeder Entwickler zwei Wochenenden übernehmen.",
+            "b": "wird nur ein tatsächlicher Einsatz als Arbeitszeit ausgeglichen.",
+            "c": "bekommen die eingeteilten Personen später einen zusätzlichen Ruhetag."
           },
           "answer": "c",
-          "explain": "In § 4 steht: „Stattdessen sind anonymisierte oder künstlich erzeugte Testdaten zu nutzen.“ Eine Genehmigung braucht man nur für Ausnahmen. Deshalb ist c richtig."
+          "explain": "Unter TOP 4 steht: „Ein Wochenende in Bereitschaft wird mit einem freien Tag ausgeglichen.“ Zwei Wochenenden sind die Höchstzahl, nicht die Pflicht. Deshalb ist c richtig."
         },
         {
           "nr": 17,
           "type": "mc",
-          "text": "Wer in einem Café arbeitet, ...",
+          "text": "Frau Vogel ...",
           "options": {
-            "a": "darf dort keine Videokonferenzen führen.",
-            "b": "darf das öffentliche WLAN nur zusammen mit dem VPN benutzen.",
-            "c": "muss eine Blickschutzfolie für den Bildschirm verwenden."
+            "a": "kündigt an, dass Fehlermeldungen bald auf anderem Weg ankommen.",
+            "b": "entscheidet über den Zugriff der Entwicklung auf Kundendaten.",
+            "c": "leitet Fehlermeldungen in Zukunft per E-Mail weiter."
           },
-          "answer": "b",
-          "explain": "In § 5 steht: „Öffentliche WLAN-Netze, etwa in Cafés ... dürfen Sie nur mit aktivem VPN nutzen.“ Die Folie gibt es nur auf Wunsch, und Videokonferenzen sind ohne vertrauliche Inhalte erlaubt. Deshalb ist b richtig."
+          "answer": "a",
+          "explain": "Frau Vogel ist laut Teilnehmerliste KV. Unter TOP 5 steht: „KV berichtet, dass der Kundensupport ab Januar ein neues Ticketsystem nutzt.“ Über die Kundendaten entscheidet die Datenschutzbeauftragte. Deshalb ist a richtig."
         },
         {
           "nr": 18,
           "type": "mc",
-          "text": "Wer auf einen Link in einer Phishing-Mail geklickt hat, ...",
+          "text": "Am 18. Oktober ...",
           "options": {
-            "a": "muss mit arbeitsrechtlichen Folgen rechnen.",
-            "b": "sollte den Laptop sofort ausschalten.",
-            "c": "sollte das sofort melden, auch am Abend."
+            "a": "fährt Frau Demirci zu einer Konferenz nach Hamburg.",
+            "b": "kann die Testumgebung nicht genutzt werden.",
+            "c": "findet die nächste Projektsitzung statt."
           },
-          "answer": "c",
-          "explain": "In § 6 steht, dass man Vorfälle sofort meldet und die Hotline „auch abends und am Wochenende“ erreichbar ist. Das Gerät soll man nicht ausschalten, und bei sofortiger Meldung gibt es keine Konsequenzen. Deshalb ist c richtig."
+          "answer": "b",
+          "explain": "Unter TOP 6 steht: Die Testserver ziehen „am 18. Oktober“ um und sind „an diesem Tag nicht erreichbar“. Die Konferenz ist im Februar, die nächste Sitzung am 23. Oktober. Deshalb ist b richtig."
         }
       ]
     }
   },
   "lesenSchreiben": {
-    "situation": "Sie arbeiten im Kundensupport der Datenwerk Solutions GmbH. Ihre Teamleiterin leitet Ihnen diese E-Mail weiter und bittet Sie zu antworten.",
+    "situation": "Sie arbeiten im Kundensupport der Datenwerk Solutions GmbH. Ihre Teamleiterin leitet Ihnen eine Beschwerde weiter und bittet Sie, dem Kunden zu antworten.",
     "forward": {
       "from": "Nadine Kowalski (Teamleitung Kundensupport)",
-      "subject": "FW: Probleme nach dem Update von KanzleiPlan 4.0",
-      "body": "Hallo,\n\nbitte antworten Sie Herrn Engelke heute noch.\n\n- Entschuldigen Sie sich bitte dafür, dass wir das Update nicht angekündigt haben.\n- Die Termine können wir aus der Datensicherung von Freitag wiederherstellen. Schlagen Sie dafür bitte einen Termin für die Fernwartung vor.\n- Die Schulung bieten wir kostenlos an, aber nur online (ca. 2 Stunden).\n\nDanke!\nNadine Kowalski"
+      "subject": "FW: Probleme mit FahrPlan Online seit dem letzten Update",
+      "body": "Hallo,\n\nbitte entschuldigen Sie sich bei Herrn Aksoy für die Probleme und dafür, dass ihn niemand zurückgerufen hat. Die Ursache ist ein Fehler im letzten Update, den unsere Entwickler bis zum 15. Mai korrigieren. Eine kostenlose Schulung vor Ort können wir leider nicht anbieten, weil sie nicht zu seinem Vertrag gehört. Sagen Sie ihm bitte freundlich, dass ein solcher Termin 290 Euro kostet.\n\nDanke!\nNadine Kowalski"
     },
     "original": {
-      "from": "Ralf Engelke, Steuerkanzlei Engelke & Partner",
+      "from": "Ömer Aksoy, Fahrschule Aksoy",
       "to": "Kundensupport, Datenwerk Solutions GmbH",
-      "subject": "Probleme nach dem Update von KanzleiPlan 4.0",
-      "body": "Sehr geehrte Damen und Herren,\n\nseit Ihrem Update auf Version 4.0 am vergangenen Wochenende haben wir mit Ihrer Software KanzleiPlan erhebliche Schwierigkeiten. Die Terminübersicht lädt sehr langsam, und zweimal sind bereits eingetragene Mandantentermine einfach verschwunden. Da wir gerade mitten in den Jahresabschlüssen stecken, ist das für uns besonders ärgerlich.\n\nAußerdem wurde die Menüführung komplett verändert. Meine Mitarbeiterinnen finden wichtige Funktionen nicht mehr, zum Beispiel den Export der Arbeitszeiten. Über diese Änderungen wurden wir vorher leider nicht informiert. In unserem Wartungsvertrag ist aber festgelegt, dass größere Updates mindestens zwei Wochen vorher angekündigt werden.\n\nIch bitte Sie daher, die verschwundenen Termine wiederherzustellen, sofern das möglich ist. Außerdem wünschen wir uns eine kurze Schulung zur neuen Version für unser Team von sechs Personen, am liebsten bei uns vor Ort in der Kanzlei. Bitte teilen Sie mir mit, ob und wann das möglich ist und ob dafür zusätzliche Kosten entstehen.\n\nIch erwarte Ihre Antwort bis spätestens Freitag.\n\nMit freundlichen Grüßen\nRalf Engelke"
+      "subject": "Probleme mit FahrPlan Online seit dem letzten Update",
+      "body": "Sehr geehrte Damen und Herren,\n\nseit dem Update am vergangenen Montag funktioniert Ihr Buchungsprogramm FahrPlan Online in unserer Fahrschule nicht mehr richtig.\n\nEinige Fahrstunden erscheinen im Kalender doppelt, andere sind ganz verschwunden. Außerdem bekommen unsere Fahrschüler keine Erinnerung per SMS mehr. Diese Woche sind deshalb vier Schüler nicht zu ihrer Fahrstunde gekommen, und unsere Fahrlehrer haben umsonst gewartet. Ich habe zweimal bei Ihrer Hotline angerufen und um Rückruf gebeten, aber bis heute hat sich niemand gemeldet.\n\nIch erwarte, dass die Fehler bis Ende der Woche behoben werden. Außerdem bitte ich Sie, unsere sechs Fahrlehrer kostenlos bei uns vor Ort in der neuen Version zu schulen. Schließlich war das Update nicht unsere Idee.\n\nMit freundlichen Grüßen\nÖmer Aksoy\nInhaber, Fahrschule Aksoy"
     },
     "tasks": [
       {
         "nr": 19,
         "type": "mc",
-        "text": "Herr Engelke beschwert sich unter anderem darüber, dass ...",
+        "text": "Herr Aksoy beschwert sich unter anderem darüber, dass …",
         "options": {
-          "a": "seine Mitarbeiterinnen keine Arbeitszeiten mehr eintragen können.",
-          "b": "die neue Version zusätzliche Kosten verursacht.",
-          "c": "die Firma das Update nicht vorher angekündigt hat."
+          "a": "seine Fahrlehrer die neue Version nicht bedienen können.",
+          "b": "seine Fahrschüler zu viele SMS bekommen.",
+          "c": "der Support sich trotz seiner Bitte nicht bei ihm gemeldet hat."
         },
         "answer": "c",
-        "explain": "Herr Engelke schreibt: „Über diese Änderungen wurden wir vorher leider nicht informiert.“ Laut Vertrag müssen Updates zwei Wochen vorher angekündigt werden. Deshalb ist c richtig."
+        "explain": "Herr Aksoy schreibt: „Ich habe zweimal bei Ihrer Hotline angerufen und um Rückruf gebeten, aber bis heute hat sich niemand gemeldet.“ Die SMS kommen gar nicht mehr, und über die Bedienung durch die Fahrlehrer klagt er nicht."
       },
       {
         "nr": 20,
         "type": "mc",
-        "text": "Herr Engelke wünscht sich ...",
+        "text": "Die Firma Datenwerk …",
         "options": {
-          "a": "die Kündigung des Wartungsvertrags.",
-          "b": "eine Schulung für sein Team in der Kanzlei.",
-          "c": "die Rückkehr zur alten Version der Software."
+          "a": "schult die Fahrlehrer kostenlos in der neuen Version.",
+          "b": "bietet die gewünschte Schulung nur gegen Bezahlung an.",
+          "c": "verschiebt das Update auf den 15. Mai."
         },
         "answer": "b",
-        "explain": "Er schreibt: „... wünschen wir uns eine kurze Schulung ... am liebsten bei uns vor Ort in der Kanzlei.“ Deshalb ist b richtig."
+        "explain": "In der Notiz der Teamleiterin steht: Eine kostenlose Schulung vor Ort können wir nicht anbieten, ein solcher Termin kostet 290 Euro. Am 15. Mai wird nur der Fehler korrigiert."
       }
     ],
     "writing": {
       "nr": 21,
-      "task": "Schreiben Sie eine E-Mail an Herrn Engelke. Setzen Sie alle Punkte Ihrer Teamleiterin um. Achten Sie auf angemessene Sprache (Anrede, Höflichkeit, formelle Sprache).",
+      "task": "Schreiben Sie eine E-Mail an Herrn Aksoy. Setzen Sie alle Punkte Ihrer Teamleiterin um. Achten Sie auf angemessene Sprache (Anrede, Höflichkeit, formelle Sprache).",
       "points": [
-        "sich für die fehlende Ankündigung des Updates entschuldigen",
-        "Wiederherstellung der Termine aus der Datensicherung: Termin für die Fernwartung vorschlagen",
-        "kostenlose Schulung anbieten, aber nur online (ca. 2 Stunden)"
+        "sich für die Probleme und den fehlenden Rückruf entschuldigen",
+        "Ursache nennen: Fehler im letzten Update; Korrektur bis 15. Mai",
+        "kostenlose Schulung vor Ort freundlich ablehnen (nicht Teil des Vertrags)",
+        "Preis nennen: Schulung vor Ort kostet 290 Euro"
       ],
       "checklist": [
         "Betreff und passende Anrede",
-        "Dank für die E-Mail und Bezug auf das Problem",
-        "Entschuldigung für die fehlende Ankündigung",
-        "konkreter Terminvorschlag für die Fernwartung",
-        "Schulung: kostenlos, nur online, ca. 2 Stunden, Grund oder Bitte um Rückmeldung",
+        "Entschuldigung für die Fehler und den fehlenden Rückruf",
+        "Ursache (Update) und Termin für die Korrektur (15. Mai)",
+        "höfliche Absage: keine kostenlose Schulung, Preis 290 Euro",
+        "Nur die Punkte der Teamleitung umsetzen, nichts dazu erfinden (zum Beispiel keinen Rabatt, wenn er nicht genannt ist)",
         "Grußformel"
       ],
-      "modelAnswer": "Betreff: AW: Probleme nach dem Update von KanzleiPlan 4.0\n\nSehr geehrter Herr Engelke,\n\nvielen Dank für Ihre E-Mail. Es tut uns sehr leid, dass Sie und Ihr Team seit dem Update auf Version 4.0 Probleme mit KanzleiPlan haben. Besonders ärgerlich ist, dass wir Sie nicht rechtzeitig über das Update informiert haben. Dafür möchte ich mich im Namen unseres Teams entschuldigen. Wir werden in Zukunft darauf achten, dass größere Updates wie vereinbart zwei Wochen vorher angekündigt werden.\n\nIhre verschwundenen Termine können wir aus unserer Datensicherung von Freitag wiederherstellen. Dazu muss sich unser Techniker per Fernwartung mit Ihrem System verbinden. Ich schlage Ihnen dafür Donnerstag um 8 Uhr vor, also noch vor Ihrem Arbeitsbeginn. Würde Ihnen dieser Termin passen?\n\nGern bieten wir Ihrem Team auch eine Schulung zur neuen Version an. Diese Schulung ist für Sie selbstverständlich kostenlos. Allerdings können wir sie nur online durchführen. Sie dauert etwa zwei Stunden, und alle sechs Personen können von ihrem Arbeitsplatz aus teilnehmen. Bitte nennen Sie mir zwei oder drei Termine, die Ihnen passen.\n\nFür Rückfragen stehe ich Ihnen jederzeit gern zur Verfügung.\n\nMit freundlichen Grüßen\nMaria Schuster\nKundensupport, Datenwerk Solutions GmbH"
+      "modelAnswer": "Betreff: Ihre Probleme mit FahrPlan Online\n\nSehr geehrter Herr Aksoy,\n\nvielen Dank für Ihre Nachricht. Es tut uns sehr leid, dass FahrPlan Online seit dem Update nicht richtig funktioniert. Ebenso entschuldige ich mich dafür, dass Sie trotz Ihrer Anrufe keinen Rückruf bekommen haben.\n\nWir haben die Ursache inzwischen gefunden: Im letzten Update gibt es einen Fehler, der den Kalender und die SMS-Erinnerungen betrifft. Unsere Entwickler arbeiten bereits daran und werden den Fehler bis zum 15. Mai korrigieren.\n\nIhren Wunsch nach einer Schulung vor Ort kann ich gut verstehen. Leider können wir diese Schulung nicht kostenlos anbieten, weil sie nicht zu Ihrem Vertrag gehört. Ein Schulungstermin in Ihrer Fahrschule kostet 290 Euro. Wenn Sie Interesse haben, melden Sie sich gern bei mir.\n\nWir bitten Sie noch einmal um Entschuldigung für die Unannehmlichkeiten.\n\nMit freundlichen Grüßen\n\nLukas Brandt\nKundensupport\nDatenwerk Solutions GmbH"
     }
   },
   "hoeren": {
@@ -1205,61 +1210,76 @@ window.DTB_TESTS.push({
     }
   },
   "hoerenSchreiben": {
-    "situation": "Sie arbeiten im Vertrieb der Datenwerk Solutions GmbH. Sie hören eine telefonische Mitteilung auf dem Anrufbeantworter. Informieren Sie Ihre Kollegin. Notieren Sie die Informationen.",
+    "situation": "Sie arbeiten bei einer Softwarefirma im Vertrieb. Sie hören eine telefonische Mitteilung. Informieren Sie Ihren Kollegen. Notieren Sie die Informationen.",
     "script": [
       {
-        "s": "Frau Reinholz",
-        "g": "f",
-        "t": "Guten Tag, hier spricht Monika Reinholz von der Firma Brandner Logistik in Kassel. Ich möchte gern zusätzliche Lizenzen für Ihre Lagersoftware „StockPilot“ bestellen."
+        "s": "Herr Kowalke",
+        "g": "m",
+        "t": "Guten Tag, Stefan Kowalke von der Steuerkanzlei Dahlke und Brendel in Erfurt. Kowalke, ich buchstabiere: K, O, W, A, L, K, E."
       },
       {
-        "s": "Frau Reinholz",
-        "g": "f",
-        "t": "Also, wir brauchen fünfzehn weitere Benutzerlizenzen, weil wir im Januar ein neues Lager eröffnen. Die Lizenzen sollten ab dem zweiten Januar freigeschaltet sein."
+        "s": "Herr Kowalke",
+        "g": "m",
+        "t": "Wir arbeiten ja schon mit Ihrem Programm DocuMax. Jetzt möchte ich gern zwölf weitere Lizenzen bestellen, weil im Februar neue Kolleginnen bei uns anfangen."
       },
       {
-        "s": "Frau Reinholz",
-        "g": "f",
-        "t": "Außerdem hätten wir gern für die neuen Kollegen eine Online-Schulung, am besten in der zweiten Januarwoche."
+        "s": "Herr Kowalke",
+        "g": "m",
+        "t": "Die Lizenzen brauchen wir dann ab dem ersten Februar. Ach so, und wir hätten gern auch das Zusatzmodul für die Lohnabrechnung, aber nur für drei Arbeitsplätze."
       },
       {
-        "s": "Frau Reinholz",
-        "g": "f",
-        "t": "Könnten Sie mir bitte die Bestellung schriftlich bestätigen und mir einen Schulungstermin vorschlagen? Sie erreichen mich unter null fünf sechs eins, vier sieben acht, zwei zwei null neun. Ich wiederhole: null fünf sechs eins, vier sieben acht, zwei zwei null neun. Vielen Dank und auf Wiederhören!"
+        "s": "Herr Kowalke",
+        "g": "m",
+        "t": "Bitte rufen Sie mich bis Donnerstag zurück und bestätigen Sie mir die Bestellung. Meine Nummer ist null drei sechs eins, fünf null, zwei acht, sieben drei. Ich wiederhole: null drei sechs eins, fünf null, zwei acht, sieben drei. Vielen Dank."
       }
     ],
     "task41": {
       "nr": 41,
       "answer": "b",
-      "explain": "Frau Reinholz sagt: „Ich möchte gern zusätzliche Lizenzen ... bestellen.“ Es geht also um eine Bestellung."
+      "explain": "Herr Kowalke sagt: „Jetzt möchte ich gern zwölf weitere Lizenzen bestellen.“ Er gibt also eine Bestellung auf, deshalb ist b richtig."
     },
     "note": {
-      "anrede": "Frau",
-      "name": "Reinholz",
-      "firma": "Brandner Logistik, Kassel",
-      "telefon": "0561 4782209",
+      "anrede": "Herr",
+      "name": "Kowalke",
+      "firma": "Steuerkanzlei Dahlke und Brendel, Erfurt",
+      "telefon": "0361 502873",
       "infos": [
-        "15 zusätzliche Benutzerlizenzen für StockPilot (neues Lager im Januar)",
-        "Lizenzen ab 2. Januar freischalten",
-        "Online-Schulung für neue Kollegen, am besten in der 2. Januarwoche"
+        "12 weitere Lizenzen für DocuMax",
+        "ab 1. Februar",
+        "Zusatzmodul Lohnabrechnung für 3 Arbeitsplätze"
       ],
-      "todo": "Bestellung schriftlich bestätigen und einen Schulungstermin vorschlagen."
+      "todo": "Bis Donnerstag zurückrufen und die Bestellung bestätigen."
     },
     "keywords": {
       "name": [
-        "reinholz"
+        "kowalke"
       ],
       "telefon": [
-        "4782209"
+        "502873"
       ],
       "infos": [
-        ["15", "benutzerlizenz", "zusätzlich"],
-        ["freischalt", "ab 2. januar", "ab dem 2"],
-        ["schulung", "januarwoche"]
+        [
+          "12 lizenzen",
+          "12 weitere",
+          "12 neue",
+          "zwölf"
+        ],
+        [
+          "1. februar",
+          "01.02",
+          "1. feb",
+          "anfang februar"
+        ],
+        [
+          "lohnabrechnung",
+          "zusatzmodul",
+          "3 arbeitsplätze",
+          "drei arbeitsplätze"
+        ]
       ],
       "todo": [
-        "bestätig",
-        "schulungstermin"
+        "rückruf",
+        "bestätig"
       ]
     }
   },
@@ -1445,78 +1465,104 @@ window.DTB_TESTS.push({
       ]
     },
     "teil3": {
-      "situation": "Sie arbeiten in der IT-Abteilung einer Softwarefirma. Am Montag fangen acht neue Kolleginnen und Kollegen an. Heute (Donnerstag) erfahren Sie, dass sich die Lieferung der neuen Laptops bis Mittwoch verspätet. Ihre Kollegin, die die Einführung organisiert, ist außerdem bis Ende nächster Woche krank.",
-      "task": "Überlegen Sie gemeinsam, wie Sie das Problem lösen können. Sprechen Sie darüber, was zu tun ist und wer was übernimmt.",
+      "situation": "Sie arbeiten im Support einer kleinen Softwarefirma, die ein Programm für Terminplanung und Abrechnung an Physiotherapiepraxen verkauft. Seit dem Update vor einer Woche stürzt das Programm bei vielen Kunden ab, wenn sie Rechnungen drucken wollen. Die Hotline ist ständig besetzt, und eine große Praxis mit vier Standorten will den Vertrag kündigen.",
+      "task": "Überlegen Sie gemeinsam, wie Sie auf die Beschwerden reagieren. Sprechen Sie über die Punkte unten und einigen Sie sich, wer was übernimmt.",
       "points": [
-        "Übergangslösung für die Geräte",
-        "Programm der ersten Tage anpassen",
-        "neue Kolleginnen und Kollegen und ihre Teams informieren",
-        "Vertretung für die Organisation der Einführung"
+        "Fehler: Was sofort tun?",
+        "Alle Kunden: Wie informieren?",
+        "Hotline: Wie entlasten?",
+        "Praxis mit vier Standorten: Wer meldet sich? Was anbieten?",
+        "Langfristig: Wie solche Fehler vermeiden?"
       ],
       "usefulPhrases": [
-        "Was hältst du davon, wenn wir ...?",
-        "Wir könnten doch ...",
-        "Das ist eine gute Idee, aber ...",
-        "Ich schlage vor, dass ...",
-        "Dann kümmere ich mich um ..., und du übernimmst ...",
-        "Bis wann schaffst du das?",
-        "Gut, dann machen wir das so."
+        "Ich finde, wir sollten zuerst ...",
+        "Das ist ein guter Punkt.",
+        "Hm, ich weiß nicht. ...",
+        "Da muss ich dir widersprechen: ...",
+        "Ich verstehe, was du meinst, aber ...",
+        "Das finde ich angemessen.",
+        "Also fassen wir zusammen: ..."
       ],
       "modelDialogue": [
         {
           "s": "A",
           "g": "f",
-          "t": "Hast du schon gehört? Die neuen Laptops kommen erst am Mittwoch. Und am Montag fangen acht Leute an."
+          "t": "Die Hotline hat heute schon wieder über achtzig Anrufe wegen des Rechnungsdrucks bekommen. Und jetzt will auch noch die Praxis Wendland mit ihren vier Standorten kündigen. Wir müssen dringend etwas tun."
         },
         {
           "s": "B",
           "g": "m",
-          "t": "Ja, das ist wirklich schlecht. Was machen wir jetzt? Wir haben doch noch ein paar alte Geräte im Lager, oder?"
+          "t": "Ja, das ist wirklich ernst. Ich finde, wir sollten zuerst das Update zurücknehmen. Die alte Version hat ohne Probleme funktioniert, und die Entwickler könnten sie bis morgen wieder bereitstellen."
         },
         {
           "s": "A",
           "g": "f",
-          "t": "Stimmt, ungefähr zehn Stück. Die sind zwar langsam, aber für die ersten zwei Tage reicht das. Wir müssten sie nur bis Freitag neu einrichten."
+          "t": "Hm, ich weiß nicht. Mit dem Update sind auch die neuen Datenschutzfunktionen gekommen. Mit der alten Version fehlen die wieder. Wäre eine schnelle Fehlerkorrektur nicht besser?"
         },
         {
           "s": "B",
           "g": "m",
-          "t": "Das kann ich übernehmen. Morgen Vormittag habe ich Zeit. Aber dann sollten wir auch das Programm ändern."
+          "t": "Das ist ein guter Punkt. Aber die Entwickler sagen, die Korrektur dauert noch mindestens drei Tage. So lange können die Praxen nicht ohne Rechnungen arbeiten."
         },
         {
           "s": "A",
           "g": "f",
-          "t": "Genau. Wir könnten am Montag und Dienstag mehr Einführungen machen, zum Beispiel die Sicherheitsschulung und das Kennenlernen der Teams. Die eigentliche Arbeit mit den Entwicklungsprogrammen beginnt dann erst am Mittwoch."
+          "t": "Dann brauchen wir eine Zwischenlösung. Man kann die Rechnungen doch als PDF speichern. Dabei stürzt das Programm nicht ab, und die Praxen können die Datei ganz normal drucken."
         },
         {
           "s": "B",
           "g": "m",
-          "t": "Gute Idee. Und wer informiert die Neuen? Ich finde, sie sollten das schon vorher wissen."
+          "t": "Stimmt, das funktioniert, ich habe es gestern getestet. Es ist etwas umständlich, aber besser als nichts. Wir sollten alle Kunden heute noch per E-Mail informieren, mit einer kurzen Anleitung."
         },
         {
           "s": "A",
           "g": "f",
-          "t": "Ich schreibe ihnen heute noch eine kurze Mail. Die Teamleitungen informiere ich auch, damit sie ihre Pläne anpassen können."
+          "t": "Einverstanden. Dann rufen bestimmt auch weniger Leute an. Trotzdem sollten wir die Hotline diese Woche verstärken. Vielleicht können zwei Leute aus dem Vertrieb helfen."
         },
         {
           "s": "B",
           "g": "m",
-          "t": "Prima. Bleibt noch die Frage, wer die Einführung organisiert, solange Sabine krank ist."
+          "t": "Da muss ich dir widersprechen. Die Leute aus dem Vertrieb kennen das Programm technisch zu wenig. Ich würde lieber einen Rückrufservice einrichten: Die Kunden hinterlassen ihre Nummer, und wir rufen innerhalb von zwei Stunden zurück."
         },
         {
           "s": "A",
           "g": "f",
-          "t": "Was hältst du davon, wenn wir Herrn Yilmaz aus der Personalabteilung fragen? Er hat letztes Jahr auch schon die Einführung gemacht."
+          "t": "Ich verstehe, was du meinst. Okay, das ist wahrscheinlich besser. Und die Praxis Wendland? Da reicht eine E-Mail nicht."
         },
         {
           "s": "B",
           "g": "m",
-          "t": "Das ist gut. Ich rufe ihn gleich an. Dann kümmere ich mich um ihn und die alten Laptops, und du um die Mails."
+          "t": "Nein, da sollte jemand persönlich anrufen, am besten unser Abteilungsleiter. Und wir müssen ihnen etwas anbieten. Was meinst du, eine Monatsgebühr kostenlos?"
         },
         {
           "s": "A",
           "g": "f",
-          "t": "Einverstanden. Morgen Mittag sprechen wir noch einmal kurz, ob alles geklappt hat."
+          "t": "Ja, das finde ich angemessen. Außerdem könnte einer von uns bei der Installation der Korrektur direkt helfen, per Fernwartung. Dann sehen sie, dass wir uns kümmern."
+        },
+        {
+          "s": "B",
+          "g": "m",
+          "t": "Das kann ich machen. Und für die Zukunft? So ein Fehler darf nicht noch einmal passieren."
+        },
+        {
+          "s": "A",
+          "g": "f",
+          "t": "Ich denke, neue Updates sollten zuerst bei ein paar Testkunden laufen, bevor alle sie bekommen. Zum Beispiel zwei Wochen lang bei fünf Praxen."
+        },
+        {
+          "s": "B",
+          "g": "m",
+          "t": "Gute Idee. Und wir im Support sollten vor jedem Update eine Liste mit den wichtigsten Änderungen bekommen, damit wir selbst testen können."
+        },
+        {
+          "s": "A",
+          "g": "f",
+          "t": "Prima. Also fassen wir zusammen: Ich schreibe heute die E-Mail mit der PDF-Anleitung an alle Kunden. Du richtest den Rückrufservice ein und hilfst der Praxis Wendland bei der Installation. Der Abteilungsleiter ruft dort an und bietet einen kostenlosen Monat an."
+        },
+        {
+          "s": "B",
+          "g": "m",
+          "t": "Und die Idee mit den Testkunden schlagen wir nächste Woche in der Teamsitzung vor. Dann los!"
         }
       ]
     }

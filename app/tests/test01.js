@@ -244,59 +244,55 @@ window.DTB_TESTS.push({
       }
     },
     "teil4": {
-      "situation": "Sie arbeiten im Lager der Kranich Distribution GmbH. Sie waren bei der letzten Abteilungsbesprechung nicht da und lesen das Protokoll. Welche Antwort (a, b oder c) passt am besten?",
+      "situation": "Sie arbeiten im Lager einer Spedition. Sie waren bei der letzten Abteilungsbesprechung nicht da und lesen jetzt das Protokoll. Welche Lösung (a, b oder c) passt am besten?",
       "doc": {
         "title": "Protokoll der Abteilungsbesprechung Lager und Versand",
         "meta": [
           [
             "Datum",
-            "Dienstag, 14. Oktober"
-          ],
-          [
-            "Zeit",
-            "13:30-14:45 Uhr"
+            "6. Oktober, 13:30-15:00 Uhr"
           ],
           [
             "Ort",
             "Besprechungsraum Halle 2"
           ],
           [
-            "Leitung",
-            "Frank Albers (Lagerleiter)"
+            "Protokoll",
+            "DK"
           ],
           [
             "Anwesend",
-            "Derya Yilmaz, Katrin Brandt, Sven Lehmann, Robert Nowak, Tanja Fischer (Betriebsrat)"
+            "Frank Hollmann (FH, Lagerleitung), Daniela Krüger (DK, Teamleitung Wareneingang), Murat Yıldız (MY, Teamleitung Kommissionierung), Petra Albers (PA, Teamleitung Versand), Jens Wiechert (JW, Fachkraft für Arbeitssicherheit), Sabine Ortmann (SO, IT / Lagerverwaltungssystem), Tomasz Nowicki (TN, Betriebsrat)"
           ],
           [
             "Entschuldigt",
-            "Marek Kowalski"
-          ],
-          [
-            "Protokoll",
-            "Katrin Brandt"
+            "Lena Bauer (LB, Controlling)"
           ]
         ],
         "sections": [
           {
-            "heading": "TOP 1: Begrüßung und Rückblick",
-            "text": "Herr Albers begrüßt die Anwesenden. Das Protokoll der letzten Sitzung wird ohne Änderungen genehmigt. Herr Albers berichtet, dass die Fehlerquote bei der Kommissionierung im September von 0,9 auf 0,4 Prozent gesunken ist. Er dankt dem Team außerdem für die gute Zusammenarbeit beim Umzug des Kleinteilelagers, der im August abgeschlossen wurde. Die Zahl der Reklamationen von Kunden ist im gleichen Zeitraum ebenfalls leicht zurückgegangen."
+            "heading": "TOP 1: Begrüßung und Genehmigung des letzten Protokolls",
+            "text": "FH begrüßt die Anwesenden. Das Protokoll vom 8. September wird ohne Änderungen genehmigt. Da JW die Sitzung um 14:15 Uhr verlassen muss, wird TOP 5 vorgezogen und direkt nach TOP 1 besprochen."
           },
           {
-            "heading": "TOP 2: Vorbereitung auf das Weihnachtsgeschäft",
-            "text": "Ab dem 10. November rechnet die Firma mit fast doppelt so vielen Bestellungen wie sonst. Deshalb gibt es in dieser Zeit eine zusätzliche Spätschicht von 14 bis 22 Uhr, auch samstags. Über eine Zeitarbeitsfirma kommen acht Aushilfen. Sie werden nur in der Kommissionierung und im Versand eingesetzt, nicht im Wareneingang. Frau Yilmaz organisiert ihre Einarbeitung. Jede Aushilfe bekommt für die ersten zwei Tage eine feste Ansprechperson aus dem Stammteam, die sie bei der Arbeit begleitet. Frau Fischer weist darauf hin, dass die Samstagsschichten für das Stammpersonal freiwillig sind. Eine Liste für Freiwillige hängt ab Montag im Pausenraum aus."
+            "heading": "TOP 2: Zeitfenster für Anlieferungen",
+            "text": "DK berichtet, dass sich die Lkw morgens zwischen 6 und 8 Uhr vor den Rampen stauen. Die Fahrer warten teilweise über eine Stunde, und mehrere Spediteure haben sich bereits beschwert. Ab dem 1. November müssen alle Lieferanten ihre Anlieferung vorher über ein Online-Portal anmelden und ein Zeitfenster von 30 Minuten buchen. Lkw ohne Buchung werden nur abgefertigt, wenn gerade eine Rampe frei ist. SO richtet das Portal bis zum 20. Oktober ein. DK informiert die Lieferanten schriftlich über die neue Regelung. Rampe 4 bleibt weiterhin für Expresslieferungen reserviert."
           },
           {
-            "heading": "TOP 3: Neue Handscanner",
-            "text": "Die alten Handscanner werden ab Ende Oktober schrittweise ersetzt. Die neuen Geräte haben einen größeren Bildschirm und zeigen den Lagerplatz farbig an. Herr Nowak schlägt vor, die Umstellung erst im Januar zu machen, damit das Team im Weihnachtsgeschäft nicht zusätzlich belastet wird. Die Mehrheit ist aber dafür, die Geräte noch vorher einzuführen, weil die Akkus der alten Scanner oft keine ganze Schicht mehr halten. Jede Schicht erhält eine Schulung von 30 Minuten. Herr Lehmann verschickt die Termine bis Freitag per E-Mail. Die alten Geräte werden danach von der IT abgeholt. Bis dahin sollen sie wie bisher in den Ladestationen bleiben."
+            "heading": "TOP 3: Testphase Pick-by-Voice",
+            "text": "MY stellt die Ergebnisse der Testphase vor. Seit August arbeiten sechs Kommissionierer in Gang A mit Headset und Sprachsteuerung statt mit Handscanner. Die Fehlerquote ist um etwa 40 Prozent gesunken, die Leistung pro Stunde ist aber nur leicht gestiegen. Einige Beschäftigte klagen über Druckstellen an den Ohren und über Probleme mit der Spracherkennung, wenn es in der Halle laut ist. TN weist darauf hin, dass eine Einführung im ganzen Lager mitbestimmungspflichtig ist. Beschluss: Die Testphase wird bis Ende Januar verlängert und auf Gang B ausgeweitet. Über die Einführung im gesamten Lager wird erst danach entschieden. MY bestellt zum Vergleich leichtere Headsets eines anderen Herstellers."
           },
           {
-            "heading": "TOP 4: Arbeitssicherheit",
-            "text": "Im September gab es zwei Beinahe-Unfälle an der Laderampe 4, weil Fußgänger den markierten Weg nicht benutzt haben. Ab sofort ist der Bereich vor den Rampen während der Beladung für Fußgänger gesperrt. Die Haustechnik montiert bis zum 20. Oktober eine feste Absperrung. Herr Albers bittet alle, Beinahe-Unfälle künftig sofort der Schichtleitung zu melden, auch wenn niemand verletzt wurde. Außerdem findet im November eine Sicherheitsunterweisung für alle Staplerfahrerinnen und Staplerfahrer statt. Den genauen Termin gibt Herr Albers noch bekannt."
+            "heading": "TOP 4: Jahresinventur",
+            "text": "PA erläutert den Ablauf der Inventur am 30. und 31. Dezember. Anders als im Vorjahr wird nicht mehr das ganze Lager an zwei Tagen gezählt. Schnell drehende Artikel werden ab sofort laufend im Rahmen einer permanenten Inventur erfasst, sodass am Jahresende nur noch etwa ein Drittel der Lagerplätze gezählt werden muss. Für die Zählung werden trotzdem 14 Personen benötigt. Freiwillige tragen sich bis zum 15. November in die Liste bei PA ein. Für die Stunden an diesen Tagen wird ein Zuschlag von 25 Prozent gezahlt. Ob auch Beschäftigte aus der Zeitarbeit mitzählen dürfen, klärt LB mit der Geschäftsführung. Der Punkt wird auf die nächste Sitzung vertagt."
           },
           {
-            "heading": "TOP 5: Verschiedenes",
-            "text": "Frau Fischer informiert über die Betriebsversammlung am 6. November um 10 Uhr in der Kantine. Die Teilnahme gilt als Arbeitszeit. Für die Kolleginnen und Kollegen der Nachtschicht wird die Versammlung aufgezeichnet. Der Getränkeautomat im Pausenraum ist repariert. Herr Nowak fragt, ob der Parkplatz hinter Halle 3 im Winter besser beleuchtet werden kann. Herr Albers klärt das mit der Haustechnik. Die nächste Abteilungsbesprechung findet am 11. November statt."
+            "heading": "TOP 5: Praktische Prüfung für Staplerfahrer",
+            "text": "JW berichtet, dass es im letzten Quartal drei kleinere Unfälle mit Gabelstaplern gab, zum Glück ohne Verletzte. Die jährliche Unterweisung für Staplerfahrer besteht deshalb in diesem Jahr nicht nur aus Theorie, sondern auch aus einer Fahrprüfung auf dem Übungsplatz hinter Halle 3. Alle Fahrerinnen und Fahrer müssen bis zum 15. Dezember daran teilnehmen. Wer die Prüfung nicht besteht, darf bis zu einer Nachschulung keinen Stapler mehr fahren. JW erstellt einen Terminplan und hängt ihn am Schwarzen Brett aus. Die Teilnahme gilt als Arbeitszeit."
+          },
+          {
+            "heading": "TOP 6: Sonstiges",
+            "text": "SO teilt mit, dass das Lagerverwaltungssystem am 25. Oktober von 6 bis 12 Uhr wegen eines Updates nicht zur Verfügung steht. In dieser Zeit wird Ware angenommen, aber nicht eingelagert. TN erinnert daran, dass im März die Betriebsratswahl stattfindet und noch Kandidatinnen und Kandidaten gesucht werden. FH bedankt sich bei allen Teams für den großen Einsatz während der vielen Krankheitsfälle im September. Die nächste Besprechung findet am 3. November statt."
           }
         ]
       },
@@ -304,124 +300,124 @@ window.DTB_TESTS.push({
         {
           "nr": 14,
           "type": "mc",
-          "text": "Im ersten Tagesordnungspunkt wird berichtet, dass",
+          "text": "Ab November ...",
           "options": {
-            "a": "beim Kommissionieren weniger Fehler passieren als früher.",
-            "b": "das Kleinteilelager bald umziehen soll.",
-            "c": "das letzte Protokoll noch geändert werden muss."
+            "a": "werden Lkw ohne Termin grundsätzlich nicht mehr abgefertigt.",
+            "b": "richtet Frau Krüger ein Online-Portal für die Spediteure ein.",
+            "c": "müssen Lieferanten ihre Ankunft im Voraus reservieren."
           },
-          "answer": "a",
-          "explain": "Im Protokoll steht: Die Fehlerquote bei der Kommissionierung ist von 0,9 auf 0,4 Prozent gesunken. Der Umzug ist schon abgeschlossen, das Protokoll wurde ohne Änderungen genehmigt."
+          "answer": "c",
+          "explain": "Unter TOP 2 steht: „Ab dem 1. November müssen alle Lieferanten ihre Anlieferung vorher ... anmelden und ein Zeitfenster ... buchen.“ Lkw ohne Buchung werden abgefertigt, wenn eine Rampe frei ist, und das Portal richtet SO ein. Deshalb ist c richtig."
         },
         {
           "nr": 15,
           "type": "mc",
-          "text": "Während des Weihnachtsgeschäfts",
+          "text": "Herr Yıldız ...",
           "options": {
-            "a": "werden die Aushilfen von Kollegen aus dem Stammteam begleitet.",
-            "b": "müssen alle Mitarbeitenden auch samstags arbeiten.",
-            "c": "arbeitet Frau Yilmaz in der zusätzlichen Spätschicht."
+            "a": "möchte andere Kopfhörer ausprobieren lassen.",
+            "b": "hat die Einführung von Pick-by-Voice im ganzen Lager beschlossen.",
+            "c": "berichtet, dass die Leistung pro Stunde deutlich gestiegen ist."
           },
           "answer": "a",
-          "explain": "Im Protokoll steht: Jede Aushilfe bekommt für die ersten zwei Tage eine feste Ansprechperson aus dem Stammteam. Samstagsschichten sind für das Stammpersonal freiwillig."
+          "explain": "Herr Yıldız ist laut Teilnehmerliste MY. Unter TOP 3 steht: „MY bestellt zum Vergleich leichtere Headsets eines anderen Herstellers.“ Über die Einführung im ganzen Lager wird erst später entschieden. Deshalb ist a richtig."
         },
         {
           "nr": 16,
           "type": "mc",
-          "text": "Die neuen Handscanner",
+          "text": "Bei der Inventur zum Jahresende ...",
           "options": {
-            "a": "werden in einer einstündigen Schulung vorgestellt.",
-            "b": "werden erst im Januar eingeführt.",
-            "c": "kommen vor allem wegen der Akkuprobleme so früh."
+            "a": "wird wie im letzten Jahr der gesamte Bestand gezählt.",
+            "b": "muss man nur noch einen Teil der Plätze im Lager prüfen.",
+            "c": "helfen auch Beschäftigte aus der Zeitarbeit beim Zählen."
           },
-          "answer": "c",
-          "explain": "Im Protokoll steht: Die Mehrheit will die Geräte vorher einführen, weil die Akkus der alten Scanner oft keine ganze Schicht mehr halten. Januar war nur der Vorschlag von Herrn Nowak, die Schulung dauert 30 Minuten."
+          "answer": "b",
+          "explain": "Unter TOP 4 steht: „... sodass am Jahresende nur noch etwa ein Drittel der Lagerplätze gezählt werden muss.“ Die Frage zur Zeitarbeit ist vertagt. Deshalb ist b richtig."
         },
         {
           "nr": 17,
           "type": "mc",
-          "text": "Zur Arbeitssicherheit wurde beschlossen, dass",
+          "text": "Die Staplerfahrerinnen und Staplerfahrer ...",
           "options": {
-            "a": "Fußgänger den Bereich vor den Rampen beim Beladen nicht betreten dürfen.",
-            "b": "nur Unfälle mit Verletzten gemeldet werden müssen.",
-            "c": "die Haustechnik die Beinahe-Unfälle untersucht."
+            "a": "bekommen in diesem Jahr nur eine theoretische Unterweisung.",
+            "b": "machen die Prüfung in ihrer Freizeit.",
+            "c": "müssen bis Mitte Dezember zeigen, dass sie sicher fahren können."
           },
-          "answer": "a",
-          "explain": "Im Protokoll steht: Ab sofort ist der Bereich vor den Rampen während der Beladung für Fußgänger gesperrt. Die Haustechnik montiert nur die Absperrung, und auch Beinahe-Unfälle sollen gemeldet werden."
+          "answer": "c",
+          "explain": "Unter TOP 5 steht, dass es in diesem Jahr eine Fahrprüfung gibt und alle „bis zum 15. Dezember daran teilnehmen“ müssen. Die Teilnahme gilt als Arbeitszeit. Deshalb ist c richtig."
         },
         {
           "nr": 18,
           "type": "mc",
-          "text": "Die Betriebsversammlung",
+          "text": "Frau Ortmann ...",
           "options": {
-            "a": "wird als Arbeitszeit gerechnet.",
-            "b": "ist nur für die Nachtschicht gedacht.",
-            "c": "findet nach Feierabend statt."
+            "a": "weist auf eine geplante Pause bei der Lagersoftware hin.",
+            "b": "sucht noch Kandidaten für die Betriebsratswahl.",
+            "c": "lässt am 25. Oktober keine Ware annehmen."
           },
           "answer": "a",
-          "explain": "Im Protokoll steht: Die Teilnahme gilt als Arbeitszeit. Sie beginnt um 10 Uhr, und für die Nachtschicht wird sie nur aufgezeichnet."
+          "explain": "Frau Ortmann ist laut Teilnehmerliste SO. Unter TOP 6 steht: „SO teilt mit, dass das Lagerverwaltungssystem am 25. Oktober ... nicht zur Verfügung steht.“ Ware wird an diesem Tag trotzdem angenommen. Deshalb ist a richtig."
         }
       ]
     }
   },
   "lesenSchreiben": {
-    "situation": "Sie arbeiten im Kundenservice der Weserhafen Logistik GmbH in Bremen. Ihre Teamleiterin leitet Ihnen diese E-Mail weiter und bittet Sie zu antworten.",
+    "situation": "Sie arbeiten im Kundenservice der Weserhafen Logistik GmbH in Bremen. Ihre Teamleiterin leitet Ihnen eine Beschwerde weiter und bittet Sie, der Kundin zu antworten.",
     "forward": {
-      "from": "Sandra Kühn (Leitung Kundenservice)",
-      "subject": "FW: Anfrage Lagerfläche für Saisonware",
-      "body": "Hallo,\n\nbitte antworten Sie Herrn Petersen heute noch. Folgende Punkte sind wichtig:\n- Bestätigen Sie, dass wir vom 1. Februar bis Ende April 120 Palettenstellplätze in einer trockenen Halle frei haben.\n- Eine Anlieferung am Samstag ist leider nicht möglich. Schlagen Sie Freitag, den 30. Januar, oder Montag, den 2. Februar, vor.\n- Zur Auslieferung an seine Kunden: Wir schicken ihm dazu bis Ende der Woche ein eigenes Angebot.\n- Laden Sie ihn zu einer Besichtigung ein und bieten Sie einen Termin nächste Woche an.\n\nDanke!\nSandra Kühn"
+      "from": "Sandra Kühn (Teamleitung Kundenservice)",
+      "subject": "FW: Fehlerhafte Lieferungen an unsere Onlinekunden im Dezember",
+      "body": "Hallo,\n\nFrau Tegeler hat leider recht, bitte entschuldigen Sie sich bei ihr. Erklären Sie ihr, dass wir wegen einer Grippewelle mit vielen neuen Aushilfen arbeiten mussten und dass ab sofort jedes Paket vor dem Versand ein zweites Mal kontrolliert wird. Die richtigen Artikel gehen bis zum 12. Dezember an alle betroffenen Kunden, die Kosten dafür übernehmen wir. Als Ausgleich bieten Sie ihr bitte 20 % Rabatt auf die Lagerkosten für Dezember an.\n\nDanke!\nSandra Kühn"
     },
     "original": {
-      "from": "Lars Petersen, Gartenwelt Petersen KG",
+      "from": "Miriam Tegeler, Teehaus Tegeler GmbH",
       "to": "Sandra Kühn, Weserhafen Logistik GmbH",
-      "subject": "Anfrage: Lagerfläche für Saisonware von Februar bis April",
-      "body": "Sehr geehrte Frau Kühn,\n\nwir sind ein Großhändler für Gartenmöbel und Pflanzgefäße mit Sitz in Lüneburg. Jedes Jahr im Frühjahr wird unser eigenes Lager zu klein, weil wir die Ware für die Gartensaison schon im Februar von unseren Herstellern bekommen. Bisher haben wir dafür mit einem anderen Dienstleister zusammengearbeitet. Leider hat dieser sein Lager in Winsen inzwischen geschlossen.\n\nEin Geschäftspartner hat uns Ihre Firma empfohlen. Deshalb möchte ich anfragen, ob Sie für die Zeit vom 1. Februar bis Ende April etwa 120 Palettenstellplätze für uns hätten. Die Ware ist nicht empfindlich, muss aber trocken gelagert werden. Die erste Lieferung kommt von einem Hersteller aus Polen. Laut Spedition könnte der Lkw am Samstag, dem 31. Januar, bei Ihnen ankommen.\n\nAußerdem interessiert uns, ob Sie auch die Auslieferung an unsere Kunden übernehmen können. Das sind vor allem Gartencenter in Norddeutschland.\n\nBevor wir einen Vertrag abschließen, würde ich mir Ihr Lager gern einmal ansehen. Wäre das in den nächsten zwei Wochen möglich?\n\nIch freue mich auf Ihre Antwort.\n\nMit freundlichen Grüßen\nLars Petersen\nEinkauf und Logistik\nGartenwelt Petersen KG"
+      "subject": "Fehlerhafte Lieferungen an unsere Onlinekunden im Dezember",
+      "body": "Sehr geehrte Frau Kühn,\n\nseit zwei Jahren lagern Sie unsere Ware und verschicken die Bestellungen aus unserem Onlineshop. Bisher waren wir damit sehr zufrieden. In den letzten zwei Wochen gab es aber leider große Probleme.\n\nViele Pakete haben Ihr Lager erst drei oder vier Tage nach der Bestellung verlassen, obwohl wir einen Versand innerhalb von 24 Stunden vereinbart haben. Außerdem haben mindestens 30 Kunden falsche Ware bekommen, zum Beispiel grünen statt schwarzen Tee. Einige Kunden haben uns deshalb im Internet schlecht bewertet, und das mitten im Weihnachtsgeschäft.\n\nIch erwarte, dass Sie die richtigen Artikel sofort an die betroffenen Kunden schicken, und zwar auf Ihre Kosten. Außerdem möchte ich wissen, wie Sie solche Fehler in Zukunft vermeiden wollen.\n\nMit freundlichen Grüßen\nMiriam Tegeler\nGeschäftsführerin\nTeehaus Tegeler GmbH"
     },
     "tasks": [
       {
         "nr": 19,
         "type": "mc",
-        "text": "Warum braucht die Gartenwelt Petersen KG zusätzlichen Lagerplatz?",
+        "text": "Frau Tegeler beschwert sich darüber, dass …",
         "options": {
-          "a": "Ihr eigenes Lager in Winsen wurde geschlossen.",
-          "b": "Im Frühjahr reicht ihr eigenes Lager für die Saisonware nicht aus.",
-          "c": "Sie hat einen neuen Lieferanten in Polen gefunden."
+          "a": "ihr Onlineshop vor Weihnachten zu wenige Bestellungen bekommt.",
+          "b": "Kunden ihre Ware verspätet oder nicht wie bestellt erhalten.",
+          "c": "der Versand innerhalb von 24 Stunden zu teuer ist."
         },
         "answer": "b",
-        "explain": "In der E-Mail steht: Jedes Jahr im Frühjahr wird unser eigenes Lager zu klein. Das Lager in Winsen gehörte dem früheren Dienstleister."
+        "explain": "Frau Tegeler schreibt, dass viele Pakete erst nach drei oder vier Tagen das Lager verlassen haben und dass Kunden falsche Ware bekommen haben. Deshalb ist b richtig."
       },
       {
         "nr": 20,
         "type": "mc",
-        "text": "Was möchte Herr Petersen außerdem wissen?",
+        "text": "Frau Tegeler verlangt, dass …",
         "options": {
-          "a": "Wie viel ein Palettenstellplatz pro Monat kostet.",
-          "b": "Ob die Firma die Ware auch zu seinen Kunden bringen kann.",
-          "c": "Ob die Ware in einer gekühlten Halle gelagert werden kann."
+          "a": "die Firma die schlechten Bewertungen im Internet löscht.",
+          "b": "der Logistikdienstleister die Nachlieferung bezahlt.",
+          "c": "ihr ein Rabatt auf die Lagerkosten gegeben wird."
         },
         "answer": "b",
-        "explain": "Herr Petersen fragt, ob die Firma auch die Auslieferung an seine Kunden übernehmen kann. Nach dem Preis fragt er nicht, und die Ware muss nur trocken gelagert werden."
+        "explain": "Sie schreibt: „Ich erwarte, dass Sie die richtigen Artikel sofort … schicken, und zwar auf Ihre Kosten.“ Den Rabatt bietet erst die Teamleiterin in ihrer Notiz an."
       }
     ],
     "writing": {
       "nr": 21,
-      "task": "Schreiben Sie eine E-Mail an Herrn Petersen. Setzen Sie alle Punkte Ihrer Teamleiterin um. Achten Sie auf angemessene Sprache (Anrede, Höflichkeit, formelle Sprache).",
+      "task": "Schreiben Sie eine E-Mail an Frau Tegeler. Setzen Sie alle Punkte Ihrer Teamleiterin um. Achten Sie auf angemessene Sprache (Anrede, Höflichkeit, formelle Sprache).",
       "points": [
-        "120 Palettenstellplätze vom 1. Februar bis Ende April in einer trockenen Halle bestätigen",
-        "Anlieferung am Samstag nicht möglich: Freitag, 30. Januar, oder Montag, 2. Februar, vorschlagen",
-        "Auslieferung an die Kunden: eigenes Angebot bis Ende der Woche ankündigen",
-        "zu einer Besichtigung einladen und einen Termin nächste Woche anbieten"
+        "sich bei Frau Tegeler entschuldigen",
+        "Grund erklären: viele neue Aushilfen wegen einer Grippewelle; ab sofort zweite Kontrolle jedes Pakets",
+        "richtige Artikel bis 12. Dezember an alle betroffenen Kunden, Kosten trägt die Firma",
+        "20 % Rabatt auf die Lagerkosten für Dezember anbieten"
       ],
       "checklist": [
         "Betreff und passende Anrede",
-        "Dank für die Anfrage",
-        "Bestätigung der Stellplätze und des Zeitraums",
-        "Anlieferung: Samstag nicht möglich, zwei Alternativen",
-        "Hinweis auf das Angebot für die Auslieferung",
-        "Einladung zur Besichtigung mit konkretem Termin",
+        "Entschuldigung für die Fehler",
+        "Grund (Aushilfen wegen Grippewelle) und neue doppelte Kontrolle",
+        "Nachlieferung bis 12. Dezember auf Kosten der Firma",
+        "20 % Rabatt auf die Lagerkosten für Dezember",
+        "Nur die Punkte der Teamleitung umsetzen, nichts dazu erfinden (zum Beispiel keinen Rabatt, wenn er nicht genannt ist)",
         "Grußformel"
       ],
-      "modelAnswer": "Betreff: Ihre Anfrage zu Lagerfläche für Saisonware\n\nSehr geehrter Herr Petersen,\n\nvielen Dank für Ihre Anfrage und Ihr Interesse an unserer Firma. Gern bestätige ich Ihnen, dass wir vom 1. Februar bis Ende April 120 Palettenstellplätze für Sie reservieren können. Ihre Ware wird in einer trockenen Halle gelagert, sodass sie gut geschützt ist.\n\nLeider können wir am Samstag keine Lieferungen annehmen, weil unser Wareneingang am Wochenende geschlossen ist. Wäre es möglich, dass der Lkw am Freitag, dem 30. Januar, oder am Montag, dem 2. Februar, kommt? Bitte teilen Sie mir mit, welcher Termin für Ihre Spedition besser passt.\n\nSie haben außerdem nach der Auslieferung an Ihre Kunden gefragt. Diesen Service bieten wir gern an. Dazu schicken wir Ihnen bis Ende dieser Woche ein eigenes Angebot.\n\nSehr gern können Sie sich unser Lager vor Vertragsabschluss ansehen. Ich schlage Ihnen Mittwoch nächster Woche um 10 Uhr vor. Falls Ihnen dieser Termin nicht passt, finden wir sicher einen anderen Tag.\n\nFür Rückfragen stehe ich Ihnen gern zur Verfügung.\n\nMit freundlichen Grüßen\n\nAnna Berger\nKundenservice\nWeserhafen Logistik GmbH"
+      "modelAnswer": "Betreff: Ihre Beschwerde über fehlerhafte Lieferungen im Dezember\n\nSehr geehrte Frau Tegeler,\n\nvielen Dank für Ihre E-Mail. Es tut uns sehr leid, dass Ihre Kunden ihre Bestellungen zu spät oder mit falschen Artikeln erhalten haben. Dafür möchte ich mich bei Ihnen entschuldigen.\n\nDer Grund für die Fehler war eine Grippewelle in unserem Team. Wir mussten deshalb mit vielen neuen Aushilfen arbeiten, die unsere Abläufe noch nicht gut kannten. Ab sofort wird jedes Paket vor dem Versand ein zweites Mal kontrolliert. So können wir solche Fehler in Zukunft vermeiden.\n\nDie richtigen Artikel schicken wir bis zum 12. Dezember an alle betroffenen Kunden. Die Kosten dafür übernehmen selbstverständlich wir.\n\nAls Ausgleich für den Ärger bieten wir Ihnen 20 % Rabatt auf die Lagerkosten für Dezember an.\n\nWir hoffen, dass wir Ihr Vertrauen zurückgewinnen können, und freuen uns auf die weitere Zusammenarbeit.\n\nMit freundlichen Grüßen\n\nAnna Berger\nKundenservice\nWeserhafen Logistik GmbH"
     }
   },
   "hoeren": {
@@ -1167,56 +1163,79 @@ window.DTB_TESTS.push({
     }
   },
   "hoerenSchreiben": {
-    "situation": "Sie arbeiten im Versand der Weserhafen Logistik GmbH. Sie hören eine Nachricht auf dem Anrufbeantworter. Ihre Kollegin, Frau Kühn, soll sich darum kümmern. Notieren Sie die Informationen für sie.",
+    "situation": "Sie arbeiten im Kundenservice einer Spedition. Sie hören eine telefonische Mitteilung. Informieren Sie Ihre Kollegin. Notieren Sie die Informationen.",
     "script": [
       {
-        "s": "Frau Hollmann",
-        "g": "f",
-        "t": "Guten Tag, hier spricht Ilka Hollmann von der Firma Feldmann Bürobedarf in Hannover. Ich rufe wegen Ihrer Lieferung von heute Morgen an, und ich bin ehrlich gesagt sehr verärgert."
+        "s": "Herr Wenzke",
+        "g": "m",
+        "t": "Ja, guten Tag, hier ist Tobias Wenzke von Rautenberg Baustoffe in Hildesheim. Wenzke, ich buchstabiere: W, E, N, Z, K, E."
       },
       {
-        "s": "Frau Hollmann",
-        "g": "f",
-        "t": "Wir hatten zwölf Paletten Kopierpapier bestellt, angekommen sind aber nur zehn. Außerdem war eine Palette nass, ungefähr zwanzig Kartons sind kaputt. Ich habe Fotos davon gemacht."
+        "s": "Herr Wenzke",
+        "g": "m",
+        "t": "Ich rufe an, weil ich mit Ihrer letzten Auslieferung gar nicht zufrieden bin. Die Ware für unsere Filiale in Celle sollte am Montag ankommen. Gekommen ist sie aber erst am Mittwoch, also zwei Tage zu spät."
       },
       {
-        "s": "Frau Hollmann",
-        "g": "f",
-        "t": "Bitte rufen Sie mich bis morgen Mittag zurück und sagen Sie mir, wann die zwei fehlenden Paletten kommen. Meine Nummer ist null fünf eins eins, vier sieben, drei acht, neun zwei. Ich wiederhole: null fünf eins eins, vier sieben, drei acht, neun zwei. Vielen Dank, auf Wiederhören."
+        "s": "Herr Wenzke",
+        "g": "m",
+        "t": "Und dann waren von den vierzig Kartons Fliesen sechs, nein, sogar sieben kaputt. Die Fliesen sind zerbrochen, die können wir so nicht verkaufen."
+      },
+      {
+        "s": "Herr Wenzke",
+        "g": "m",
+        "t": "Dafür erwarte ich natürlich eine Gutschrift."
+      },
+      {
+        "s": "Herr Wenzke",
+        "g": "m",
+        "t": "Bitte rufen Sie mich bis morgen um zehn Uhr zurück. Meine Nummer ist null fünf eins zwei eins, drei vier, neun null, sechs eins. Ich wiederhole: null fünf eins zwei eins, drei vier, neun null, sechs eins. Danke."
       }
     ],
     "task41": {
       "nr": 41,
       "answer": "c",
-      "explain": "Frau Hollmann ist verärgert: Es fehlen zwei Paletten, und eine Palette ist nass. Sie beschwert sich über die Lieferung."
+      "explain": "Herr Wenzke ist „gar nicht zufrieden“: Die Lieferung kam zu spät, und sieben Kartons waren kaputt. Er beschwert sich, deshalb ist c richtig."
     },
     "note": {
-      "anrede": "Frau",
-      "name": "Hollmann",
-      "firma": "Feldmann Bürobedarf, Hannover",
-      "telefon": "0511 473892",
+      "anrede": "Herr",
+      "name": "Wenzke",
+      "firma": "Rautenberg Baustoffe, Hildesheim",
+      "telefon": "05121 349061",
       "infos": [
-        "12 Paletten Kopierpapier bestellt, nur 10 geliefert",
-        "1 Palette nass, ca. 20 Kartons kaputt",
-        "Fotos vorhanden"
+        "Lieferung für die Filiale Celle 2 Tage zu spät (Mittwoch statt Montag)",
+        "7 von 40 Kartons Fliesen zerbrochen",
+        "erwartet eine Gutschrift"
       ],
-      "todo": "Bis morgen Mittag zurückrufen und sagen, wann die 2 fehlenden Paletten kommen."
+      "todo": "Bis morgen 10 Uhr zurückrufen."
     },
     "keywords": {
       "name": [
-        "hollmann"
+        "wenzke"
       ],
       "telefon": [
-        "473892"
+        "349061"
       ],
       "infos": [
-        ["kopierpapier", "10", "12"],
-        ["nass", "20", "kaputt"],
-        ["foto"]
+        [
+          "celle",
+          "2 tage",
+          "zwei tage",
+          "zu spät"
+        ],
+        [
+          "7 von 40",
+          "7 kartons",
+          "sieben kartons",
+          "zerbrochen",
+          "kaputt"
+        ],
+        [
+          "gutschrift"
+        ]
       ],
       "todo": [
         "rückruf",
-        "mittag"
+        "10 uhr"
       ]
     }
   },
@@ -1401,83 +1420,108 @@ window.DTB_TESTS.push({
       ]
     },
     "teil3": {
-      "situation": "Sie arbeiten im Lager eines Onlinehändlers. Morgen früh kommt eine große Lieferung mit 30 Paletten. Zwei Kollegen aus Ihrer Schicht sind krank, und einer der beiden Gabelstapler ist in der Werkstatt.",
-      "task": "Überlegen Sie gemeinsam, wie Sie die Lieferung trotzdem schaffen. Sprechen Sie darüber, was zu tun ist und wer was übernimmt.",
+      "situation": "Sie arbeiten im Lager eines Logistikdienstleisters. Ihr Betrieb verpackt und verschickt die Bestellungen des Onlineshops Tonwerk, der Geschirr und Blumentöpfe aus Keramik verkauft. Seit drei Wochen kommen viele Pakete mit zerbrochener Ware bei den Kunden an. Heute hat sich der Shop schriftlich beschwert und droht, den Vertrag zum Monatsende zu kündigen.",
+      "task": "Überlegen Sie gemeinsam, was Sie tun können. Sprechen Sie über die Punkte unten und einigen Sie sich auf eine Lösung.",
       "points": [
-        "Wer kann zusätzlich arbeiten oder aushelfen?",
-        "Ersatz für den Gabelstapler",
-        "Welche Arbeiten können warten?",
-        "Wer informiert Schichtleitung und Spedition?"
+        "Ursache: Woran könnte es liegen?",
+        "Kunde Tonwerk: Wie reagieren? Wer meldet sich?",
+        "Entschädigung: Was anbieten?",
+        "Langfristig: Wie Schäden in Zukunft vermeiden?"
       ],
       "usefulPhrases": [
-        "Was hältst du davon, wenn wir ...?",
-        "Ich schlage vor, dass ...",
-        "Das ist eine gute Idee, aber ...",
-        "Wäre es nicht besser, wenn ...?",
-        "Dann übernehme ich ..., und du kümmerst dich um ...",
-        "Einverstanden. So machen wir es.",
-        "Lass uns noch kurz zusammenfassen: ..."
+        "Ich hätte da einen Vorschlag: ...",
+        "Meiner Meinung nach sollten wir zuerst ...",
+        "Da hast du recht, aber man muss auch bedenken, dass ...",
+        "Ich sehe das ein bisschen anders, weil ...",
+        "Wie wäre es mit einem Kompromiss?",
+        "Damit bin ich einverstanden.",
+        "Dann fassen wir zusammen: ..."
       ],
       "modelDialogue": [
         {
           "s": "A",
           "g": "f",
-          "t": "Du, wir haben ein Problem. Morgen kommen 30 Paletten, aber Jens und Olga sind krank, und ein Stapler ist in der Werkstatt."
+          "t": "Hast du die E-Mail von Tonwerk schon gelesen? Seit drei Wochen kommen fast jeden Tag Pakete mit zerbrochenen Tassen und Töpfen zurück, und jetzt wollen sie zum Monatsende kündigen."
         },
         {
           "s": "B",
           "g": "m",
-          "t": "Oh, das wird knapp. Was hältst du davon, wenn wir in der Spätschicht fragen, ob jemand früher anfangen kann?"
+          "t": "Ja, heute Morgen. Das wäre ein großer Verlust, Tonwerk ist einer unserer wichtigsten Kunden. Bevor wir antworten, sollten wir aber wissen, woran es liegt. Hast du eine Idee?"
         },
         {
           "s": "A",
           "g": "f",
-          "t": "Gute Idee. Ich glaube, Mirko macht gern Überstunden. Ich frage ihn heute Nachmittag."
+          "t": "Ich vermute, es hat mit dem neuen Füllmaterial zu tun. Vor einem Monat haben wir von Papierpolstern auf diese kleinen Luftkissen umgestellt. Die sind billiger, aber die Ware rutscht im Karton hin und her."
         },
         {
           "s": "B",
           "g": "m",
-          "t": "Super. Und wegen des Staplers: Halle 2 hat doch zwei Geräte. Vielleicht können wir uns morgen früh einen ausleihen."
+          "t": "Das kann sein. Ich glaube aber, es liegt nicht nur am Material. Wir haben im Moment viele Aushilfen beim Packen, und die kennen die Packanweisung für Keramik wahrscheinlich gar nicht."
         },
         {
           "s": "A",
           "g": "f",
-          "t": "Das könnte klappen, die bekommen morgen erst ab zehn Uhr Ware. Rufst du dort den Schichtleiter an?"
+          "t": "Stimmt, daran habe ich nicht gedacht. Wahrscheinlich ist es beides. Was machen wir mit Tonwerk? Ich finde, eine E-Mail reicht da nicht. Jemand sollte dort anrufen."
         },
         {
           "s": "B",
           "g": "m",
-          "t": "Ja, das übernehme ich. Und was können wir verschieben? Die Retouren vielleicht?"
+          "t": "Auf jeden Fall. Am besten ruft die Teamleitung heute noch an, entschuldigt sich und erklärt, was wir schon herausgefunden haben. Dann merken sie, dass wir das Problem ernst nehmen."
         },
         {
           "s": "A",
           "g": "f",
-          "t": "Genau, die Retouren können bis Donnerstag warten. Die Inventur der Kleinteile auch."
+          "t": "Einverstanden. Und wir müssen ihnen auch etwas anbieten. Ich hätte da einen Vorschlag: Wir übernehmen die Kosten für die ganze beschädigte Ware."
         },
         {
           "s": "B",
           "g": "m",
-          "t": "Gut. Sollen wir die Spedition bitten, später zu kommen? Dann hätten wir mehr Zeit."
+          "t": "Das ist teuer. Wäre es nicht besser, wenn wir erst prüfen, wie viele Pakete es wirklich waren? Vielleicht waren nicht alle Schäden unsere Schuld. Manches passiert ja auch beim Paketdienst."
         },
         {
           "s": "A",
           "g": "f",
-          "t": "Ich würde lieber vorher anrufen und fragen, ob sie die Paletten in zwei Teilen liefern können, einmal um sieben und einmal um elf."
+          "t": "Da hast du recht, aber für den Kunden spielt das keine Rolle. Er will einfach, dass die Ware heil ankommt. Wenn wir jetzt lange diskutieren, ist er weg."
         },
         {
           "s": "B",
           "g": "m",
-          "t": "Einverstanden. Rufst du die Spedition an? Dann informiere ich unsere Schichtleiterin, Frau Haas."
+          "t": "Okay, das verstehe ich. Wie wäre es mit einem Kompromiss? Wir ersetzen die Ware der letzten drei Wochen und geben ihnen zusätzlich einen Monat lang Rabatt auf die Versandkosten."
         },
         {
           "s": "A",
           "g": "f",
-          "t": "Okay. Also noch mal kurz: Ich frage Mirko und rufe die Spedition an. Du kümmerst dich um den Stapler und sagst Frau Haas Bescheid."
+          "t": "Das klingt fair. Jetzt die wichtigste Frage: Wie verhindern wir, dass das wieder passiert? Ich würde für Keramik sofort wieder die Papierpolster nehmen, auch wenn sie mehr kosten."
         },
         {
           "s": "B",
           "g": "m",
-          "t": "Genau, so machen wir es."
+          "t": "Ja, das sehe ich genauso. Außerdem sollten alle Aushilfen eine kurze Schulung bekommen. Zehn Minuten am Schichtanfang reichen, wenn jemand einmal zeigt, wie man richtig verpackt."
+        },
+        {
+          "s": "A",
+          "g": "f",
+          "t": "Gute Idee. Und wir könnten Stichproben machen. Jeden Tag öffnen wir fünf fertige Pakete und kontrollieren, ob alles gut verpackt ist."
+        },
+        {
+          "s": "B",
+          "g": "m",
+          "t": "Das übernehme ich, ich habe diese Woche Frühschicht. Und die Schulung? Kannst du die vorbereiten?"
+        },
+        {
+          "s": "A",
+          "g": "f",
+          "t": "Ja, mache ich. Ich schreibe auch eine kurze Anleitung mit Fotos und hänge sie an jeden Packtisch."
+        },
+        {
+          "s": "B",
+          "g": "m",
+          "t": "Super. Dann fassen wir zusammen: Die Teamleitung ruft heute bei Tonwerk an und bietet Ersatz und den Rabatt an. Ab morgen nehmen wir für Keramik wieder Papier. Du schulst die Aushilfen, und ich mache die Stichproben."
+        },
+        {
+          "s": "A",
+          "g": "f",
+          "t": "Genau. Ich sage der Teamleitung gleich Bescheid."
         }
       ]
     }

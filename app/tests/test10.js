@@ -266,47 +266,55 @@ window.DTB_TESTS.push({
       }
     },
     "teil4": {
-      "situation": "Sie arbeiten in der Personalabteilung der Nordhafen Bank AG und lesen das Protokoll eines Jahresgesprächs mit Zielvereinbarung. Welche Antwort (a, b oder c) passt am besten?",
+      "situation": "Sie arbeiten in der Filiale Mainzer Straße der Rheintal Sparbank. Sie lesen das Protokoll der letzten Teambesprechung. Welche Lösung (a, b oder c) ist richtig?",
       "doc": {
-        "title": "Protokoll Jahresgespräch mit Zielvereinbarung",
+        "title": "Protokoll der Teambesprechung Filiale Mainzer Straße",
         "meta": [
           [
-            "Mitarbeiterin",
-            "Paulina Wrobel, Kundenberaterin Privatkunden, Filiale Elbvorstadt"
-          ],
-          [
-            "Führungskraft",
-            "Jens Ohlendorf, Filialleiter"
-          ],
-          [
             "Datum",
-            "18. November 2026"
+            "4. November, 8:00-9:15 Uhr"
           ],
           [
             "Ort",
-            "Besprechungsraum der Filiale Elbvorstadt"
+            "Besprechungsraum im 1. OG"
+          ],
+          [
+            "Protokoll",
+            "NB"
+          ],
+          [
+            "Anwesend",
+            "Wolfgang Reiter (WR, Filialleitung), Nadine Becker (NB, Teamleitung Service), Jan Kowalski (JK, Privatkundenberatung), Sophie Arndt (SA, Privatkundenberatung), Mehmet Kılıç (MK, Firmenkundenberatung), Birgit Haller (BH, Baufinanzierung), Tim Ludwig (TL, Auszubildender)"
+          ],
+          [
+            "Entschuldigt",
+            "Renate Faust (RF, Wertpapierberatung)"
           ]
         ],
         "sections": [
           {
-            "heading": "1. Rückblick auf das laufende Jahr",
-            "text": "Von den drei Zielen für 2026 wurden zwei vollständig erreicht. Frau Wrobel hat mit 410 Beratungsgesprächen die vereinbarte Zahl von 360 deutlich übertroffen. Auch die Kundenbefragung im Sommer hat sehr gute Ergebnisse gebracht: 94 Prozent der befragten Kundinnen und Kunden waren mit ihrer Beratung zufrieden oder sehr zufrieden. Das dritte Ziel, die Qualifizierung zur Wertpapierberaterin, konnte nicht umgesetzt werden. Der Lehrgang wurde von der Bank verschoben, weil die Trainerin längere Zeit krank war. Herr Ohlendorf betont, dass Frau Wrobel dafür nicht verantwortlich ist. Das Ziel wird deshalb bei der Bewertung nicht negativ berücksichtigt."
+            "heading": "TOP 1: Begrüßung und Genehmigung des letzten Protokolls",
+            "text": "WR begrüßt das Team. Das Protokoll vom 7. Oktober wird mit einer Korrektur genehmigt: Die interne Schulung zur Baufinanzierung findet am 12. November statt, nicht am 19. November. Die Tagesordnung wird ohne Änderungen angenommen."
           },
           {
-            "heading": "2. Zusammenarbeit und Arbeitsweise",
-            "text": "Herr Ohlendorf lobt die gute Zusammenarbeit im Team. Besonders positiv war, dass Frau Wrobel im Frühjahr den neuen Auszubildenden in der Kundenberatung begleitet hat. Der Auszubildende hat ihre Unterstützung in seinem Feedback ausdrücklich gelobt. Herr Ohlendorf schlägt vor, dass Frau Wrobel ihre Erfahrungen im nächsten Teammeeting kurz vorstellt. Kritisch sieht Herr Ohlendorf, dass Beratungsgespräche nicht immer rechtzeitig im Beratungsprogramm dokumentiert wurden. In mehreren Fällen fehlten die Protokolle noch eine Woche nach dem Termin. Frau Wrobel erklärt, dass sie an Tagen mit vielen Terminen kaum Zeit dafür hatte. Beide sind sich einig, dass eine vollständige Dokumentation aus rechtlichen Gründen notwendig ist."
+            "heading": "TOP 2: Zusammenlegung mit der Filiale Rosenhof",
+            "text": "WR informiert, dass die Filiale Rosenhof zum 31. März geschlossen und mit unserer Filiale zusammengelegt wird. Die Kundinnen und Kunden werden im Januar schriftlich informiert. Ihre Konten und Kontonummern bleiben unverändert. Die drei Beschäftigten aus Rosenhof wechseln zu uns; Kündigungen gibt es nicht. Die Kundinnen und Kunden aus Rosenhof werden nach Möglichkeit weiter von ihren bisherigen Beraterinnen und Beratern betreut. Am alten Standort bleibt ein Geldautomat erhalten, außerdem können dort weiterhin Kontoauszüge gedruckt werden. Für die zusätzlichen Beschäftigten werden im Februar zwei weitere Beratungsräume im Erdgeschoss eingerichtet. NB plant bis Ende Januar, wie die Öffnungszeiten am Serviceschalter angepasst werden."
           },
           {
-            "heading": "3. Wünsche der Mitarbeiterin",
-            "text": "Frau Wrobel möchte sich langfristig auf die Wertpapierberatung spezialisieren. Außerdem würde sie gern dauerhaft Auszubildende betreuen. Für die Dokumentation wünscht sie sich feste Zeitfenster ohne Kundentermine. Einen Wechsel in eine andere Filiale oder in die Zentrale möchte sie zurzeit nicht. Herr Ohlendorf unterstützt ihre Pläne und sagt zu, die Wünsche bei der Zielvereinbarung zu berücksichtigen."
+            "heading": "TOP 3: Betrug am Telefon",
+            "text": "JK berichtet von zwei Fällen im Oktober, in denen ältere Kunden am Telefon von angeblichen Bankmitarbeitern unter Druck gesetzt wurden und danach hohe Beträge abheben wollten. In einem Fall konnte NB am Schalter den Betrug verhindern. Beschluss: Bei ungewöhnlich hohen Barabhebungen von älteren Kundinnen und Kunden wird künftig immer ein kurzes Gespräch in einem separaten Raum angeboten. Die Auszahlung darf trotzdem nicht verweigert werden, wenn die Person das Geld haben möchte. SA erstellt bis Ende November einen Leitfaden mit Fragen für dieses Gespräch. Außerdem werden im Kassenbereich Plakate mit Warnhinweisen aufgehängt."
           },
           {
-            "heading": "4. Zielvereinbarung für 2027",
-            "text": "Ziel 1 (Gewichtung 40 Prozent): Frau Wrobel schließt den Zertifikatslehrgang Wertpapierberatung bis Ende Juni 2027 erfolgreich ab. Die Bank übernimmt die Kosten vollständig. Für die sechs Präsenztage wird Frau Wrobel freigestellt, die Tage gelten als Arbeitszeit.\n\nZiel 2 (Gewichtung 30 Prozent): Jedes Beratungsgespräch wird spätestens am folgenden Arbeitstag vollständig dokumentiert. Dafür werden im Terminkalender täglich 30 Minuten ohne Kundentermine reserviert. Herr Ohlendorf prüft einmal im Monat stichprobenartig, ob die Protokolle vollständig sind.\n\nZiel 3 (Gewichtung 30 Prozent): Ab April übernimmt Frau Wrobel die Aufgabe der Ausbildungsbeauftragten für die Filiale. Voraussetzung ist die Teilnahme am zweitägigen internen Seminar „Ausbilden in der Praxis“ im März."
+            "heading": "TOP 4: Beratung per Video",
+            "text": "MK und BH berichten über ihre Erfahrungen mit der Videoberatung, die seit Juli getestet wird. Besonders Firmenkunden und junge Familien nutzen das Angebot gern, weil sie keine Anfahrt haben. Für Kreditverträge ist bisher trotzdem eine Unterschrift in der Filiale nötig; erst ab Januar ist auch eine elektronische Unterschrift möglich. Beschluss: Ab Dezember bieten alle Beraterinnen und Berater mindestens zwei Videotermine pro Woche an. Die Kundinnen und Kunden buchen die Termine über die Website. JK fragt, ob Videoberatungen auch von zu Hause aus möglich sind. Das ist aus Datenschutzgründen vorerst nicht erlaubt. Der kleine Besprechungsraum im zweiten Stock wird dafür mit Kamera und Headset ausgestattet."
           },
           {
-            "heading": "5. Weitere Vereinbarungen",
-            "text": "Beide Seiten bewerten das Gespräch als offen und konstruktiv. Im Mai findet ein kurzes Zwischengespräch statt, in dem der Stand aller drei Ziele besprochen wird. Die Zielerreichung ist die Grundlage für die variable Vergütung. Das Protokoll wird von beiden Seiten unterschrieben und in die Personalakte aufgenommen. Ist Frau Wrobel mit einzelnen Punkten nicht einverstanden, kann sie innerhalb von zwei Wochen eine schriftliche Stellungnahme ergänzen."
+            "heading": "TOP 5: Prüfung durch die Innenrevision",
+            "text": "WR kündigt an, dass die Innenrevision die Filiale in der Woche ab dem 24. November prüft. Schwerpunkte sind die Kassenbestände, die Dokumentation von Beratungsgesprächen und die Einhaltung des Vier-Augen-Prinzips im Tresorraum. NB bittet alle Beraterinnen und Berater, offene Beratungsprotokolle bis zum 20. November im System abzuschließen. TL fragt, ob auch Auszubildende an der Prüfung beteiligt sind. WR erklärt, dass die Prüfer möglicherweise auch Auszubildende befragen, eine besondere Vorbereitung aber nicht nötig ist. Außerdem wird kontrolliert, ob alle Beschäftigten die Pflichtschulung zur Geldwäsche absolviert haben. Wer die Online-Schulung noch nicht gemacht hat, muss sie bis zum 21. November nachholen."
+          },
+          {
+            "heading": "TOP 6: Sonstiges",
+            "text": "BH informiert, dass die Zinskonditionen für Baufinanzierungen zum 1. Dezember angepasst werden. Die neuen Konditionen werden per Rundschreiben verschickt. NB teilt mit, dass die Filiale am 24. und am 31. Dezember nur bis 12 Uhr geöffnet ist. Wer an diesen Tagen arbeiten möchte, meldet sich bis zum 21. November bei NB. MK bittet darum, Besucherparkplätze vor der Filiale nicht mit privaten Autos zu belegen. Die nächste Teambesprechung findet am 2. Dezember statt."
           }
         ]
       },
@@ -314,123 +322,124 @@ window.DTB_TESTS.push({
         {
           "nr": 14,
           "type": "mc",
-          "text": "Das Ziel in der Wertpapierberatung wurde 2026 nicht erreicht, weil",
+          "text": "Kundinnen und Kunden der Filiale Rosenhof ...",
           "options": {
-            "a": "die Bank den Lehrgang verschoben hat.",
-            "b": "Frau Wrobel zu wenige Beratungsgespräche geführt hat.",
-            "c": "Frau Wrobel einen Auszubildenden betreuen musste."
+            "a": "bekommen im Januar neue Kontonummern.",
+            "b": "können ab April am alten Standort kein Bargeld mehr abheben.",
+            "c": "werden künftig in der Filiale Mainzer Straße betreut."
           },
-          "answer": "a",
-          "explain": "Im Protokoll steht: „Der Lehrgang wurde von der Bank verschoben, weil die Trainerin längere Zeit krank war.“ Die Zahl der Gespräche war sogar höher als vereinbart."
+          "answer": "c",
+          "explain": "Unter TOP 2 steht: Die Filiale Rosenhof wird „mit unserer Filiale zusammengelegt“. Die Kontonummern bleiben, und ein Geldautomat bleibt am alten Standort. Deshalb ist c richtig."
         },
         {
           "nr": 15,
           "type": "mc",
-          "text": "Herr Ohlendorf kritisiert, dass Frau Wrobel",
+          "text": "Frau Arndt ...",
           "options": {
-            "a": "zu viel Zeit für einzelne Kundengespräche braucht.",
-            "b": "zu wenig mit den Kolleginnen und Kollegen zusammenarbeitet.",
-            "c": "Beratungsgespräche nicht immer rechtzeitig dokumentiert."
+            "a": "schreibt eine Anleitung für Gespräche mit gefährdeten Kunden.",
+            "b": "hat im Oktober einen Betrug am Schalter verhindert.",
+            "c": "verweigert bei hohen Abhebungen die Auszahlung."
           },
-          "answer": "c",
-          "explain": "Unter Punkt 2 steht: „Kritisch sieht Herr Ohlendorf, dass Beratungsgespräche nicht immer rechtzeitig im Beratungsprogramm dokumentiert wurden.“ Die Zusammenarbeit lobt er."
+          "answer": "a",
+          "explain": "Frau Arndt ist laut Teilnehmerliste SA. Unter TOP 3 steht: „SA erstellt bis Ende November einen Leitfaden mit Fragen für dieses Gespräch.“ Den Betrug hat NB verhindert. Deshalb ist a richtig."
         },
         {
           "nr": 16,
           "type": "mc",
-          "text": "Für den Zertifikatslehrgang gilt:",
+          "text": "Videoberatungen ...",
           "options": {
-            "a": "Die Präsenztage zählen als Arbeitszeit.",
-            "b": "Frau Wrobel bezahlt einen Teil der Kosten selbst.",
-            "c": "Der Lehrgang muss bis Ende 2027 abgeschlossen sein."
+            "a": "werden bisher nur von Firmenkunden genutzt.",
+            "b": "gehören bald für das ganze Beratungsteam zum festen Wochenplan.",
+            "c": "machen schon jetzt Kreditverträge ohne Besuch in der Filiale möglich."
           },
-          "answer": "a",
-          "explain": "Bei Ziel 1 steht: „Für die sechs Präsenztage wird Frau Wrobel freigestellt, die Tage gelten als Arbeitszeit.“ Die Bank zahlt alles, die Frist ist Ende Juni 2027."
+          "answer": "b",
+          "explain": "Unter TOP 4 steht: „Ab Dezember bieten alle Beraterinnen und Berater mindestens zwei Videotermine pro Woche an.“ Die elektronische Unterschrift kommt erst im Januar. Deshalb ist b richtig."
         },
         {
           "nr": 17,
           "type": "mc",
-          "text": "Die Aufgabe als Ausbildungsbeauftragte",
+          "text": "Herr Ludwig ...",
           "options": {
-            "a": "spielt für die variable Vergütung keine Rolle.",
-            "b": "übernimmt Frau Wrobel erst nach einem Seminar.",
-            "c": "beginnt direkt nach dem Jahresgespräch."
+            "a": "möchte wissen, ob die Prüfung auch ihn betrifft.",
+            "b": "muss sich besonders auf die Prüfung vorbereiten.",
+            "c": "kontrolliert das Vier-Augen-Prinzip im Tresorraum."
           },
-          "answer": "b",
-          "explain": "Bei Ziel 3 steht: Die Aufgabe beginnt im April, „Voraussetzung ist die Teilnahme am zweitägigen internen Seminar“ im März. Das Ziel zählt mit 30 Prozent für die Vergütung."
+          "answer": "a",
+          "explain": "Herr Ludwig ist laut Teilnehmerliste TL, der Auszubildende. Unter TOP 5 steht: „TL fragt, ob auch Auszubildende an der Prüfung beteiligt sind.“ Eine Vorbereitung ist nicht nötig. Deshalb ist a richtig."
         },
         {
           "nr": 18,
           "type": "mc",
-          "text": "Wenn Frau Wrobel mit dem Protokoll nicht einverstanden ist,",
+          "text": "Am 24. und am 31. Dezember ...",
           "options": {
-            "a": "wird ein neues Gespräch mit der Personalabteilung vereinbart.",
-            "b": "findet im Mai ein Zwischengespräch dazu statt.",
-            "c": "kann sie eine schriftliche Stellungnahme hinzufügen."
+            "a": "bleibt die Filiale geschlossen.",
+            "b": "treten neue Zinskonditionen in Kraft.",
+            "c": "können Kundinnen und Kunden nur vormittags in die Filiale kommen."
           },
           "answer": "c",
-          "explain": "Unter Punkt 5 steht: Sie „kann ... innerhalb von zwei Wochen eine schriftliche Stellungnahme ergänzen“. Das Zwischengespräch im Mai ist für alle Ziele geplant, nicht für Einwände gegen das Protokoll."
+          "explain": "Unter TOP 6 steht: „... die Filiale am 24. und am 31. Dezember nur bis 12 Uhr geöffnet ist.“ Die Zinsen ändern sich am 1. Dezember. Deshalb ist c richtig."
         }
       ]
     }
   },
   "lesenSchreiben": {
-    "situation": "Sie arbeiten im Schadenservice für Gewerbekunden der Weserland Versicherung AG. Ihre Teamleiterin leitet Ihnen diese E-Mail weiter und bittet Sie zu antworten.",
+    "situation": "Sie arbeiten im Kundenservice für Gewerbekunden der Weserland Versicherung AG. Ihre Teamleiterin leitet Ihnen eine Beschwerde weiter und bittet Sie, der Kundin zu antworten.",
     "forward": {
-      "from": "Dorothea Lenz (Teamleiterin Schadenservice Gewerbe)",
-      "subject": "FW: Wasserschaden Café Rosenhof - Schadennummer GW-2026-18834",
-      "body": "Hallo,\n\nbitte antworten Sie Frau Rothkegel heute noch. Entschuldigen Sie sich für die lange Wartezeit (unser Gutachter war zwei Wochen krank). Schlagen Sie ihr einen Besichtigungstermin am Dienstag oder Mittwoch nächster Woche vor. Erklären Sie ihr: Neue Geräte bitte erst nach der Besichtigung bestellen, die beschädigten Geräte aufheben und Fotos davon machen. Eine Abschlagszahlung ist möglich, sobald das Gutachten vorliegt.\n\nDanke!\nD. Lenz"
+      "from": "Dorothea Lenz (Teamleitung Kundenservice Gewerbe)",
+      "subject": "FW: Doppelte Abbuchung des Jahresbeitrags - Vertrag GV-448170",
+      "body": "Hallo,\n\nbitte entschuldigen Sie sich bei Frau Kaya für die doppelte Abbuchung und auch für das unfreundliche Telefonat. Der Fehler ist bei der Umstellung auf unser neues Abrechnungssystem passiert. Die 1.240 Euro und die Bankgebühren überweisen wir ihr bis zum 9. Januar zurück. Als Entschuldigung bekommt sie außerdem 10 % Nachlass auf ihren Beitrag im nächsten Jahr.\n\nDanke!\nDorothea Lenz"
     },
     "original": {
-      "from": "Sabine Rothkegel, Café Rosenhof",
-      "to": "Weserland Versicherung AG, Schadenservice Gewerbe",
-      "subject": "Wasserschaden vom 2. November - immer noch keine Rückmeldung",
-      "body": "Sehr geehrte Damen und Herren,\n\nam 2. November habe ich Ihnen einen Wasserschaden in meinem Café gemeldet. In der Nacht ist in der Küche eine Wasserleitung geplatzt. Dabei wurden unser Geschirrspüler, ein Kühlschrank und ein Teil des Bodens beschädigt. Meine Schadennummer lautet GW-2026-18834.\n\nLeider habe ich seit meiner Meldung nichts mehr von Ihnen gehört. Am Telefon hieß es vor zehn Tagen, dass sich ein Gutachter bei mir meldet. Bis heute ist aber niemand gekommen, und auf meine E-Mail von letzter Woche habe ich auch keine Antwort bekommen.\n\nFür meinen Betrieb ist die Situation sehr schwierig. Ohne Geschirrspüler und Kühlschrank kann ich nur einen Teil der Speisen anbieten, und wir haben deutlich weniger Gäste. Ich würde die Geräte gern so schnell wie möglich ersetzen. Darf ich die neuen Geräte schon jetzt bestellen, oder muss ich auf den Gutachter warten?\n\nAußerdem möchte ich wissen, ob Sie mir einen Teil des Geldes schon vorher auszahlen können. Die neuen Geräte kosten zusammen etwa 6.500 Euro. Diesen Betrag kann ich nicht einfach so vorstrecken.\n\nIch bitte Sie dringend um eine schnelle Antwort.\n\nMit freundlichen Grüßen\nSabine Rothkegel\nCafé Rosenhof, Bremen"
+      "from": "Derya Kaya, Blumenwerkstatt Kaya",
+      "to": "Weserland Versicherung AG, Kundenservice Gewerbe",
+      "subject": "Doppelte Abbuchung des Jahresbeitrags - Vertrag GV-448170",
+      "body": "Sehr geehrte Damen und Herren,\n\nam 2. Januar haben Sie den Jahresbeitrag für meine Betriebsversicherung in Höhe von 1.240 Euro zweimal von meinem Geschäftskonto abgebucht. Dadurch war mein Konto überzogen, und meine Bank hat mir Gebühren von 38 Euro berechnet. Außerdem konnte ich eine Rechnung meines Großhändlers nicht pünktlich bezahlen. Das war mir sehr unangenehm.\n\nIch habe sofort bei Ihrer Hotline angerufen. Der Mitarbeiter war jedoch sehr unfreundlich. Er meinte nur, dafür sei er nicht zuständig, ich solle einen Brief schreiben. So geht man nicht mit Kunden um, die seit zwölf Jahren bei Ihnen versichert sind.\n\nIch erwarte, dass Sie mir den doppelt abgebuchten Betrag sofort zurücküberweisen und auch die Bankgebühren übernehmen.\n\nMit freundlichen Grüßen\nDerya Kaya\nBlumenwerkstatt Kaya"
     },
     "tasks": [
       {
         "nr": 19,
         "type": "mc",
-        "text": "Frau Rothkegel schreibt, weil",
+        "text": "Frau Kaya ist unter anderem verärgert, weil …",
         "options": {
-          "a": "die Versicherung den Schaden nicht übernehmen will.",
-          "b": "der Gutachter den Schaden falsch bewertet hat.",
-          "c": "sie seit ihrer Schadensmeldung keine Rückmeldung bekommen hat."
+          "a": "die Versicherung ihren Beitrag um 1.240 Euro erhöht hat.",
+          "b": "sie ihre Versicherung schriftlich kündigen soll.",
+          "c": "man ihr am Telefon nicht weiterhelfen wollte."
         },
         "answer": "c",
-        "explain": "Sie schreibt: „Leider habe ich seit meiner Meldung nichts mehr von Ihnen gehört.“ Ein Gutachter war noch gar nicht da, und von einer Ablehnung steht nichts in der E-Mail."
+        "explain": "Frau Kaya schreibt, dass der Mitarbeiter an der Hotline sehr unfreundlich war und nur sagte, er sei nicht zuständig. Der Beitrag wurde nicht erhöht, sondern zweimal abgebucht."
       },
       {
         "nr": 20,
         "type": "mc",
-        "text": "Frau Rothkegel möchte unter anderem wissen,",
+        "text": "Die Weserland Versicherung …",
         "options": {
-          "a": "ob sie die neuen Geräte schon jetzt bestellen darf.",
-          "b": "wie sie den Schaden online melden kann.",
-          "c": "ob ihr Versicherungsbeitrag wegen des Schadens steigt."
+          "a": "bietet Frau Kaya für das nächste Jahr einen günstigeren Beitrag an.",
+          "b": "überweist Frau Kaya nur den doppelt abgebuchten Betrag zurück.",
+          "c": "möchte, dass Frau Kaya ihr einen Brief schreibt."
         },
         "answer": "a",
-        "explain": "Sie fragt: „Darf ich die neuen Geräte schon jetzt bestellen, oder muss ich auf den Gutachter warten?“ Den Schaden hat sie schon gemeldet, nach dem Beitrag fragt sie nicht."
+        "explain": "In der Notiz der Teamleiterin steht: „Als Entschuldigung bekommt sie außerdem 10 % Nachlass auf ihren Beitrag im nächsten Jahr.“ Auch die Bankgebühren werden erstattet, also ist b falsch."
       }
     ],
     "writing": {
       "nr": 21,
-      "task": "Schreiben Sie eine E-Mail an Frau Rothkegel. Setzen Sie alle Punkte Ihrer Teamleiterin um. Achten Sie auf angemessene Sprache (Anrede, Höflichkeit, formelle Sprache).",
+      "task": "Schreiben Sie eine E-Mail an Frau Kaya. Setzen Sie alle Punkte Ihrer Teamleiterin um. Achten Sie auf angemessene Sprache (Anrede, Höflichkeit, formelle Sprache).",
       "points": [
-        "sich für die lange Wartezeit entschuldigen und den Grund nennen (Gutachter war krank)",
-        "einen Besichtigungstermin am Dienstag oder Mittwoch nächster Woche vorschlagen",
-        "erklären: neue Geräte erst nach der Besichtigung bestellen, beschädigte Geräte aufheben und fotografieren",
-        "informieren: Abschlagszahlung möglich, sobald das Gutachten vorliegt"
+        "sich für die doppelte Abbuchung und das unfreundliche Telefonat entschuldigen",
+        "Grund nennen: Fehler bei der Umstellung auf das neue Abrechnungssystem",
+        "1.240 Euro und Bankgebühren bis 9. Januar zurücküberweisen",
+        "10 % Nachlass auf den Beitrag im nächsten Jahr anbieten"
       ],
       "checklist": [
-        "Betreff mit Schadennummer und passende Anrede",
-        "Entschuldigung mit Begründung",
-        "konkreter Terminvorschlag (Dienstag oder Mittwoch)",
-        "klare Hinweise zu Bestellung, Fotos und Aufbewahrung der Geräte",
-        "Information zur Abschlagszahlung",
-        "freundlicher Schluss und Grußformel"
+        "Betreff und passende Anrede",
+        "Entschuldigung für die Abbuchung und das Telefonat",
+        "Grund: Umstellung auf das neue Abrechnungssystem",
+        "Rückzahlung von 1.240 Euro und den Bankgebühren bis 9. Januar",
+        "10 % Nachlass auf den Beitrag im nächsten Jahr",
+        "Nur die Punkte der Teamleitung umsetzen, nichts dazu erfinden (zum Beispiel keinen Rabatt, wenn er nicht genannt ist)",
+        "Grußformel"
       ],
-      "modelAnswer": "Betreff: Ihr Wasserschaden vom 2. November - Schadennummer GW-2026-18834\n\nSehr geehrte Frau Rothkegel,\n\nvielen Dank für Ihre E-Mail. Zunächst möchte ich mich bei Ihnen für die lange Wartezeit entschuldigen. Unser Gutachter war leider zwei Wochen krank, deshalb konnten wir Ihren Fall nicht so schnell bearbeiten wie geplant. Ich verstehe gut, dass die Situation für Ihr Café sehr belastend ist.\n\nGern schlage ich Ihnen einen Besichtigungstermin vor: Unser Gutachter könnte am Dienstag oder am Mittwoch nächster Woche zu Ihnen kommen. Bitte teilen Sie mir mit, welcher Tag und welche Uhrzeit Ihnen besser passen.\n\nZu Ihrer Frage: Bitte bestellen Sie die neuen Geräte erst nach der Besichtigung. Der Gutachter muss die beschädigten Geräte noch sehen. Heben Sie den Geschirrspüler und den Kühlschrank deshalb bitte auf und machen Sie schon jetzt Fotos davon und vom beschädigten Boden.\n\nEine Abschlagszahlung ist möglich, sobald das Gutachten vorliegt. Dann müssen Sie den gesamten Betrag nicht allein vorstrecken.\n\nFür Rückfragen erreichen Sie mich jederzeit per E-Mail oder telefonisch.\n\nMit freundlichen Grüßen\n\nLukas Brandner\nSchadenservice Gewerbe\nWeserland Versicherung AG"
+      "modelAnswer": "Betreff: Doppelte Abbuchung - Vertrag GV-448170\n\nSehr geehrte Frau Kaya,\n\nvielen Dank für Ihre Nachricht. Es tut uns sehr leid, dass wir Ihren Jahresbeitrag zweimal abgebucht haben. Ebenso möchte ich mich für das unfreundliche Telefonat mit unserem Mitarbeiter entschuldigen. So sollte kein Kunde behandelt werden, und ich kann Ihren Ärger sehr gut verstehen.\n\nDer Fehler ist bei der Umstellung auf unser neues Abrechnungssystem passiert.\n\nDen doppelt abgebuchten Betrag von 1.240 Euro überweisen wir Ihnen bis zum 9. Januar zurück. Die Gebühren Ihrer Bank in Höhe von 38 Euro erstatten wir Ihnen ebenfalls bis zu diesem Datum.\n\nAls Entschuldigung erhalten Sie außerdem einen Nachlass von 10 % auf Ihren Beitrag im nächsten Jahr.\n\nWir danken Ihnen für Ihre langjährige Treue und hoffen, dass Sie weiterhin mit uns zufrieden sind.\n\nMit freundlichen Grüßen\n\nKatharina Böhm\nKundenservice Gewerbe\nWeserland Versicherung AG"
     }
   },
   "hoeren": {
@@ -1241,61 +1250,74 @@ window.DTB_TESTS.push({
     }
   },
   "hoerenSchreiben": {
-    "situation": "Sie arbeiten im Firmenkundenservice der Nordhafen Bank. Sie hören eine telefonische Mitteilung auf dem Anrufbeantworter. Informieren Sie Ihre Kollegin. Notieren Sie die Informationen.",
+    "situation": "Sie arbeiten in der Firmenkundenberatung einer Bank. Sie hören eine telefonische Mitteilung. Informieren Sie Ihre Kollegin. Notieren Sie die Informationen.",
     "script": [
       {
-        "s": "Herr Wessling",
+        "s": "Herr Lutz",
         "g": "m",
-        "t": "Guten Tag, hier ist Rüdiger Wessling von der Firma Wessling Gerüstbau GmbH. Ich bin Firmenkunde bei Ihnen, und ich rufe an, weil ich mich wirklich ärgere."
+        "t": "Guten Tag, hier spricht Peter Lutz, Buchhaltung, Autohaus Brinkhoff in Kiel. Lutz, ich buchstabiere: L, U, T, Z."
       },
       {
-        "s": "Herr Wessling",
+        "s": "Herr Lutz",
         "g": "m",
-        "t": "Im August haben wir mit Ihrer Bank ein Kartenterminal für 19 Euro im Monat vereinbart. Jetzt wurden aber im Oktober und im November jeweils 39 Euro abgebucht. Das ist ja mehr als das Doppelte!"
+        "t": "Ich rufe an, weil es ein Problem mit unserem Geschäftskonto gibt. Am dritten Dezember haben wir eine Rechnung über viertausenddreihundertachtzig Euro überwiesen. Und Ihre Bank hat den Betrag zweimal abgebucht!"
       },
       {
-        "s": "Herr Wessling",
+        "s": "Herr Lutz",
         "g": "m",
-        "t": "Ich möchte, dass Sie das korrigieren und mir das zu viel bezahlte Geld zurücküberweisen. Bitte rufen Sie mich bis Donnerstag zurück."
+        "t": "Dadurch ist unser Konto jetzt im Minus, und wir mussten sogar Überziehungszinsen zahlen. Ich erwarte, dass Sie das sofort zurückbuchen und uns auch die Zinsen erstatten."
       },
       {
-        "s": "Herr Wessling",
+        "s": "Herr Lutz",
         "g": "m",
-        "t": "Meine Nummer ist null vier zwei eins, sechs drei, acht vier, sieben zwei null. Ich wiederhole: null vier zwei eins, sechs drei, acht vier, sieben zwei null. Danke."
+        "t": "Bitte rufen Sie mich bis morgen Mittag zurück. Meine Nummer ist null vier drei eins, fünf fünf, zwei sechs, eins acht. Ich wiederhole: null vier drei eins, fünf fünf, zwei sechs, eins acht."
       }
     ],
     "task41": {
       "nr": 41,
       "answer": "c",
-      "explain": "Herr Wessling sagt: „ich rufe an, weil ich mich wirklich ärgere“. Ihm wurde zu viel Geld abgebucht. Es ist also eine Beschwerde."
+      "explain": "Herr Lutz meldet einen Fehler der Bank: Der Betrag wurde zweimal abgebucht. Er verlangt eine Rückbuchung und die Erstattung der Zinsen. Das ist eine Beschwerde, deshalb ist c richtig."
     },
     "note": {
       "anrede": "Herr",
-      "name": "Wessling",
-      "firma": "Wessling Gerüstbau GmbH",
-      "telefon": "0421 6384720",
+      "name": "Lutz",
+      "firma": "Autohaus Brinkhoff, Kiel (Buchhaltung)",
+      "telefon": "0431 552618",
       "infos": [
-        "Kartenterminal im August vereinbart: 19 Euro pro Monat",
-        "im Oktober und November jeweils 39 Euro abgebucht",
-        "möchte Korrektur und Rückzahlung des zu viel bezahlten Betrags"
+        "Überweisung vom 3. Dezember über 4.380 Euro zweimal abgebucht",
+        "Konto deshalb im Minus, Überziehungszinsen bezahlt",
+        "will Rückbuchung und Erstattung der Zinsen"
       ],
-      "todo": "Herrn Wessling bis Donnerstag zurückrufen."
+      "todo": "Bis morgen Mittag zurückrufen."
     },
     "keywords": {
       "name": [
-        "wessling"
+        "lutz"
       ],
       "telefon": [
-        "6384720"
+        "552618"
       ],
       "infos": [
-        ["kartenterminal", "19"],
-        ["39", "oktober", "november", "abgebucht"],
-        ["korrektur", "korrigier", "rückzahl", "zurück"]
+        [
+          "4380",
+          "3. dezember",
+          "zweimal",
+          "doppelt"
+        ],
+        [
+          "minus",
+          "überziehung",
+          "dispo"
+        ],
+        [
+          "rückbuchung",
+          "zurückbuchen",
+          "erstatt"
+        ]
       ],
       "todo": [
         "rückruf",
-        "donnerstag"
+        "mittag"
       ]
     }
   },
@@ -1481,73 +1503,103 @@ window.DTB_TESTS.push({
       ]
     },
     "teil3": {
-      "situation": "Sie arbeiten im telefonischen Kundenservice einer Kfz-Versicherung. Im November rufen besonders viele Kunden an, weil man bis zum 30. November die Versicherung wechseln kann. Jetzt ist eine Kollegin für drei Wochen krank, und die Wartezeiten am Telefon werden immer länger.",
-      "task": "Überlegen Sie gemeinsam, wie Sie die nächsten drei Wochen organisieren können. Sprechen Sie darüber, was zu tun ist und wer was übernimmt.",
+      "situation": "Sie arbeiten in der Schadenabteilung einer Versicherung. Herr Krüger hat vor sieben Wochen einen Wasserschaden in seiner Wohnung gemeldet, hat aber bis heute kein Geld bekommen. Am Telefon haben ihm drei Mitarbeiter drei verschiedene Auskünfte gegeben. Jetzt hat er sich schriftlich beschwert und will alle seine Verträge kündigen.",
+      "task": "Überlegen Sie gemeinsam, wie Sie auf die Beschwerde reagieren. Sprechen Sie über die Punkte unten und einigen Sie sich auf eine Lösung.",
       "points": [
-        "Telefondienst im Team neu verteilen",
-        "Unterstützung aus anderen Abteilungen oder Aushilfen",
-        "Kunden über Wartezeiten informieren (Rückrufservice, Internetseite)",
-        "Überstunden und Ausgleich"
+        "Herr Krüger: Wer meldet sich? Was sagen?",
+        "Schadenfall: Wie schneller abschließen?",
+        "Entschädigung: Was anbieten?",
+        "Langfristig: Wie verschiedene Auskünfte vermeiden?"
       ],
       "usefulPhrases": [
-        "Was hältst du davon, wenn wir ...?",
-        "Ich schlage vor, dass ...",
-        "Das ist eine gute Idee, aber ...",
-        "Ich bin nicht sicher, ob das funktioniert.",
-        "Dann übernehme ich ... und du kümmerst dich um ...",
-        "Sollen wir das mit der Teamleitung absprechen?",
-        "Also, halten wir fest: ..."
+        "Ich finde es wichtig, dass ...",
+        "Wir sollten auf keinen Fall ...",
+        "Ich hätte da eine Idee: ...",
+        "Das ist ein Argument.",
+        "Da hast du recht, trotzdem ...",
+        "Darauf können wir uns einigen.",
+        "Halten wir fest: ..."
       ],
       "modelDialogue": [
         {
           "s": "A",
-          "g": "f",
-          "t": "Die Wartezeiten sind gestern auf über zwanzig Minuten gestiegen. So geht das nicht weiter. Was können wir machen?"
+          "g": "m",
+          "t": "Hast du die Beschwerde von Herrn Krüger gelesen? Seit sieben Wochen wartet er auf sein Geld für den Wasserschaden, und am Telefon hat er dreimal etwas anderes gehört. Kein Wunder, dass er alles kündigen will."
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Ich schlage vor, dass wir zuerst den Telefondienst neu verteilen. Wir könnten Pausen versetzt machen, damit mittags immer genug Leute am Telefon sind."
+          "g": "f",
+          "t": "Ja, das ist peinlich. Er hat bei uns nicht nur die Hausratversicherung, sondern auch die Haftpflicht und die Autoversicherung. Ich finde es wichtig, dass er ab jetzt nur noch mit einer Person spricht."
         },
         {
           "s": "A",
-          "g": "f",
-          "t": "Gute Idee. Aber das allein reicht nicht. Was hältst du davon, wenn wir die Schadenabteilung um Hilfe bitten? Die kennen sich mit Kfz-Verträgen auch gut aus."
+          "g": "m",
+          "t": "Genau. Ich würde vorschlagen, dass du das übernimmst. Du hast am meisten Erfahrung mit Wasserschäden. Was meinst du?"
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Das ist möglich, aber die haben im Herbst selbst viel zu tun. Vielleicht können sie uns zwei Nachmittage pro Woche jemanden schicken. Sollen wir das mit der Teamleitung absprechen?"
+          "g": "f",
+          "t": "Okay, das mache ich. Ich rufe ihn heute noch an, entschuldige mich und gebe ihm meine Durchwahl. Aber ich muss ihm auch sagen können, wann er sein Geld bekommt. Warum dauert das eigentlich so lange?"
         },
         {
           "s": "A",
-          "g": "f",
-          "t": "Ja, das übernehme ich. Ich spreche heute noch mit Frau Seidel. Und was machen wir mit den Kunden, die so lange warten?"
+          "g": "m",
+          "t": "Ich habe mir die Akte angesehen. Der Gutachter war erst nach vier Wochen da, und dann fehlte noch eine Rechnung vom Handwerker. Aber niemand hat Herrn Krüger gesagt, dass wir diese Rechnung brauchen."
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Wir könnten einen Rückrufservice anbieten. Die Kunden hinterlassen ihre Nummer, und wir rufen in ruhigeren Zeiten zurück, zum Beispiel am späten Nachmittag."
+          "g": "f",
+          "t": "Das darf nicht wahr sein. Ich hätte da eine Idee: Den Teil des Schadens, der schon klar ist, zahlen wir sofort aus, zum Beispiel die Möbel und den Teppich. Nur die Reparatur der Wand wartet noch auf die Rechnung."
         },
         {
           "s": "A",
-          "g": "f",
-          "t": "Das finde ich gut. Außerdem sollten wir auf der Internetseite einen Hinweis schreiben, dass man den Wechsel auch online machen kann."
+          "g": "m",
+          "t": "Das ist ein Argument. Aber wir sollten auf keinen Fall wieder etwas versprechen, was wir nicht halten können. Kannst du die Zahlung diese Woche wirklich freigeben?"
         },
         {
           "s": "B",
-          "g": "m",
-          "t": "Stimmt, das entlastet uns. Darum kümmere ich mich. Und Überstunden? Ich könnte zwei Wochen lang jeden Tag eine Stunde länger bleiben."
+          "g": "f",
+          "t": "Bis 5.000 Euro darf ich das selbst. Es geht um ungefähr 3.800 Euro, das klappt also. Und was bieten wir ihm zusätzlich an? Er hatte ja viel Ärger."
         },
         {
           "s": "A",
-          "g": "f",
-          "t": "Ich auch, aber nur, wenn wir die Stunden im Dezember wieder abbauen können. Das sollten wir auch mit Frau Seidel klären."
+          "g": "m",
+          "t": "Vielleicht einen Monatsbeitrag für alle seine Verträge kostenlos? Das wäre ein deutliches Zeichen."
         },
         {
           "s": "B",
+          "g": "f",
+          "t": "Da hast du recht, trotzdem bin ich vorsichtig. Das muss die Abteilungsleitung genehmigen, und das dauert wieder. Ich würde ihm lieber zuerst eine persönliche Entschuldigung vom Abteilungsleiter schicken."
+        },
+        {
+          "s": "A",
           "g": "m",
-          "t": "Einverstanden. Also, halten wir fest: Du sprichst mit der Teamleitung über Hilfe und Überstunden, ich organisiere den Rückrufservice und den Hinweis auf der Internetseite."
+          "t": "Nur eine Entschuldigung? Ich glaube, das ist ihm ziemlich egal. Er will vor allem sein Geld und einen festen Ansprechpartner. Ich frage heute einfach die Abteilungsleitung."
+        },
+        {
+          "s": "B",
+          "g": "f",
+          "t": "Gut, darauf können wir uns einigen. Und langfristig? Ich glaube, das Hauptproblem ist, dass die Kollegen am Telefon nicht sehen, was in der Akte fehlt."
+        },
+        {
+          "s": "A",
+          "g": "m",
+          "t": "Richtig. Alle am Telefon sollten sofort sehen können, wer den Fall bearbeitet und welche Unterlagen noch fehlen."
+        },
+        {
+          "s": "B",
+          "g": "f",
+          "t": "Und bei längeren Fällen sollte der Kunde automatisch alle zwei Wochen eine kurze Nachricht über den Stand bekommen. Dann muss er nicht selbst anrufen."
+        },
+        {
+          "s": "A",
+          "g": "m",
+          "t": "Sehr gut. Halten wir fest: Du rufst Herrn Krüger heute an, bist ab jetzt seine Ansprechpartnerin und zahlst diese Woche die 3.800 Euro aus. Ich spreche mit der Abteilungsleitung über den kostenlosen Monatsbeitrag."
+        },
+        {
+          "s": "B",
+          "g": "f",
+          "t": "Und die Ideen für das System und die Nachrichten an die Kunden bringen wir beide in die nächste Teamsitzung mit."
         }
       ]
     }

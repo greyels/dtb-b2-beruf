@@ -274,55 +274,55 @@ window.DTB_TESTS.push({
       }
     },
     "teil4": {
-      "situation": "Sie arbeiten in der Fertigung der Rehbach Präzisionsteile GmbH. Lesen Sie die neue Betriebsvereinbarung zu den Arbeitszeitkonten und lösen Sie die Aufgaben 14-18. Wählen Sie die richtige Lösung a, b oder c.",
+      "situation": "Sie arbeiten in der Produktion der Hessler Kunststofftechnik GmbH. Sie lesen das Protokoll der letzten Betriebsratssitzung. Welche Lösung (a, b oder c) passt am besten?",
       "doc": {
-        "title": "Betriebsvereinbarung Nr. 14 über Arbeitszeitkonten",
+        "title": "Protokoll der Sitzung des Betriebsrats",
         "meta": [
           [
-            "Zwischen",
-            "Geschäftsleitung der Rehbach Präzisionsteile GmbH"
+            "Datum",
+            "21. Mai, 13:00-15:00 Uhr"
           ],
           [
-            "und",
-            "Betriebsrat der Rehbach Präzisionsteile GmbH"
+            "Ort",
+            "Betriebsratsbüro, Gebäude C"
           ],
           [
-            "Gültig ab",
-            "1. Januar"
+            "Protokoll",
+            "AK"
+          ],
+          [
+            "Anwesend",
+            "Rainer Düsterhoff (RD, Vorsitzender des Betriebsrats), Anja Kern (AK, stellvertretende Vorsitzende), Ivan Petrović (IP, Betriebsrat, Spritzgießerei), Monika Lehner (ML, Betriebsrat, Montage), Stefan Brauer (SB, Betriebsrat, Instandhaltung), Fatma Yılmaz (FY, Jugend- und Auszubildendenvertretung), Dr. Georg Wendt (GW, Produktionsleitung, Gast bei TOP 2 und 3)"
+          ],
+          [
+            "Entschuldigt",
+            "Helmut Rath (HR, Betriebsrat, Logistik)"
           ]
         ],
         "sections": [
           {
-            "heading": "§ 1 Geltungsbereich",
-            "text": "Diese Vereinbarung gilt für alle tariflichen Beschäftigten in Produktion, Instandhaltung und Logistik, unabhängig davon, ob sie in Vollzeit oder in Teilzeit arbeiten. Sie gilt nicht für Auszubildende, leitende Angestellte und Beschäftigte, die über eine Zeitarbeitsfirma bei uns eingesetzt sind."
+            "heading": "TOP 1: Begrüßung und Genehmigung des letzten Protokolls",
+            "text": "RD begrüßt die Anwesenden und GW als Gast. Das Protokoll der Sitzung vom 23. April wird mit einer Ergänzung von SB genehmigt. Da GW nur bis 14 Uhr bleiben kann, werden TOP 2 und TOP 3 zuerst behandelt."
           },
           {
-            "heading": "§ 2 Zweck und Führung des Kontos",
-            "text": "Für jede beschäftigte Person wird ein Arbeitszeitkonto geführt. Darauf wird die Differenz zwischen der tatsächlich geleisteten und der vertraglich vereinbarten Arbeitszeit gebucht. Das Konto soll helfen, Schwankungen in der Auftragslage auszugleichen, ohne dass Mehrarbeit sofort ausgezahlt oder Kurzarbeit angemeldet werden muss. Die Arbeitszeit wird ausschließlich über das elektronische Zeiterfassungssystem erfasst."
+            "heading": "TOP 2: Neues Schichtsystem in der Spritzgießerei",
+            "text": "GW stellt den Vorschlag der Geschäftsleitung vor, in der Spritzgießerei ab dem 1. September von drei auf vier Schichtgruppen umzustellen. Damit könnten die Maschinen auch samstags laufen, ohne dass Überstunden nötig sind. Jede Gruppe hätte nach dem neuen Plan im Durchschnitt mehr freie Wochenenden als heute, aber auch mehr Nachtschichten am Stück. IP berichtet, dass viele Kolleginnen und Kollegen die geplanten Blöcke mit vier Nachtschichten hintereinander ablehnen. Der Betriebsrat stimmt dem Plan in dieser Form nicht zu. Beschluss: Eine Arbeitsgruppe aus IP, SB und zwei Vertretern der Geschäftsleitung erarbeitet bis zum 30. Juni einen geänderten Vorschlag mit höchstens drei Nachtschichten hintereinander."
           },
           {
-            "heading": "§ 3 Rahmen des Kontos",
-            "text": "Das Konto darf sich zwischen minus 40 und plus 80 Stunden bewegen. Minusstunden, die entstehen, weil der Arbeitgeber wegen fehlender Aufträge Schichten absagt, gehen nicht zulasten der Beschäftigten. Sie müssen nicht nachgearbeitet werden. Ist die Grenze von minus 40 Stunden erreicht, darf die Führungskraft keine weiteren Schichten absagen und muss den Betriebsrat informieren."
+            "heading": "TOP 3: Stillstand der Anlagen im August",
+            "text": "GW informiert, dass die Anlagen in Halle 1 in den ersten beiden Augustwochen modernisiert werden. In dieser Zeit steht die Produktion dort still. Die Geschäftsleitung möchte für die betroffenen Beschäftigten zwei Wochen Betriebsurlaub festlegen. RD weist darauf hin, dass dafür eine Betriebsvereinbarung nötig ist und dass Beschäftigte mit schulpflichtigen Kindern bei der Urlaubsplanung Vorrang haben müssen. Wer im August keinen Urlaub nehmen kann oder möchte, soll in der Instandhaltung oder in Halle 2 eingesetzt werden. SB klärt mit der Instandhaltung, wie viele Personen dort während der Modernisierung helfen können. RD und AK bereiten einen Entwurf der Betriebsvereinbarung vor."
           },
           {
-            "heading": "§ 4 Ampelregelung",
-            "text": "Grüne Phase (bis 40 Plusstunden): Die Beschäftigten planen den Ausgleich selbst. Gelbe Phase (41 bis 60 Plusstunden): Die Führungskraft führt mit der beschäftigten Person ein Gespräch über den Abbau der Stunden. Rote Phase (61 bis 80 Plusstunden): Führungskraft und beschäftigte Person vereinbaren schriftlich einen Abbauplan; eine Kopie erhält der Betriebsrat. In dieser Phase dürfen Überstunden nur noch in Notfällen angeordnet werden. Plusstunden, die am Ende eines Quartals über 80 Stunden liegen, werden mit einem Zuschlag von 25 Prozent ausgezahlt."
+            "heading": "TOP 4: Lärmschutz in Halle 2",
+            "text": "ML berichtet, dass eine Lärmmessung in Halle 2 an mehreren Arbeitsplätzen Werte über 85 Dezibel ergeben hat. Dort ist Gehörschutz jetzt Pflicht. Viele Beschäftigte tragen den Gehörschutz aber nicht, weil er bei der Arbeit stört und bei Wärme unangenehm ist. Der Betriebsrat fordert deshalb individuell angepassten Gehörschutz, der leichter zu tragen ist. Nach Auskunft der Personalabteilung übernimmt das Unternehmen die Kosten von etwa 150 Euro pro Person. Außerdem sollen an den lautesten Maschinen Schallschutzwände geprüft werden. ML informiert die Beschäftigten in Halle 2 bei der nächsten Schichtübergabe."
           },
           {
-            "heading": "§ 5 Freizeitausgleich",
-            "text": "Plusstunden werden grundsätzlich durch Freizeit ausgeglichen. Einzelne Stunden, zum Beispiel für einen früheren Feierabend, sind spätestens bis zum Ende der vorherigen Schicht bei der Schichtleitung zu beantragen. Ganze freie Tage (Freischichten) sind spätestens fünf Arbeitstage vorher im Zeiterfassungssystem zu beantragen. Pro Kalenderjahr können bis zu zwölf Freischichten genommen werden, davon höchstens drei direkt im Anschluss an den Erholungsurlaub. Die Führungskraft darf einen Antrag nur ablehnen, wenn dringende betriebliche Gründe dagegen sprechen; die Ablehnung ist zu begründen."
+            "heading": "TOP 5: Prämien im Ideenmanagement",
+            "text": "Der Punkt wird auf die nächste Sitzung am 18. Juni vertagt, da HR das Thema vorbereitet hat und heute nicht anwesend ist. Es geht um die Frage, ob Prämien für Verbesserungsvorschläge künftig auch an Teams statt nur an einzelne Personen gezahlt werden. SB merkt an, dass viele Ideen in der Instandhaltung in Gruppen entstehen, die Prämie bisher aber nur eine Person bekommt. AK verschickt die Unterlagen von HR vorab per E-Mail an alle Mitglieder des Betriebsrats."
           },
           {
-            "heading": "§ 6 Information",
-            "text": "Der aktuelle Kontostand wird monatlich auf der Entgeltabrechnung ausgewiesen und kann jederzeit am Zeiterfassungsterminal abgefragt werden. Der Betriebsrat erhält einmal im Quartal eine Übersicht über alle Konten in anonymisierter Form."
-          },
-          {
-            "heading": "§ 7 Ausscheiden aus dem Unternehmen",
-            "text": "Scheidet eine beschäftigte Person aus dem Unternehmen aus, sollen Plusstunden nach Möglichkeit bis zum letzten Arbeitstag durch Freizeit ausgeglichen werden. Ist das nicht möglich, werden sie mit der letzten Entgeltabrechnung ausgezahlt. Minusstunden werden nur dann verrechnet, wenn sie auf Wunsch der beschäftigten Person entstanden sind."
-          },
-          {
-            "heading": "§ 8 Schlussbestimmungen",
-            "text": "Diese Vereinbarung tritt am 1. Januar in Kraft. Sie kann von beiden Seiten mit einer Frist von sechs Monaten zum Jahresende gekündigt werden. Nach einem Jahr prüfen Geschäftsleitung und Betriebsrat gemeinsam, ob sich die Regelungen bewährt haben."
+            "heading": "TOP 6: Sonstiges",
+            "text": "FY berichtet, dass sich in diesem Jahr acht Auszubildende um eine Übernahme nach der Ausbildung beworben haben. Bisher haben drei eine Zusage erhalten. Die Jugend- und Auszubildendenvertretung bittet den Betriebsrat, sich für die Übernahme aller Auszubildenden mit guten Leistungen einzusetzen. RD nimmt das Thema in das nächste Gespräch mit der Geschäftsleitung mit. ML bittet darum, die Getränkeautomaten in Halle 2 im Sommer häufiger aufzufüllen. AK gibt den Wunsch an die Kantine weiter. Die Sprechstunde des Betriebsrats findet im Juni ausnahmsweise dienstags statt."
           }
         ]
       },
@@ -330,124 +330,124 @@ window.DTB_TESTS.push({
         {
           "nr": 14,
           "type": "mc",
-          "text": "Für wen gilt die Betriebsvereinbarung?",
+          "text": "Das neue Schichtsystem ...",
           "options": {
-            "a": "Auch für Leiharbeitskräfte in der Logistik.",
-            "b": "Für alle Beschäftigten, auch für Auszubildende.",
-            "c": "Auch für Teilzeitbeschäftigte in der Produktion."
+            "a": "ist in der jetzigen Version nicht angenommen worden.",
+            "b": "gilt ab dem 1. September in der Spritzgießerei.",
+            "c": "führt dazu, dass die Beschäftigten mehr Überstunden machen."
           },
-          "answer": "c",
-          "explain": "In § 1 steht: Sie gilt in Produktion, Instandhaltung und Logistik, egal ob Vollzeit oder Teilzeit. Auszubildende und Beschäftigte von Zeitarbeitsfirmen sind ausgenommen. Deshalb ist c richtig."
+          "answer": "a",
+          "explain": "Unter TOP 2 steht: „Der Betriebsrat stimmt dem Plan in dieser Form nicht zu.“ Es wird ein neuer Vorschlag erarbeitet. Deshalb ist a richtig."
         },
         {
           "nr": 15,
           "type": "mc",
-          "text": "Was passiert, wenn ein Konto 70 Plusstunden hat?",
+          "text": "Herr Brauer ...",
           "options": {
-            "a": "Es wird schriftlich ein Plan für den Abbau der Stunden vereinbart.",
-            "b": "Die beschäftigte Person darf keine Überstunden mehr machen.",
-            "c": "Die Stunden über 60 werden ausgezahlt."
+            "a": "arbeitet im August in Halle 2.",
+            "b": "schließt eine Vereinbarung über den Betriebsurlaub ab.",
+            "c": "findet heraus, wie viele Beschäftigte bei der Wartung mithelfen können."
           },
-          "answer": "a",
-          "explain": "70 Stunden liegen in der roten Phase (61 bis 80). In § 4 steht: Führungskraft und beschäftigte Person vereinbaren schriftlich einen Abbauplan. Überstunden sind nur noch in Notfällen möglich, ausgezahlt wird erst über 80 Stunden."
+          "answer": "c",
+          "explain": "Herr Brauer ist laut Teilnehmerliste SB. Unter TOP 3 steht: „SB klärt mit der Instandhaltung, wie viele Personen dort ... helfen können.“ Die Betriebsvereinbarung bereiten RD und AK vor. Deshalb ist c richtig."
         },
         {
           "nr": 16,
           "type": "mc",
-          "text": "Wie beantragt man eine ganze Freischicht?",
+          "text": "In Halle 2 ...",
           "options": {
-            "a": "Mit einem schriftlichen Antrag beim Betriebsrat.",
-            "b": "Spätestens fünf Arbeitstage vorher im Zeiterfassungssystem.",
-            "c": "Bis zum Ende der vorherigen Schicht bei der Schichtleitung."
+            "a": "müssen die Beschäftigten ihren Gehörschutz selbst bezahlen.",
+            "b": "sollen die Beschäftigten Gehörschutz bekommen, der genau für sie gemacht ist.",
+            "c": "wurden bereits Schallschutzwände aufgestellt."
           },
           "answer": "b",
-          "explain": "In § 5 steht: Ganze freie Tage sind spätestens fünf Arbeitstage vorher im Zeiterfassungssystem zu beantragen. Antwort c gilt nur für einzelne Stunden."
+          "explain": "Unter TOP 4 steht: „Der Betriebsrat fordert deshalb individuell angepassten Gehörschutz“, und das Unternehmen übernimmt die Kosten. Die Wände werden erst geprüft. Deshalb ist b richtig."
         },
         {
           "nr": 17,
           "type": "mc",
-          "text": "Was gilt, wenn jemand das Unternehmen verlässt?",
+          "text": "Über Prämien für Teams ...",
           "options": {
-            "a": "Alle Minusstunden werden vom letzten Gehalt abgezogen.",
-            "b": "Plusstunden sollen möglichst vorher durch Freizeit abgebaut werden.",
-            "c": "Plusstunden, die nicht abgebaut wurden, verfallen."
+            "a": "hat der Betriebsrat in dieser Sitzung entschieden.",
+            "b": "wird erst im nächsten Monat gesprochen.",
+            "c": "hat Herr Rath allein entschieden."
           },
           "answer": "b",
-          "explain": "In § 7 steht: Plusstunden sollen nach Möglichkeit bis zum letzten Arbeitstag durch Freizeit ausgeglichen werden. Sonst werden sie ausgezahlt. Minusstunden werden nur verrechnet, wenn sie auf Wunsch der Person entstanden sind."
+          "explain": "Unter TOP 5 steht: „Der Punkt wird auf die nächste Sitzung am 18. Juni vertagt.“ Die Sitzung ist im Mai. Deshalb ist b richtig."
         },
         {
           "nr": 18,
           "type": "mc",
-          "text": "Wie erfahren die Beschäftigten ihren Kontostand?",
+          "text": "Frau Yılmaz ...",
           "options": {
-            "a": "Er steht auf der monatlichen Abrechnung und ist am Terminal abrufbar.",
-            "b": "Der Betriebsrat informiert sie einmal im Quartal.",
-            "c": "Sie müssen ihn bei der Personalabteilung erfragen."
+            "a": "setzt sich dafür ein, dass mehr junge Leute nach der Ausbildung bleiben können.",
+            "b": "hat bereits eine Zusage für die Übernahme bekommen.",
+            "c": "spricht mit der Geschäftsleitung über die Übernahme."
           },
           "answer": "a",
-          "explain": "In § 6 steht: Der Kontostand steht monatlich auf der Entgeltabrechnung und kann jederzeit am Terminal abgefragt werden. Der Betriebsrat bekommt nur eine anonyme Übersicht."
+          "explain": "Frau Yılmaz ist laut Teilnehmerliste FY. Unter TOP 6 steht, dass die Jugend- und Auszubildendenvertretung um Einsatz „für die Übernahme aller Auszubildenden mit guten Leistungen“ bittet. Mit der Geschäftsleitung spricht RD. Deshalb ist a richtig."
         }
       ]
     }
   },
   "lesenSchreiben": {
-    "situation": "Sie arbeiten in der Auftragsabwicklung der Rehbach Präzisionsteile GmbH. Ihre Teamleiterin leitet Ihnen eine E-Mail weiter und bittet Sie, der Kundin zu antworten.",
+    "situation": "Sie arbeiten in der Auftragsabwicklung der Rehbach Präzisionsteile GmbH. Ihre Teamleiterin leitet Ihnen eine Beschwerde weiter und bittet Sie, dem Kunden zu antworten.",
     "forward": {
       "from": "Claudia Henning (Teamleitung Auftragsabwicklung)",
-      "subject": "WG: Reklamation zu Auftrag 4471-B",
-      "body": "Hallo, bitte antworten Sie Frau Albrecht heute noch. Entschuldigen Sie sich und erklären Sie kurz den Grund: Unsere Messmaschine war nach einem Software-Update falsch eingestellt. Sagen Sie zu, dass die 150 Ersatzteile bis Donnerstag per Express kommen, natürlich auf unsere Kosten. Bieten Sie für künftige Aufträge Teillieferungen an. Ab sofort ist Herr Kaya ihr fester Ansprechpartner (Durchwahl -318). Danke! Claudia Henning"
+      "subject": "FW: Fehler bei Lieferung und Rechnung zu Bestellung 30-5528",
+      "body": "Hallo,\n\nbitte entschuldigen Sie sich bei Herrn Kampmann und erklären Sie ihm, dass die Rechnung versehentlich mit der alten Preisliste erstellt wurde. Die fehlenden 200 Buchsen schicken wir am 8. April auf unsere Kosten per Express, und die korrigierte Rechnung bekommt er bis zum 9. April. Als Entschuldigung bieten Sie ihm bitte 5 % Rabatt auf seine nächste Bestellung an.\n\nDanke\nClaudia Henning"
     },
     "original": {
-      "from": "Nicole Albrecht, Sommerfeld Medizintechnik AG",
-      "to": "Claudia Henning",
-      "subject": "Reklamation zu Auftrag 4471-B",
-      "body": "Sehr geehrte Frau Henning,\n\nam Montag haben wir die Lieferung zu unserem Auftrag 4471-B erhalten, insgesamt 2.000 Edelstahlhülsen. Leider kam die Ware drei Tage später als vereinbart. Das allein wäre noch kein großes Problem gewesen. Bei unserer Wareneingangsprüfung haben wir aber festgestellt, dass 150 Hülsen einen zu großen Innendurchmesser haben. Diese Teile können wir für unsere Geräte nicht verwenden.\n\nDie übrigen 1.850 Hülsen sind in Ordnung, und wir haben sie bereits in die Produktion gegeben. Für die fehlerhaften Teile brauchen wir jedoch dringend Ersatz, spätestens bis Freitag dieser Woche. Sonst müssen wir unsere Montage am Montag unterbrechen. Eine Gutschrift für die gesamte Lieferung verlangen wir nicht. Die fehlerhaften Teile schicken wir Ihnen gern zurück.\n\nAußerdem möchte ich fragen, ob künftig Teillieferungen möglich sind. Bei größeren Aufträgen wäre es für uns einfacher, die Ware an zwei Terminen zu erhalten. Und noch eine Bitte: In den letzten Monaten hatte ich bei Ihnen mit drei verschiedenen Personen zu tun. Könnten Sie mir einen festen Ansprechpartner nennen?\n\nIch freue mich auf Ihre baldige Antwort.\n\nMit freundlichen Grüßen\nNicole Albrecht\nEinkauf, Sommerfeld Medizintechnik AG"
+      "from": "Gerd Kampmann, Kampmann Hydraulik GmbH",
+      "to": "Claudia Henning, Rehbach Präzisionsteile GmbH",
+      "subject": "Fehler bei Lieferung und Rechnung zu Bestellung 30-5528",
+      "body": "Sehr geehrte Frau Henning,\n\ngestern haben wir Ihre Lieferung zu unserer Bestellung 30-5528 bekommen. Bei der Kontrolle im Wareneingang haben wir leider mehrere Fehler festgestellt. Das ist für uns sehr ärgerlich.\n\nBestellt hatten wir 2.000 Gewindebuchsen. Geliefert wurden aber nur 1.800 Stück, obwohl auf dem Lieferschein und auf der Rechnung 2.000 Stück stehen. Außerdem haben Sie pro Stück 1,65 Euro berechnet. In unserem Rahmenvertrag ist jedoch ein Preis von 1,40 Euro vereinbart.\n\nWir brauchen die fehlenden Teile dringend, weil unsere Montage sonst ab dem 10. April stillsteht. Bitte liefern Sie die restlichen 200 Buchsen sofort nach und schicken Sie uns eine korrigierte Rechnung. Bis dahin werden wir die Rechnung nicht bezahlen.\n\nMit freundlichen Grüßen\nGerd Kampmann\nEinkauf\nKampmann Hydraulik GmbH"
     },
     "tasks": [
       {
         "nr": 19,
         "type": "mc",
-        "text": "Was ist das Hauptproblem von Frau Albrecht?",
+        "text": "Herr Kampmann beanstandet, dass …",
         "options": {
-          "a": "Die Lieferung ist noch nicht angekommen.",
-          "b": "Alle gelieferten Hülsen sind unbrauchbar.",
-          "c": "Ein Teil der Hülsen hat falsche Maße."
+          "a": "die Teile nicht den vereinbarten Maßen entsprechen.",
+          "b": "ihm ein Zuschlag für eine Expresslieferung berechnet wurde.",
+          "c": "ihm mehr Teile berechnet wurden, als er bekommen hat."
         },
         "answer": "c",
-        "explain": "Frau Albrecht schreibt: 150 Hülsen haben einen zu großen Innendurchmesser. Die übrigen 1.850 sind in Ordnung. Die Lieferung ist angekommen, nur zu spät. Deshalb ist c richtig."
+        "explain": "In der E-Mail steht: Geliefert wurden nur 1.800 Stück, obwohl auf dem Lieferschein und auf der Rechnung 2.000 Stück stehen. Von Express ist nur in der Notiz der Teamleiterin die Rede."
       },
       {
         "nr": 20,
         "type": "mc",
-        "text": "Was erwartet Frau Albrecht von der Firma Rehbach?",
+        "text": "Die Firma Rehbach …",
         "options": {
-          "a": "Ersatz für die fehlerhaften Teile bis Freitag.",
-          "b": "Dass Rehbach die fehlerhaften Teile bei ihr abholt.",
-          "c": "Eine Gutschrift für die gesamte Lieferung."
+          "a": "gewährt Herrn Kampmann bei seinem nächsten Auftrag einen Preisnachlass.",
+          "b": "liefert die fehlenden Teile erst mit der nächsten Bestellung.",
+          "c": "berechnet für die Expresslieferung einen Zuschlag."
         },
         "answer": "a",
-        "explain": "Im Text steht: Für die fehlerhaften Teile brauchen wir dringend Ersatz, spätestens bis Freitag. Eine Gutschrift verlangt sie nicht, und die Teile schickt sie selbst zurück."
+        "explain": "In der Notiz der Teamleiterin steht: „Bieten Sie ihm bitte 5 % Rabatt auf seine nächste Bestellung an.“ Die Expresslieferung ist für den Kunden kostenlos."
       }
     ],
     "writing": {
       "nr": 21,
-      "task": "Schreiben Sie eine E-Mail an Frau Albrecht. Setzen Sie alle Punkte Ihrer Teamleiterin um. Achten Sie auf angemessene Sprache (Anrede, Höflichkeit, formelle Sprache).",
+      "task": "Schreiben Sie eine E-Mail an Herrn Kampmann. Setzen Sie alle Punkte Ihrer Teamleiterin um. Achten Sie auf angemessene Sprache (Anrede, Höflichkeit, formelle Sprache).",
       "points": [
-        "sich entschuldigen und den Grund für den Fehler erklären",
-        "Ersatz für die 150 Hülsen bis Donnerstag per Express auf eigene Kosten zusagen",
-        "Teillieferungen für künftige Aufträge anbieten",
-        "Herrn Kaya als festen Ansprechpartner mit Durchwahl nennen"
+        "sich entschuldigen",
+        "Grund nennen: Rechnung versehentlich mit der alten Preisliste erstellt",
+        "200 Buchsen am 8. April per Express auf Kosten der Firma; korrigierte Rechnung bis 9. April",
+        "5 % Rabatt auf die nächste Bestellung anbieten"
       ],
       "checklist": [
         "Betreff und passende Anrede",
-        "Dank für die Nachricht und Entschuldigung",
-        "Grund für den Fehler (Messmaschine nach Software-Update)",
-        "Zusage: Ersatz bis Donnerstag per Express, Kosten trägt Rehbach",
-        "Angebot von Teillieferungen",
-        "Herr Kaya als Ansprechpartner mit Durchwahl",
+        "Entschuldigung für die Fehler",
+        "Grund für den falschen Preis (alte Preisliste)",
+        "Nachlieferung am 8. April per Express und neue Rechnung bis 9. April",
+        "5 % Rabatt auf die nächste Bestellung",
+        "Nur die Punkte der Teamleitung umsetzen, nichts dazu erfinden (zum Beispiel keinen Rabatt, wenn er nicht genannt ist)",
         "Grußformel"
       ],
-      "modelAnswer": "Betreff: Ihre Reklamation zu Auftrag 4471-B\n\nSehr geehrte Frau Albrecht,\n\nvielen Dank für Ihre Nachricht und für die genaue Beschreibung des Problems. Zuerst möchte ich mich bei Ihnen für die verspätete Lieferung und die fehlerhaften Hülsen entschuldigen.\n\nWir haben den Fehler sofort geprüft. Unsere Messmaschine war nach einem Software-Update falsch eingestellt. Deshalb wurden die 150 Hülsen mit dem zu großen Innendurchmesser nicht erkannt. Die Einstellung ist inzwischen korrigiert.\n\nSelbstverständlich erhalten Sie Ersatz für alle 150 Teile. Wir schicken Ihnen die Hülsen per Express, sodass sie spätestens am Donnerstag bei Ihnen sind. Die Kosten für den Versand übernehmen natürlich wir. Die fehlerhaften Teile können Sie uns gern zurückschicken.\n\nGern bieten wir Ihnen für künftige Aufträge auch Teillieferungen an. Teilen Sie uns bei Ihrer nächsten Bestellung einfach mit, an welchen zwei Terminen Sie die Ware brauchen.\n\nAb sofort ist Herr Kaya Ihr fester Ansprechpartner. Sie erreichen ihn telefonisch unter der Durchwahl 318.\n\nNoch einmal vielen Dank für Ihr Verständnis.\n\nMit freundlichen Grüßen\n\nAuftragsabwicklung\nRehbach Präzisionsteile GmbH"
+      "modelAnswer": "Betreff: Ihre Bestellung 30-5528 - fehlende Teile und Rechnung\n\nSehr geehrter Herr Kampmann,\n\nvielen Dank für Ihre Nachricht und Ihre genaue Kontrolle. Ich weiß, wie wichtig diese Teile für Ihre Montage sind. Es tut mir sehr leid, dass Sie nicht die vollständige Menge erhalten haben und dass die Rechnung falsch ist.\n\nWir haben den Fehler geprüft. Die Rechnung wurde leider versehentlich mit unserer alten Preisliste erstellt. Selbstverständlich gilt der Preis von 1,40 Euro aus unserem Rahmenvertrag.\n\nDie fehlenden 200 Gewindebuchsen schicken wir Ihnen am 8. April per Express. Die Kosten für den Versand übernehmen wir. Die korrigierte Rechnung erhalten Sie bis spätestens 9. April.\n\nAls Entschuldigung möchten wir Ihnen außerdem 5 % Rabatt auf Ihre nächste Bestellung anbieten.\n\nWir bedauern die Unannehmlichkeiten sehr und hoffen weiterhin auf eine gute Zusammenarbeit.\n\nMit freundlichen Grüßen\n\nJulia Neumann\nAuftragsabwicklung\nRehbach Präzisionsteile GmbH"
     }
   },
   "hoeren": {
@@ -1243,61 +1243,77 @@ window.DTB_TESTS.push({
     }
   },
   "hoerenSchreiben": {
-    "situation": "Sie arbeiten im Vertrieb der Rehbach Präzisionsteile GmbH. Sie hören eine telefonische Mitteilung auf dem Anrufbeantworter. Informieren Sie Ihre Kollegin. Notieren Sie die Informationen. Warum ruft die Person an? a Angebot, b Bestellung/Buchung, c Beschwerde.",
+    "situation": "Sie arbeiten im Vertrieb eines Industriezulieferers. Sie hören eine telefonische Mitteilung. Informieren Sie Ihren Kollegen. Notieren Sie die Informationen.",
     "script": [
       {
-        "s": "Frau Malchow",
+        "s": "Frau Kessel",
         "g": "f",
-        "t": "Guten Tag, hier ist Ingrid Malchow von der Firma Trossberg Landmaschinen GmbH. Malchow, ich buchstabiere: M, A, L, C, H, O, W."
+        "t": "Guten Tag, Nadine Kessel hier, von der Firma Ahlers Kältetechnik in Bremerhaven. Kessel, ich buchstabiere: K, E, S, S, E, L."
       },
       {
-        "s": "Frau Malchow",
+        "s": "Frau Kessel",
         "g": "f",
-        "t": "Ich möchte gern eine Bestellung aufgeben. Wir brauchen noch einmal achthundert Lagerbuchsen, Artikelnummer LB 45, also L wie Ludwig, B wie Berta, fünfundvierzig."
+        "t": "Ich möchte eine Bestellung aufgeben. Wir brauchen zweitausendfünfhundert Edelstahlschrauben, Artikelnummer ES 16, also E wie Emil, S wie Siegfried, sechzehn."
       },
       {
-        "s": "Frau Malchow",
+        "s": "Frau Kessel",
         "g": "f",
-        "t": "Die Lieferung muss spätestens am zwölften März bei uns sein, weil dann unsere Serienproduktion beginnt. Und bitte liefern Sie diesmal nicht an die Zentrale, sondern direkt an unser Werk in Straubing."
+        "t": "Und dazu noch vierhundert Dichtungsringe, die gleichen wie beim letzten Mal. Die Ware muss bis zum achten Mai bei uns sein. Bitte liefern Sie an Tor drei, das ist unser Wareneingang."
       },
       {
-        "s": "Frau Malchow",
+        "s": "Frau Kessel",
         "g": "f",
-        "t": "Können Sie mich bitte zurückrufen und mir den Liefertermin bestätigen? Meine Nummer ist null neun vier zwei eins, achtundsiebzig, vierunddreißig, fünfzig. Danke schön und auf Wiederhören."
+        "t": "Rufen Sie mich bitte kurz zurück und bestätigen Sie den Liefertermin. Meine Nummer ist null vier sieben eins, neun zwei, fünf fünf, drei acht. Ich wiederhole: null vier sieben eins, neun zwei, fünf fünf, drei acht."
       }
     ],
     "task41": {
       "nr": 41,
       "answer": "b",
-      "explain": "Frau Malchow sagt: Ich möchte gern eine Bestellung aufgeben. Sie bestellt 800 Lagerbuchsen. Deshalb ist b richtig."
+      "explain": "Frau Kessel sagt: „Ich möchte eine Bestellung aufgeben.“ Dann nennt sie Ware, Menge und Liefertermin. Deshalb ist b richtig."
     },
     "note": {
       "anrede": "Frau",
-      "name": "Malchow",
-      "firma": "Trossberg Landmaschinen GmbH",
-      "telefon": "09421 78 34 50",
+      "name": "Kessel",
+      "firma": "Ahlers Kältetechnik, Bremerhaven",
+      "telefon": "0471 925538",
       "infos": [
-        "800 Lagerbuchsen, Artikelnummer LB 45",
-        "Lieferung spätestens am 12. März (Start der Serienproduktion)",
-        "Lieferung an das Werk in Straubing, nicht an die Zentrale"
+        "2.500 Edelstahlschrauben, Artikelnummer ES 16",
+        "400 Dichtungsringe (wie beim letzten Mal)",
+        "Lieferung bis 8. Mai",
+        "an Tor 3 (Wareneingang) liefern"
       ],
-      "todo": "Frau Malchow zurückrufen und den Liefertermin bestätigen"
+      "todo": "Zurückrufen und den Liefertermin bestätigen."
     },
     "keywords": {
       "name": [
-        "malchow"
+        "kessel"
       ],
       "telefon": [
-        "783450"
+        "925538"
       ],
       "infos": [
-        ["800", "lb 45", "lagerbuchse"],
-        ["12. märz", "märz", "serienproduktion"],
-        ["straubing", "werk"]
+        [
+          "2500",
+          "es 16",
+          "schrauben"
+        ],
+        [
+          "400",
+          "dichtungsring"
+        ],
+        [
+          "8. mai",
+          "08.05"
+        ],
+        [
+          "tor 3",
+          "tor drei",
+          "wareneingang"
+        ]
       ],
       "todo": [
         "rückruf",
-        "liefertermin"
+        "bestätig"
       ]
     }
   },
@@ -1483,78 +1499,103 @@ window.DTB_TESTS.push({
       ]
     },
     "teil3": {
-      "situation": "Sie arbeiten in einem Betrieb, der Kunststoffteile herstellt. Ein wichtiger Kunde braucht bis Freitag 20.000 Teile. Zwei Kollegen aus Ihrer Schicht sind krank, und eine der drei Spritzgießmaschinen ist seit gestern defekt.",
-      "task": "Überlegen Sie gemeinsam, wie Sie den Auftrag trotzdem schaffen können. Sprechen Sie darüber, was zu tun ist und wer was übernimmt.",
+      "situation": "Sie arbeiten in der Versandabteilung eines Herstellers von Küchengeräten. Ihr Lieferant für Verpackungskartons hat die Lieferung schon zum dritten Mal verschoben, angeblich wegen einer defekten Maschine. Die Kartons im Lager reichen nur noch bis Donnerstag. Nächste Woche sollen 6.000 Toaster an eine große Baumarktkette gehen.",
+      "task": "Überlegen Sie gemeinsam, wie Sie den Auftrag retten können. Sprechen Sie über die Punkte unten und einigen Sie sich auf eine Lösung.",
       "points": [
-        "Personal: Überstunden, Kolleginnen und Kollegen aus anderen Schichten",
-        "Maschine: Reparatur durch die Instandhaltung, Ausweichen auf andere Maschinen",
-        "Kunde: informieren, eventuell Teillieferung",
-        "Wer übernimmt welche Aufgabe?"
+        "Lieferant: Was fordern? Wer spricht mit ihm?",
+        "Ersatz: Andere Kartons? Woher?",
+        "Kunde: Informieren? Was vorschlagen?",
+        "Langfristig: Wie weniger abhängig werden?"
       ],
       "usefulPhrases": [
-        "Was hältst du davon, wenn wir ...?",
-        "Ich schlage vor, dass ...",
-        "Das ist eine gute Idee, aber ...",
-        "Da bin ich nicht ganz deiner Meinung, weil ...",
-        "Wie wäre es, wenn ...?",
-        "Gut, dann kümmere ich mich um ..., und du ...",
-        "Lass uns noch einmal zusammenfassen: ..."
+        "Mein Vorschlag wäre, dass ...",
+        "Meinst du wirklich, dass ...?",
+        "Ich gebe zu bedenken, dass ...",
+        "Das ist ein wichtiger Punkt.",
+        "Das finde ich keine schlechte Idee.",
+        "Das ist sinnvoll, aber ...",
+        "Fassen wir zusammen: ..."
       ],
       "modelDialogue": [
         {
           "s": "A",
           "g": "f",
-          "t": "Also, wir haben ein Problem. Bis Freitag brauchen wir 20.000 Teile, aber zwei Leute sind krank, und die Maschine 2 steht still. Was machen wir?"
+          "t": "Hast du schon gehört? Packwerk Süd hat die Lieferung schon wieder verschoben. Angeblich ist eine Maschine in ihrem Werk kaputt. Unsere Kartons reichen höchstens noch bis Donnerstag."
         },
         {
           "s": "B",
           "g": "m",
-          "t": "Zuerst sollten wir wissen, wann die Maschine wieder läuft. Ich rufe gleich die Instandhaltung an und frage, ob sie heute noch kommen können."
+          "t": "Ja, und nächste Woche sollen die 6.000 Toaster für die Baumarktkette raus. Das ist unser größter Auftrag in diesem Quartal. Mein Vorschlag wäre, dass wir heute noch mit dem Lieferanten sprechen und einen festen Termin verlangen."
         },
         {
           "s": "A",
           "g": "f",
-          "t": "Gut. Und beim Personal? Wir könnten fragen, ob jemand aus der Spätschicht Überstunden machen kann."
+          "t": "Das sollten wir auf jeden Fall machen. Aber ehrlich gesagt glaube ich denen nicht mehr. Das ist jetzt schon die dritte Verschiebung. Wir brauchen einen Plan B."
         },
         {
           "s": "B",
           "g": "m",
-          "t": "Das ist eine Idee, aber viele haben schon sehr viele Plusstunden. Wie wäre es, wenn wir die Nachtschicht fragen? Die arbeiten diese Woche nur an zwei Maschinen."
+          "t": "Meinst du wirklich, dass wir so schnell einen anderen Lieferanten finden? Unsere Kartons haben ein besonderes Format, das stellt nicht jeder her."
         },
         {
           "s": "A",
           "g": "f",
-          "t": "Stimmt, das ist besser. Ich spreche nachher mit dem Schichtleiter der Nachtschicht. Und wenn die Maschine 2 länger kaputt ist, laufen die anderen beiden eben ohne Pause durch."
+          "t": "Das stimmt, aber vielleicht muss es nicht genau dieses Format sein. Für kurze Zeit könnten wir Standardkartons nehmen, etwas größer, und den Rest mit Füllmaterial ausfüllen."
         },
         {
           "s": "B",
           "g": "m",
-          "t": "Ja, aber dann brauchen wir jemanden, der die Pausen ablöst. Vielleicht kann der Einrichter das übernehmen."
+          "t": "Ich gebe zu bedenken, dass die Baumarktkette genaue Vorgaben hat. Die Kartons müssen auf ihre Paletten passen, sonst nehmen sie die Ware nicht an. Das sollten wir vorher mit dem Kunden klären."
         },
         {
           "s": "A",
           "g": "f",
-          "t": "Okay. Sollten wir auch den Kunden informieren? Falls wir es nicht ganz schaffen."
+          "t": "Gut, das ist ein wichtiger Punkt. Dann fragen wir den Einkäufer, ob Standardkartons für diese eine Lieferung in Ordnung sind. Sollen wir ihm auch sagen, dass es vielleicht ein paar Tage später wird?"
         },
         {
           "s": "B",
           "g": "m",
-          "t": "Ich finde, ja. Wir könnten eine Teillieferung anbieten: am Freitag 15.000 Teile und den Rest am Montag. Dann ist der Kunde nicht überrascht."
+          "t": "Ja, wir sollten ehrlich sein. Wenn wir jetzt nichts sagen und dann zu spät liefern, ist der Ärger viel größer. Wir könnten auch eine Teillieferung vorschlagen: die Hälfte pünktlich, den Rest drei Tage später."
         },
         {
           "s": "A",
           "g": "f",
-          "t": "Gute Idee. Das soll aber der Vertrieb machen. Ich schreibe Frau Seifert gleich eine E-Mail."
+          "t": "Das finde ich keine schlechte Idee. Und von Packwerk Süd sollten wir nicht nur einen Termin fordern. Laut Vertrag müssen sie die Mehrkosten übernehmen, wenn wir wegen ihrer Verspätung woanders einkaufen müssen."
         },
         {
           "s": "B",
           "g": "m",
-          "t": "Gut. Lass uns zusammenfassen: Ich kümmere mich um die Instandhaltung und den Einrichter. Du sprichst mit der Nachtschicht und informierst den Vertrieb."
+          "t": "Stimmt, das steht so im Vertrag. Darum sollte sich aber der Einkauf kümmern, nicht wir. Ich schreibe der Einkaufsleiterin gleich eine Nachricht mit allen Daten."
         },
         {
           "s": "A",
           "g": "f",
-          "t": "Genau. Und morgen früh schauen wir zusammen, wie viele Teile wir schon haben."
+          "t": "Okay. Und langfristig? So eine Situation hatten wir letztes Jahr schon einmal, damals mit den Etiketten."
+        },
+        {
+          "s": "B",
+          "g": "m",
+          "t": "Richtig. Wir sollten für wichtige Materialien immer mindestens zwei Lieferanten haben. Dann sind wir nicht so abhängig."
+        },
+        {
+          "s": "A",
+          "g": "f",
+          "t": "Und wir sollten mehr Kartons auf Lager haben. Im Moment haben wir nur Vorrat für eine Woche. Ich würde vorschlagen, dass wir immer Material für drei Wochen haben."
+        },
+        {
+          "s": "B",
+          "g": "m",
+          "t": "Das ist sinnvoll, aber dafür brauchen wir mehr Platz im Lager. Das müssen wir mit der Produktionsleitung besprechen. Fassen wir zusammen: Ich informiere den Einkauf wegen Packwerk Süd und der Mehrkosten."
+        },
+        {
+          "s": "A",
+          "g": "f",
+          "t": "Und ich rufe den Einkäufer der Baumarktkette an und frage nach den Standardkartons und der Teillieferung. Die Ideen mit dem zweiten Lieferanten und dem größeren Vorrat bringen wir am Montag in die Besprechung mit der Produktionsleitung."
+        },
+        {
+          "s": "B",
+          "g": "m",
+          "t": "Alles klar. Dann telefonieren wir jetzt beide, und um drei Uhr sprechen wir noch einmal."
         }
       ]
     }

@@ -258,55 +258,51 @@ window.DTB_TESTS.push({
       }
     },
     "teil4": {
-      "situation": "Sie arbeiten in der Kita „Pusteblume“. Bei der letzten Teamsitzung waren Sie nicht da. Jetzt lesen Sie das Protokoll. Lösen Sie die Aufgaben 14-18. Welche Antwort (a, b oder c) ist richtig?",
+      "situation": "Sie arbeiten im Jugendhaus Ostwind. Bei der letzten Dienstbesprechung waren Sie nicht da. Jetzt lesen Sie das Protokoll. Welche Lösung (a, b oder c) passt am besten?",
       "doc": {
-        "title": "Protokoll der Teamsitzung",
+        "title": "Protokoll der Dienstbesprechung im Jugendhaus Ostwind",
         "meta": [
           [
-            "Einrichtung",
-            "Kita Pusteblume, Familienzentrum Am Lindenplatz"
-          ],
-          [
             "Datum",
-            "Dienstag, 2. September, 16:30-18:15 Uhr"
+            "22. Mai, 10:00-12:00 Uhr"
           ],
           [
             "Ort",
-            "Personalraum"
-          ],
-          [
-            "Anwesend",
-            "B. Wolters (Leitung), S. Demir, K. Hoffmann, L. Brandl, M. Okafor, J. Seidel, R. Vogt (Elternbeirat, nur TOP 3)"
-          ],
-          [
-            "Entschuldigt",
-            "A. Kranz (krank), T. Nowak (Urlaub)"
+            "Büro Jugendhaus Ostwind"
           ],
           [
             "Protokoll",
-            "K. Hoffmann"
+            "LM"
+          ],
+          [
+            "Anwesend",
+            "Sebastian Krull (SK, Leitung), Lisa Marx (LM, Sozialpädagogin), Deniz Acar (DA, Sozialarbeiter), Hannah Pohl (HP, Erzieherin), Olga Wiens (OW, Verwaltung), Felix Brandes (FB, Freiwilliges Soziales Jahr), Moritz Ebert (ME, Honorarkraft Medienprojekt), Christine Hagen (CH, Schulsozialarbeit Gesamtschule Nord, nur TOP 4)"
           ]
         ],
         "sections": [
           {
-            "heading": "TOP 1: Eingewöhnung der neuen Kinder",
-            "text": "Im September und Oktober kommen insgesamt elf neue Kinder in die Kita, davon sechs in die Krippe. Damit nicht alle gleichzeitig anfangen, beginnen die Eingewöhnungen gestaffelt: In jeder Gruppe starten höchstens zwei Kinder in derselben Woche. Jedes Kind bekommt eine feste Bezugsperson. Diese übernimmt in den ersten zwei Wochen der Eingewöhnung keinen Früh- oder Spätdienst. Frau Demir erstellt bis Freitag eine Übersicht, welche Fachkraft welches Kind begleitet. Die Erstgespräche mit den Eltern finden wie bisher eine Woche vor dem ersten Kita-Tag statt. Für die Krippenkinder gilt außerdem: In den ersten drei Tagen bleibt ein Elternteil die ganze Zeit mit in der Gruppe."
+            "heading": "TOP 1: Begrüßung und Genehmigung des letzten Protokolls",
+            "text": "SK begrüßt die Anwesenden und CH als Gast. Das Protokoll vom 24. April wird ohne Änderungen genehmigt. Damit CH nicht so lange warten muss, wird TOP 4 vorgezogen und direkt nach TOP 1 behandelt."
           },
           {
-            "heading": "TOP 2: Personalsituation",
-            "text": "Wegen mehrerer längerer Krankmeldungen ist die Personalsituation im Moment sehr angespannt. Der Träger hat zugesagt, dass ab dem 1. Oktober eine Springerkraft mit 30 Wochenstunden bei uns arbeitet. Bis dahin werden freitags ab 14 Uhr die beiden Elementargruppen im Gruppenraum der „Füchse“ zusammengelegt. Frau Wolters informiert die Eltern darüber in einem Elternbrief. Das Team hat außerdem vereinbart, im September keine externen Fortbildungen zu besuchen. Bereits gebuchte Kurse werden, wenn möglich, verschoben."
+            "heading": "TOP 2: Ferienprogramm im Sommer",
+            "text": "HP stellt den Entwurf für das Ferienprogramm vor. In den ersten drei Ferienwochen öffnet das Haus schon um 10 Uhr statt um 14 Uhr. Geplant sind ein Kletterkurs, zwei Tagesausflüge und eine Graffiti-Werkstatt an der Wand hinter dem Haus. Für die Ausflüge ist eine schriftliche Erlaubnis der Eltern nötig; die Formulare verteilt HP bis Mitte Juni. Das Programm wird Anfang Juni auf der Website und in den sozialen Medien veröffentlicht. In der vierten und fünften Ferienwoche bleibt das Haus wegen Urlaub geschlossen. DA schlägt vor, die Jugendlichen selbst über das Ziel eines dritten Ausflugs abstimmen zu lassen. Der Vorschlag wird angenommen. Die Abstimmung organisiert DA im Juni."
           },
           {
-            "heading": "TOP 3: Laternenfest am 11. November",
-            "text": "Herr Vogt vom Elternbeirat berichtet, dass die Eltern wie im letzten Jahr Essen und Getränke organisieren. Neu ist, dass es keine Einwegbecher mehr geben soll. Jede Familie bringt deshalb einen eigenen Becher mit. Der Laternenumzug führt dieses Jahr nicht durch den Stadtpark, sondern nur um den Lindenplatz, weil im Park gebaut wird. Die Laternen basteln die Kinder im Oktober in den Gruppen. Herr Okafor kümmert sich um die Genehmigung für den Umzug bei der Stadt."
+            "heading": "TOP 3: Förderantrag für das Medienprojekt",
+            "text": "ME berichtet, dass das Medienprojekt „Ostwind on Air“, in dem Jugendliche eigene Podcasts produzieren, sehr gut angenommen wird. Die Technik ist aber veraltet, zwei Mikrofone sind kaputt. Eine Stiftung fördert Projekte der Medienbildung mit bis zu 5.000 Euro. Der Antrag muss bis zum 30. Juni gestellt werden. OW übernimmt den Antrag. ME liefert bis zum 6. Juni eine Beschreibung des Projekts und eine Liste der benötigten Geräte. Ein Eigenanteil von zehn Prozent ist nötig. SK klärt mit dem Träger, ob das Geld aus dem Budget für Sachkosten genommen werden kann. Falls die Förderung nicht bewilligt wird, sollen die kaputten Mikrofone aus Spenden ersetzt werden."
           },
           {
-            "heading": "TOP 4: Digitale Beobachtungsbögen",
-            "text": "Ab November dokumentieren wir die Beobachtungen nicht mehr auf Papier, sondern mit der Software „KitaLog“ auf Tablets. Jede Gruppe bekommt ein eigenes Tablet. Private Handys dürfen für Fotos von Kindern weiterhin nicht verwendet werden. Für die Einführung gibt es zwei Schulungen am 14. und 21. Oktober, jeweils von 13 bis 15 Uhr. Alle Fachkräfte müssen an einem der beiden Termine teilnehmen. Die Papierbögen aus diesem Jahr werden nicht in die Software übertragen, sondern bis zum Ende des Kita-Jahres im Büro aufbewahrt."
+            "heading": "TOP 4: Hausaufgabenhilfe mit der Gesamtschule Nord",
+            "text": "CH berichtet, dass viele Schülerinnen und Schüler der Gesamtschule Nord nachmittags zu Hause keine Unterstützung bei den Hausaufgaben haben. Sie schlägt vor, die Hausaufgabenhilfe im Jugendhaus auszubauen. Bisher findet sie zweimal pro Woche mit FB statt. Ab dem neuen Schuljahr soll sie von Montag bis Donnerstag angeboten werden. Die Schule stellt dafür ehrenamtliche Lehramtsstudierende zur Verfügung. Die Gruppen sollen nicht größer als acht Jugendliche sein. Beschluss: Das erweiterte Angebot startet nach den Sommerferien zunächst als Probe bis Weihnachten. CH und DA treffen sich im Juni, um die Einzelheiten festzulegen."
           },
           {
-            "heading": "TOP 5: Verschiedenes",
-            "text": "Die jährliche Brandschutzübung findet in der Woche ab dem 22. September statt. Den genauen Tag kennt nur Frau Wolters, damit die Übung möglichst realistisch ist. Frau Seidel weist darauf hin, dass im Bad der Krippe seit zwei Wochen ein Wasserhahn tropft. Frau Wolters meldet das noch einmal beim Hausmeister. Außerdem bittet Frau Hoffmann alle Kolleginnen und Kollegen, ihre Urlaubswünsche für das nächste Jahr bis Ende Oktober in die Liste im Büro einzutragen. Die nächste Teamsitzung ist am 7. Oktober."
+            "heading": "TOP 5: Neue Hausordnung",
+            "text": "DA berichtet, dass es in den letzten Wochen mehrmals Streit um die Spielkonsole gab. Außerdem wurden Fotos und Videos von anderen Jugendlichen ohne deren Erlaubnis gemacht und im Internet geteilt. DA und LM erarbeiten bis zu den Sommerferien zusammen mit dem Jugendrat eine neue Hausordnung. Darin sollen feste Zeiten für die Konsole und klare Regeln für Aufnahmen mit dem Handy stehen. Bis dahin gilt: Fotos und Videos im Haus sind nur erlaubt, wenn alle abgebildeten Personen zustimmen. Wer gegen diese Regel verstößt, darf sein Handy an diesem Tag im Haus nicht mehr benutzen."
+          },
+          {
+            "heading": "TOP 6: Sonstiges",
+            "text": "OW erinnert daran, dass die Abrechnungen der Honorarkräfte bis zum 5. eines Monats im Büro vorliegen müssen, sonst kann das Honorar erst einen Monat später ausgezahlt werden. FB teilt mit, dass sein Freiwilliges Soziales Jahr am 31. August endet. Für die Nachfolge gibt es bereits zwei Bewerbungen. HP bittet darum, die Küche nach dem gemeinsamen Kochen am Freitag besser aufzuräumen. SK informiert, dass das Jugendhaus am 13. Juni wegen eines Teamtags geschlossen bleibt. Die nächste Dienstbesprechung findet am 19. Juni statt."
           }
         ]
       },
@@ -314,122 +310,124 @@ window.DTB_TESTS.push({
         {
           "nr": 14,
           "type": "mc",
-          "text": "Bei der Eingewöhnung der neuen Kinder ...",
+          "text": "In den Sommerferien ...",
           "options": {
-            "a": "arbeiten die Bezugspersonen in den ersten zwei Wochen nur im Frühdienst.",
-            "b": "finden die Erstgespräche mit den Eltern am ersten Kita-Tag statt.",
-            "c": "fangen in einer Gruppe pro Woche nicht mehr als zwei Kinder an."
+            "a": "dürfen die Jugendlichen bei der Wahl eines Ausflugsziels mitbestimmen.",
+            "b": "ist das Jugendhaus fünf Wochen lang ab 10 Uhr geöffnet.",
+            "c": "können alle Jugendlichen ohne Erlaubnis der Eltern an den Ausflügen teilnehmen."
           },
-          "answer": "c",
-          "explain": "Im Protokoll steht: „In jeder Gruppe starten höchstens zwei Kinder in derselben Woche.“ Die Bezugspersonen machen keinen Frühdienst, und die Erstgespräche sind eine Woche vorher. Deshalb ist c richtig."
+          "answer": "a",
+          "explain": "Unter TOP 2 steht: DA schlägt vor, „die Jugendlichen selbst über das Ziel eines dritten Ausflugs abstimmen zu lassen. Der Vorschlag wird angenommen.“ Früher geöffnet ist das Haus nur drei Wochen. Deshalb ist a richtig."
         },
         {
           "nr": 15,
           "type": "mc",
-          "text": "Bis zum 1. Oktober ...",
+          "text": "Herr Ebert ...",
           "options": {
-            "a": "werden alle gebuchten Fortbildungen abgesagt.",
-            "b": "werden freitags am Nachmittag zwei Gruppen in einem Raum betreut.",
-            "c": "arbeitet eine Springerkraft 30 Stunden pro Woche in der Kita."
+            "a": "stellt den Förderantrag bei der Stiftung.",
+            "b": "klärt mit dem Träger die Frage des Eigenanteils.",
+            "c": "soll Informationen über sein Projekt für den Antrag zusammenstellen."
           },
-          "answer": "b",
-          "explain": "Im Protokoll steht: „Bis dahin werden freitags ab 14 Uhr die beiden Elementargruppen … zusammengelegt.“ Die Springerkraft kommt erst ab dem 1. Oktober. Deshalb ist b richtig."
+          "answer": "c",
+          "explain": "Herr Ebert ist laut Teilnehmerliste ME. Unter TOP 3 steht: „ME liefert bis zum 6. Juni eine Beschreibung des Projekts und eine Liste der benötigten Geräte.“ Den Antrag stellt OW. Deshalb ist c richtig."
         },
         {
           "nr": 16,
           "type": "mc",
-          "text": "Für das Laternenfest gilt:",
+          "text": "Die Hausaufgabenhilfe ...",
           "options": {
-            "a": "Die Familien sollen ihre eigenen Becher mitbringen.",
-            "b": "Die Kita organisiert dieses Jahr Essen und Getränke.",
-            "c": "Der Umzug geht wie immer durch den Stadtpark."
+            "a": "findet nach den Ferien öfter statt als bisher.",
+            "b": "wird ab sofort von Lehrkräften der Gesamtschule geleitet.",
+            "c": "ist schon jetzt dauerhaft an vier Tagen beschlossen."
           },
           "answer": "a",
-          "explain": "Im Protokoll steht: „Jede Familie bringt deshalb einen eigenen Becher mit.“ Essen und Getränke organisieren die Eltern, und der Umzug geht nicht durch den Park. Deshalb ist a richtig."
+          "explain": "Unter TOP 4 steht: Bisher gibt es die Hilfe „zweimal pro Woche“, ab dem neuen Schuljahr „von Montag bis Donnerstag“. Es helfen Studierende, und das Angebot ist zuerst eine Probe. Deshalb ist a richtig."
         },
         {
           "nr": 17,
           "type": "mc",
-          "text": "Was wurde zu den Tablets beschlossen?",
+          "text": "Die neue Hausordnung ...",
           "options": {
-            "a": "Die alten Beobachtungsbögen werden in die Software übertragen.",
-            "b": "Fotos dürfen jetzt auch mit dem eigenen Handy gemacht werden.",
-            "c": "Jede Fachkraft muss eine Schulung besuchen."
+            "a": "wurde vom Team bereits beschlossen.",
+            "b": "wird gemeinsam mit Jugendlichen geschrieben.",
+            "c": "verbietet Fotos und Videos im Haus ganz."
           },
-          "answer": "c",
-          "explain": "Im Protokoll steht: „Alle Fachkräfte müssen an einem der beiden Termine teilnehmen.“ Private Handys sind weiter verboten, und die Papierbögen werden nicht übertragen. Deshalb ist c richtig."
+          "answer": "b",
+          "explain": "Unter TOP 5 steht: „DA und LM erarbeiten ... zusammen mit dem Jugendrat eine neue Hausordnung.“ Fotos sind mit Zustimmung erlaubt. Deshalb ist b richtig."
         },
         {
           "nr": 18,
           "type": "mc",
-          "text": "Die Brandschutzübung ...",
+          "text": "Herr Brandes ...",
           "options": {
-            "a": "wird dem Team nicht genau angekündigt.",
-            "b": "wird von Frau Seidel organisiert.",
-            "c": "findet am 22. September statt."
+            "a": "prüft die Abrechnungen der Honorarkräfte.",
+            "b": "bleibt auch nach dem Sommer im Jugendhaus.",
+            "c": "hört Ende August im Jugendhaus auf."
           },
-          "answer": "a",
-          "explain": "Im Protokoll steht: „Den genauen Tag kennt nur Frau Wolters, damit die Übung möglichst realistisch ist.“ Der 22. September ist nur der Beginn der Woche. Deshalb ist a richtig."
+          "answer": "c",
+          "explain": "Herr Brandes ist laut Teilnehmerliste FB. Unter TOP 6 steht: „FB teilt mit, dass sein Freiwilliges Soziales Jahr am 31. August endet.“ Deshalb ist c richtig."
         }
       ]
     }
   },
   "lesenSchreiben": {
-    "situation": "Sie arbeiten in der Kita „Pusteblume“. Ihre Leitung leitet Ihnen diese E-Mail weiter und bittet Sie zu antworten.",
+    "situation": "Sie arbeiten in der Kita „Pusteblume“. Ihre Kita-Leiterin leitet Ihnen eine Beschwerde weiter und bittet Sie, dem Theater zu antworten.",
     "forward": {
       "from": "Birgit Wolters (Kita-Leitung)",
-      "subject": "FW: Vorlesestunden für Kita-Gruppen ab Januar",
-      "body": "Hallo, kannst du bitte Frau Albers antworten? Wir möchten gern mit unseren Vorschulkindern teilnehmen. Das sind zwei Gruppen mit je zehn Kindern. Weil pro Termin nur zwölf Kinder kommen dürfen, schlag bitte vor, dass sich die Gruppen abwechseln. Donnerstag geht bei uns leider nicht, da haben wir die Turnhalle. Frag bitte, ob auch ein anderer Tag möglich ist. Und frag nach, welche Angaben sie für den Gruppenausweis genau braucht. Danke! Birgit"
+      "subject": "FW: Ihre Reservierung für den 12. November",
+      "body": "Hallo,\n\nkannst du bitte Herrn Hinrichs antworten und dich in unserem Namen entschuldigen? Erkläre ihm bitte, warum wir an dem Tag nicht kommen konnten und auch nicht abgesagt haben. Die 120 Euro überweisen wir bis zum 30. November. Frag ihn bitte auch, ob wir für die Vorstellung im Januar noch einmal 24 Plätze bekommen können.\n\nDanke dir!\nBirgit"
     },
     "original": {
-      "from": "Nadine Albers, Stadtteilbibliothek Nordheide",
-      "to": "Birgit Wolters",
-      "subject": "Vorlesestunden für Kita-Gruppen ab Januar",
-      "body": "Sehr geehrte Frau Wolters,\n\ndie Stadtteilbibliothek Nordheide startet im Januar ein neues Angebot für Kitas aus dem Stadtteil: Einmal im Monat laden wir Kita-Gruppen zu einer Vorlesestunde in unsere Kinderbibliothek ein. Eine Kollegin liest ein Bilderbuch vor, danach dürfen die Kinder selbst in den Regalen stöbern und Bücher ausleihen. Die Vorlesestunde dauert etwa 45 Minuten und ist für die Kitas kostenlos.\n\nGeplant sind die Termine jeweils am ersten Donnerstag im Monat um 9:30 Uhr. Damit alle Kinder genug Platz haben und gut zuhören können, nehmen wir pro Termin höchstens zwölf Kinder und zwei Begleitpersonen auf.\n\nDamit Ihre Kita Bücher ausleihen kann, stellen wir gern einen kostenlosen Gruppenausweis aus. Dafür benötigen wir einige Angaben zu Ihrer Einrichtung. Die ausgeliehenen Bücher können Sie vier Wochen behalten und beim nächsten Besuch zurückbringen.\n\nBitte teilen Sie mir bis zum 15. Dezember mit, ob Ihre Kita Interesse hat und mit wie vielen Kindern Sie kommen möchten. Die Plätze vergeben wir in der Reihenfolge der Anmeldungen.\n\nMit freundlichen Grüßen\nNadine Albers\nStadtteilbibliothek Nordheide"
+      "from": "Ole Hinrichs, Figurentheater Wolkenschiff",
+      "to": "Birgit Wolters, Kita „Pusteblume“",
+      "subject": "Ihre Reservierung für den 12. November",
+      "body": "Sehr geehrte Frau Wolters,\n\nfür unsere Vorstellung „Der kleine Leuchtturm“ am 12. November um 10 Uhr hatte Ihre Kita 24 Plätze reserviert. Leider ist an diesem Vormittag niemand von Ihnen gekommen.\n\nWir haben eine Viertelstunde gewartet und dann zweimal in Ihrer Kita angerufen, aber niemand ist ans Telefon gegangen. Das hat uns sehr geärgert. Für diese Vorstellung hatten wir nämlich eine Warteliste, und mehrere andere Gruppen hätten die Plätze gern genommen. Nun sind die Plätze leer geblieben.\n\nNach unseren Bedingungen müssen nicht abgesagte Reservierungen bezahlt werden. Ich bitte Sie deshalb, die 24 Plätze zu je 5 Euro, also 120 Euro, zu überweisen. Außerdem erwarte ich, dass Sie uns in Zukunft rechtzeitig Bescheid geben, wenn Sie nicht kommen können.\n\nMit freundlichen Grüßen\nOle Hinrichs\nFigurentheater Wolkenschiff"
     },
     "tasks": [
       {
         "nr": 19,
         "type": "mc",
-        "text": "Was bietet die Bibliothek an?",
+        "text": "Herr Hinrichs beschwert sich unter anderem darüber, dass …",
         "options": {
-          "a": "Eine kostenlose Vorlesestunde, nach der die Kinder Bücher ausleihen können.",
-          "b": "Einen Kurs für Erzieherinnen und Erzieher zum Thema Vorlesen.",
-          "c": "Eine Vorlesestunde pro Woche für Kita-Gruppen."
+          "a": "er die Kita an dem Vormittag nicht erreichen konnte.",
+          "b": "die Kinder während der Vorstellung zu laut waren.",
+          "c": "die Kita zu spät zur Vorstellung gekommen ist."
         },
         "answer": "a",
-        "explain": "In der E-Mail steht: Nach dem Vorlesen „dürfen die Kinder … Bücher ausleihen“, und die Vorlesestunde „ist für die Kitas kostenlos“. Sie findet einmal im Monat statt, nicht jede Woche. Deshalb ist a richtig."
+        "explain": "Herr Hinrichs schreibt: „Wir haben … zweimal in Ihrer Kita angerufen, aber niemand ist ans Telefon gegangen.“ Die Kita ist gar nicht gekommen, also auch nicht zu spät."
       },
       {
         "nr": 20,
         "type": "mc",
-        "text": "Was möchte Frau Albers bis zum 15. Dezember wissen?",
+        "text": "Herr Hinrichs verlangt, dass die Kita …",
         "options": {
-          "a": "Wer den Antrag für den Gruppenausweis unterschreibt.",
-          "b": "Ob die Kita teilnehmen möchte und mit wie vielen Kindern.",
-          "c": "Welche Bücher die Kinder ausleihen möchten."
+          "a": "für die Vorstellung im Januar neue Plätze reserviert.",
+          "b": "die Kosten für die leeren Plätze übernimmt.",
+          "c": "sich auf die Warteliste setzen lässt."
         },
         "answer": "b",
-        "explain": "In der E-Mail steht: „Bitte teilen Sie mir bis zum 15. Dezember mit, ob Ihre Kita Interesse hat und mit wie vielen Kindern Sie kommen möchten.“ Deshalb ist b richtig."
+        "explain": "Er bittet darum, die 24 Plätze zu je 5 Euro, also 120 Euro, zu überweisen. Die Vorstellung im Januar erwähnt nur die Kita-Leiterin in ihrer Notiz."
       }
     ],
     "writing": {
       "nr": 21,
-      "task": "Schreiben Sie eine E-Mail an Frau Albers. Setzen Sie alle Punkte Ihrer Kita-Leitung um. Achten Sie auf angemessene Sprache (Anrede, Höflichkeit, formelle Sprache).",
+      "task": "Schreiben Sie eine E-Mail an Herrn Hinrichs. Setzen Sie alle Punkte Ihrer Kita-Leiterin um. Achten Sie auf angemessene Sprache (Anrede, Höflichkeit, formelle Sprache).",
       "points": [
-        "Interesse bestätigen: zwei Vorschulgruppen mit je zehn Kindern, die Gruppen sollen sich abwechseln",
-        "Donnerstag ist nicht möglich: fragen, ob ein anderer Tag geht",
-        "fragen, welche Angaben für den Gruppenausweis nötig sind"
+        "sich im Namen der Kita entschuldigen",
+        "erklären, warum die Gruppe nicht kommen konnte und nicht abgesagt hat (Grund selbst finden)",
+        "Überweisung der 120 Euro bis 30. November zusagen",
+        "fragen, ob die Kita für die Vorstellung im Januar 24 Plätze bekommen kann"
       ],
       "checklist": [
         "Betreff und passende Anrede",
-        "Dank für das Angebot und Bezug auf die E-Mail",
-        "Teilnahme bestätigen, Zahl der Gruppen und Kinder nennen, Wechsel der Gruppen vorschlagen",
-        "Problem mit dem Donnerstag erklären und nach einem anderen Tag fragen",
-        "Frage nach den Angaben für den Gruppenausweis",
-        "Schlusssatz und Grußformel"
+        "Entschuldigung im Namen der Kita",
+        "ein passender Grund für das Fehlen und die fehlende Absage",
+        "Zahlung von 120 Euro bis 30. November",
+        "Frage nach 24 Plätzen für die Vorstellung im Januar",
+        "Nur die Punkte der Teamleitung umsetzen, nichts dazu erfinden (zum Beispiel keinen Rabatt, wenn er nicht genannt ist)",
+        "Grußformel"
       ],
-      "modelAnswer": "Betreff: AW: Vorlesestunden für Kita-Gruppen ab Januar\n\nSehr geehrte Frau Albers,\n\nvielen Dank für Ihre E-Mail und für Ihr schönes Angebot. Frau Wolters hat mich gebeten, Ihnen zu antworten.\n\nWir möchten sehr gern an den Vorlesestunden teilnehmen. In unserer Kita gibt es zwei Gruppen mit Vorschulkindern, jede Gruppe hat zehn Kinder. Da Sie pro Termin höchstens zwölf Kinder aufnehmen, schlagen wir vor, dass die beiden Gruppen abwechselnd kommen. So wäre jede Gruppe alle zwei Monate bei Ihnen. Natürlich begleiten zwei Fachkräfte die Kinder.\n\nLeider haben wir ein Problem mit dem Wochentag. Am Donnerstagvormittag nutzen wir die Turnhalle, und diese Zeit können wir nicht verschieben. Wäre es möglich, dass unsere Kinder an einem anderen Tag kommen, zum Beispiel am Dienstag oder Mittwoch? Die Uhrzeit um 9:30 Uhr passt uns sehr gut.\n\nAußerdem möchten wir gern einen Gruppenausweis beantragen. Könnten Sie mir bitte mitteilen, welche Angaben Sie dafür genau brauchen? Dann schicke ich Ihnen alles so schnell wie möglich.\n\nIch freue mich auf Ihre Antwort.\n\nMit freundlichen Grüßen\nLaura Brandl\nKita Pusteblume"
+      "modelAnswer": "Betreff: Unsere Reservierung für den 12. November\n\nSehr geehrter Herr Hinrichs,\n\nvielen Dank für Ihre E-Mail. Es tut uns sehr leid, dass wir am 12. November nicht zu Ihrer Vorstellung gekommen sind und nicht abgesagt haben. Dafür möchte ich mich im Namen unserer Kita entschuldigen.\n\nAn diesem Morgen waren drei Erzieherinnen plötzlich krank. Mit so wenig Personal durften wir mit den Kindern keinen Ausflug machen. Leider war an diesem Tag auch unsere Telefonanlage gestört, deshalb konnten Sie uns nicht erreichen. Wir hätten Ihnen trotzdem eine E-Mail schreiben müssen.\n\nDie 120 Euro für die reservierten Plätze überweisen wir Ihnen bis zum 30. November.\n\nDie Kinder hatten sich sehr auf das Stück gefreut. Deshalb möchte ich Sie fragen, ob wir für die Vorstellung im Januar noch einmal 24 Plätze bekommen können.\n\nMit freundlichen Grüßen\n\nLena Schubert\nKita „Pusteblume“"
     }
   },
   "hoeren": {
@@ -1165,61 +1163,78 @@ window.DTB_TESTS.push({
     }
   },
   "hoerenSchreiben": {
-    "situation": "Sie arbeiten im Büro der Familienbildungsstätte „Am Wall“. Sie hören eine Nachricht auf dem Anrufbeantworter. Ihre Kollegin, Frau Lenz, ist für das Ferienprogramm zuständig. Notieren Sie die Informationen für sie.",
+    "situation": "Sie arbeiten im Sekretariat einer Ganztagsschule. Sie hören eine telefonische Mitteilung. Informieren Sie Ihren Kollegen. Notieren Sie die Informationen.",
     "script": [
       {
-        "s": "Herr Haupt",
-        "g": "m",
-        "t": "Guten Tag, hier spricht Jens Haupt von der Firma Hollmann Logistik, Personalabteilung. Ich rufe wegen der Ferienbetreuung für die Kinder unserer Mitarbeiter an, die wir bei Ihnen gebucht haben."
+        "s": "Frau Westphal",
+        "g": "f",
+        "t": "Guten Tag, Carla Westphal von Sonnenteller Catering in Potsdam. Westphal, ich buchstabiere: W, E, S, T, P, H, A, L."
       },
       {
-        "s": "Herr Haupt",
-        "g": "m",
-        "t": "Leider gibt es zwei Probleme. In Ihrer Bestätigung steht, dass ein warmes Mittagessen dabei ist. Aber gestern mussten die Eltern plötzlich selbst Essen mitgeben."
+        "s": "Frau Westphal",
+        "g": "f",
+        "t": "Sie hatten uns wegen des Mittagessens für Ihre Schule angefragt. Also, für neunzig Kinder am Tag kostet ein Essen bei uns vier Euro zwanzig. Und es gibt jeden Tag auch ein vegetarisches Gericht."
       },
       {
-        "s": "Herr Haupt",
-        "g": "m",
-        "t": "Außerdem wurde die Abholzeit ohne Information von 16 Uhr auf 15 Uhr vorverlegt. Das ist für unsere Leute im Schichtdienst ein großes Problem."
+        "s": "Frau Westphal",
+        "g": "f",
+        "t": "Wir könnten nach den Osterferien anfangen, also ab dem zwölften April. Die erste Woche ist für Sie eine Probewoche, die ist kostenlos."
       },
       {
-        "s": "Herr Haupt",
-        "g": "m",
-        "t": "Bitte rufen Sie mich heute noch bis 17 Uhr zurück. Meine Nummer ist null vier zwei eins, sieben sieben, drei null, fünf vier, und dann die Durchwahl eins zwei. Vielen Dank."
+        "s": "Frau Westphal",
+        "g": "f",
+        "t": "Bitte rufen Sie mich bis Ende März zurück. Meine Nummer ist null drei drei eins, sieben null, vier neun, eins sechs. Ich wiederhole: null drei drei eins, sieben null, vier neun, eins sechs. Vielen Dank."
       }
     ],
     "task41": {
       "nr": 41,
-      "answer": "c",
-      "explain": "Herr Haupt sagt: „Leider gibt es zwei Probleme.“ Das Mittagessen fehlt, und die Abholzeit wurde ohne Information geändert. Er beschwert sich, also c (Beschwerde)."
+      "answer": "a",
+      "explain": "Frau Westphal reagiert auf Ihre Anfrage und nennt Preis, Starttermin und eine kostenlose Probewoche. Sie macht ein Angebot, deshalb ist a richtig."
     },
     "note": {
-      "anrede": "Herr",
-      "name": "Haupt",
-      "firma": "Hollmann Logistik (Personalabteilung)",
-      "telefon": "0421 77305412",
+      "anrede": "Frau",
+      "name": "Westphal",
+      "firma": "Sonnenteller Catering, Potsdam",
+      "telefon": "0331 704916",
       "infos": [
-        "Ferienbetreuung für Kinder der Mitarbeiter gebucht",
-        "warmes Mittagessen war bestätigt, aber Eltern mussten Essen mitgeben",
-        "Abholzeit ohne Information von 16 auf 15 Uhr vorverlegt"
+        "Mittagessen für 90 Kinder: 4,20 Euro pro Essen",
+        "jeden Tag auch ein vegetarisches Gericht",
+        "Start nach den Osterferien, ab 12. April",
+        "erste Woche kostenlos (Probewoche)"
       ],
-      "todo": "Herrn Haupt heute bis 17 Uhr zurückrufen"
+      "todo": "Bis Ende März zurückrufen und sagen, ob wir das Angebot annehmen."
     },
     "keywords": {
       "name": [
-        "haupt"
+        "westphal"
       ],
       "telefon": [
-        "77305412"
+        "704916"
       ],
       "infos": [
-        ["ferienbetreuung", "kinder"],
-        ["essen"],
-        ["15", "abholzeit", "abholung"]
+        [
+          "4,20",
+          "90 kinder"
+        ],
+        [
+          "vegetarisch",
+          "veggie"
+        ],
+        [
+          "12. april",
+          "12.04",
+          "osterferien"
+        ],
+        [
+          "kostenlos",
+          "probewoche",
+          "gratis",
+          "umsonst"
+        ]
       ],
       "todo": [
         "rückruf",
-        "17"
+        "ende märz"
       ]
     }
   },
@@ -1403,83 +1418,103 @@ window.DTB_TESTS.push({
       ]
     },
     "teil3": {
-      "situation": "Sie arbeiten zusammen in einer Kita. Am Donnerstag ist der Elternabend für die Eltern der neuen Krippenkinder. Heute Morgen hat sich die Kollegin krankgemeldet, die den Abend vorbereiten und leiten sollte. Die Einladungen sind schon verschickt, aber die Präsentation ist noch nicht fertig.",
-      "task": "Überlegen Sie gemeinsam, wie Sie das Problem lösen können. Sprechen Sie darüber, was zu tun ist und wer was übernimmt.",
+      "situation": "Sie arbeiten in einer Kita mit 60 Kindern, die ihr Mittagessen von einem Cateringunternehmen bekommen. Seit drei Wochen kommt das Essen oft zu spät und ist nur noch lauwarm. Letzte Woche stand bei einem Kind mit Nussallergie sogar ein Nachtisch mit Nüssen auf dem Tisch, zum Glück hat eine Kollegin das rechtzeitig bemerkt. Mehrere Eltern haben sich schon bei Ihnen beschwert.",
+      "task": "Überlegen Sie gemeinsam, was Sie tun können. Sprechen Sie über die Punkte unten und einigen Sie sich auf eine Lösung.",
       "points": [
-        "Elternabend verschieben oder wie geplant stattfinden lassen?",
-        "Wer leitet den Abend?",
-        "Präsentation und Material vorbereiten",
-        "Leitung und Eltern informieren"
+        "Allergien: Was sofort ändern?",
+        "Caterer: Was fordern? Wie?",
+        "Eltern: Wie informieren?",
+        "Langfristig: Was tun, wenn es nicht besser wird? Worauf achten?"
       ],
       "usefulPhrases": [
-        "Was hältst du davon, wenn ...?",
-        "Ich schlage vor, dass wir ...",
-        "Das ist eine gute Idee, aber ...",
-        "Ich bin nicht sicher, ob das klappt.",
-        "Dann übernehme ich ..., und du kümmerst dich um ...",
-        "Lass uns kurz zusammenfassen: ...",
-        "Bis wann schaffst du das?"
+        "Das Wichtigste ist jetzt, dass ...",
+        "Ich schlage vor, wir ...",
+        "Das sehe ich etwas anders.",
+        "Du hast schon recht, aber ...",
+        "Wäre es eine Möglichkeit, ...?",
+        "Beides wäre am besten.",
+        "Dann bleibt noch die Frage, ..."
       ],
       "modelDialogue": [
         {
           "s": "A",
           "g": "f",
-          "t": "Hast du schon gehört? Sandra ist krank, und am Donnerstag ist der Elternabend für die neuen Krippeneltern."
+          "t": "Heute war das Essen schon wieder eine halbe Stunde zu spät, und die Nudeln waren kalt. Die Kleinen in der Krippe waren so müde, dass einige beim Essen fast eingeschlafen sind."
         },
         {
           "s": "B",
           "g": "m",
-          "t": "Ja, leider. Sollen wir den Abend verschieben? Die Präsentation ist ja noch nicht fertig."
+          "t": "Ja, und das geht jetzt schon seit drei Wochen so. Aber ehrlich gesagt macht mir die Sache mit dem Nachtisch mehr Sorgen. Wenn Sandra nicht aufgepasst hätte, hätte Emil Nüsse gegessen. Das hätte richtig gefährlich werden können."
         },
         {
           "s": "A",
           "g": "f",
-          "t": "Ich würde ihn lieber nicht verschieben. Die Einladungen sind schon raus, und viele Eltern haben sich extra freigenommen."
+          "t": "Ganz genau. Das Wichtigste ist jetzt, dass so etwas nie wieder passiert. Ich schlage vor, wir kontrollieren ab sofort jeden Tag alle Portionen für Kinder mit Allergien, bevor sie auf den Tisch kommen."
         },
         {
           "s": "B",
           "g": "m",
-          "t": "Stimmt, das wäre unfair. Dann müssen wir aber klären, wer den Abend leitet. Ich kenne die neuen Familien schon aus den Erstgesprächen. Ich könnte das machen."
+          "t": "Einverstanden. Wir haben fünf Kinder mit Allergien. Am besten hängen wir in der Küche eine Liste mit Fotos der Kinder und ihren Allergien auf. Dann wissen auch Aushilfen sofort Bescheid."
         },
         {
           "s": "A",
           "g": "f",
-          "t": "Super. Dann kümmere ich mich um die Präsentation. Sandra hat bestimmt schon etwas im Ordner auf dem Server gespeichert. Das schaue ich mir heute Nachmittag an."
+          "t": "Gute Idee. Und mit dem Caterer müssen wir ernst reden. Ich finde, wir sollten schriftlich fordern, dass das Essen spätestens um halb zwölf da ist und dass die Allergieportionen deutlich markiert sind."
         },
         {
           "s": "B",
           "g": "m",
-          "t": "Gute Idee. Wir brauchen auch Material für die Eltern, zum Beispiel den Ablauf der Eingewöhnung und die Liste, was die Kinder mitbringen sollen."
+          "t": "Das sehe ich etwas anders. Ein Brief allein bringt nicht viel, das haben wir im Frühling schon einmal versucht. Ich würde lieber den Geschäftsführer zu einem Gespräch in die Kita einladen, zusammen mit unserer Leitung."
         },
         {
           "s": "A",
           "g": "f",
-          "t": "Die Liste drucke ich mit aus. Was ist mit der Leitung? Weiß Frau Wolters schon Bescheid?"
+          "t": "Du hast schon recht, aber das Gespräch sollte trotzdem schriftlich festgehalten werden. Sonst wird wieder nur viel versprochen."
         },
         {
           "s": "B",
           "g": "m",
-          "t": "Ich glaube nicht. Ich gehe gleich zu ihr und sage ihr, wie wir es machen wollen. Vielleicht kann sie am Anfang auch kurz etwas sagen."
+          "t": "Okay, das stimmt. Also ein Gespräch und danach ein Protokoll, das beide Seiten unterschreiben. Dann bleibt noch die Frage, wie wir die Eltern informieren."
         },
         {
           "s": "A",
           "g": "f",
-          "t": "Und die Eltern? Sollen wir sie informieren, dass Sandra nicht da ist?"
+          "t": "Die Eltern von Emil haben wir ja schon am selben Tag angerufen. Für die anderen Eltern schlage ich einen kurzen Brief vor, in dem wir erklären, was wir jetzt ändern."
         },
         {
           "s": "B",
           "g": "m",
-          "t": "Ich denke, das reicht am Abend selbst. Wichtig ist nur, dass der Termin bleibt."
+          "t": "Wäre es eine Möglichkeit, das Thema beim Elternabend nächste Woche anzusprechen? Dann können die Eltern auch Fragen stellen. Ein Brief wirkt manchmal ein bisschen kalt."
         },
         {
           "s": "A",
           "g": "f",
-          "t": "Okay. Dann fasse ich zusammen: Du leitest den Abend und sprichst mit der Leitung, ich mache die Präsentation und das Material bis Mittwochmittag."
+          "t": "Beides wäre am besten. Der Brief geht diese Woche raus, und beim Elternabend sprechen wir noch einmal darüber. Viele Eltern sind wirklich beunruhigt."
         },
         {
           "s": "B",
           "g": "m",
-          "t": "Genau. Dann gehen wir am Mittwoch nach dem Mittagessen noch einmal alles zusammen durch."
+          "t": "Gut, so machen wir das. Und langfristig? Wenn es mit dem Caterer in den nächsten Wochen nicht besser wird, sollten wir uns nach einem anderen umsehen."
+        },
+        {
+          "s": "A",
+          "g": "f",
+          "t": "Ja, aber dann nicht nur auf den Preis schauen. Wichtig sind kurze Wege, damit das Essen warm ankommt, und Erfahrung mit Allergien. Vielleicht gibt es auch einen Anbieter hier im Stadtteil."
+        },
+        {
+          "s": "B",
+          "g": "m",
+          "t": "Ich kann schon mal zwei oder drei Angebote einholen. Dann haben wir sie, falls wir sie brauchen."
+        },
+        {
+          "s": "A",
+          "g": "f",
+          "t": "Prima. Zusammengefasst: Ab morgen kontrollieren wir die Allergieportionen und hängen die Liste auf. Ich schreibe den Elternbrief. Du sprichst mit der Leitung über den Termin mit dem Caterer und holst Angebote von anderen Firmen ein."
+        },
+        {
+          "s": "B",
+          "g": "m",
+          "t": "Und beim Elternabend erklären wir die Änderungen gemeinsam. Ich rede gleich heute Nachmittag mit der Leitung."
         }
       ]
     }
