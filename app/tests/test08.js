@@ -3,72 +3,72 @@ window.DTB_TESTS.push({
   "id": "mt08",
   "title": "Modelltest 8",
   "sector": "Büro, Verwaltung und Personal",
-  "summary": "Dieser Test behandelt Themen aus Büro, Verwaltung und Personal: Reisekosten, Gleitzeit, Krankmeldung, Zeitarbeit, digitale Personalakte und berufliche Weiterbildung.",
+  "summary": "Ein Modelltest aus Büro, Verwaltung und Personal: die E-Rechnung, eine Datenschutzpanne, Reisekosten, Gleitzeit und Zeiterfassung, Familie und Beruf, die digitale Personalakte und berufliche Weiterbildung.",
   "lesen": {
     "teil1": {
-      "situation": "Sie arbeiten in der Verwaltung eines mittelgroßen Unternehmens. Verschiedene Kolleginnen und Kollegen suchen passende Angebote und Dienstleistungen. Entscheiden Sie, welcher Text a-h zu welcher Person 1-5 passt. Drei Texte passen nicht.",
+      "situation": "Sie arbeiten in der Personalabteilung eines Unternehmens und lesen in einem Fachportal kurze Texte. Verschiedene Kolleginnen und Kollegen bitten Sie um Lesetipps. Entscheiden Sie, welcher Text a-h zu welcher Person 1-5 passt. Drei Texte passen nicht.",
       "persons": [
         {
           "nr": 1,
-          "text": "Frau Okonkwo aus der Personalabteilung möchte die Lohnabrechnung für 40 Beschäftigte abgeben und braucht auch Beratung zu Steuer- und Versicherungsfragen."
+          "text": "Natalia hat nach dem Vorstellungsgespräch eine Absage bekommen und möchte den Grund erfahren."
         },
         {
           "nr": 2,
-          "text": "Herr Valentin muss alte Buchhaltungsakten datenschutzgerecht vernichten lassen. Die Firma hat aber kein eigenes Fahrzeug für den Transport."
+          "text": "Valentin will nach zehn Jahren im Job ein halbes Jahr Auszeit nehmen."
         },
         {
           "nr": 3,
-          "text": "Frau Lindqvist sucht für die neuen Auszubildenden im Büro einen Kurs, in dem sie professionelle Telefongespräche mit Kunden üben können."
+          "text": "Mareike fährt täglich 40 Kilometer ins Büro und will Steuern sparen."
         },
         {
           "nr": 4,
-          "text": "Herr Demir sucht ein Programm, mit dem die Beschäftigten Urlaub online beantragen können, ohne dass man etwas auf den Rechnern installieren muss."
+          "text": "Rüdigers Stelle ist auf zwei Jahre begrenzt, und er sorgt sich um seinen Arbeitsplatz."
         },
         {
           "nr": 5,
-          "text": "Frau Brettschneider organisiert eine Betriebsversammlung für 120 Personen und braucht einen Saal mit Technik, der vom Hauptbahnhof aus gut zu Fuß erreichbar ist."
+          "text": "Birgit sucht neue Buchhalter, aber auf ihre Anzeigen meldet sich niemand."
         }
       ],
       "texts": [
         {
           "key": "a",
-          "title": "Tagungszentrum Gleis 7",
-          "text": "Nur fünf Minuten zu Fuß vom Hauptbahnhof entfernt bieten wir Ihnen modern ausgestattete Räume für Veranstaltungen jeder Größe. Unser großer Saal fasst bis zu 150 Personen. Beamer, Leinwand, Mikrofone und eine Lautsprecheranlage sind im Mietpreis enthalten. Auf Wunsch kümmert sich unser Team auch um Kaffee, Getränke und einen kleinen Imbiss."
+          "title": "Wenn Bewerbungen ausbleiben",
+          "text": "Viele Betriebe finden kaum noch Fachkräfte für Finanzen und Verwaltung. Oft liegt es am Text: zu lange Listen mit Anforderungen, kein Gehalt, kein Wort zum Team. Besser wirken klare Angaben zu Homeoffice und Arbeitszeit. Welche Kanäle erreichen in den nächsten Jahren Kandidatinnen am besten?"
         },
         {
           "key": "b",
-          "title": "Lohnbüro Kessler & Partner",
-          "text": "Wir übernehmen die komplette Lohn- und Gehaltsabrechnung für Betriebe mit 10 bis 200 Beschäftigten: pünktlich, korrekt und zu festen Monatspreisen. Unsere Fachleute beraten Sie außerdem bei allen Fragen zur Lohnsteuer und zur Sozialversicherung. So hat Ihre Personalabteilung mehr Zeit für andere Aufgaben. Vereinbaren Sie jetzt ein kostenloses Erstgespräch."
+          "title": "Nein - und warum?",
+          "text": "Nach drei Gesprächsrunden kam doch nur eine kurze Mail mit „leider nicht“? Firmen müssen ihre Entscheidung nicht begründen, viele tun es seit Jahren aus Angst vor Klagen auch nicht. Ein freundlicher Anruf bei der Ansprechperson bringt aber oft wertvolle Hinweise für die nächste Bewerbung. Wie formuliert man die Bitte?"
         },
         {
           "key": "c",
-          "title": "Papierwolf Express - Ihre Akten in sicheren Händen",
-          "text": "Sie haben Ordner, die Sie nicht mehr brauchen? Bringen Sie Ihre Akten einfach zu unserer Annahmestelle im Gewerbegebiet Nord. Dort werden sie vor Ihren Augen geschreddert, und Sie erhalten sofort ein Protokoll. Öffnungszeiten: Montag bis Freitag von 7 bis 16 Uhr. Eine Abholung bieten wir leider nicht an. Bezahlung bar oder mit Karte."
+          "title": "Dienstwagen: Was er wirklich kostet",
+          "text": "Wer einen Firmenwagen auch privat fährt, muss jeden Monat ein Prozent des Listenpreises versteuern. Für den Weg ins Büro kommen pro Kilometer noch 0,03 Prozent dazu. Bei Elektroautos ist es deutlich weniger. Lohnt sich ein Fahrtenbuch, um Steuern zu sparen?"
         },
         {
           "key": "d",
-          "title": "Seminarhotel Am Waldsee",
-          "text": "Ruhe und Natur für Ihre Firmenveranstaltung: Unser Hotel liegt etwa 25 Kilometer außerhalb der Stadt direkt am See. Wir haben Räume für 20 bis 200 Personen mit moderner Technik. Kostenlose Parkplätze sind direkt am Haus vorhanden. Eine Busverbindung gibt es leider nicht, wir empfehlen daher die Anreise mit dem Auto."
+          "title": "Vorstellungsgespräche gut führen",
+          "text": "Für Personalverantwortliche ist das Gespräch mit Bewerbenden oft die wichtigste Entscheidung des Jahres. Welche Fragen zeigen, ob jemand ins Team passt? Wie stellt man das System der Einarbeitung vor? Ein Leitfaden aus unserer Erfahrung hilft, Kandidatinnen fair zu vergleichen."
         },
         {
           "key": "e",
-          "title": "SecuPapier - Aktenvernichtung nach Norm",
-          "text": "Wir vernichten Ihre vertraulichen Unterlagen nach den aktuellen Datenschutzvorgaben. Unser Fahrer holt die Akten mit einem verschlossenen Fahrzeug direkt bei Ihnen im Büro ab, auch große Mengen. Die Vernichtung erfolgt in unserem zertifizierten Betrieb, danach erhalten Sie ein schriftliches Vernichtungsprotokoll für Ihre Unterlagen. Rufen Sie uns an, wir machen Ihnen ein Angebot."
+          "title": "Sechs Monate nur für sich",
+          "text": "Reisen, ein Haus bauen oder einfach durchatmen: Ein Sabbatical ist kein gesetzliches Recht. Niemand muss es Ihnen genehmigen, aber es lässt sich mit dem Betrieb vereinbaren. Oft spart man vorher Gehalt oder Überstunden auf einem Zeitkonto an. Ist der Arbeitsplatz danach sicher?"
         },
         {
           "key": "f",
-          "title": "Kurs: Sicher am Telefon",
-          "text": "Der erste Kontakt mit Kunden läuft oft über das Telefon. In diesem eintägigen Kurs für Auszubildende und Berufseinsteiger in kaufmännischen Berufen lernen die Teilnehmenden, wie man sich richtig meldet, Anliegen aufnimmt und Gespräche freundlich beendet. In kleinen Gruppen wird viel praktisch geübt. Der Kurs findet jeden Monat statt."
+          "title": "Der Weg zur Arbeit zahlt sich aus",
+          "text": "Pendler können für jeden Arbeitstag 38 Cent pro Kilometer des einfachen Wegs beim Finanzamt geltend machen. Es zählt die kürzeste Verbindung, egal ob Sie mit Auto, Bahn oder Rad unterwegs sind. Welche Belege braucht das Amt, und lohnt sich die Erklärung auch bei wenig Gehalt?"
         },
         {
           "key": "g",
-          "title": "Seminar: Schwierige Telefonate souverän führen",
-          "text": "Dieses Seminar richtet sich an Führungskräfte mit Personalverantwortung. Sie lernen, wie man unangenehme Nachrichten am Telefon überbringt, zum Beispiel Kündigungen oder Absagen, und wie man in Konfliktgesprächen ruhig bleibt. Voraussetzung sind mindestens drei Jahre Berufserfahrung als Teamleitung. Zwei Tage, maximal acht Personen, mit vielen Rollenspielen."
+          "title": "Mit Initiative zum Wunschjob",
+          "text": "Ihre Traumfirma hat keine passende Anzeige geschaltet? Bewerben Sie sich trotzdem. Mehr als eine Absage kann nicht passieren, und Sie zeigen Interesse und Mut. Gerade in Buchhaltung und Verwaltung suchen viele Betriebe still nach Personal. Wie schreibt man ein überzeugendes Anschreiben ohne konkrete Stelle?"
         },
         {
           "key": "h",
-          "title": "Planwerk - Personalverwaltung im Browser",
-          "text": "Mit Planwerk stellen Ihre Mitarbeitenden Urlaubsanträge, melden Krankheitstage und sehen ihr Zeitkonto - alles direkt im Browser, auf dem PC oder auf dem Smartphone. Eine Installation ist nicht nötig, die Daten liegen auf sicheren Servern in Deutschland. Vorgesetzte genehmigen Anträge mit einem Klick. Testen Sie Planwerk 30 Tage kostenlos."
+          "title": "Befristet - und dann?",
+          "text": "Ohne sachlichen Grund darf ein Arbeitsvertrag höchstens 24 Monate laufen und in dieser Zeit bis zu dreimal verlängert werden. Wer nach dem Enddatum mit Wissen der Firma weiterarbeitet, ist ohne sofortigen Widerspruch der Firma unbefristet angestellt. Spätestens drei Monate vorher sollte man sich bei der Agentur arbeitsuchend melden. Wann ist eine Kette von Verträgen erlaubt?"
         }
       ],
       "answers": {
@@ -79,11 +79,11 @@ window.DTB_TESTS.push({
         "5": "a"
       },
       "explain": {
-        "1": "Das Lohnbüro Kessler & Partner macht die Lohnabrechnung und berät auch zu Lohnsteuer und Sozialversicherung. Deshalb passt b.",
-        "2": "SecuPapier holt die Akten direkt im Büro ab. Bei Papierwolf Express (c) muss man die Akten selbst bringen. Deshalb passt e.",
-        "3": "Der Kurs \"Sicher am Telefon\" ist für Auszubildende und Berufseinsteiger. Das Seminar g ist nur für Führungskräfte. Deshalb passt f.",
-        "4": "Planwerk läuft im Browser, eine Installation ist nicht nötig. Urlaubsanträge sind möglich. Deshalb passt h.",
-        "5": "Gleis 7 liegt fünf Minuten zu Fuß vom Hauptbahnhof, der Saal fasst 150 Personen. Das Hotel d liegt 25 km außerhalb. Deshalb passt a."
+        "1": "Natalia wurde abgelehnt und will wissen, warum. Text b erklärt, wie man nach einer Absage freundlich um Hinweise bittet.",
+        "2": "Valentin will eine lange Pause vom Job. Text e erklärt, wie man ein Sabbatical mit dem Betrieb vereinbart.",
+        "3": "Mareike hat einen langen Arbeitsweg. Text f erklärt die Pendlerpauschale beim Finanzamt. Text c ist über Steuern für einen Dienstwagen.",
+        "4": "Rüdiger hat einen befristeten Vertrag. Text h erklärt die Regeln für befristete Verträge und was am Ende gilt. Text e ist über eine Auszeit, nicht über das Vertragsende.",
+        "5": "Birgit findet keine Bewerber. Text a erklärt, warum Bewerbungen ausbleiben und wie bessere Stellenanzeigen aussehen. Text g richtet sich an Bewerber."
       }
     },
     "teil2": {
@@ -196,60 +196,60 @@ window.DTB_TESTS.push({
       ]
     },
     "teil3": {
-      "situation": "Sie lesen in einem Forum Fragen und Antworten zum Arbeitsalltag im Büro. Welche Antwort a-f passt zu welcher Frage 10-13? Für eine Frage gibt es keine passende Antwort. Markieren Sie dann x.",
-      "forumTitle": "Forum: Rund um den Büroalltag - Kolleginnen und Kollegen helfen sich",
+      "situation": "Sie lesen in einem Forum zum Thema Familie und Beruf Fragen und Antworten. Welche Antwort a-f passt zu welcher Frage 10-13? Für eine Frage gibt es keine passende Antwort. Markieren Sie dann x.",
+      "forumTitle": "Forum: Familie und Beruf",
       "questions": [
         {
           "nr": 10,
-          "author": "Svenja",
-          "text": "Ich bin seit drei Jahren Sachbearbeiterin im Einkauf. Jetzt ist in unserer Personalabteilung eine Stelle frei, die mich sehr interessiert. Wie bewerbe ich mich am besten intern? Muss ich zuerst meiner Chefin Bescheid sagen, oder schicke ich die Bewerbung direkt an die Personalabteilung? Ich möchte niemanden verärgern."
+          "author": "Jasper",
+          "text": "Meine Frau und ich erwarten im Mai unser erstes Kind. Ich möchte direkt nach der Geburt zwei Monate Elternzeit nehmen, damit wir am Anfang beide zu Hause sind. Wie früh muss ich das bei meinem Arbeitgeber anmelden?"
         },
         {
           "nr": 11,
-          "author": "Paulina",
-          "text": "Ich arbeite seit kurzem in der Personalabteilung eines Hotels. Meine Chefin hat mich gebeten, das Arbeitszeugnis für einen Kollegen zu schreiben, der uns verlässt. Ich habe so etwas noch nie gemacht und weiß nicht, wie ich anfangen soll. Worauf muss ich achten?"
+          "author": "Nele",
+          "text": "Ich bin seit einem Jahr in Elternzeit und würde gern wieder 15 Stunden pro Woche arbeiten. Meine eigene Firma hat aber keine passende Teilzeitstelle. Ein Steuerbüro hier im Ort würde mich sofort nehmen. Darf ich einfach dort anfangen?"
         },
         {
           "nr": 12,
           "author": "Ahmet",
-          "text": "Seit ich ein Diensthandy habe, bekomme ich auch abends und am Wochenende E-Mails von Kunden und Kollegen. Oft antworte ich sofort, weil ich Angst habe, dass sonst etwas schiefgeht. Aber eigentlich möchte ich in meiner Freizeit Ruhe haben. Muss ich nach Feierabend überhaupt erreichbar sein?"
+          "text": "Vor meiner Elternzeit war ich Sachbearbeiter in der Personalabteilung. Jetzt komme ich nächsten Monat zurück, und man hat mir mitgeteilt, dass ich künftig im Archiv arbeiten soll. Das Gehalt bleibt gleich. Muss ich das akzeptieren?"
         },
         {
           "nr": 13,
           "author": "Marek",
-          "text": "Ich arbeite seit einem Jahr in Teilzeit, 25 Stunden pro Woche, im Sekretariat einer Spedition. In letzter Zeit bittet mich mein Chef fast jeden Tag, länger zu bleiben, weil so viel zu tun ist. Ich habe aber nachmittags Termine mit meinen Kindern. Bin ich eigentlich verpflichtet, diese Überstunden zu machen?"
+          "text": "Meine Mutter hatte gestern einen Schlaganfall und kommt in ein paar Tagen aus dem Krankenhaus. Ich muss jetzt ganz schnell klären, wer sich zu Hause um sie kümmert. Kann ich dafür kurzfristig von der Arbeit fernbleiben, ohne Urlaub zu nehmen?"
         }
       ],
       "posts": [
         {
           "key": "a",
           "author": "Leonie",
-          "text": "Das hängt von deinem Arbeitsvertrag ab. Steht dort nichts über Mehrarbeit, musst du nur in echten Notfällen länger bleiben, zum Beispiel wenn ein großer Schaden droht. Das gilt auch für Teilzeitkräfte. Schau auch in den Tarifvertrag, falls es einen gibt. Und sprich mit dem Betriebsrat, der kann dir sicher weiterhelfen."
+          "text": "In so einer akuten Situation darfst du bis zu zehn Tage freinehmen, um die Pflege eines Angehörigen zu organisieren. Der Betrieb zahlt in dieser Zeit meist kein Gehalt, aber die Pflegekasse springt mit einem Ersatz ein. Gib deinem Chef sofort Bescheid und reich eine ärztliche Bescheinigung nach."
         },
         {
           "key": "b",
           "author": "Gülay",
-          "text": "Bei uns darf man das Diensthandy auch privat nutzen, zum Beispiel für private Anrufe in der Mittagspause. Das ist praktisch, weil ich so nur ein Gerät brauche. Man muss aber eine Erklärung unterschreiben, dass die Firma keine privaten Daten kontrolliert. Frag doch mal in deiner IT-Abteilung, wie die Regeln bei euch sind."
+          "text": "Wer Elternzeit erst zwischen dem dritten und dem achten Geburtstag des Kindes nehmen möchte, muss sie spätestens 13 Wochen vorher schriftlich beim Arbeitgeber anmelden. Ich habe das für die Einschulung meiner Tochter gemacht und es nicht bereut. Wir hatten einen wunderbaren Sommer."
         },
         {
           "key": "c",
           "author": "Benedikt",
-          "text": "Grundsätzlich musst du außerhalb deiner Arbeitszeit nicht erreichbar sein. Freizeit ist Freizeit, auch wenn du ein Diensthandy hast. Anders ist es nur, wenn im Vertrag eine Rufbereitschaft vereinbart ist. Mein Tipp: Sprich mit deinem Team und vereinbart, wer sich in dringenden Fällen meldet. Und stell abends eine Abwesenheitsnotiz ein."
+          "text": "Du hast Anspruch auf einen gleichwertigen Posten, nicht unbedingt auf denselben Schreibtisch. Entscheidend sind Aufgaben und Verantwortung, nicht nur die Bezahlung. Wenn die neue Tätigkeit deutlich einfacher ist als vorher, musst du das nicht hinnehmen. Hol dir Unterstützung vom Betriebsrat."
         },
         {
           "key": "d",
-          "author": "Holger",
-          "text": "Bei uns werden Überstunden am Monatsende entweder ausbezahlt oder als Freizeit ausgeglichen. Das kann jeder selbst wählen. Ich nehme lieber freie Tage, weil vom Geld nach den Steuern nicht so viel übrig bleibt. Wichtig ist, dass man die Stunden genau aufschreibt. Ohne Nachweis gibt es nämlich keinen Ausgleich."
+          "author": "Timo",
+          "text": "Achtung: Für jeden vollen Monat in Elternzeit darf die Firma den Jahresurlaub um ein Zwölftel kürzen. Viele merken das erst, wenn sie zurückkommen. Fragt also in der Personalabteilung nach, wie viele Tage euch nach der Rückkehr noch zustehen."
         },
         {
           "key": "e",
           "author": "Ralf",
-          "text": "Ein Zeugnis muss wahr und gleichzeitig wohlwollend sein. Beschreib zuerst kurz die Aufgaben des Kollegen, danach seine Leistung und sein Verhalten gegenüber Vorgesetzten und Kollegen. Achte auf die typischen Formulierungen der Zeugnissprache, denn kleine Unterschiede haben eine große Bedeutung. Im Internet gibt es gute Musterbeispiele. Lass deine Chefin den Text am Ende noch einmal lesen."
+          "text": "Bei einem fremden Unternehmen geht das nur mit Zustimmung deines eigentlichen Chefs. Er darf allerdings nur aus dringenden betrieblichen Gründen ablehnen, und zwar innerhalb von vier Wochen. Stell den Antrag am besten schriftlich, dann hast du später etwas in der Hand."
         },
         {
           "key": "f",
           "author": "Carina",
-          "text": "Ein Zwischenzeugnis kann man verlangen, wenn es einen guten Grund gibt, zum Beispiel wenn die Vorgesetzte wechselt oder die Firma verkauft wird. Ich habe das letztes Jahr gemacht, als mein Chef in Rente gegangen ist. Das Zeugnis kam nach zwei Wochen und war sehr positiv. Es ist gut, so ein Dokument in der Schublade zu haben."
+          "text": "Wenn das Kind krank ist und die Kita geschlossen hat, arbeite ich einfach von zu Hause aus. Meine Chefin hat da nichts dagegen. Gerade in der Personalabteilung geht vieles auch am Laptop. Fragt ruhig mal nach, ob das bei euch auch möglich ist."
         }
       ],
       "answers": {
@@ -259,10 +259,10 @@ window.DTB_TESTS.push({
         "13": "a"
       },
       "explain": {
-        "10": "Keine Antwort erklärt, wie man sich intern auf eine andere Stelle bewirbt. Carina (f) schreibt nur über ein Zwischenzeugnis. Deshalb x.",
-        "11": "Ralf gibt Tipps, wie man ein Arbeitszeugnis schreibt: Aufgaben, Leistung, Verhalten, Zeugnissprache. Deshalb passt e.",
-        "12": "Benedikt schreibt: \"Grundsätzlich musst du außerhalb deiner Arbeitszeit nicht erreichbar sein.\" Gülay (b) schreibt nur über private Nutzung. Deshalb passt c.",
-        "13": "Leonie erklärt, dass man ohne Regel im Arbeitsvertrag nur in Notfällen länger bleiben muss, auch in Teilzeit. Deshalb passt a."
+        "10": "Keine Antwort passt. Gülay (b) schreibt auch über die Anmeldung der Elternzeit, aber nur für die Zeit zwischen dem dritten und achten Geburtstag des Kindes. Jasper will die Elternzeit direkt nach der Geburt. Deshalb x.",
+        "11": "Ralf schreibt: Bei einem fremden Unternehmen geht das nur mit Zustimmung des eigenen Chefs, der nur aus dringenden Gründen ablehnen darf. Deshalb passt e.",
+        "12": "Benedikt schreibt: Man hat Anspruch auf einen gleichwertigen Posten, und eine deutlich einfachere Tätigkeit muss man nicht hinnehmen. Deshalb passt c.",
+        "13": "Leonie schreibt: In einer akuten Situation darf man bis zu zehn Tage freinehmen, um die Pflege eines Angehörigen zu organisieren. Deshalb passt a."
       }
     },
     "teil4": {
@@ -445,100 +445,85 @@ window.DTB_TESTS.push({
           "title": "Gespräch 1",
           "script": [
             {
-              "s": "Frau Albers",
-              "g": "f",
-              "t": "Jonas, hast du kurz Zeit? Es geht um Montag. Da fängt doch Frau Hoxha bei uns in der Lohnbuchhaltung an."
-            },
-            {
-              "s": "Jonas",
+              "s": "Leon",
               "g": "m",
-              "t": "Ja, genau. Ich hab ihren Schreibtisch schon vorbereitet. Also, den am Fenster, wo früher Herr Lang saß."
+              "t": "Frau Kampmann, haben Sie einen Moment? Mir ist etwas Dummes passiert."
             },
             {
-              "s": "Frau Albers",
+              "s": "Frau Kampmann",
               "g": "f",
-              "t": "Super. Und der Laptop? Ist der fertig?"
+              "t": "Ja, Leon, komm rein. Was ist los?"
             },
             {
-              "s": "Jonas",
+              "s": "Leon",
               "g": "m",
-              "t": "Nee, leider noch nicht. Ich hab gestern mit der IT telefoniert. Die brauchen noch bis Dienstag, weil die Lizenz für das Abrechnungsprogramm fehlt."
+              "t": "Ich habe vorhin die Liste mit den Überstunden und Fehltagen für Oktober verschickt. Die sollte an Frau Lange in der Lohnbuchhaltung gehen. Aber das Mailprogramm hat automatisch „Lang“ vorgeschlagen, und ich hab nicht aufgepasst. Jetzt ist sie bei einem Herrn Lang von einem Steuerbüro gelandet."
             },
             {
-              "s": "Frau Albers",
+              "s": "Frau Kampmann",
               "g": "f",
-              "t": "Hm, das ist ärgerlich. Na ja, dann arbeitet sie am ersten Tag eben am Ersatzrechner im Besprechungsraum. Für E-Mails und das Intranet reicht das."
+              "t": "Oh. Also bei jemandem außerhalb der Firma. Was steht genau in der Liste?"
             },
             {
-              "s": "Jonas",
+              "s": "Leon",
               "g": "m",
-              "t": "Ja, das hab ich mir auch gedacht."
+              "t": "Namen, Personalnummern, die Überstunden und die Krankheitstage von allen in der Produktion. Ungefähr achtzig Leute."
             },
             {
-              "s": "Frau Albers",
+              "s": "Frau Kampmann",
               "g": "f",
-              "t": "Gut. Ich bin am Montagvormittag leider bis zwölf in einem Termin mit der Geschäftsführung. Kannst du Frau Hoxha deshalb in Empfang nehmen?"
+              "t": "Okay. Gut, dass du sofort zu mir kommst, das ist das Wichtigste. So einen Fall müssen wir wahrscheinlich innerhalb von zweiundsiebzig Stunden melden. Ich rufe gleich Herrn Sommer an, unseren Datenschutzbeauftragten. Der entscheidet, was weiter passiert."
             },
             {
-              "s": "Jonas",
+              "s": "Leon",
               "g": "m",
-              "t": "Klar. Wann kommt sie denn?"
+              "t": "Soll ich dem Herrn Lang schreiben, dass er die Mail löschen soll?"
             },
             {
-              "s": "Frau Albers",
+              "s": "Frau Kampmann",
               "g": "f",
-              "t": "Um halb neun. Hol sie bitte als Erstes unten am Empfang ab. Danach geht ihr zur Pforte, damit sie ihren Mitarbeiterausweis bekommt. Ohne Ausweis kommt sie ja nicht mal in die Kantine."
+              "t": "Nein, bitte nicht. Das macht Herr Sommer, der weiß, wie man das richtig formuliert. Du schreibst mir bitte genau auf, was passiert ist: Uhrzeit, Empfänger, welcher Anhang. Am besten gleich."
             },
             {
-              "s": "Jonas",
+              "s": "Leon",
               "g": "m",
-              "t": "Okay. Und dann? Soll ich ihr gleich das Abrechnungsprogramm zeigen?"
+              "t": "Mach ich. Es tut mir wirklich leid. Ich kenne die Regeln ja, wir hatten erst im Frühjahr die Schulung."
             },
             {
-              "s": "Frau Albers",
+              "s": "Frau Kampmann",
               "g": "f",
-              "t": "Nein, das bringt ohne den richtigen Laptop nichts. Zeig ihr lieber unsere Ablage und die wichtigsten Ordner im Intranet. Und mittags gehen wir alle zusammen essen, das hab ich schon organisiert."
+              "t": "Ich weiß. Das kann jedem passieren, wenn es schnell gehen muss. Eine neue Schulung brauchst du deshalb nicht. Aber schalte bitte in deinem Mailprogramm die automatischen Vorschläge aus. Und Listen mit Personaldaten schicken wir intern sowieso nur über den gesicherten Ordner, nicht per Mail. Das steht schon lange so in unserer Richtlinie."
             },
             {
-              "s": "Jonas",
+              "s": "Leon",
               "g": "m",
-              "t": "Schön. Und wer macht die Führung durchs Haus?"
+              "t": "Stimmt, das hätte ich machen sollen."
             },
             {
-              "s": "Frau Albers",
+              "s": "Frau Kampmann",
               "g": "f",
-              "t": "Die mache ich nach der Mittagspause selbst. Dabei möchte ich ihr auch gleich die Kolleginnen aus der Personalentwicklung vorstellen."
-            },
-            {
-              "s": "Jonas",
-              "g": "m",
-              "t": "Alles klar. Soll ich ihr noch den Einarbeitungsplan ausdrucken?"
-            },
-            {
-              "s": "Frau Albers",
-              "g": "f",
-              "t": "Ja, gern. Der liegt im Teamordner unter \"Onboarding\". Danke dir, Jonas!"
+              "t": "Gut. Jetzt schreib die Notiz, und ich telefoniere mit Herrn Sommer."
             }
           ],
           "tasks": [
             {
               "nr": 22,
               "type": "rf",
-              "text": "Der Laptop für die neue Kollegin ist schon fertig eingerichtet.",
+              "text": "Frau Kampmann informiert Leon über neue Regeln zum Datenschutz.",
               "answer": false,
-              "explain": "Jonas sagt: \"Nee, leider noch nicht. ... Die brauchen noch bis Dienstag.\" Die Aussage ist falsch."
+              "explain": "Leon meldet einen eigenen Fehler: Er hat eine Liste mit Personaldaten an die falsche Adresse geschickt. Die Regeln sind nicht neu, sie stehen schon lange in der Richtlinie. Die Aussage ist falsch."
             },
             {
               "nr": 23,
               "type": "mc",
-              "text": "Was soll Jonas am Montag zuerst machen?",
+              "text": "Frau Kampmann ...",
               "options": {
-                "a": "Frau Hoxha das Abrechnungsprogramm zeigen.",
-                "b": "Frau Hoxha durch das Gebäude führen.",
-                "c": "Frau Hoxha am Empfang abholen."
+                "a": "bittet den Empfänger selbst, die E-Mail zu löschen.",
+                "b": "meldet Leon für eine weitere Schulung an.",
+                "c": "gibt den Vorfall sofort an den zuständigen Kollegen weiter."
               },
               "answer": "c",
-              "explain": "Frau Albers sagt: \"Hol sie bitte als Erstes unten am Empfang ab.\" Die Führung macht sie selbst, das Programm zeigt Jonas noch nicht. Deshalb ist c richtig."
+              "explain": "Frau Kampmann sagt: Ich rufe gleich Herrn Sommer an, unseren Datenschutzbeauftragten. Er schreibt auch dem Empfänger, und eine neue Schulung braucht Leon nicht. Deshalb ist c richtig."
             }
           ]
         },
@@ -546,85 +531,100 @@ window.DTB_TESTS.push({
           "title": "Gespräch 2",
           "script": [
             {
-              "s": "Frau Kraus",
-              "g": "f",
-              "t": "Du, Tobias, hast du den Urlaubsplan für Dezember schon gesehen? Frau Engel will ihn bis Freitag fertig haben."
-            },
-            {
               "s": "Herr Nowak",
               "g": "m",
-              "t": "Ja, hab ich. Ich hab mich für die Tage zwischen den Jahren eingetragen, also vom 27. bis zum 31. Dezember. Meine Kinder haben da ja Schulferien."
+              "t": "Frau Kraus, darf ich Sie kurz stören? Ich war doch letzte Woche auf der Messe in Leipzig, und jetzt soll ich die Reisekosten abrechnen. Das ist meine erste Dienstreise hier."
             },
             {
               "s": "Frau Kraus",
               "g": "f",
-              "t": "Hm. Genau da hab ich ein Problem. Eigentlich wollte ich ja die erste Januarwoche frei nehmen. Aber jetzt kommt meine Schwester mit ihrer Familie aus Kanada zu Besuch, und zwar über Silvester. Die sehe ich nur alle zwei, drei Jahre."
+              "t": "Ach so, ja, klar. Das ist gar nicht so kompliziert. Seit diesem Jahr läuft alles über das Portal im Intranet. Haben Sie Ihre Belege dabei?"
             },
             {
               "s": "Herr Nowak",
               "g": "m",
-              "t": "Ach so. Und jetzt willst du auch zwischen den Jahren frei haben?"
+              "t": "Ja, hier: Bahnticket, Hotelrechnung, eine Taxiquittung und ein paar Quittungen vom Mittagessen."
             },
             {
               "s": "Frau Kraus",
               "g": "f",
-              "t": "Ja, am liebsten schon. Aber du kennst ja die Regel: Zwischen Weihnachten und Neujahr müssen immer mindestens zwei Leute im Büro sein. Wegen der Mieterhotline und wegen der Notfälle, Rohrbruch und so weiter."
+              "t": "Gut. Also, Sie legen im Portal eine neue Reise an, mit Datum und Ziel. Dann fotografieren Sie jeden Beleg mit dem Handy und laden das Foto hoch."
             },
             {
               "s": "Herr Nowak",
               "g": "m",
-              "t": "Stimmt. Und was ist mit Herrn Brunner?"
+              "t": "Und die Originale? Muss ich die in die Buchhaltung bringen?"
             },
             {
               "s": "Frau Kraus",
               "g": "f",
-              "t": "Der hat schon Urlaub eingetragen. Er macht ab dem 2. Januar eine Fortbildung und will davor frei haben. Also bleiben nur du, ich und Frau Engel."
+              "t": "Nein, das war früher so. Die bewahren Sie auf, bis die Abrechnung genehmigt ist. Danach können Sie sie wegwerfen."
             },
             {
               "s": "Herr Nowak",
               "g": "m",
-              "t": "Na ja, dann teilen wir uns die Woche doch einfach. Wann kommt deine Schwester an?"
+              "t": "Gut. Und die Quittungen vom Essen?"
             },
             {
               "s": "Frau Kraus",
               "g": "f",
-              "t": "Am 29. abends. Am 27. und 28. könnte ich also noch arbeiten."
+              "t": "Die brauchen Sie gar nicht. Fürs Essen gibt es eine feste Pauschale pro Tag, egal wie viel Sie ausgeben. War bei der Hotelrechnung Frühstück dabei?"
             },
             {
               "s": "Herr Nowak",
               "g": "m",
-              "t": "Gut. Dann arbeitest du am 27. und 28., und ich komme am 29. und 30. Am 31. ist das Büro ja sowieso nur bis zwölf offen. Das schaffe ich auch noch, dann bin ich mit Frau Engel zu zweit."
+              "t": "Ja, das war im Preis inklusive."
             },
             {
               "s": "Frau Kraus",
               "g": "f",
-              "t": "Echt? Das wäre total nett von dir. Und deine Kinder?"
+              "t": "Dann müssen Sie das ankreuzen. Die Pauschale wird dann etwas gekürzt, weil Sie das Frühstück ja schon hatten."
             },
             {
               "s": "Herr Nowak",
               "g": "m",
-              "t": "Die sind die ersten Tage sowieso bei den Großeltern. Passt schon. Ich schreib Frau Engel gleich eine Mail."
+              "t": "Ah, okay. Und das Taxi? Ich bin vom Bahnhof zur Messe gefahren, weil die Straßenbahn ausgefallen ist."
+            },
+            {
+              "s": "Frau Kraus",
+              "g": "f",
+              "t": "Das ist kein Problem. Taxi geht, aber Sie müssen kurz den Grund dazuschreiben. Ein Satz reicht."
+            },
+            {
+              "s": "Herr Nowak",
+              "g": "m",
+              "t": "Gibt es eine Frist?"
+            },
+            {
+              "s": "Frau Kraus",
+              "g": "f",
+              "t": "Ja, vier Wochen nach der Reise. Am besten machen Sie es heute noch, dann haben Sie das Geld mit dem nächsten Gehalt."
+            },
+            {
+              "s": "Herr Nowak",
+              "g": "m",
+              "t": "Super, vielen Dank. Dann setze ich mich gleich dran."
             }
           ],
           "tasks": [
             {
               "nr": 24,
               "type": "rf",
-              "text": "Zwischen Weihnachten und Neujahr müssen mindestens zwei Personen im Büro arbeiten.",
+              "text": "Frau Kraus erklärt Herrn Nowak, wie er die Kosten seiner Dienstreise abrechnet.",
               "answer": true,
-              "explain": "Frau Kraus sagt: \"Zwischen Weihnachten und Neujahr müssen immer mindestens zwei Leute im Büro sein.\" Die Aussage ist richtig."
+              "explain": "Herr Nowak muss zum ersten Mal Reisekosten abrechnen, und Frau Kraus erklärt ihm Schritt für Schritt das Portal. Die Aussage ist richtig."
             },
             {
               "nr": 25,
               "type": "mc",
-              "text": "Warum möchte Frau Kraus ihren Urlaub ändern?",
+              "text": "Herr Nowak ...",
               "options": {
-                "a": "Sie bekommt Besuch von ihrer Familie.",
-                "b": "Ihre Kinder haben Schulferien.",
-                "c": "Sie macht im Januar eine Fortbildung."
+                "a": "bekommt für das Essen etwas weniger, weil das Frühstück schon bezahlt war.",
+                "b": "bringt die Originalbelege in die Buchhaltung.",
+                "c": "kann die Taxifahrt nicht abrechnen."
               },
               "answer": "a",
-              "explain": "Frau Kraus sagt: \"Jetzt kommt meine Schwester mit ihrer Familie aus Kanada zu Besuch.\" Die Fortbildung macht Herr Brunner, die Kinder mit Ferien hat Herr Nowak. Deshalb ist a richtig."
+              "explain": "Frau Kraus sagt: Die Pauschale wird etwas gekürzt, weil Sie das Frühstück schon hatten. Die Originale behält er, und das Taxi geht mit einer kurzen Begründung. Deshalb ist a richtig."
             }
           ]
         },
@@ -639,83 +639,93 @@ window.DTB_TESTS.push({
             {
               "s": "Frau Reinholz",
               "g": "f",
-              "t": "Hallo, Herr Lorenz, hier ist Katrin Reinholz aus dem Kundenservice. Ich bin ja gerade in Elternzeit, und ich hätte eine Frage zu meiner Rückkehr."
+              "t": "Guten Tag, Herr Lorenz. Hier ist Anja Reinholz aus dem Einkauf. Ich hätte gern ein Zwischenzeugnis und wollte fragen, wie das bei uns läuft."
             },
             {
               "s": "Herr Lorenz",
               "g": "m",
-              "t": "Ah, Frau Reinholz, schön, von Ihnen zu hören! Wie geht's dem Kleinen?"
+              "t": "Gern, Frau Reinholz. Darf ich fragen, warum Sie eins brauchen? Ich bin nicht neugierig, aber der Grund steht später im Zeugnis."
             },
             {
               "s": "Frau Reinholz",
               "g": "f",
-              "t": "Danke, sehr gut. Also, meine Elternzeit endet am 31. März. Ich möchte ab April gern wieder arbeiten, aber nicht mehr Vollzeit, sondern nur noch 30 Stunden pro Woche. Am liebsten vormittags, weil mein Sohn nur bis 14 Uhr in der Kita ist."
+              "t": "Natürlich. Sie wissen ja, der Einkauf wird ab März mit dem Standort München zusammengelegt. Und meine Chefin, Frau Steinbach, geht Ende des Monats in Rente. Sie kennt meine Arbeit seit zehn Jahren. Der neue Leiter in München kennt mich gar nicht."
             },
             {
               "s": "Herr Lorenz",
               "g": "m",
-              "t": "Verstehe. Das ist grundsätzlich möglich. Bei uns gibt es dafür ein Formular im Personalportal, \"Antrag auf Teilzeit\"."
+              "t": "Das ist ein sehr guter Grund. Wenn die Vorgesetzte wechselt, haben Sie sogar einen Anspruch darauf."
             },
             {
               "s": "Frau Reinholz",
               "g": "f",
-              "t": "Okay. Und reicht es, wenn ich den Antrag im März stelle? Ich weiß ja noch nicht genau, wie das mit der Kita klappt."
+              "t": "Ah, gut. Ich hatte ein bisschen Sorge, dass man denkt, ich will weg."
             },
             {
               "s": "Herr Lorenz",
               "g": "m",
-              "t": "Nein, das ist leider zu spät. Den Antrag müssen Sie mindestens drei Monate vorher stellen. Für einen Start im April also spätestens Ende Dezember."
+              "t": "Nein, keine Sorge. Das machen gerade viele aus Ihrer Abteilung. Schicken Sie mir bitte eine kurze E-Mail mit dem Grund. Ein Formular brauchen wir nicht."
             },
             {
               "s": "Frau Reinholz",
               "g": "f",
-              "t": "Oh, gut, dass ich gefragt habe. Und wer entscheidet das dann? Sie?"
+              "t": "Und muss ich selbst mit Frau Steinbach sprechen?"
             },
             {
               "s": "Herr Lorenz",
               "g": "m",
-              "t": "Nicht allein. Ihre Vorgesetzte, Frau Gerlach, muss auch zustimmen, und wir besprechen dann gemeinsam, wie die Stunden verteilt werden. Normalerweise ist das kein Problem."
+              "t": "Nein, das übernehme ich. Ich schicke ihr einen Bewertungsbogen, und aus ihrer Bewertung schreiben wir das Zeugnis. Was Sie aber tun können: Schreiben Sie mir eine Liste mit Ihren Aufgaben, so wie sie heute wirklich sind. Die Stellenbeschreibung in Ihrer Akte ist schon ziemlich alt."
             },
             {
               "s": "Frau Reinholz",
               "g": "f",
-              "t": "Das klingt gut. Und muss ich das Formular ausdrucken?"
+              "t": "Das stimmt, ich mache inzwischen viel mehr als damals. Ich betreue zum Beispiel alle Lieferanten aus Asien."
             },
             {
               "s": "Herr Lorenz",
               "g": "m",
-              "t": "Nein, Sie füllen es einfach online aus und schicken es ab. Ich bekomme dann automatisch eine Nachricht."
+              "t": "Genau so etwas soll rein. Schicken Sie die Liste einfach mit der Mail zusammen."
             },
             {
               "s": "Frau Reinholz",
               "g": "f",
-              "t": "Prima. Dann mache ich das gleich diese Woche. Vielen Dank, Herr Lorenz!"
+              "t": "Mach ich. Und wie lange dauert das?"
             },
             {
               "s": "Herr Lorenz",
               "g": "m",
-              "t": "Gern. Und melden Sie sich, wenn Sie noch Fragen haben. Tschüs!"
+              "t": "Etwa zwei Wochen. Ich sorge aber dafür, dass Frau Steinbach den Bogen ausfüllt, bevor sie geht."
+            },
+            {
+              "s": "Frau Reinholz",
+              "g": "f",
+              "t": "Prima, vielen Dank, Herr Lorenz."
+            },
+            {
+              "s": "Herr Lorenz",
+              "g": "m",
+              "t": "Gern. Auf Wiederhören."
             }
           ],
           "tasks": [
             {
               "nr": 26,
               "type": "rf",
-              "text": "Frau Reinholz möchte nach ihrer Elternzeit weniger Stunden arbeiten als vorher.",
+              "text": "Frau Reinholz ruft an, weil sie eine schriftliche Beurteilung ihrer bisherigen Arbeit möchte.",
               "answer": true,
-              "explain": "Frau Reinholz sagt: \"Ich möchte ab April gern wieder arbeiten, aber nicht mehr Vollzeit, sondern nur noch 30 Stunden pro Woche.\" Die Aussage ist richtig."
+              "explain": "Frau Reinholz sagt: Ich hätte gern ein Zwischenzeugnis. Der Grund ist, dass ihre Chefin in Rente geht. Die Aussage ist richtig."
             },
             {
               "nr": 27,
               "type": "mc",
-              "text": "Was erfährt Frau Reinholz über den Antrag auf Teilzeit?",
+              "text": "Frau Reinholz ...",
               "options": {
-                "a": "Sie kann ihn auch noch im März stellen.",
-                "b": "Ihre Vorgesetzte muss nicht zustimmen.",
-                "c": "Sie muss ihn spätestens drei Monate vorher stellen."
+                "a": "bekommt das Zeugnis noch vor dem Ende der Woche.",
+                "b": "spricht selbst mit Frau Steinbach über die Bewertung.",
+                "c": "liefert eine Übersicht über ihre Tätigkeiten als Hilfe."
               },
               "answer": "c",
-              "explain": "Herr Lorenz sagt: \"Den Antrag müssen Sie mindestens drei Monate vorher stellen.\" Im März ist es zu spät, und Frau Gerlach muss zustimmen. Deshalb ist c richtig."
+              "explain": "Herr Lorenz bittet sie um eine Liste mit ihren Aufgaben, weil die Stellenbeschreibung alt ist. Mit Frau Steinbach spricht er selbst, und das Zeugnis dauert etwa zwei Wochen. Deshalb ist c richtig."
             }
           ]
         }
@@ -726,23 +736,23 @@ window.DTB_TESTS.push({
       "statements": [
         {
           "key": "a",
-          "text": "Eine Weiterbildung kann man gut online neben der Arbeit machen."
+          "text": "Digitales Lernen lässt sich gut in einen vollen Alltag einbauen."
         },
         {
           "key": "b",
-          "text": "Manche Fortbildungen bringen weniger, als man vorher erwartet hat."
+          "text": "Nicht jede Fortbildung erfüllt die Erwartungen, die man an sie hat."
         },
         {
           "key": "c",
-          "text": "Was man in einer Schulung gelernt hat, sollte man schnell bei der Arbeit anwenden."
+          "text": "Neues Wissen sollte man rasch im Arbeitsalltag nutzen, sonst geht es verloren."
         },
         {
           "key": "d",
-          "text": "Vor einer Weiterbildung sollte man mit der Führungskraft über die Ziele sprechen."
+          "text": "Eine Fortbildung sollte man vorher mit der Führungskraft abstimmen."
         },
         {
           "key": "e",
-          "text": "Der Arbeitgeber sollte Weiterbildungen immer komplett bezahlen."
+          "text": "Der Arbeitgeber sollte die Kosten für Weiterbildungen immer vollständig tragen."
         },
         {
           "key": "f",
@@ -754,29 +764,39 @@ window.DTB_TESTS.push({
           "nr": 28,
           "script": [
             {
+              "s": "Felix",
+              "g": "m",
+              "t": "Frau Yıldız, ich hab mich gerade für den Kurs Projektmanagement angemeldet. Zwei Wochenenden, mit Zertifikat."
+            },
+            {
               "s": "Frau Yıldız",
               "g": "f",
-              "t": "Sag mal, Felix, du hast doch die Weiterbildung zum Personalfachkaufmann gemacht, oder? Ich überlege, ob ich mich auch anmelde."
+              "t": "Schön. Und was sagt Herr Brandt dazu? Habt ihr besprochen, wofür du das in der Abteilung brauchst?"
             },
             {
               "s": "Felix",
               "g": "m",
-              "t": "Ja, genau, letztes Jahr. Das hat sich echt gelohnt. Aber ich würde dir raten: Melde dich nicht einfach an. Sprich vorher mit Frau Hartmann."
+              "t": "Nee, noch nicht. Das ist doch meine Sache. Ein Zertifikat ist immer gut für den Lebenslauf."
             },
             {
               "s": "Frau Yıldız",
               "g": "f",
-              "t": "Mit unserer Chefin? Warum denn? Ich mache das doch in meiner Freizeit."
+              "t": "Klar. Aber ich erzähl dir mal was. Vor drei Jahren hab ich einen Kurs zu Arbeitsrecht gemacht, ganz auf eigene Faust. Danach hat keiner davon gewusst, und ich hab das Wissen nie gebraucht. Beim nächsten Kurs bin ich vorher zu meiner Chefin gegangen. Wir haben überlegt, was ich danach übernehmen kann. Und drei Monate später hatte ich mein erstes eigenes Projekt."
             },
             {
               "s": "Felix",
               "g": "m",
-              "t": "Trotzdem. Ich hab mit ihr damals besprochen, wo ich in drei Jahren stehen will und was die Abteilung braucht. Und dann hat sie mir nach dem Abschluss die Gehaltsabrechnungen für das ganze Werk gegeben. So wusste ich von Anfang an, wofür ich lerne."
+              "t": "Hm. Aber wenn Herr Brandt dann sagt, er braucht das nicht?"
             },
             {
               "s": "Frau Yıldız",
               "g": "f",
-              "t": "Hm, das klingt vernünftig. Dann mache ich mal einen Termin bei ihr."
+              "t": "Dann weißt du es wenigstens vorher. Rede mit ihm, bevor du anfängst."
+            },
+            {
+              "s": "Felix",
+              "g": "m",
+              "t": "Ich weiß nicht. Ich will das eigentlich nur für mich machen."
             }
           ]
         },
@@ -786,37 +806,37 @@ window.DTB_TESTS.push({
             {
               "s": "Herr Wolff",
               "g": "m",
-              "t": "Na, Sabine, wie war das Seminar zum Zeitmanagement? Drei Tage in Hamburg, das klingt ja nicht schlecht."
+              "t": "Corinna, Sie waren doch drei Tage auf diesem Führungsseminar in Hamburg. Wie war's?"
             },
             {
-              "s": "Sabine",
+              "s": "Corinna",
               "g": "f",
-              "t": "Ach, ehrlich gesagt, ich bin ein bisschen enttäuscht. Ich hatte gedacht, ich bekomme viele praktische Tipps für meinen Arbeitsalltag mit den ganzen E-Mails und Terminen. Das stand ja auch so in der Beschreibung."
+              "t": "Ehrlich gesagt enttäuschend. In der Beschreibung stand: praktische Werkzeuge für neue Teamleitungen. Und dann gab es drei Tage lang Folien mit allgemeinen Sätzen, die ich schon aus jedem Ratgeber kenne."
             },
             {
               "s": "Herr Wolff",
               "g": "m",
-              "t": "Und das war nicht so?"
+              "t": "Na ja, ein paar Sachen haben Sie doch sicher mitgenommen."
             },
             {
-              "s": "Sabine",
+              "s": "Corinna",
               "g": "f",
-              "t": "Nein. Das war fast nur Theorie, und vieles kannte ich schon aus Büchern. Am letzten Tag haben wir dann noch drei Stunden über Ziele im Leben gesprochen. Na ja. Für so viel Geld hätte ich mehr erwartet."
+              "t": "Zwei Rollenspiele, das war's. Und das für zweitausend Euro plus Hotel. Ich hatte mir wirklich mehr davon versprochen."
             },
             {
               "s": "Herr Wolff",
               "g": "m",
-              "t": "Schade. Und das Hotel? War wenigstens das schön?"
+              "t": "Das sehe ich anders. Bei solchen Seminaren ist das Programm nicht alles. Sie haben andere Teamleiter kennengelernt und sich ausgetauscht. Das ist auch was wert."
             },
             {
-              "s": "Sabine",
+              "s": "Corinna",
               "g": "f",
-              "t": "Ja, das Hotel war prima. Aber deswegen fährt man ja nicht hin."
+              "t": "Ein, zwei nette Gespräche beim Abendessen, ja. Aber dafür muss ich nicht drei Tage nach Hamburg fahren. Nächstes Mal lese ich vorher Bewertungen von anderen Teilnehmern."
             },
             {
               "s": "Herr Wolff",
               "g": "m",
-              "t": "Stimmt. Gut zu wissen, dann melde ich mich da nicht an."
+              "t": "Gute Idee. Trotzdem würde ich nicht sagen, dass es umsonst war."
             }
           ]
         },
@@ -824,39 +844,39 @@ window.DTB_TESTS.push({
           "nr": 30,
           "script": [
             {
+              "s": "Frau Baumann",
+              "g": "f",
+              "t": "Herr Petersen, Sie sitzen ja schon wieder in der Mittagspause am Laptop. Arbeiten Sie etwa durch?"
+            },
+            {
               "s": "Herr Petersen",
               "g": "m",
-              "t": "Frau Baumann, Sie sehen müde aus. Viel zu tun?"
+              "t": "Nein, nein, das ist mein Kurs. Lohnbuchhaltung, komplett online. Die Lektionen dauern nur zwanzig Minuten. Eine mache ich mittags, eine abends, wenn die Kinder im Bett sind."
             },
             {
               "s": "Frau Baumann",
               "g": "f",
-              "t": "Ach, es geht. Ich mache gerade einen Kurs in Lohnbuchhaltung, online, zwei Abende pro Woche. Gestern ging es bis zehn, weil wir noch eine Übung besprochen haben."
+              "t": "Also, für mich wäre das nichts. Ich brauche einen Raum, eine Dozentin, andere Leute, die Fragen stellen. Vor dem Bildschirm bin ich nach zehn Minuten mit den Gedanken woanders."
             },
             {
               "s": "Herr Petersen",
               "g": "m",
-              "t": "Neben der Vollzeitstelle? Ist das nicht zu viel?"
+              "t": "Das dachte ich auch. Aber ich kann nicht zwei Wochen weg, und die Abendkurse an der Volkshochschule sind am anderen Ende der Stadt. So mache ich das, wann es passt. Und wenn ich etwas nicht verstehe, schaue ich das Video einfach noch mal."
             },
             {
               "s": "Frau Baumann",
               "g": "f",
-              "t": "Eigentlich nicht. Ich muss ja nirgendwo hinfahren, ich setze mich nach dem Abendessen einfach an den Laptop. Und wenn ich mal nicht kann, schaue ich mir die Aufzeichnung am Wochenende an. Das klappt wirklich gut, viel besser als gedacht."
+              "t": "Und wer beantwortet Ihre Fragen?"
             },
             {
               "s": "Herr Petersen",
               "g": "m",
-              "t": "Das ist ja praktisch. Und lernt man online wirklich genug?"
+              "t": "Es gibt ein Forum, da antwortet die Trainerin meistens am selben Tag. Ich bin jetzt schon in Modul sechs."
             },
             {
               "s": "Frau Baumann",
               "g": "f",
-              "t": "Ja, die Dozentin ist sehr gut, und man kann im Chat jederzeit Fragen stellen. Am Ende gibt es sogar ein richtiges Zertifikat."
-            },
-            {
-              "s": "Herr Petersen",
-              "g": "m",
-              "t": "Klingt gut. Vielleicht wäre das auch was für mich."
+              "t": "Respekt. Aber ich bleibe bei richtigen Kursen."
             }
           ]
         },
@@ -866,27 +886,37 @@ window.DTB_TESTS.push({
             {
               "s": "Frau Scholz",
               "g": "f",
-              "t": "Hallo Mehmet! Du warst doch letzte Woche auf der Excel-Schulung. Und, hat es was gebracht?"
+              "t": "Mehmet, du hast doch im Frühjahr den Kurs für das neue Rechnungsprogramm gemacht. Kannst du mir kurz zeigen, wie man da eine Gutschrift anlegt?"
             },
             {
               "s": "Mehmet",
               "g": "m",
-              "t": "Ja, total. Ich hab gleich am Montag danach unsere Urlaubsliste umgebaut, mit den neuen Formeln und den Filtern. Jetzt sieht man sofort, wer wann fehlt."
+              "t": "Ehrlich gesagt ... nein. Ich hab fast alles vergessen. Der Kurs war im März, und wir arbeiten ja immer noch mit dem alten System. Das neue kommt erst im Januar."
             },
             {
               "s": "Frau Scholz",
               "g": "f",
-              "t": "Wow, so schnell? Ich dachte, du wartest erst mal, bis du mehr Erfahrung hast."
+              "t": "Ach so. Aber du hast doch die Unterlagen. Das kommt bestimmt schnell wieder."
             },
             {
               "s": "Mehmet",
               "g": "m",
-              "t": "Ja, das ist mein Prinzip. Wenn ich das Gelernte nicht sofort benutze, ist nach zwei Wochen alles wieder weg. Das war bei meinem letzten Kurs so, da hab ich zu lange gewartet."
+              "t": "Glaub ich nicht. Ich hab in den drei Tagen viel verstanden, aber nie selbst damit gearbeitet. Ich hätte den Kurs kurz vor der Umstellung machen sollen und dann gleich jeden Tag mit dem Programm arbeiten."
             },
             {
               "s": "Frau Scholz",
               "g": "f",
-              "t": "Da hast du recht. Bei mir liegen die Unterlagen vom letzten Seminar auch noch ungelesen im Schrank. Kannst du mir die Liste mal zeigen?"
+              "t": "Na ja, im März war eben ein Platz frei. Ich finde, irgendwas bleibt immer hängen."
+            },
+            {
+              "s": "Mehmet",
+              "g": "m",
+              "t": "Bei mir nicht viel. Ich hab Herrn Wolff schon gesagt, dass wir im Januar eine Auffrischung brauchen. Sonst war das ganze Geld umsonst."
+            },
+            {
+              "s": "Frau Scholz",
+              "g": "f",
+              "t": "Hm. Ich denke, wir finden uns da schon rein."
             }
           ]
         }
@@ -898,135 +928,135 @@ window.DTB_TESTS.push({
         "31": "c"
       },
       "explain": {
-        "28": "Felix rät: \"Sprich vorher mit Frau Hartmann.\" Er hat mit ihr besprochen, wo er in drei Jahren stehen will. Deshalb passt d.",
-        "29": "Sabine ist enttäuscht: \"Für so viel Geld hätte ich mehr erwartet.\" Deshalb passt b.",
-        "30": "Frau Baumann macht einen Online-Kurs neben der Vollzeitstelle und sagt: \"Das klappt wirklich gut.\" Deshalb passt a.",
-        "31": "Mehmet sagt: \"Wenn ich das Gelernte nicht sofort benutze, ist nach zwei Wochen alles wieder weg.\" Deshalb passt c."
+        "28": "Frau Yıldız erzählt, dass ihr erster Kurs nichts gebracht hat, weil sie ihn nicht mit ihrer Chefin besprochen hatte. Sie rät Felix: Rede mit ihm, bevor du anfängst. Felix will das nur für sich machen.",
+        "29": "Corinna ist enttäuscht: Das Seminar hat nicht gehalten, was in der Beschreibung stand. Herr Wolff findet, es war trotzdem etwas wert.",
+        "30": "Herr Petersen macht kurze Online-Lektionen in der Mittagspause und abends, wann es passt. Frau Baumann lernt lieber in einem Kurs mit anderen Leuten.",
+        "31": "Mehmet hat nach dem Kurs nie mit dem Programm gearbeitet und fast alles vergessen. Er hätte gleich danach jeden Tag damit arbeiten müssen. Frau Scholz glaubt, es bleibt trotzdem etwas hängen."
       }
     },
     "teil3": {
-      "title": "Die digitale Personalakte",
+      "title": "Die E-Rechnung kommt - der neue Ablauf im Rechnungseingang",
       "slides": [
-        "Warum eine digitale Personalakte?",
-        "Ablauf der Umstellung",
-        "Zugriff und Datenschutz",
-        "Was ändert sich für Sie?"
+        "Warum elektronische Rechnungen?",
+        "So läuft eine Rechnung künftig durch das Haus",
+        "Freigabe und Klärungsfälle",
+        "Ausgangsrechnungen, Schulung und Start"
       ],
       "script": [
         {
-          "s": "Frau Marquardt",
+          "s": "Frau Hansen",
           "g": "f",
-          "t": "Guten Morgen, liebe Kolleginnen und Kollegen. Schön, dass so viele von Ihnen gekommen sind. Mein Name ist Ines Marquardt, ich leite die Personalabteilung. Heute möchte ich Ihnen ein Projekt vorstellen, das uns alle betrifft: die digitale Personalakte. Ich spreche zuerst über die Gründe, dann über den Ablauf und den Datenschutz, und zum Schluss darüber, was sich für Sie ändert. Sie können gern jederzeit Fragen stellen."
+          "t": "Guten Tag zusammen, und herzlich willkommen auch an alle, die online dabei sind. Ich bin Birte Hansen, ich leite die Buchhaltung. Heute geht es um ein Thema, das alle betrifft, die bei uns etwas bestellen: die elektronische Rechnung. Ab Januar ändert sich der Ablauf im Rechnungseingang komplett. Ich erkläre Ihnen, warum, wie es funktioniert und was Sie tun müssen. Fragen stellen Sie bitte gern zwischendurch."
         },
         {
-          "s": "Frau Marquardt",
+          "s": "Frau Hansen",
           "g": "f",
-          "t": "Zuerst die Frage: Warum machen wir das überhaupt? Im Moment haben wir für jeden von Ihnen einen dicken Papierordner im Keller. Wenn eine Kollegin aus meinem Team zum Beispiel eine alte Gehaltsbescheinigung braucht, geht sie in den Keller, sucht den Ordner, blättert. Das dauert manchmal eine halbe Stunde. Und das bei über 600 Beschäftigten. Mit der digitalen Akte finden wir jedes Dokument in wenigen Sekunden."
+          "t": "Zuerst zu den Gründen. Seit 2025 müssen alle Firmen in Deutschland E-Rechnungen empfangen können. Das ist gesetzlich vorgeschrieben, wir haben da also keine Wahl. Bisher hatten wir dafür eine Übergangslösung, ab Januar stellen wir den Ablauf komplett um. Aber ganz ehrlich: Wir hätten es sowieso gemacht. Im Moment bekommen wir jeden Monat ungefähr zweitausend Rechnungen, die meisten auf Papier oder als PDF. Wir scannen sie, tippen die Zahlen ab, und dann wandern sie in einer Umlaufmappe durch das Haus. Bis eine Rechnung bezahlt ist, dauert es oft drei Wochen."
         },
         {
-          "s": "Mitarbeiter",
+          "s": "Frau Hansen",
+          "g": "f",
+          "t": "Und das kostet uns Geld. Viele Lieferanten geben uns zwei Prozent Nachlass, wenn wir innerhalb von zehn Tagen bezahlen. Das haben wir im letzten Jahr oft nicht geschafft. Dabei sind uns ungefähr vierzehntausend Euro verloren gegangen. Das soll nicht mehr passieren."
+        },
+        {
+          "s": "Frau Hansen",
+          "g": "f",
+          "t": "Wie läuft es künftig ab? Alle Rechnungen kommen an ein zentrales Postfach. Die Software liest die Daten automatisch aus, also Lieferant, Betrag und Bestellnummer. Dann vergleicht sie die Rechnung mit der Bestellung im System. Das dauert meistens nur ein paar Sekunden. Im Test hat die Software ungefähr neun von zehn Rechnungen ohne Fehler erkannt. Wenn alles passt, bekommt die zuständige Person eine Nachricht und muss nur noch auf Freigeben klicken. Die Umlaufmappe gibt es dann nicht mehr."
+        },
+        {
+          "s": "Frau Hansen",
+          "g": "f",
+          "t": "Wer gibt frei? Grundsätzlich die Person, die bestellt hat. Sie wissen am besten, ob die Ware wirklich angekommen ist und ob alles stimmt. Bitte machen Sie das innerhalb von fünf Arbeitstagen. Wenn etwas nicht stimmt, zum Beispiel eine falsche Menge, klicken Sie auf Ablehnen und schreiben kurz dazu, warum. Nur bei Beträgen über fünftausend Euro muss zusätzlich die Abteilungsleitung zustimmen. Wenn Sie im Urlaub sind, geht die Nachricht automatisch an Ihre Vertretung."
+        },
+        {
+          "s": "Herr Böhm (Einkauf)",
           "g": "m",
-          "t": "Entschuldigung, darf ich kurz fragen: Ist das jetzt gesetzlich vorgeschrieben? Ich habe so etwas gelesen."
+          "t": "Böhm, Einkauf. Was passiert denn mit Rechnungen, auf denen keine Bestellnummer steht? Das kommt bei uns leider ziemlich oft vor, gerade bei kleinen Handwerkern."
         },
         {
-          "s": "Frau Marquardt",
+          "s": "Frau Hansen",
           "g": "f",
-          "t": "Nein, eine Pflicht gibt es nicht. Viele Firmen machen das inzwischen, aber es ist unsere eigene Entscheidung. Und ich weiß, manche haben Sorgen um ihren Arbeitsplatz. Deshalb ganz klar: In der Personalabteilung wird niemand entlassen. Wir haben dann einfach mehr Zeit für Beratung, und weniger für die Suche im Keller."
+          "t": "Gute Frage, Herr Böhm. Solche Rechnungen landen auf einer Klärungsliste. Die bearbeiten wir in der Buchhaltung. Wir rufen den Lieferanten selbst an und fragen nach. Sie im Einkauf müssen sich darum also nicht kümmern. Nur wenn wir gar nicht weiterkommen, melden wir uns bei Ihnen."
         },
         {
-          "s": "Frau Marquardt",
-          "g": "f",
-          "t": "Damit komme ich zum Ablauf. Wir starten im Februar. Das Einscannen machen nicht wir selbst, das übernimmt ein spezialisierter Dienstleister, die Firma Scanwerk aus Kassel. Die Mitarbeiter von Scanwerk kommen zu uns ins Haus, die Akten verlassen also nie unser Gebäude. Das dauert etwa acht Wochen. In dieser Zeit kann es sein, dass wir einzelne Unterlagen nicht sofort finden. Bitte haben Sie dann ein bisschen Geduld. Ab Mai arbeiten wir dann nur noch mit der digitalen Akte."
-        },
-        {
-          "s": "Mitarbeiterin",
-          "g": "f",
-          "t": "Und was passiert dann mit den Papierakten? Werden die einfach weggeworfen?"
-        },
-        {
-          "s": "Frau Marquardt",
-          "g": "f",
-          "t": "Gute Frage. Wichtige Originale, also zum Beispiel Arbeitsverträge, bleiben auf Papier in unserem Archiv. Alle anderen Unterlagen werden zuerst ein halbes Jahr aufbewahrt. In dieser Zeit prüfen wir, ob beim Scannen alles geklappt hat. Erst danach werden sie datenschutzgerecht vernichtet."
-        },
-        {
-          "s": "Frau Marquardt",
-          "g": "f",
-          "t": "Jetzt zum Thema Datenschutz, das ist mir besonders wichtig. Personalakten enthalten ja sehr persönliche Informationen: Krankmeldungen, Abmahnungen, Gehalt. Deshalb haben wir die Zugriffsrechte genau geregelt. Ihre Akte kann nur die Sachbearbeiterin oder der Sachbearbeiter lesen, die oder der für Sie zuständig ist. Und natürlich Sie selbst. Die anderen Kolleginnen in der Personalabteilung sehen Ihre Akte nicht."
-        },
-        {
-          "s": "Mitarbeiter",
+          "s": "Herr Böhm (Einkauf)",
           "g": "m",
-          "t": "Und mein Teamleiter? Kann der dann sehen, wie oft ich krank war?"
+          "t": "Gut, das spart uns viel Arbeit."
         },
         {
-          "s": "Frau Marquardt",
+          "s": "Frau Hansen",
           "g": "f",
-          "t": "Nein, auf keinen Fall. Führungskräfte haben keinen Zugriff auf die Personalakte. Sie sehen wie bisher nur den Urlaubsplan ihres Teams im Personalportal, mehr nicht. Außerdem wird jeder Zugriff gespeichert. Man kann also immer nachprüfen, wer wann eine Akte geöffnet hat. Der Betriebsrat hat dem ganzen System übrigens schon zugestimmt."
+          "t": "Noch ein Hinweis: Viele kleine Lieferanten werden uns noch eine Weile Rechnungen auf Papier schicken. Die scannt dann die Poststelle ein, und danach laufen sie genauso durch das System wie alle anderen. Sie selbst müssen also nichts mehr einscannen. Und bitte leiten Sie Rechnungen, die Sie per Mail bekommen, nicht mehr an uns weiter. Geben Sie Ihren Lieferanten stattdessen die neue Adresse für Rechnungen."
         },
         {
-          "s": "Frau Marquardt",
-          "g": "f",
-          "t": "So, und was ändert sich jetzt konkret für Sie? Eigentlich nicht viel. Sie müssen nichts selbst hochladen und keine Unterlagen sortieren, das machen wir. Neu ist aber Folgendes: Ab April bekommen Sie Ihre Gehaltsabrechnung nicht mehr per Post nach Hause. Sie finden sie stattdessen jeden Monat im Personalportal und können sie dort herunterladen oder ausdrucken. Außerdem können Sie dort jederzeit einen Blick in Ihre eigene Akte werfen."
+          "s": "Herr Wenzel (Vertrieb)",
+          "g": "m",
+          "t": "Wenzel, Vertrieb. Und wie ist das mit unseren eigenen Rechnungen an die Kunden? Müssen wir die ab Januar auch elektronisch schicken?"
         },
         {
-          "s": "Mitarbeiterin",
+          "s": "Frau Hansen",
           "g": "f",
-          "t": "Brauchen wir dafür eine Schulung? Ich bin nicht so fit mit dem Computer."
+          "t": "Da sind wir noch nicht so weit, Herr Wenzel. Für die Rechnungen an unsere Kunden haben wir noch etwas Zeit. Wir schauen uns gerade zwei Programme an. Welches wir nehmen, entscheiden wir im März. Bis dahin schicken Sie Ihre Rechnungen wie bisher als PDF. Ich halte Sie auf dem Laufenden."
         },
         {
-          "s": "Frau Marquardt",
+          "s": "Frau Hansen",
           "g": "f",
-          "t": "Eine extra Schulung ist nicht nötig. Das Personalportal kennen Sie ja schon vom Urlaubsantrag. Wir stellen aber ein kurzes Erklärvideo ins Intranet, und wenn Sie trotzdem Hilfe brauchen, kommen Sie einfach bei uns vorbei. Gut, wenn es keine weiteren Fragen gibt, dann danke ich Ihnen für Ihre Aufmerksamkeit."
+          "t": "Zum Schluss: die Schulung. Alle, die bestellen und Rechnungen freigeben, machen im Dezember eine kurze Online-Schulung von einer Stunde. Die Termine bekommen Sie per Mail, bitte melden Sie sich selbst an. Im Dezember testen außerdem drei Abteilungen das System schon parallel, nämlich Einkauf, Technik und Marketing. Am 1. Januar starten dann alle."
+        },
+        {
+          "s": "Frau Hansen",
+          "g": "f",
+          "t": "So, das war's. Eine Kurzanleitung mit Bildern schicke ich Ihnen nächste Woche. Die Adresse des neuen Postfachs steht auch darin. Und wenn etwas nicht funktioniert, rufen Sie einfach bei uns in der Buchhaltung an. Vielen Dank fürs Zuhören!"
         }
       ],
       "tasks": [
         {
           "nr": 32,
           "type": "mc",
-          "text": "Warum führt die Firma die digitale Personalakte ein?",
+          "text": "Die Umstellung auf elektronische Rechnungen ...",
           "options": {
-            "a": "Weil es ein neues Gesetz verlangt.",
-            "b": "Weil die Suche nach Dokumenten bisher zu lange dauert.",
-            "c": "Weil die Personalabteilung kleiner werden soll."
+            "a": "betrifft zuerst nur Beträge über fünftausend Euro.",
+            "b": "soll verhindern, dass die Firma Rabatte für schnelles Zahlen verliert.",
+            "c": "ist freiwillig und nicht gesetzlich vorgeschrieben."
           },
           "answer": "b",
-          "explain": "Frau Marquardt sagt, die Suche im Keller \"dauert manchmal eine halbe Stunde\", digital findet man jedes Dokument in Sekunden. Eine Pflicht gibt es nicht, und niemand wird entlassen. Deshalb ist b richtig."
+          "explain": "Weil Rechnungen zu langsam bezahlt wurden, sind der Firma zwei Prozent Nachlass verloren gegangen. Die E-Rechnung ist außerdem gesetzlich vorgeschrieben."
         },
         {
           "nr": 33,
           "type": "mc",
-          "text": "Die alten Papierakten",
+          "text": "Die Freigabe einer Rechnung ...",
           "options": {
-            "a": "werden von einer externen Firma eingescannt.",
-            "b": "werden direkt nach dem Scannen vernichtet.",
-            "c": "werden zum Scannen nach Kassel geschickt."
+            "a": "übernimmt normalerweise derjenige, der die Ware angefordert hat.",
+            "b": "macht immer die Abteilungsleitung.",
+            "c": "läuft weiter über die Umlaufmappe."
           },
           "answer": "a",
-          "explain": "Frau Marquardt sagt: \"Das Einscannen ... übernimmt ein spezialisierter Dienstleister, die Firma Scanwerk.\" Die Akten verlassen das Gebäude nicht und werden erst nach einem halben Jahr vernichtet. Deshalb ist a richtig."
+          "explain": "Frau Hansen sagt: Grundsätzlich gibt die Person frei, die bestellt hat. Die Abteilungsleitung kommt nur bei über fünftausend Euro dazu, und die Umlaufmappe gibt es nicht mehr."
         },
         {
           "nr": 34,
           "type": "mc",
-          "text": "Wer darf die Personalakte eines Mitarbeiters lesen?",
+          "text": "Rechnungen ohne Bestellnummer ...",
           "options": {
-            "a": "Alle Beschäftigten der Personalabteilung.",
-            "b": "Der zuständige Sachbearbeiter und der Mitarbeiter selbst.",
-            "c": "Auch die direkte Führungskraft."
+            "a": "schickt die Software automatisch an den Lieferanten zurück.",
+            "b": "klärt die Buchhaltung direkt mit dem Absender.",
+            "c": "muss der Einkauf selbst prüfen."
           },
           "answer": "b",
-          "explain": "Frau Marquardt sagt: \"Ihre Akte kann nur die Sachbearbeiterin oder der Sachbearbeiter lesen, die oder der für Sie zuständig ist. Und natürlich Sie selbst.\" Deshalb ist b richtig."
+          "explain": "Solche Rechnungen kommen auf eine Klärungsliste, und die Buchhaltung ruft selbst beim Lieferanten an. Der Einkauf muss sich nicht darum kümmern."
         },
         {
           "nr": 35,
           "type": "mc",
-          "text": "Was ändert sich für die Beschäftigten?",
+          "text": "Für die Rechnungen an die eigenen Kunden ...",
           "options": {
-            "a": "Sie müssen an einer Schulung teilnehmen.",
-            "b": "Sie müssen ihre Unterlagen selbst hochladen.",
-            "c": "Sie finden ihre Gehaltsabrechnung im Personalportal."
+            "a": "gilt das neue System ab Januar.",
+            "b": "wird schon ein neues Programm genutzt.",
+            "c": "ist noch keine Lösung ausgewählt."
           },
           "answer": "c",
-          "explain": "Frau Marquardt sagt: \"Ab April bekommen Sie Ihre Gehaltsabrechnung nicht mehr per Post ... Sie finden sie stattdessen jeden Monat im Personalportal.\" Deshalb ist c richtig."
+          "explain": "Für die Rechnungen an Kunden schaut sich die Firma noch zwei Programme an und entscheidet im März. Bis dahin schickt der Vertrieb weiter PDFs."
         }
       ]
     },
@@ -1036,32 +1066,32 @@ window.DTB_TESTS.push({
           "nr": 36,
           "script": [
             {
-              "s": "Frau Seidel",
+              "s": "Frau Görlitz",
               "g": "f",
-              "t": "Hallo zusammen, hier ist Ramona Seidel aus der IT. Eine kurze Information für die ganze Verwaltung: Am Samstag machen wir die große Wartung an unserem Server. Dabei werden auf allen Rechnern auch Updates installiert."
+              "t": "Guten Tag, hier ist Görlitz von der Druckerei Lindner. Es geht um die Visitenkarten für Ihre neue Kollegin, Frau Arslan. Den Entwurf habe ich Ihnen heute Morgen per Mail geschickt."
             },
             {
-              "s": "Frau Seidel",
+              "s": "Frau Görlitz",
               "g": "f",
-              "t": "Deshalb eine Bitte: Schalten Sie am Freitag nach Feierabend Ihren Rechner nicht aus. Melden Sie sich einfach nur ab. Ihr Passwort müssen Sie übrigens nicht ändern, das bleibt gleich."
+              "t": "Bitte schauen Sie sich den noch einmal genau an. Mir ist aufgefallen, dass bei der Telefonnummer vielleicht eine Ziffer fehlt. Drucken kann ich erst, wenn Sie mir den Entwurf freigeben."
             },
             {
-              "s": "Frau Seidel",
+              "s": "Frau Görlitz",
               "g": "f",
-              "t": "Und am Samstag kommen Sie bitte nicht ins Büro, das System funktioniert dann nicht. Ab Montag früh läuft wieder alles normal. Danke!"
+              "t": "Wenn ich Ihr Okay bis Donnerstag habe, sind die Karten am Montag bei Ihnen. Danke schön!"
             }
           ],
           "task": {
             "nr": 36,
             "type": "mc",
-            "text": "Was sollen die Mitarbeitenden tun?",
+            "text": "Frau Görlitz ...",
             "options": {
-              "a": "Am Freitag ihren Rechner eingeschaltet lassen.",
-              "b": "Am Samstag ins Büro kommen.",
-              "c": "Ihr Passwort ändern."
+              "a": "braucht eine Bestätigung, bevor sie einen Auftrag ausführt.",
+              "b": "möchte neue Visitenkarten bei der Firma bestellen.",
+              "c": "hat die Visitenkarten schon gedruckt."
             },
             "answer": "a",
-            "explain": "Frau Seidel sagt: \"Schalten Sie am Freitag nach Feierabend Ihren Rechner nicht aus. Melden Sie sich einfach nur ab.\" Deshalb ist a richtig."
+            "explain": "Frau Görlitz druckt erst, wenn die Firma den Entwurf freigibt. Gedruckt ist also noch nichts."
           }
         },
         {
@@ -1070,30 +1100,30 @@ window.DTB_TESTS.push({
             {
               "s": "Frau Brandl",
               "g": "f",
-              "t": "Hallo Herr Ziegler, hier ist Petra Brandl. Ich liege leider mit Fieber im Bett und kann morgen nicht ins Büro kommen. Das Problem ist das Vorstellungsgespräch um zehn Uhr mit Frau Okoro."
+              "t": "Hallo Herr Ziegler, hier ist Brandl vom Empfang. Für Sie ist gerade ein großes Paket gekommen, von der Firma Papyrus, ich glaube, das sind die neuen Ordner und das Druckerpapier."
             },
             {
               "s": "Frau Brandl",
               "g": "f",
-              "t": "Bitte sagen Sie den Termin nicht ab, sie kommt extra aus Leipzig. Könnten Sie das Gespräch für mich führen? Die Bewerbungsunterlagen liegen in meiner obersten Schreibtischschublade, und der Fragebogen ist im Teamordner."
+              "t": "Das Paket ist ziemlich schwer, ich kann es leider nicht zu Ihnen in den vierten Stock tragen. Kommen Sie bitte einfach vorbei und holen Sie es ab, am besten mit dem Rollwagen aus dem Kopierraum."
             },
             {
               "s": "Frau Brandl",
               "g": "f",
-              "t": "Herr Kaya aus der Buchhaltung ist auch dabei. Vielen Dank, Sie retten mir den Tag!"
+              "t": "Ich bin bis vier Uhr hier. Danach steht es im Poststellenraum. Danke!"
             }
           ],
           "task": {
             "nr": 37,
             "type": "mc",
-            "text": "Was soll Herr Ziegler tun?",
+            "text": "Frau Brandl ...",
             "options": {
-              "a": "Die Bewerbungsunterlagen nach Leipzig schicken.",
-              "b": "Den Termin mit der Bewerberin absagen.",
-              "c": "Das Vorstellungsgespräch statt Frau Brandl führen."
+              "a": "möchte, dass Herr Ziegler ein Paket für sie verschickt.",
+              "b": "hat das Paket schon in das Büro von Herrn Ziegler gebracht.",
+              "c": "möchte, dass Herr Ziegler zu ihr kommt und etwas mitnimmt."
             },
             "answer": "c",
-            "explain": "Frau Brandl fragt: \"Könnten Sie das Gespräch für mich führen?\" Absagen soll er den Termin nicht. Deshalb ist c richtig."
+            "explain": "Das Paket ist zu schwer für Frau Brandl. Herr Ziegler soll es am Empfang abholen."
           }
         },
         {
@@ -1102,30 +1132,30 @@ window.DTB_TESTS.push({
             {
               "s": "Herr Okafor",
               "g": "m",
-              "t": "Guten Tag, mein Name ist Daniel Okafor. Ich habe am Donnerstag um 14 Uhr ein Vorstellungsgespräch bei Ihnen, für die Stelle in der Personalverwaltung."
+              "t": "Guten Tag, Okafor vom Catering Tafelrunde. Es geht um die Abschiedsfeier für Frau Lenz am 20., das Buffet in Ihrem Konferenzraum."
             },
             {
               "s": "Herr Okafor",
               "g": "m",
-              "t": "Leider habe ich gerade erfahren, dass ich an diesem Nachmittag eine Prüfung an der Abendschule schreiben muss. Auch ein Gespräch per Video geht an diesem Tag leider nicht. Ich interessiere mich aber weiterhin sehr für die Stelle."
+              "t": "Sie hatten mal von etwa vierzig Personen gesprochen. Ich brauche jetzt aber die genaue Zahl. Und bitte sagen Sie mir auch, wie viele vegetarisch essen und ob jemand eine Allergie hat."
             },
             {
               "s": "Herr Okafor",
               "g": "m",
-              "t": "Wäre es möglich, das Gespräch zu verschieben? Am Montag oder Dienstag hätte ich den ganzen Tag Zeit. Sie erreichen mich unter null eins sieben eins, vier vier, zwei acht, neun null. Vielen Dank."
+              "t": "Wenn ich die Angaben bis Montag habe, kann ich alles rechtzeitig einkaufen. Liefern würden wir um halb zwölf. Vielen Dank."
             }
           ],
           "task": {
             "nr": 38,
             "type": "mc",
-            "text": "Herr Okafor möchte",
+            "text": "Herr Okafor ...",
             "options": {
-              "a": "das Gespräch am Donnerstag per Video führen.",
-              "b": "einen anderen Termin für das Gespräch bekommen.",
-              "c": "das Gespräch absagen, weil er eine andere Stelle hat."
+              "a": "lädt die Abteilung zu einer Abschiedsfeier ein.",
+              "b": "braucht genaue Angaben, um eine Bestellung vorzubereiten.",
+              "c": "hat das Buffet schon geliefert."
             },
             "answer": "b",
-            "explain": "Herr Okafor fragt: \"Wäre es möglich, das Gespräch zu verschieben?\" Ein Video-Gespräch am Donnerstag geht nicht, und er interessiert sich weiter für die Stelle. Deshalb ist b richtig."
+            "explain": "Herr Okafor braucht die genaue Zahl der Gäste und die Zahl der Vegetarier. Er ist der Caterer, und geliefert wird erst am 20."
           }
         },
         {
@@ -1134,62 +1164,62 @@ window.DTB_TESTS.push({
             {
               "s": "Frau Mertens",
               "g": "f",
-              "t": "Guten Tag, hier ist Julia Mertens vom Reisebüro Kompass Business Travel. Es geht um die Dienstreise von Herrn Hagedorn zur Messe nach Köln."
+              "t": "Guten Tag, Mertens vom Kundendienst der Firma Frankotec. Zum 1. Januar ändern sich ja die Preise für Briefe. Ihre Frankiermaschine muss deshalb neue Daten bekommen."
             },
             {
               "s": "Frau Mertens",
               "g": "f",
-              "t": "Das Hotel am Dom hat uns leider mitgeteilt, dass es überbucht ist. Für Herrn Hagedorn gibt es dort kein Zimmer mehr. Die Bahntickets sind aber in Ordnung."
+              "t": "Das machen wir per Fernwartung, am 30. Dezember zwischen acht und zehn Uhr. Die Maschine muss dafür eingeschaltet und mit dem Internet verbunden sein. Sonst müssen Sie gar nichts tun."
             },
             {
               "s": "Frau Mertens",
               "g": "f",
-              "t": "Wir können ihm ein anderes Hotel anbieten, nur zehn Minuten weiter und zum gleichen Preis. Bitte bestätigen Sie uns bis morgen um zwölf Uhr, ob das passt. Danke schön!"
+              "t": "Wenn der Termin nicht passt, melden Sie sich bitte bei mir. Danke."
             }
           ],
           "task": {
             "nr": 39,
             "type": "mc",
-            "text": "Was ist das Problem?",
+            "text": "Frau Mertens ...",
             "options": {
-              "a": "Das gebuchte Hotel ist teurer geworden.",
-              "b": "Im gebuchten Hotel gibt es kein Zimmer mehr.",
-              "c": "Die Bahnfahrt nach Köln fällt aus."
+              "a": "möchte, dass die Firma die Maschine selbst umstellt.",
+              "b": "kündigt an, dass ein Gerät wegen neuer Preise angepasst wird.",
+              "c": "hat die Frankiermaschine schon umgestellt."
             },
             "answer": "b",
-            "explain": "Frau Mertens sagt: \"Für Herrn Hagedorn gibt es dort kein Zimmer mehr.\" Die Bahntickets sind in Ordnung, das neue Hotel kostet gleich viel. Deshalb ist b richtig."
+            "explain": "Die Frankiermaschine bekommt am 30. Dezember per Fernwartung neue Daten. Das macht die Firma Frankotec, nicht das Büro."
           }
         },
         {
           "nr": 40,
           "script": [
             {
-              "s": "Frau Dr. Henning",
-              "g": "f",
-              "t": "Liebe Kolleginnen und Kollegen, hier spricht Dr. Henning, Ihre Betriebsärztin. Auch in diesem Jahr bieten wir wieder eine Grippeschutzimpfung an, und zwar am kommenden Mittwoch von 14 bis 17 Uhr im Raum 0.08."
+              "s": "Herr Pohl",
+              "g": "m",
+              "t": "Hallo, Pohl vom Sicherheitsdienst, eine Info für alle im zweiten Stock. Wir bekommen neue Zugangskarten. Die alten Karten funktionieren ab dem 31. nicht mehr."
             },
             {
-              "s": "Frau Dr. Henning",
-              "g": "f",
-              "t": "Die Kosten übernimmt die Firma. Damit wir genug Impfstoff bestellen können, melden Sie sich bitte bis Montag im Intranet an. Ohne Anmeldung können wir Sie leider nicht impfen."
+              "s": "Herr Pohl",
+              "g": "m",
+              "t": "Bitte holen Sie Ihre neue Karte bis dahin bei uns an der Pforte ab. Bringen Sie Ihren Ausweis und die alte Karte mit, die nehmen wir zurück. Wir sind von sieben bis neunzehn Uhr da."
             },
             {
-              "s": "Frau Dr. Henning",
-              "g": "f",
-              "t": "Und bringen Sie, wenn möglich, Ihren Impfpass mit. Vielen Dank!"
+              "s": "Herr Pohl",
+              "g": "m",
+              "t": "Wer im Urlaub ist, kann eine Kollegin mit einer Vollmacht schicken. Danke."
             }
           ],
           "task": {
             "nr": 40,
             "type": "mc",
-            "text": "Wer sich impfen lassen möchte,",
+            "text": "Herr Pohl ...",
             "options": {
-              "a": "muss die Impfung selbst bezahlen.",
-              "b": "muss einen Termin beim Hausarzt machen.",
-              "c": "muss sich vorher im Intranet anmelden."
+              "a": "bittet alle, ihm ihre neuen Karten zu schicken.",
+              "b": "hat die neuen Karten schon an alle verteilt.",
+              "c": "erklärt, was alle tun müssen, um weiter ins Gebäude zu kommen."
             },
             "answer": "c",
-            "explain": "Dr. Henning sagt: \"Melden Sie sich bitte bis Montag im Intranet an. Ohne Anmeldung können wir Sie leider nicht impfen.\" Die Kosten übernimmt die Firma. Deshalb ist c richtig."
+            "explain": "Die alten Karten funktionieren ab dem 31. nicht mehr. Jeder muss seine neue Karte mit Ausweis an der Pforte abholen."
           }
         }
       ]
@@ -1275,18 +1305,18 @@ window.DTB_TESTS.push({
     "teil1": {
       "situation": "Lesen Sie den Text. Welche Wörter a-j passen in die Lücken 46-51? Jedes Wort nur einmal. Nicht alle Wörter passen.",
       "words": {
-        "a": "ANSTATT",
-        "b": "AUFGRUND",
-        "c": "AUSSERHALB",
-        "d": "DESHALB",
-        "e": "INNERHALB",
-        "f": "OBWOHL",
-        "g": "SODASS",
-        "h": "TROTZ",
-        "i": "TROTZDEM",
-        "j": "ZWAR"
+        "a": "AUSSER",
+        "b": "SEITDEM",
+        "c": "SEIT",
+        "d": "BEI BEDARF",
+        "e": "ES",
+        "f": "DARUM",
+        "g": "DENN",
+        "h": "WEIL",
+        "i": "OHNE",
+        "j": "DARAN"
       },
-      "text": "Betreff: Neues Personalportal ab 3. März\n\nLiebe Kolleginnen und Kollegen,\n\nwie Sie wissen, sollte unser neues Personalportal eigentlich schon im Februar starten. {{46}} technischer Probleme bei der Übertragung der Daten mussten wir den Start leider um einen Monat verschieben. Ab dem 3. März ist es nun so weit.\n\nBitte beachten Sie: {{47}} sorgfältiger Vorbereitung kann es in den ersten Tagen noch zu kleinen Fehlern kommen. Melden Sie solche Probleme bitte direkt an das Personalteam.\n\n{{48}} das Portal noch neu für Sie ist, werden Sie sich schnell zurechtfinden. Sie melden sich mit Ihren normalen Zugangsdaten an und finden alle Funktionen auf der Startseite.\n\nAb März reichen Sie Urlaubsanträge, Krankmeldungen und Adressänderungen bitte nur noch online ein, {{49}} die alten Papierformulare zu verwenden. Die Personalabteilung bearbeitet Ihre Anträge {{50}} von drei Arbeitstagen. Über das Ergebnis werden Sie automatisch per E-Mail informiert.\n\nViele von Ihnen haben uns nach einer Einführung gefragt. {{51}} bieten wir am 10. und am 12. März jeweils um 13 Uhr eine kurze Online-Schulung an. Die Anmeldung finden Sie im Intranet.\n\nBei Fragen erreichen Sie uns unter der Durchwahl 400.\n\nViele Grüße\nIhr Personalteam",
+      "text": "Betreff: Bitte um zwei Tage mobiles Arbeiten pro Woche\n\nSehr geehrter Herr Dahlmann,\n\nim Mai ist unsere Abteilung in das neue Gebäude am Stadtrand umgezogen. Mein Weg zur Arbeit ist {{46}} deutlich länger geworden. Mit Bus und Bahn brauche ich jetzt über eine Stunde pro Strecke, {{47}} es keine direkte Verbindung gibt.\n\nIch möchte Sie {{48}} bitten, dass ich dienstags und donnerstags von zu Hause arbeiten darf. Fast alle meine Aufgaben in der Lohnbuchhaltung kann ich auch am Laptop erledigen, {{49}} der Ablage von Papierbelegen. Diese Arbeit würde ich an den anderen drei Tagen im Büro machen.\n\nWäre {{50}} möglich, das zunächst für drei Monate zu testen? Danach könnten wir gemeinsam entscheiden, ob die Lösung für das Team gut funktioniert. Natürlich komme ich {{51}} auch an meinen Homeoffice-Tagen ins Büro, zum Beispiel zu Teambesprechungen.\n\nMit freundlichen Grüßen\nAnke Ortmann",
       "answers": {
         "46": "b",
         "47": "h",
@@ -1296,77 +1326,77 @@ window.DTB_TESTS.push({
         "51": "d"
       },
       "explain": {
-        "46": "\"Aufgrund\" + Genitiv nennt einen Grund: Die technischen Probleme sind der Grund für die Verschiebung. \"Trotz\" passt vom Sinn her nicht.",
-        "47": "\"Trotz\" + Genitiv drückt einen Gegensatz aus: Die Vorbereitung war gut, aber es kann trotzdem Fehler geben.",
-        "48": "\"Obwohl\" leitet einen Nebensatz ein (Verb am Ende: \"ist\"). Er drückt einen Gegensatz aus: neu, aber man findet sich schnell zurecht.",
-        "49": "\"Anstatt ... zu\" + Infinitiv: Man soll online einreichen und nicht die Papierformulare verwenden.",
-        "50": "\"Innerhalb von\" nennt einen Zeitraum: Die Anträge werden in höchstens drei Arbeitstagen bearbeitet.",
-        "51": "\"Deshalb\" nennt eine Folge: Viele haben gefragt, und darum gibt es eine Schulung. Nach \"deshalb\" steht das Verb auf Position 2 (\"bieten\")."
+        "46": "„seitdem“ = seit dem Umzug, bis heute. „Seit“ ist eine Präposition und braucht ein Nomen.",
+        "47": "Grund für den langen Weg, das Verb steht am Ende (gibt): WEIL. Nach „denn“ käme die normale Wortstellung.",
+        "48": "Es heißt „jemanden um etwas bitten“: „Ich möchte Sie darum bitten, dass ...“.",
+        "49": "„außer“ + Dativ nennt eine Ausnahme: alles am Laptop, nur nicht die Ablage von Papierbelegen.",
+        "50": "„es“ ist hier das formale Subjekt: „Wäre es möglich, ... zu testen?“",
+        "51": "„bei Bedarf“ = wenn es nötig ist. Sie kommt ins Büro, wenn man sie dort braucht."
       }
     },
     "teil2": {
       "situation": "Lesen Sie den Text. Welcher Ausdruck (a, b oder c) passt in die Lücken 52-57?",
-      "text": "Betreff: Einladung zum Vorstellungsgespräch\n\nSehr geehrte Frau Albayrak,\n\nvielen Dank für Ihre Bewerbung als Sachbearbeiterin in unserer Personalabteilung und für Ihr Interesse {{52}} unserem Unternehmen. Ihre Unterlagen haben uns sehr gut gefallen. Deshalb möchten wir Sie gern {{53}} einem persönlichen Gespräch einladen.\n\nWir schlagen Ihnen Dienstag, den 18. Februar, um 10 Uhr vor. Das Gespräch findet in unserem Verwaltungsgebäude in der Lindenstraße 12 statt, {{54}} Sie vom Bahnhof aus in etwa zehn Minuten zu Fuß erreichen. Bitte melden Sie sich am Empfang. Herr Kaya, {{55}} Leiter unserer Personalabteilung, holt Sie dort ab. Neben Herrn Kaya nimmt auch Frau Ludwig vom Betriebsrat an dem Gespräch teil. Insgesamt sollten Sie etwa eine Stunde Zeit einplanen.\n\nBitte bringen Sie Ihre Arbeitszeugnisse im Original mit, {{56}} uns bisher nur Kopien vorliegen. Falls Ihnen der Termin nicht passt, {{57}} Sie uns bitte bis zum 12. Februar Bescheid. Wir finden dann gern einen anderen Termin. Ihre Fahrtkosten mit öffentlichen Verkehrsmitteln erstatten wir Ihnen nach dem Gespräch.\n\nWir freuen uns darauf, Sie persönlich kennenzulernen.\n\nMit freundlichen Grüßen\n\nMarion Stelzer\nPersonalabteilung\nHolzmann & Röder Steuerberatung",
+      "text": "Betreff: Auftragsbestätigung Nr. AB-60714\n\nSehr geehrte Frau Kessler,\n\nvielen Dank für Ihren Auftrag. Hiermit {{52}} wir Ihre Bestellung vom 14. Januar über zwölf höhenverstellbare Schreibtische und zwölf Bürostühle für Ihre neue Personalabteilung. Bitte {{53}} Sie alle Angaben in dieser Auftragsbestätigung und melden Sie sich bei Fehlern innerhalb von drei Tagen.\n\nDie Lieferung und die Montage {{54}} in der Woche vom 10. Februar. Den genauen Termin {{55}} unsere Spedition telefonisch mit Ihnen ab.\n\nDer Gesamtbetrag in Höhe von 14.880 Euro zuzüglich Mehrwertsteuer ist innerhalb von 30 Tagen nach der Lieferung zu zahlen. Bei Zahlung innerhalb von zehn Tagen {{56}} wir Ihnen 2 % Skonto. Die Entsorgung der Verpackung ist im Preis {{57}}.\n\nWir freuen uns auf die Zusammenarbeit.\n\nMit freundlichen Grüßen\nJonas Bertram\nKundenbetreuung, Büroeinrichtung Nordlicht GmbH",
       "gaps": [
         {
           "nr": 52,
           "options": {
-            "a": "an",
-            "b": "auf",
-            "c": "für"
+            "a": "bestätigen",
+            "b": "bescheinigen",
+            "c": "bestimmen"
           },
           "answer": "a",
-          "explain": "Es heißt \"Interesse an\" + Dativ: \"Interesse an unserem Unternehmen\"."
+          "explain": "In einer Auftragsbestätigung „bestätigt“ die Firma die Bestellung. „Bescheinigen“ benutzt man für Dokumente, „bestimmen“ heißt „festlegen“."
         },
         {
           "nr": 53,
           "options": {
-            "a": "zu",
-            "b": "für",
-            "c": "auf"
+            "a": "prüfen",
+            "b": "probieren",
+            "c": "proben"
           },
           "answer": "a",
-          "explain": "Es heißt \"jemanden zu etwas einladen\": \"zu einem persönlichen Gespräch einladen\"."
+          "explain": "Die Kundin soll kontrollieren, ob alles stimmt: „die Angaben prüfen“. „Probieren“ passt zu Essen oder etwas Neuem, „proben“ zu Theater oder Musik."
         },
         {
           "nr": 54,
           "options": {
-            "a": "der",
-            "b": "das",
-            "c": "dem"
+            "a": "erfüllen",
+            "b": "erfolgen",
+            "c": "ergeben"
           },
           "answer": "b",
-          "explain": "Das Relativpronomen bezieht sich auf \"das Verwaltungsgebäude\" und ist Akkusativ (Sie erreichen das Gebäude). Deshalb \"das\"."
+          "explain": "„Die Lieferung und die Montage erfolgen“ heißt: Sie finden statt. Zwei Subjekte mit „und“ brauchen den Plural. „Erfüllen“ braucht ein Objekt (einen Wunsch erfüllen), und „ergeben“ passt nicht zu einem Termin."
         },
         {
           "nr": 55,
           "options": {
-            "a": "den",
-            "b": "der",
-            "c": "dem"
+            "a": "stellt",
+            "b": "stimmt",
+            "c": "sagt"
           },
           "answer": "b",
-          "explain": "\"der Leiter\" ist eine Apposition zu \"Herr Kaya\". Herr Kaya ist Subjekt, also steht die Apposition im Nominativ: \"der\"."
+          "explain": "„Einen Termin mit jemandem abstimmen“ heißt: ihn gemeinsam festlegen. „Absagen“ würde bedeuten, dass der Termin ausfällt, „abstellen“ passt nicht."
         },
         {
           "nr": 56,
           "options": {
-            "a": "da",
-            "b": "damit",
-            "c": "obwohl"
+            "a": "gewähren",
+            "b": "gewinnen",
+            "c": "gewöhnen"
           },
           "answer": "a",
-          "explain": "Der Nebensatz nennt den Grund: Die Firma hat nur Kopien. \"Da\" ist kausal und passt."
+          "explain": "Die feste Verbindung heißt „Skonto gewähren“: Der Kunde darf bei schneller Zahlung weniger bezahlen. „Gewinnen“ und „gewöhnen“ haben eine ganz andere Bedeutung."
         },
         {
           "nr": 57,
           "options": {
-            "a": "geben",
-            "b": "machen",
-            "c": "sagen"
+            "a": "inbegriffen",
+            "b": "eingegriffen",
+            "c": "begriffen"
           },
           "answer": "a",
-          "explain": "Die feste Verbindung heißt \"jemandem Bescheid geben\"."
+          "explain": "„Im Preis inbegriffen“ heißt: Die Leistung kostet nichts extra. „Eingegriffen“ (sich einmischen) und „begriffen“ (verstanden) passen nicht."
         }
       ]
     }

@@ -3,72 +3,72 @@ window.DTB_TESTS.push({
   "id": "mt06",
   "title": "Modelltest 6",
   "sector": "Einzelhandel und Kundenservice",
-  "summary": "Modelltest aus dem Einzelhandel und Kundenservice: Umtausch und Reklamation, Urlaubsplanung, Schichtplan-App, Umgang mit schwierigen Kunden und neue Öffnungszeiten.",
+  "summary": "Ein Modelltest aus Einzelhandel und Kundenservice: die neue Schichtplan-App, schwierige Kunden, Ladendiebstahl, Selbstbedienungskassen, Urlaubsplanung, Kündigung und Jobwechsel sowie verschobene Liefertermine.",
   "lesen": {
     "teil1": {
-      "situation": "Sie lesen im Newsletter eines Fachverbands für den Einzelhandel verschiedene Angebote. Sie möchten Kolleginnen und Kollegen passende Angebote empfehlen. Entscheiden Sie, welcher Text a-h zu welcher Person 1-5 passt.",
+      "situation": "Sie lesen in der Mitarbeiterzeitschrift einer Handelskette kurze Texte. Sie möchten Kolleginnen und Kollegen passende Texte empfehlen. Entscheiden Sie, welcher Text a-h zu welcher Person 1-5 passt.",
       "persons": [
         {
           "nr": 1,
-          "text": "Melanie Ortmann hat eine kleine Modeboutique. Sie möchte lernen, wie sie ihre Ware im Laden und im Schaufenster schöner präsentiert."
+          "text": "Melanie hat noch elf Urlaubstage und fürchtet, dass sie verfallen."
         },
         {
           "nr": 2,
-          "text": "Kemal Yıldız arbeitet an der Servicehotline eines Baumarkts. Er möchte lernen, wie er mit verärgerten Anrufern besser umgeht."
+          "text": "Kemal soll künftig an Sonntagen im Laden stehen und will das nicht."
         },
         {
           "nr": 3,
-          "text": "Sabine Hertel leitet eine Filiale. Sie sucht für ihr ganzes Team eine Schulung zum Thema Ladendiebstahl, die direkt in der Filiale stattfindet."
+          "text": "Sabine ist 58 und vermutet, dass Firmen sie wegen ihres Alters ablehnen."
         },
         {
           "nr": 4,
-          "text": "Daniel Voß ist Verkäufer und möchte neben der Arbeit Handelsfachwirt werden. Er wohnt auf dem Land und möchte möglichst von zu Hause aus lernen."
+          "text": "Daniel will in seiner Filiale einen Betriebsrat gründen."
         },
         {
           "nr": 5,
-          "text": "Ilka Brandner hat vom langen Stehen an der Kasse Rückenschmerzen. Sie sucht einen Kurs, den vielleicht ihr Arbeitgeber bezahlt."
+          "text": "Ilka hat im Dezember kein Weihnachtsgeld erhalten, ihre Kollegen schon."
         }
       ],
       "texts": [
         {
           "key": "a",
-          "title": "Handelsfachwirt - flexibel von zu Hause",
-          "text": "Weiterbildung neben dem Beruf, ohne lange Fahrtwege: Unser Fernlehrgang bereitet Sie in 18 Monaten auf die IHK-Prüfung zur Handelsfachwirtin oder zum Handelsfachwirt vor. Sie lernen mit Videos und Online-Skripten, wann Sie Zeit haben, und treffen Ihre Gruppe einmal pro Woche im virtuellen Klassenzimmer. Nur die Prüfung selbst findet vor Ort statt."
+          "title": "Mitreden im eigenen Markt",
+          "text": "In Geschäften mit mindestens fünf festen Beschäftigten darf das Personal eine Interessenvertretung wählen. Den ersten Schritt machen drei Kolleginnen oder die Gewerkschaft: Sie laden zur Wahlversammlung ein. Darf der Arbeitgeber das verhindern, und wer ist vor einer Kündigung geschützt?"
         },
         {
           "key": "b",
-          "title": "Handelsfachwirt/in IHK - abends und samstags",
-          "text": "Sie haben eine kaufmännische Ausbildung im Handel und möchten Führungsaufgaben übernehmen? Unser Lehrgang zur Vorbereitung auf die IHK-Prüfung findet zweimal pro Woche abends und an jedem zweiten Samstag in unserem Bildungszentrum in Kassel statt. Wir lernen in kleinen Gruppen mit erfahrenen Dozentinnen und Dozenten aus der Praxis. Eine Förderung über das Aufstiegs-BAföG ist möglich."
+          "title": "Urlaub im Weihnachtsgeschäft",
+          "text": "Von Ende November bis Silvester ist in den Filialen am meisten los. Deshalb gilt im Dezember eine Urlaubssperre. Ausnahmen gibt es nur in Notfällen. Bitte sprechen Sie Ihre Urlaubswünsche für das nächste Jahr künftig früh mit Kolleginnen, Kollegen und dem Betriebsrat ab."
         },
         {
           "key": "c",
-          "title": "Rückenfit im Handel",
-          "text": "Wer den ganzen Tag an der Kasse sitzt oder steht oder schwere Kartons ins Regal räumt, bekommt oft Probleme mit dem Rücken. Unser Kurs zeigt Ihnen in acht Terminen einfache Übungen, die Sie auch in der Pause machen können. Gut zu wissen: Im Rahmen der betrieblichen Gesundheitsförderung können Arbeitgeber die Kursgebühr ganz oder teilweise übernehmen. Fragen Sie in Ihrer Personalabteilung nach."
+          "title": "Extra-Zahlung zum Jahresende: Wer hat Anspruch?",
+          "text": "Ein Bonus im Winter ist keine Pflicht, wenn ihn kein Vertrag und kein Tarif vorsieht. Zahlen Firmen ihn aber mehrere Jahre ohne Vorbehalt, kann ein Anspruch entstehen. Und einzelne Beschäftigte dürfen nicht ohne sachlichen Grund leer ausgehen. Wie fordert man das Geld ein?"
         },
         {
           "key": "d",
-          "title": "Mehr Erfolg im Beratungsgespräch",
-          "text": "Wie erkenne ich, was eine Kundin wirklich sucht? Wie empfehle ich passendes Zubehör, ohne aufdringlich zu wirken? Dieses Verkaufstraining richtet sich an Mitarbeitende im Verkauf, die ihre Beratungsgespräche im Laden erfolgreicher führen möchten. Das eintägige Seminar findet in unseren Räumen in Bremen statt. Mittagessen und Unterlagen sind im Preis enthalten."
+          "title": "Altersteilzeit: Langsam in den Ruhestand",
+          "text": "Ab 55 können Beschäftigte im Handel mit der Firma vereinbaren, ihre Stunden zu halbieren. Viele Firmen sehen das kritisch, weil Personal fehlt. Wer einen Antrag stellt, sollte vorher seinen Urlaub planen, denn beim Wechsel können Tage verfallen. Was steht dazu im Tarifvertrag?"
         },
         {
           "key": "e",
-          "title": "Schaufenster, die verkaufen",
-          "text": "Der erste Eindruck zählt: In diesem zweitägigen Praxisworkshop lernen Inhaberinnen und Inhaber kleiner Geschäfte, wie sie ihr Schaufenster und ihre Verkaufsfläche ansprechend gestalten. Themen sind Farben, Licht, Dekoration und die richtige Platzierung der Ware. Bringen Sie Fotos von Ihrem Laden mit, denn wir arbeiten direkt an Ihren eigenen Beispielen. Termin: 14. und 15. März in Erfurt."
+          "title": "Freie Tage nicht verschenken",
+          "text": "Was im alten Jahr nicht genommen wurde, ist nicht automatisch weg. Der Betrieb muss rechtzeitig und schriftlich auf die Resttage hinweisen. Hat er das versäumt, bleibt Ihr Anspruch bestehen. Wann müssen Sie Ihre Wünsche spätestens anmelden, und gibt es Geld statt Freizeit?"
         },
         {
           "key": "f",
-          "title": "Sicherheitstechnik für Ihr Geschäft",
-          "text": "Warensicherung, Kameras, Spiegel: Wir statten Geschäfte jeder Größe mit moderner Sicherheitstechnik aus. Unsere Fachleute kommen kostenlos zu Ihnen, prüfen die Risiken in Ihrer Filiale und machen Ihnen ein individuelles Angebot. Auf Wunsch übernehmen wir auch die regelmäßige Wartung der Anlagen. Rufen Sie uns an oder vereinbaren Sie online einen Termin mit unserem Außendienst."
+          "title": "Neue Filiale, neue Zeiten",
+          "text": "Am 1. April eröffnen wir in Erfurt unsere 40. Filiale. Der Laden hat auch an vier Sonntagen im Jahr geöffnet. Wer sich für den Standort interessiert, kann sich intern bewerben. Der Betriebsrat hat den Plänen bereits zugestimmt. Wir freuen uns auf Ihre Bewerbung."
         },
         {
           "key": "g",
-          "title": "Ruhig bleiben, wenn es laut wird",
-          "text": "Ein Kunde ruft an und ist wütend, weil seine Bestellung nicht angekommen ist? In unserem Online-Training für Beschäftigte im Kundenservice üben Sie, wie Sie bei Beschwerden am Telefon ruhig und freundlich bleiben, Vorwürfe nicht persönlich nehmen und gemeinsam mit dem Anrufer eine Lösung finden. Vier Termine zu je drei Stunden, mit vielen Rollenspielen in kleinen Gruppen."
+          "title": "Verkaufsoffene Tage: Muss ich ran?",
+          "text": "Am Ruhetag hinter der Kasse? Verkaufsoffene Termine sind in vielen Städten erlaubt, aber nicht jede Verkäuferin muss dann kommen. Entscheidend sind Vertrag und Tarif. Wer doch einspringt, hat Anspruch auf einen freien Ersatztag innerhalb von zwei Wochen und oft auf einen Zuschlag."
         },
         {
           "key": "h",
-          "title": "Ladendiebstahl? Nicht bei uns!",
-          "text": "Jedes Jahr verliert der Einzelhandel Milliarden durch Diebstahl. Unser Trainerteam kommt zu Ihnen in die Filiale und schult Ihre Mitarbeitenden vor Ort: Wie erkennt man typische Tricks? Wie spricht man verdächtige Personen richtig an? Was ist rechtlich erlaubt und was nicht? Die Schulung dauert drei Stunden und kann vor oder nach den Öffnungszeiten stattfinden."
+          "title": "Zu erfahren für den Job?",
+          "text": "Bewerberinnen über 50 hören oft, sie passten nicht ins junge Team. Das Gleichbehandlungsgesetz verbietet jedoch Benachteiligung aufgrund des Geburtsjahrs. Wer Hinweise darauf hat, kann innerhalb von zwei Monaten eine Entschädigung fordern. Welche Belege braucht man dafür?"
         }
       ],
       "answers": {
@@ -79,11 +79,11 @@ window.DTB_TESTS.push({
         "5": "c"
       },
       "explain": {
-        "1": "Text e ist ein Workshop für Inhaber kleiner Geschäfte zu Schaufenster und Verkaufsfläche. Das passt zu Melanie Ortmann.",
-        "2": "Text g ist ein Training für Beschwerden am Telefon im Kundenservice. Text d ist ein Verkaufstraining im Laden und passt nicht.",
-        "3": "In Text h kommt das Trainerteam in die Filiale und schult das Team zum Thema Diebstahl. Text f bietet nur Technik, keine Schulung.",
-        "4": "Text a ist ein Fernlehrgang, man lernt online von zu Hause. Text b findet im Bildungszentrum in Kassel statt.",
-        "5": "Text c ist ein Rückenkurs für Beschäftigte an der Kasse, und Arbeitgeber können die Kursgebühr übernehmen."
+        "1": "Melanie hat Angst, ihren Resturlaub zu verlieren. Text e sagt, dass die Tage nicht automatisch weg sind, wenn der Betrieb nicht darauf hingewiesen hat.",
+        "2": "Kemal will nicht sonntags arbeiten. Text g erklärt, dass nicht jede Verkäuferin an verkaufsoffenen Ruhetagen kommen muss. Text f nennt nur neue Öffnungszeiten.",
+        "3": "Sabine glaubt, sie wird wegen ihres Alters benachteiligt. Text h erklärt, dass das Gleichbehandlungsgesetz das verbietet. Text d ist über Altersteilzeit.",
+        "4": "Daniel will eine Arbeitnehmervertretung gründen. Text a erklärt, wie man eine Interessenvertretung wählt.",
+        "5": "Ilka hat als Einzige keine Sonderzahlung bekommen. Text c sagt, dass einzelne Beschäftigte nicht ohne Grund leer ausgehen dürfen."
       }
     },
     "teil2": {
@@ -182,60 +182,60 @@ window.DTB_TESTS.push({
       ]
     },
     "teil3": {
-      "situation": "Sie lesen in einem Forum für Beschäftigte im Handel Fragen und Antworten. Welche Antwort a-f passt zu welcher Frage 10-13? Für eine Frage gibt es keine passende Antwort.",
-      "forumTitle": "Forum: Arbeiten im Handel - Kolleginnen und Kollegen helfen sich",
+      "situation": "Sie lesen in einem Forum für Beschäftigte im Handel zum Thema Kündigung Fragen und Antworten. Welche Antwort a-f passt zu welcher Frage 10-13? Für eine Frage gibt es keine passende Antwort. Markieren Sie dann x.",
+      "forumTitle": "Forum: Kündigung und Jobwechsel im Handel",
       "questions": [
         {
           "nr": 10,
-          "author": "Ole",
-          "text": "In unserem Markt müssen wir seit Kurzem Poloshirts mit dem Firmenlogo tragen. Die Shirts haben wir bekommen, aber waschen müssen wir sie selbst. Ist das normal? Außerdem verlangt mein Chef, dass ich mir dazu schwarze Hosen kaufe, und zwar von meinem eigenen Geld. Darf er das? Wie ist das bei euch?"
+          "author": "Nina",
+          "text": "Ich bin seit vier Jahren Verkäuferin in einem Modegeschäft und habe eine neue Stelle gefunden. Die beginnt schon in sechs Wochen. Mein Chef behauptet, ich muss drei Monate Kündigungsfrist einhalten, weil ich so lange im Betrieb bin. Stimmt das?"
         },
         {
           "nr": 11,
           "author": "Oksana",
-          "text": "Ich arbeite seit drei Jahren als Kassiererin in einem Supermarkt und möchte mich in Richtung Onlinehandel weiterentwickeln, zum Beispiel als Kauffrau im E-Commerce. Kann man diese Ausbildung verkürzen, wenn man schon Erfahrung im Handel hat? Und kennt jemand eine Berufsschule, die das in Teilzeit anbietet? Ich muss nebenbei weiter Geld verdienen."
+          "text": "Unsere Filiale wird Ende des Jahres geschlossen, und ich habe deshalb die Kündigung bekommen. Ich arbeite dort seit neun Jahren. Eine Kollegin sagt, dass mir jetzt automatisch eine Abfindung zusteht. Ist das richtig, und wie viel wäre das ungefähr?"
         },
         {
           "nr": 12,
-          "author": "Jana",
-          "text": "Unsere Filiale hat im Dezember zwei verkaufsoffene Sonntage. Mein Chef sagt, dass alle arbeiten müssen. Ich habe zwei kleine Kinder und am Sonntag keine Betreuung. Muss ich wirklich kommen? Und bekomme ich für die Arbeit am Sonntag eigentlich mehr Geld oder einen anderen freien Tag? Ich weiß nicht, wo ich das nachlesen kann."
+          "author": "Henrike",
+          "text": "Ich habe vor zwei Monaten in einem Elektromarkt angefangen, aber das Team und die Arbeitszeiten passen überhaupt nicht zu mir. Ich bin noch in der Probezeit. Wie schnell komme ich aus dem Vertrag wieder raus, und muss ich einen Grund nennen?"
         },
         {
           "nr": 13,
-          "author": "Petra",
-          "text": "Ich bin seit gestern krank, und meine Ärztin hat mich für eine Woche krankgeschrieben. Früher musste ich den gelben Zettel immer per Post an die Firma schicken. Muss ich das heute noch machen? Meine Filialleiterin hat mich außerdem am Telefon gefragt, was ich genau habe. Muss ich ihr das sagen?"
+          "author": "Svetlana",
+          "text": "Mein Arbeitgeber hat mir zum Ende März gekündigt, weil er Personal abbauen muss. Ich suche jetzt eine neue Stelle und habe schon zwei Einladungen zu Vorstellungsgesprächen, beide vormittags. Muss ich dafür Urlaub nehmen, oder gibt es eine andere Lösung?"
         }
       ],
       "posts": [
         {
           "key": "a",
           "author": "Bianca",
-          "text": "Hallo Jana, ob du kommen musst, hängt von deinem Arbeitsvertrag und vom Tarifvertrag ab. Schau zuerst dort nach, bei uns steht drin, dass Sonntagsarbeit freiwillig ist. Sprich auch mit dem Betriebsrat. Für jeden Sonntag, an dem du arbeitest, steht dir gesetzlich ein Ersatzruhetag zu. Ob es zusätzlich einen Zuschlag gibt, regelt der Tarifvertrag."
+          "text": "In den ersten sechs Monaten gilt meistens eine Frist von zwei Wochen, und zwar zu jedem beliebigen Tag, nicht nur zum Monatsende. Eine Begründung ist nicht nötig. Wichtig ist nur: Das Schreiben muss auf Papier und von dir unterschrieben sein, eine E-Mail reicht nicht."
         },
         {
           "key": "b",
-          "author": "Murat",
-          "text": "Hallo Ole, wenn der Arbeitgeber eine bestimmte Dienstkleidung vorschreibt, muss er sie normalerweise auch bezahlen. Das gilt auch für die Hosen, wenn es eine feste Farbe sein muss. Das Waschen ist dagegen oft Sache der Beschäftigten, außer im Tarifvertrag steht etwas anderes. Bei uns gibt es dafür eine kleine monatliche Pauschale. Frag doch mal beim Betriebsrat nach."
+          "author": "Detlef",
+          "text": "Die längeren Fristen, die mit der Dauer der Beschäftigung steigen, gelten laut Gesetz nur, wenn die Firma jemanden entlässt. Wer selbst geht, hat grundsätzlich nur vier Wochen Vorlauf. Das kann allerdings im Arbeitsvertrag anders geregelt sein, also lies dort lieber noch mal nach."
         },
         {
           "key": "c",
-          "author": "Nadine",
-          "text": "Hallo Petra, den gelben Schein musst du nicht mehr schicken. Deine Firma ruft die Krankmeldung heute elektronisch bei deiner Krankenkasse ab. Du musst dich aber trotzdem am ersten Tag bei der Arbeit krankmelden und sagen, wie lange du voraussichtlich fehlst. Was du hast, musst du nicht erzählen. Die Diagnose geht nur dich und deine Ärztin etwas an."
+          "author": "Maike",
+          "text": "Nach einer Entlassung muss dir der Betrieb angemessen Zeit geben, damit du dich bei anderen Unternehmen vorstellen kannst, in der Regel auch bezahlt. Das steht im Bürgerlichen Gesetzbuch. Sag aber rechtzeitig Bescheid, wann du weg bist, und bring im Zweifel eine Bestätigung des neuen Unternehmens mit."
         },
         {
           "key": "d",
-          "author": "Heike",
-          "text": "Ich arbeite seit zwanzig Jahren im Handel und habe schon viele Weihnachtsgeschäfte erlebt. Mein Tipp: Plant euren Urlaub früh, denn im Dezember gibt es bei uns eine Urlaubssperre. Und nehmt euch in der Adventszeit nicht zu viel privat vor. Nach zehn Stunden im Laden ist man abends einfach nur müde, da ist ein ruhiger Abend wichtiger als jede Weihnachtsfeier."
+          "author": "Malin",
+          "text": "Vorsicht bei einem Aufhebungsvertrag! Wenn du selbst so einen Vertrag mit Abfindung unterschreibst, bekommst du beim Arbeitslosengeld oft eine Sperrzeit von zwölf Wochen. Lass dich vorher unbedingt beraten, zum Beispiel bei der Gewerkschaft. Eine Kündigung durch die Firma ist da manchmal die bessere Lösung."
         },
         {
           "key": "e",
-          "author": "Stefan",
-          "text": "Ich habe neben dem Job den Handelsfachwirt gemacht. Das war anstrengend, aber es hat sich gelohnt: Heute leite ich eine Filiale. Die Kosten für den Lehrgang und die Prüfung hat zum großen Teil das Aufstiegs-BAföG übernommen. Den Antrag stellt man bei der Stadt oder beim Landkreis. Am besten stellt man ihn, bevor der Kurs beginnt."
+          "author": "Henning",
+          "text": "Mir hat die Firma nach zwölf Jahren gekündigt, mit fünf Monaten Frist. In der Zeit konnte ich mich in Ruhe bewerben und habe sogar noch Resturlaub genommen. Mein Tipp: Meldet euch sofort nach der Kündigung bei der Agentur für Arbeit, sonst gibt es Ärger."
         },
         {
           "key": "f",
-          "author": "Gregor",
-          "text": "Bei uns im Lager müssen alle Sicherheitsschuhe tragen. Die bezahlt der Arbeitgeber komplett, weil sie zum Arbeitsschutz gehören. Man darf sich sogar ein Modell aussuchen, das bequem ist. Ich kann nur empfehlen, die Schuhe vor dem Kauf richtig anzuprobieren. Wer acht Stunden steht und läuft, merkt jeden Fehler sofort an den Füßen."
+          "author": "Kai",
+          "text": "Meine Probezeit war auch schwierig, das Team war am Anfang sehr kühl zu mir, und die Arbeitszeiten waren ungewohnt. Ich habe trotzdem durchgehalten, und nach ein paar Monaten wurde es viel besser. Heute bin ich froh, dass ich nicht gleich aus dem Vertrag raus bin. Gebt euch etwas Zeit!"
         }
       ],
       "answers": {
@@ -245,10 +245,10 @@ window.DTB_TESTS.push({
         "13": "c"
       },
       "explain": {
-        "10": "Murat (b) erklärt, dass der Arbeitgeber vorgeschriebene Dienstkleidung bezahlen muss und das Waschen oft Sache der Beschäftigten ist. Gregor (f) schreibt nur über Sicherheitsschuhe im Lager.",
-        "11": "Keine Antwort passt. Stefan (e) schreibt über den Handelsfachwirt und das Aufstiegs-BAföG, nicht über eine verkürzte Ausbildung im E-Commerce.",
-        "12": "Bianca (a) antwortet Jana: Arbeitsvertrag und Tarifvertrag prüfen, Ersatzruhetag für jeden Sonntag, Zuschlag laut Tarifvertrag.",
-        "13": "Nadine (c) antwortet Petra: Die Krankmeldung ist elektronisch, und die Diagnose muss man nicht sagen."
+        "10": "Detlef schreibt: Die längeren Fristen gelten nur, wenn die Firma kündigt. Wer selbst geht, hat grundsätzlich nur vier Wochen. Nina muss also keine drei Monate warten. Deshalb passt b.",
+        "11": "Keine Antwort passt. Malin (d) schreibt auch über eine Abfindung, aber nur bei einem Aufhebungsvertrag, den man selbst unterschreibt. Oksana hat eine Kündigung bekommen. Deshalb x.",
+        "12": "Bianca schreibt: In den ersten sechs Monaten gilt meistens eine Frist von zwei Wochen, eine Begründung ist nicht nötig. Deshalb passt a.",
+        "13": "Maike schreibt: Nach einer Entlassung muss der Betrieb Zeit geben, in der Regel bezahlt, damit man sich bei anderen Unternehmen vorstellen kann. Svetlana braucht also keinen Urlaub. Deshalb passt c."
       }
     },
     "teil4": {
@@ -367,9 +367,9 @@ window.DTB_TESTS.push({
   "lesenSchreiben": {
     "situation": "Sie arbeiten im Geschäftskundenservice des Möbelhauses Brinkmann. Ihre Teamleiterin leitet Ihnen eine Beschwerde weiter und bittet Sie, der Kundin zu antworten.",
     "forward": {
-      "from": "Sandra Kowalski (Teamleitung Geschäftskundenservice)",
+      "from": "Bettina Kowalski (Teamleitung Geschäftskundenservice)",
       "subject": "FW: Neue Einrichtung für unsere Praxis - Auftrag 7716",
-      "body": "Hallo,\n\nbitte entschuldigen Sie sich bei Frau Lessing für die Verspätung und für den Kratzer. Die neue Vorderseite bauen wir am 18. März zwischen 7 und 8 Uhr ein, also bevor die Praxis öffnet. 25 % auf den gesamten Auftrag sind leider zu viel, das lehnen Sie bitte freundlich ab. Wir können ihr aber 10 % vom Preis der Empfangstheke zurückzahlen.\n\nViele Grüße\nSandra Kowalski"
+      "body": "Hallo,\n\nbitte entschuldigen Sie sich bei Frau Lessing für die Verspätung und für den Kratzer. Die neue Vorderseite bauen wir am 18. März zwischen 7 und 8 Uhr ein, also bevor die Praxis öffnet. 25 % auf den gesamten Auftrag sind leider zu viel, das lehnen Sie bitte freundlich ab. Wir können ihr aber 10 % vom Preis der Empfangstheke zurückzahlen.\n\nViele Grüße\nBettina Kowalski"
     },
     "original": {
       "from": "Frauke Lessing, Physiotherapie Lessing",
@@ -428,280 +428,275 @@ window.DTB_TESTS.push({
     "teil1": {
       "dialogues": [
         {
-          "title": "Gespräch 1: Inventur am Samstag",
+          "title": "Gespräch 1",
           "script": [
             {
               "s": "Frau Petersen",
               "g": "f",
-              "t": "Mehmet, hast du kurz eine Minute? Es geht um die Inventur."
+              "t": "Mehmet, hast du kurz eine Minute? Es geht um die Inventur am Samstag."
             },
             {
               "s": "Mehmet",
               "g": "m",
-              "t": "Ja, klar. Die ist doch am Samstag, oder?"
+              "t": "Ja, klar. Den Aushang hab ich schon gesehen. Nach Ladenschluss, oder?"
             },
             {
               "s": "Frau Petersen",
               "g": "f",
-              "t": "Genau, am Samstag, den elften. Wir fangen direkt nach Ladenschluss an, also um acht. Ich brauche noch zwei, drei Leute. Könntest du da mitmachen?"
+              "t": "Genau, ab acht Uhr abends. Herr Ott und ich leiten das. Wir zählen dieses Jahr alles an einem Abend, also wird es spät. Ich wollte fragen, ob du beim Zählen dabei sein kannst. Du kennst die Elektroabteilung am besten."
             },
             {
               "s": "Mehmet",
               "g": "m",
-              "t": "Hm, Samstag ist bei mir ein bisschen schwierig. Ich habe ja am Samstagvormittag meine Prüfung bei der IHK, für den Ausbilderschein. Deswegen habe ich mir den ganzen Tag freigenommen."
+              "t": "Hm. Grundsätzlich ja. Aber am Montag hab ich meine Abschlussprüfung, und am Sonntag will ich eigentlich den ganzen Tag lernen. Wenn ich bis zwei Uhr nachts zähle, bin ich am Sonntag zu nichts zu gebrauchen."
             },
             {
               "s": "Frau Petersen",
               "g": "f",
-              "t": "Ach stimmt, das hast du erzählt. Aber die Prüfung ist doch vormittags, oder? Wärst du abends wieder fit?"
+              "t": "Oh, die Prüfung, natürlich. Das hab ich ganz vergessen. Wie wäre es so: Du kommst um acht und zählst die Elektroabteilung. Das dauert vielleicht drei Stunden. Um elf kannst du gehen, den Rest machen die anderen."
             },
             {
               "s": "Mehmet",
               "g": "m",
-              "t": "Also, die Prüfung geht bis ungefähr eins. Danach bin ich bestimmt müde, aber ... na ja, um acht kann ich schon da sein. Wie lange dauert das denn?"
+              "t": "Das klingt gut, das schaffe ich. Wie ist das eigentlich mit der Bezahlung?"
             },
             {
               "s": "Frau Petersen",
               "g": "f",
-              "t": "Letztes Jahr waren wir um kurz nach zwölf fertig. Dieses Jahr haben wir mehr Ware im Lager, also rechne ich eher mit halb eins."
+              "t": "Die Stunden werden ganz normal bezahlt, plus fünfzig Prozent Zuschlag, weil es Samstagabend ist."
             },
             {
               "s": "Mehmet",
               "g": "m",
-              "t": "Halb eins? Da fährt meine S-Bahn aber nicht mehr. Die letzte geht um zwanzig nach zwölf."
+              "t": "Und gibt es dafür vielleicht auch einen freien Tag?"
             },
             {
               "s": "Frau Petersen",
               "g": "f",
-              "t": "Kein Problem. Wer nach Mitternacht nach Hause muss, bekommt ein Taxi. Das bezahlt die Firma. Die Quittung gibst du einfach bei mir ab."
+              "t": "Nein, das nicht, die Stunden werden ja bezahlt. Aber es gibt etwas Neues: Wer nach Mitternacht fertig wird, fährt mit dem Taxi nach Hause, und das zahlt die Firma. Letztes Jahr sind einige Kolleginnen nachts allein zur Bushaltestelle gelaufen. Das wollen wir nicht mehr."
             },
             {
               "s": "Mehmet",
               "g": "m",
-              "t": "Okay, das ist gut. Und wie ist das mit den Stunden? Letztes Jahr gab es doch 25 Prozent Zuschlag, oder?"
+              "t": "Das finde ich gut. Mich betrifft das dann ja nicht, ich gehe ja um elf. Ach so, soll ich was zu essen mitbringen?"
             },
             {
               "s": "Frau Petersen",
               "g": "f",
-              "t": "Nein, nein, das war bei den verkaufsoffenen Sonntagen. Die Inventur ist normale Arbeitszeit, die Stunden kommen ganz normal auf dein Zeitkonto. Einen extra freien Tag gibt es leider auch nicht mehr, den hat die Zentrale dieses Jahr gestrichen."
+              "t": "Nein, wir bestellen Pizza für alle. Und viel Erfolg am Montag!"
             },
             {
               "s": "Mehmet",
               "g": "m",
-              "t": "Schade. Aber gut, ich komme. Soll ich irgendwas mitbringen?"
-            },
-            {
-              "s": "Frau Petersen",
-              "g": "f",
-              "t": "Nur bequeme Schuhe. Scanner und Listen haben wir hier. Und für Pizza sorge ich."
-            },
-            {
-              "s": "Mehmet",
-              "g": "m",
-              "t": "Na, dann bin ich dabei."
+              "t": "Danke! Den werde ich brauchen."
             }
           ],
           "tasks": [
             {
               "nr": 22,
               "type": "rf",
-              "text": "Mehmet kann wegen seiner Prüfung nicht bei der Inventur helfen.",
+              "text": "Frau Petersen fragt Mehmet, ob er die Inventur leiten kann.",
               "answer": false,
-              "explain": "Die Prüfung ist am Vormittag. Mehmet sagt: Um acht kann ich schon da sein. Am Ende sagt er: Ich komme."
+              "explain": "Die Inventur leiten Frau Petersen und Herr Ott. Mehmet soll nur beim Zählen helfen. Die Aussage ist falsch."
             },
             {
               "nr": 23,
               "type": "mc",
-              "text": "Was gilt bei der Inventur in diesem Jahr?",
+              "text": "Die Mitarbeitenden ...",
               "options": {
-                "a": "Für die Stunden gibt es 25 Prozent Zuschlag.",
-                "b": "Die Firma bezahlt nach Mitternacht ein Taxi.",
-                "c": "Es gibt einen zusätzlichen freien Tag."
+                "a": "bekommen für die Inventur einen zusätzlichen freien Tag.",
+                "b": "kommen spät in der Nacht auf Kosten der Firma nach Hause.",
+                "c": "müssen ihr Essen für den Abend selbst mitbringen."
               },
               "answer": "b",
-              "explain": "Frau Petersen sagt: Wer nach Mitternacht nach Hause muss, bekommt ein Taxi. Das bezahlt die Firma. Den Zuschlag gab es nur an Sonntagen, und den freien Tag gibt es nicht mehr."
+              "explain": "Frau Petersen sagt: Wer nach Mitternacht fertig wird, fährt mit dem Taxi nach Hause, und das zahlt die Firma. Einen freien Tag gibt es nicht, und Pizza wird bestellt. Deshalb ist b richtig."
             }
           ]
         },
         {
-          "title": "Gespräch 2: Abholung in der Filiale",
+          "title": "Gespräch 2",
           "script": [
             {
               "s": "Herr Kühn",
               "g": "m",
-              "t": "Kundenservice Elektro Fuchs, mein Name ist Jonas Kühn. Was kann ich für Sie tun?"
+              "t": "Kundenservice Elektro Fuchs, mein Name ist Moritz Kühn. Was kann ich für Sie tun?"
             },
             {
               "s": "Frau Albrecht",
               "g": "f",
-              "t": "Ja, guten Tag, Albrecht hier. Ich habe bei Ihnen online eine Kaffeemaschine bestellt, mit Abholung in der Filiale in Altona. Heute habe ich eine SMS bekommen, dass sie abholbereit ist."
+              "t": "Guten Tag, Albrecht hier. Ich habe letzte Woche online eine Kaffeemaschine bestellt, mit Abholung in der Filiale am Marktplatz. Heute kam die Mail, dass sie da ist."
             },
             {
               "s": "Herr Kühn",
               "g": "m",
-              "t": "Schön. Und wie kann ich Ihnen helfen?"
+              "t": "Schön. Haben Sie die Bestellnummer?"
             },
             {
               "s": "Frau Albrecht",
               "g": "f",
-              "t": "Das Problem ist: In der SMS steht, dass ich sie innerhalb von sieben Tagen abholen muss. Aber ich fliege übermorgen für zehn Tage zu meiner Schwester nach Spanien. Kann man die Frist verlängern?"
+              "t": "Ja, vier, sieben, zwei, null, acht. Das Problem ist: In der Mail steht, ich muss die Maschine bis Freitag abholen. Aber ich bin ab morgen auf Dienstreise, bis nächsten Mittwoch."
             },
             {
               "s": "Herr Kühn",
               "g": "m",
-              "t": "Einen Moment, ich schaue mir Ihre Bestellung an. Haben Sie die Bestellnummer da?"
+              "t": "Ah, ich verstehe. Moment ... ja, ich sehe Ihre Bestellung. Die Abholfrist ist sieben Tage. Verlängern kann ich die leider nicht. Danach geht die Ware automatisch zurück ins Zentrallager."
             },
             {
               "s": "Frau Albrecht",
               "g": "f",
-              "t": "Ja, das ist die 204 481."
+              "t": "Oh. Und dann?"
             },
             {
               "s": "Herr Kühn",
               "g": "m",
-              "t": "Danke. Also, verlängern kann ich die Frist leider nur einmal, und zwar um drei Tage. Das würde bei Ihnen nicht reichen. Danach geht die Ware zurück ins Zentrallager, und Sie bekommen Ihr Geld zurück."
+              "t": "Dann bekommen Sie Ihr Geld zurück, aber die Maschine ist weg. Das wollen wir ja nicht. Es gibt zwei Möglichkeiten. Wir können Ihnen die Maschine nach Hause schicken. Das kostet neun Euro neunzig und dauert etwa fünf Tage."
             },
             {
               "s": "Frau Albrecht",
               "g": "f",
-              "t": "Hm, das ist ja ärgerlich. Und morgen ... nein, morgen arbeite ich bis abends, und die Filiale hat ja nur bis acht auf."
+              "t": "Fünf Tage, und dann bin ich wieder nicht da ... Und die zweite Möglichkeit?"
             },
             {
               "s": "Herr Kühn",
               "g": "m",
-              "t": "Es gibt aber noch zwei andere Möglichkeiten. Erstens: Eine andere Person kann die Maschine für Sie abholen. Sie braucht dafür den Abholcode aus der SMS und eine kurze Vollmacht von Ihnen. Und natürlich ihren eigenen Ausweis."
+              "t": "Jemand anderes holt die Maschine für Sie ab. Die Person braucht nur die Abholmail, ausgedruckt oder auf dem Handy, und eine kurze Vollmacht mit Ihrer Unterschrift. Und natürlich ihren eigenen Ausweis."
             },
             {
               "s": "Frau Albrecht",
               "g": "f",
-              "t": "Ah, das ist gut zu wissen. Und die zweite Möglichkeit?"
+              "t": "Ach, das geht? Dann schicke ich meinen Mann, der arbeitet direkt am Marktplatz. Brauche ich für die Vollmacht ein Formular?"
             },
             {
               "s": "Herr Kühn",
               "g": "m",
-              "t": "Wir können die Maschine auch zu Ihnen nach Hause schicken. Das kostet dann 5,95 Euro Versand, und ich kann leider nicht garantieren, dass sie vor Ihrem Flug ankommt."
+              "t": "Nein, ein Zettel reicht. Name, Bestellnummer, Datum und Ihre Unterschrift."
             },
             {
               "s": "Frau Albrecht",
               "g": "f",
-              "t": "Nein, das lohnt sich nicht. Mein Mann arbeitet direkt neben der Filiale, der kann am Freitag in der Mittagspause hingehen. Was muss denn in der Vollmacht stehen?"
+              "t": "Perfekt. Dann schreibe ich das heute Abend, und mein Mann geht am Donnerstag hin."
             },
             {
               "s": "Herr Kühn",
               "g": "m",
-              "t": "Einfach Ihr Name, sein Name, die Bestellnummer und Ihre Unterschrift. Ein Formular dafür finden Sie auch auf unserer Website unter Service."
+              "t": "Sehr gut. Gibt es sonst noch etwas?"
             },
             {
               "s": "Frau Albrecht",
               "g": "f",
-              "t": "Prima, dann machen wir das so. Vielen Dank!"
+              "t": "Nein, das war's. Vielen Dank, Herr Kühn."
             },
             {
               "s": "Herr Kühn",
               "g": "m",
-              "t": "Gern geschehen. Und eine gute Reise!"
+              "t": "Gern. Einen schönen Tag noch."
             }
           ],
           "tasks": [
             {
               "nr": 24,
               "type": "rf",
-              "text": "Eine andere Person darf die Bestellung für Frau Albrecht abholen.",
+              "text": "Frau Albrecht ruft an, weil sie ihre Bestellung nicht rechtzeitig selbst abholen kann.",
               "answer": true,
-              "explain": "Herr Kühn sagt: Eine andere Person kann die Maschine für Sie abholen, mit Abholcode, Vollmacht und eigenem Ausweis."
+              "explain": "Frau Albrecht sagt: Ich muss die Maschine bis Freitag abholen, aber ich bin ab morgen auf Dienstreise. Die Aussage ist richtig."
             },
             {
               "nr": 25,
               "type": "mc",
-              "text": "Wie löst Frau Albrecht ihr Problem?",
+              "text": "Frau Albrecht ...",
               "options": {
-                "a": "Sie lässt sich die Maschine nach Hause schicken.",
-                "b": "Ihr Mann holt die Kaffeemaschine ab.",
-                "c": "Die Abholfrist wird um zehn Tage verlängert."
+                "a": "lässt sich die Maschine nach Hause liefern.",
+                "b": "schickt eine andere Person mit den nötigen Unterlagen in die Filiale.",
+                "c": "bekommt mehr Zeit für die Abholung."
               },
               "answer": "b",
-              "explain": "Frau Albrecht sagt: Mein Mann kann am Freitag in der Mittagspause hingehen. Den Versand findet sie nicht sinnvoll, und die Frist kann nur um drei Tage verlängert werden."
+              "explain": "Ihr Mann holt die Maschine mit der Abholmail und einer Vollmacht ab. Die Lieferung dauert ihr zu lange, und die Frist kann Herr Kühn nicht verlängern. Deshalb ist b richtig."
             }
           ]
         },
         {
-          "title": "Gespräch 3: Die neuen SB-Kassen",
+          "title": "Gespräch 3",
           "script": [
             {
               "s": "Lena",
               "g": "f",
-              "t": "Na, Tobias, ich habe gehört, du bist ab Montag bei den neuen SB-Kassen eingeteilt?"
+              "t": "Tobias, hast du kurz Zeit? Ich hab gehört, was gestern Abend passiert ist."
             },
             {
               "s": "Tobias",
               "g": "m",
-              "t": "Ja, genau. Die Chefin hat mich gestern gefragt. Ich soll da die Aufsicht machen, also den Kunden helfen und aufpassen, dass alles läuft. Ehrlich gesagt bin ich ein bisschen nervös."
+              "t": "Ach, das mit dem Mann und den Rasierklingen? Ja, der hatte drei Packungen in der Jacke, das hab ich genau gesehen. Ich bin ihm bis auf den Parkplatz hinterhergelaufen und hab ihn am Arm festgehalten."
             },
             {
               "s": "Lena",
               "g": "f",
-              "t": "Warum denn? Hast du die Schulung schon gemacht?"
+              "t": "Genau darüber will ich mit dir reden. Ich weiß, du hast es gut gemeint. Aber das war gefährlich. Was wäre gewesen, wenn er ein Messer dabeigehabt hätte?"
             },
             {
               "s": "Tobias",
               "g": "m",
-              "t": "Nein, die ist erst am Freitag. Zwei Stunden, jemand von der Herstellerfirma kommt extra her. Aber du hast doch in deiner alten Filiale schon mit solchen Kassen gearbeitet, oder?"
+              "t": "Daran hab ich gar nicht gedacht. Aber ich kann ihn doch nicht einfach gehen lassen."
             },
             {
               "s": "Lena",
               "g": "f",
-              "t": "Ja, fast ein Jahr lang. Also, am Anfang ist es stressig, weil viele Kunden das System noch nicht kennen. Die meisten Fragen kommen beim Obst und Gemüse. Die Leute finden die Bananen nicht auf dem Bildschirm oder legen die Tüte falsch auf die Waage. Das ist wirklich das Häufigste."
+              "t": "Doch, im Zweifel schon. Deine Gesundheit ist wichtiger als drei Packungen Klingen. Bei uns gilt: Wenn du einen Verdacht hast, sprichst du den Kunden nicht allein an. Du rufst über das Telefon an der Kasse die Marktleitung oder unseren Detektiv. Der ist dienstags und freitags im Haus."
             },
             {
               "s": "Tobias",
               "g": "m",
-              "t": "Und was ist mit Alkohol? Da muss ich doch das Alter prüfen."
+              "t": "Und wenn keiner da ist?"
             },
             {
               "s": "Lena",
               "g": "f",
-              "t": "Ja, dann blinkt die Kasse, und du musst kurz den Ausweis anschauen, wenn die Person jung aussieht. Das kommt aber viel seltener vor, als man denkt. Und Gutscheine kann man an diesen Kassen gar nicht einlösen. Da schickst du die Leute einfach an eine normale Kasse."
+              "t": "Dann merkst du dir, wie die Person aussieht, und schreibst es auf. Die Kameras laufen ja. Ob wir die Polizei rufen, entscheidet die Marktleitung, nicht du."
             },
             {
               "s": "Tobias",
               "g": "m",
-              "t": "Gut zu wissen. Und den ganzen Tag stehen ... ich habe ja sowieso schon Probleme mit den Knien."
+              "t": "Und die Taschen von den Kunden? Darf ich da reinschauen, wenn ich was vermute?"
             },
             {
               "s": "Lena",
               "g": "f",
-              "t": "Frag nach einer Stehhilfe. In meiner alten Filiale gab es eine, das hilft wirklich. Und du wechselst ja nach zwei Stunden mit einer Kollegin, das steht so im Plan."
+              "t": "Nein, auf keinen Fall. Das darfst du nicht, auch nicht an der Kasse. Das darf nur die Polizei."
             },
             {
               "s": "Tobias",
               "g": "m",
-              "t": "Okay, dann frage ich die Chefin gleich. Danke dir!"
+              "t": "Okay. Ehrlich gesagt hat mir das keiner so erklärt."
             },
             {
               "s": "Lena",
               "g": "f",
-              "t": "Gerne. Und keine Sorge, nach einer Woche ist das Routine."
+              "t": "Deshalb sag ich es dir jetzt. Und am Donnerstag gibt es eine kurze Schulung für alle Neuen. Da gehst du bitte hin."
+            },
+            {
+              "s": "Tobias",
+              "g": "m",
+              "t": "Mach ich. Und danke, dass du nicht gleich sauer bist."
             }
           ],
           "tasks": [
             {
               "nr": 26,
               "type": "rf",
-              "text": "Bei der Aufsicht an den SB-Kassen wird Tobias nach zwei Stunden von einer Kollegin abgelöst.",
+              "text": "Lena erklärt Tobias, wie er sich verhalten soll, wenn er einen Diebstahl vermutet.",
               "answer": true,
-              "explain": "Lena sagt: „Und du wechselst ja nach zwei Stunden mit einer Kollegin, das steht so im Plan.“ Deshalb ist die Aussage richtig."
+              "explain": "Lena spricht mit Tobias über den Vorfall von gestern und erklärt die Regeln: nicht selbst eingreifen, Marktleitung oder Detektiv rufen, keine Taschen kontrollieren. Die Aussage ist richtig."
             },
             {
               "nr": 27,
               "type": "mc",
-              "text": "Wobei brauchen die Kunden an den SB-Kassen laut Lena am häufigsten Hilfe?",
+              "text": "Tobias ...",
               "options": {
-                "a": "beim Wiegen von Obst und Gemüse",
-                "b": "beim Einlösen von Gutscheinen",
-                "c": "bei der Kontrolle des Alters"
+                "a": "soll in so einem Fall andere um Hilfe bitten, statt selbst zu handeln.",
+                "b": "darf bei einem Verdacht die Taschen der Kunden kontrollieren.",
+                "c": "soll bei einem Verdacht selbst die Polizei anrufen."
               },
               "answer": "a",
-              "explain": "Lena sagt: Die meisten Fragen kommen beim Obst und Gemüse. Das ist wirklich das Häufigste. Ausweiskontrollen sind seltener, Gutscheine gehen dort gar nicht."
+              "explain": "Lena sagt: Du sprichst den Kunden nicht allein an. Du rufst die Marktleitung oder unseren Detektiv. Taschen darf er nicht kontrollieren, und über die Polizei entscheidet die Marktleitung. Deshalb ist a richtig."
             }
           ]
         }
@@ -712,27 +707,27 @@ window.DTB_TESTS.push({
       "statements": [
         {
           "key": "a",
-          "text": "Auch wenn der Kunde im Unrecht ist, sollte man freundlich bleiben und eine Lösung anbieten."
+          "text": "Auch wenn ein Kunde selbst schuld ist, sollte man höflich bleiben und ihm weiterhelfen."
         },
         {
           "key": "b",
-          "text": "Schwierige Kunden sollte man sofort an die Vorgesetzten weitergeben."
+          "text": "Schwierige Kunden sollte man möglichst schnell an Kollegen weitergeben."
         },
         {
           "key": "c",
-          "text": "Ein kleiner Gutschein ist das beste Mittel, um verärgerte Kunden zu beruhigen."
+          "text": "Mit einem Gutschein lassen sich die meisten Beschwerden schnell lösen."
         },
         {
           "key": "d",
-          "text": "Wenn ein Kunde beleidigend wird, darf man das Gespräch beenden."
+          "text": "Wenn Kunden unverschämt werden, darf man das Gespräch beenden."
         },
         {
           "key": "e",
-          "text": "Nach einem belastenden Kundengespräch hilft es, mit Kollegen darüber zu sprechen."
+          "text": "Nach einem belastenden Erlebnis mit Kunden hilft der Austausch mit Kollegen."
         },
         {
           "key": "f",
-          "text": "Mit einem aufgeregten Kunden spricht man besser nicht vor anderen Kunden."
+          "text": "Konflikte mit Kunden sollte man besser nicht vor Publikum austragen."
         }
       ],
       "dialogues": [
@@ -742,32 +737,42 @@ window.DTB_TESTS.push({
             {
               "s": "Paul",
               "g": "m",
-              "t": "Du siehst genervt aus, Ines. Was war denn los?"
+              "t": "Ines, der Kunde vorhin mit der Wolljacke, hast du das mitbekommen? Der wollte allen Ernstes sein Geld zurück."
             },
             {
               "s": "Ines",
               "g": "f",
-              "t": "Ach, eben war ein Kunde an der Info, der wollte Wanderschuhe zurückgeben. Die waren total schmutzig, man hat genau gesehen, dass er damit schon unterwegs war. Und er hat behauptet, er hat sie nur einmal in der Wohnung anprobiert."
+              "t": "Ja, ich hab's gehört. Die Jacke war eingelaufen, oder?"
             },
             {
               "s": "Paul",
               "g": "m",
-              "t": "Na klar. Und dann?"
+              "t": "Weil er sie bei sechzig Grad gewaschen hat! Das steht doch auf dem Etikett. Ich hab ihm ganz klar gesagt: Das ist Ihr Problem, nicht unseres. Soll ich ihm etwa noch einen Gutschein schenken?"
             },
             {
               "s": "Ines",
               "g": "f",
-              "t": "Ich habe mir gesagt: Ruhig bleiben. Auch wenn er im Unrecht ist, bringt es nichts, wenn ich mit ihm streite. Ich habe ihm freundlich erklärt, dass wir getragene Schuhe nicht zurücknehmen. Aber er hat gesagt, dass sie drücken. Also habe ich ihm angeboten, die Schuhe zum Hersteller zu schicken. Vielleicht ist ja wirklich etwas mit der Naht."
+              "t": "Nein, schenken musst du ihm nichts. Aber so, wie du es gesagt hast, kommt der nie wieder. Ich hätte erst mal zugehört und gesagt: Das ist ärgerlich, das verstehe ich. Und dann erklärt, warum wir das Geld nicht zurückgeben können."
             },
             {
               "s": "Paul",
               "g": "m",
-              "t": "Hättest du ihm nicht einfach einen kleinen Gutschein geben können? Dann ist schnell Ruhe."
+              "t": "Und dann? Dann geht er trotzdem sauer raus."
             },
             {
               "s": "Ines",
               "g": "f",
-              "t": "Nein, das mache ich nicht. Dann kommen die Leute nächste Woche wieder. Er hat das Angebot mit dem Hersteller am Ende angenommen. Also, alles gut."
+              "t": "Nicht unbedingt. Ich hätte ihm gezeigt, welche Jacken man in der Maschine waschen kann. Oder ihm die Reinigung nebenan empfohlen. Am Ende kaufen solche Leute oft doch wieder was."
+            },
+            {
+              "s": "Paul",
+              "g": "m",
+              "t": "Na ja. Wer so einen Unsinn macht, kann nicht erwarten, dass wir nett zu ihm sind."
+            },
+            {
+              "s": "Ines",
+              "g": "f",
+              "t": "Doch. Genau dann zeigt sich, ob unser Service gut ist."
             }
           ]
         },
@@ -777,27 +782,42 @@ window.DTB_TESTS.push({
             {
               "s": "Frau Roth",
               "g": "f",
-              "t": "David, ich habe gehört, es gab gerade Ärger an Kasse drei?"
+              "t": "David, ich hab gehört, gestern Abend gab es Ärger an der Kasse. Was war denn los?"
             },
             {
               "s": "David",
               "g": "m",
-              "t": "Ja. Ein Kunde hat sich beschwert, weil am Regal ein anderer Preis stand als auf dem Bon. Das kann ja passieren, ich wollte das auch prüfen. Aber er hat mich sofort angeschrien und gesagt, ich bin zu dumm zum Kassieren. Da habe ich gesagt: In diesem Ton rede ich nicht weiter mit Ihnen. Und dann habe ich Sie gerufen."
+              "t": "Ach, ein Kunde hat sich aufgeregt, weil das Kartenlesegerät so lange gebraucht hat. Erst hat er nur gemeckert, dann hat er mich vor allen einen Idioten genannt."
             },
             {
               "s": "Frau Roth",
               "g": "f",
-              "t": "Das war genau richtig. Wenn jemand beleidigend wird, müssen Sie das nicht aushalten. Dann dürfen Sie das Gespräch beenden, das ist bei uns auch so geregelt."
+              "t": "Was? Und was haben Sie gemacht?"
             },
             {
               "s": "David",
               "g": "m",
-              "t": "Ich hatte schon Angst, dass ich Ärger bekomme."
+              "t": "Nichts. Ich hab weiter kassiert und gelächelt. Der Kunde ist König, oder? Ich will ja keinen Ärger."
             },
             {
               "s": "Frau Roth",
               "g": "f",
-              "t": "Nein, überhaupt nicht. Normale Beschwerden klären Sie ja sonst selbst, und das machen Sie gut. Den Preis habe ich übrigens geprüft. Das Schild am Regal war falsch, er bekommt die Differenz zurück. Aber das ändert nichts daran, wie er mit Ihnen geredet hat."
+              "t": "Nein, David, so nicht. Freundlich sein heißt nicht, dass man alles hinnehmen muss. Wenn jemand persönlich wird, dürfen Sie ruhig sagen: In diesem Ton rede ich nicht weiter. Und dann holen Sie mich."
+            },
+            {
+              "s": "David",
+              "g": "m",
+              "t": "Aber dann beschwert er sich vielleicht über mich."
+            },
+            {
+              "s": "Frau Roth",
+              "g": "f",
+              "t": "Soll er doch. Ich stehe hinter Ihnen. So ein Verhalten akzeptieren wir hier nicht, von niemandem."
+            },
+            {
+              "s": "David",
+              "g": "m",
+              "t": "Hm. Ich weiß nicht, ob ich das kann. Ich bin eher der ruhige Typ. Ich glaube, ich lächle lieber weiter."
             }
           ]
         },
@@ -805,34 +825,34 @@ window.DTB_TESTS.push({
           "nr": 30,
           "script": [
             {
-              "s": "Marco",
+              "s": "Dominik",
               "g": "m",
-              "t": "Svenja, du bist ja noch da. Alles okay? Du bist so still."
+              "t": "Svenja, alles okay? Du siehst müde aus."
             },
             {
               "s": "Svenja",
               "g": "f",
-              "t": "Ach, ich hatte vorhin so einen Anrufer. Seine Waschmaschine ist zum zweiten Mal kaputt, und er hat mich zehn Minuten lang angeschrien. Am Ende konnte ich ihm sogar helfen, aber irgendwie geht mir das immer noch nach."
+              "t": "Ich hab schlecht geschlafen. Gestern war doch diese Frau da, die ihre Waschmaschine zurückgeben wollte. Sie hat eine halbe Stunde lang geschimpft, und am Ende hat sie gesagt, sie schreibt im Internet eine schlechte Bewertung über mich. Das geht mir nicht aus dem Kopf."
             },
             {
-              "s": "Marco",
+              "s": "Dominik",
               "g": "m",
-              "t": "Komm, setz dich kurz. Erzähl mal, was genau passiert ist."
+              "t": "Ach, so was darfst du nicht so nah an dich ranlassen. Ich mache Feierabend, und dann ist das weg. Wenn man ständig darüber redet, wird es nur größer."
             },
             {
               "s": "Svenja",
               "g": "f",
-              "t": "Willst du das wirklich hören? Du hast doch auch Feierabend."
+              "t": "Bei mir ist das umgekehrt. Ich hab heute Morgen in der Pause Jana davon erzählt. Sie hatte so was auch schon mal, und danach ging's mir echt besser. Ich finde, wir sollten in der Teamrunde regelmäßig ein paar Minuten für so was haben."
             },
             {
-              "s": "Marco",
+              "s": "Dominik",
               "g": "m",
-              "t": "Klar. Weißt du, am Anfang habe ich so etwas immer für mich behalten und dann zu Hause schlecht geschlafen. Seit ich nach so einem Gespräch mit jemandem aus dem Team darüber rede, geht es mir viel besser. Danach kann man es einfach leichter vergessen."
+              "t": "In der Teamrunde? Da hab ich ehrlich gesagt keine Lust, mir die Probleme von allen anzuhören."
             },
             {
               "s": "Svenja",
               "g": "f",
-              "t": "Okay. Also, er hat gleich am Anfang gesagt, dass wir alle keine Ahnung haben ..."
+              "t": "Musst du ja nicht. Aber für manche ist das wichtig. Allein schluckt man das nur runter."
             }
           ]
         },
@@ -842,32 +862,37 @@ window.DTB_TESTS.push({
             {
               "s": "Nele",
               "g": "f",
-              "t": "Frank, darf ich dich was fragen? Vorhin war doch der Mann mit dem Laptop hier, der so laut geworden ist."
+              "t": "Frank, was war denn heute Mittag an Kasse drei los? Man hat dich bis in die Spielwarenabteilung gehört."
             },
             {
               "s": "Frank",
               "g": "m",
-              "t": "Ja, der mit der Reparatur. Die dauert jetzt schon sechs Wochen, da verstehe ich, dass er sauer ist."
+              "t": "Ein Mann wollte einen Fernseher umtauschen, ohne Kassenbon. Ich hab gesagt, das geht nicht, und dann ging's los. Er wurde immer lauter, und ich bin natürlich auch lauter geworden."
             },
             {
               "s": "Nele",
               "g": "f",
-              "t": "Ich stand ja daneben und wusste gar nicht, was ich machen soll. Alle Kunden haben zugeschaut."
+              "t": "Und hinter ihm standen zehn Leute in der Schlange und haben alles mitbekommen."
             },
             {
               "s": "Frank",
               "g": "m",
-              "t": "Genau deshalb habe ich ihn gebeten, mit mir nach hinten an den Servicetisch zu kommen. Wenn jemand vor anderen Leuten schimpft, wird er meistens immer lauter. Wenn man ihn zur Seite nimmt und ihm einen Stuhl anbietet, beruhigt er sich viel schneller. Und die anderen Kunden bekommen nicht alles mit."
+              "t": "Ja, und? Die haben wenigstens gesehen, dass ich recht habe."
             },
             {
               "s": "Nele",
               "g": "f",
-              "t": "Und wäre es nicht besser, gleich den Marktleiter zu holen?"
+              "t": "Darum geht es nicht. Die anderen wollen in Ruhe einkaufen und nicht zuschauen, wie wir uns streiten. Ich hätte ihn gebeten, kurz mit mir zur Infotheke zu kommen. Da kann man in Ruhe reden, und er hat keine Zuschauer mehr."
             },
             {
               "s": "Frank",
               "g": "m",
-              "t": "Nicht sofort. Versuch es erst einmal selbst, der Chef ist ja auch nicht immer da. Erst wenn du nicht weiterkommst, holst du Hilfe."
+              "t": "Dann denkt er, er bekommt eine Sonderbehandlung, wenn er nur laut genug ist."
+            },
+            {
+              "s": "Nele",
+              "g": "f",
+              "t": "Glaub ich nicht. Und die Schlange wäre auch schneller weitergegangen."
             }
           ]
         }
@@ -879,165 +904,140 @@ window.DTB_TESTS.push({
         "31": "f"
       },
       "explain": {
-        "28": "Ines sagt: Auch wenn er im Unrecht ist, bringt es nichts zu streiten. Sie bleibt freundlich und bietet an, die Schuhe zum Hersteller zu schicken. Einen Gutschein (c) lehnt sie ab.",
-        "29": "Frau Roth sagt: Wenn jemand beleidigend wird, dürfen Sie das Gespräch beenden. Normale Beschwerden soll David aber selbst klären, deshalb passt b nicht.",
-        "30": "Marco sagt: Seit ich nach so einem Gespräch mit jemandem aus dem Team darüber rede, geht es mir viel besser.",
-        "31": "Frank nimmt den Kunden mit an den Servicetisch, weil Kunden vor anderen Leuten immer lauter werden. Den Marktleiter soll Nele nicht sofort holen, deshalb passt b nicht."
+        "28": "Der Kunde hat die Jacke selbst falsch gewaschen. Ines findet trotzdem, man sollte zuhören, Verständnis zeigen und Tipps geben. Paul sieht das anders.",
+        "29": "Frau Roth sagt: Wenn jemand persönlich wird, dürfen Sie sagen: In diesem Ton rede ich nicht weiter. David möchte lieber weiter lächeln.",
+        "30": "Svenja hat einer Kollegin von dem schwierigen Gespräch erzählt, und danach ging es ihr besser. Sie möchte dafür Zeit in der Teamrunde. Dominik will nicht darüber reden.",
+        "31": "Nele hätte den Kunden zur Infotheke gebeten, weil die Leute in der Schlange nicht zuschauen sollen. Frank findet das falsch."
       }
     },
     "teil3": {
       "title": "Die neue Schichtplan-App",
       "slides": [
-        "Warum eine Schichtplan-App?",
-        "Schichten tauschen",
-        "Private Handys und Datenschutz",
-        "Erreichbarkeit und Zeitplan"
+        "Warum eine App statt Papier?",
+        "Schichten tauschen - so geht's",
+        "Eigenes Handy oder Tablet im Pausenraum",
+        "Freizeit, Erreichbarkeit und Zeitplan"
       ],
       "script": [
         {
-          "s": "Frau Lehmann",
-          "g": "f",
-          "t": "Guten Morgen, liebe Kolleginnen und Kollegen. Mein Name ist Birgit Lehmann. Ich arbeite in der Personalabteilung und bin für die Einführung unserer neuen Schichtplan-App verantwortlich. Schön, dass heute so viele von Ihnen da sind."
-        },
-        {
-          "s": "Frau Lehmann",
-          "g": "f",
-          "t": "Ich möchte Ihnen in den nächsten zwanzig Minuten zeigen, was die App kann, wie Sie sie nutzen und was sich für Sie ändert. Fragen können Sie gern zwischendurch stellen."
-        },
-        {
-          "s": "Frau Lehmann",
-          "g": "f",
-          "t": "Zuerst kurz zum Hintergrund. Bei der Mitarbeiterbefragung im Frühjahr haben sehr viele von Ihnen geschrieben, dass der Schichtplan zu spät kommt. Im Moment hängt der Plan ja oft erst am Donnerstag für die nächste Woche im Pausenraum. Wer Kinder hat oder einen Arzttermin braucht, kann da kaum planen."
-        },
-        {
-          "s": "Frau Lehmann",
-          "g": "f",
-          "t": "Und wer eine Schicht tauschen möchte, muss erst lange herumtelefonieren, bis er jemanden findet. Das kostet Zeit und Nerven, auf beiden Seiten."
-        },
-        {
-          "s": "Frau Lehmann",
-          "g": "f",
-          "t": "Genau das wollen wir mit der App ändern. In Zukunft sehen Sie Ihren Plan immer vier Wochen im Voraus. Und Sie können Schichten direkt in der App mit Kolleginnen und Kollegen tauschen. Der Betriebsrat war übrigens von Anfang an bei der Planung dabei und hat der Einführung im September zugestimmt."
-        },
-        {
-          "s": "Frau Lehmann",
-          "g": "f",
-          "t": "Jetzt zum Schichttausch, denn das ist für die meisten von Ihnen das Wichtigste. Sie wählen in der App die Schicht aus, die Sie abgeben möchten. Dann sehen alle Kolleginnen und Kollegen mit der gleichen Qualifikation Ihr Angebot. Wenn jemand die Schicht übernehmen möchte, klickt er oder sie einfach auf „Annehmen“."
-        },
-        {
-          "s": "Mitarbeiter",
+          "s": "Herr Petri",
           "g": "m",
-          "t": "Entschuldigung, darf ich kurz fragen: Ist der Tausch dann sofort gültig?"
+          "t": "Guten Morgen, liebe Kolleginnen und Kollegen. Schön, dass Sie vor der Öffnung noch ein bisschen Zeit haben. Ich bin Stefan Petri aus der Personalabteilung in der Zentrale. Ich möchte Ihnen heute unsere neue Schichtplan-App vorstellen. Das dauert ungefähr zwanzig Minuten. Wenn Sie Fragen haben, stellen Sie sie gern gleich."
         },
         {
-          "s": "Frau Lehmann",
-          "g": "f",
-          "t": "Gute Frage. Nein, nicht sofort. Die Filialleitung bekommt eine Nachricht und muss den Tausch bestätigen. Sie muss ja zum Beispiel darauf achten, dass niemand zu viele Stunden hintereinander arbeitet. In der Regel bekommen Sie die Bestätigung innerhalb von 24 Stunden. Erst dann ist der Tausch gültig."
-        },
-        {
-          "s": "Frau Lehmann",
-          "g": "f",
-          "t": "Und noch etwas: Tauschen kann man bis spätestens 48 Stunden vor Beginn der Schicht. Danach geht es nur noch persönlich über die Filialleitung."
-        },
-        {
-          "s": "Frau Lehmann",
-          "g": "f",
-          "t": "Außerdem können Sie in der App Ihre Urlaubsanträge stellen und Ihr Zeitkonto ansehen. Die Zeiterfassung selbst ändert sich aber nicht. Sie stempeln weiter wie bisher am Terminal am Personaleingang."
-        },
-        {
-          "s": "Mitarbeiterin",
-          "g": "f",
-          "t": "Ich habe eine Frage zum Handy. Muss ich die App auf meinem privaten Handy installieren? Ich möchte eigentlich nicht, dass die Firma an meine Daten kommt."
-        },
-        {
-          "s": "Frau Lehmann",
-          "g": "f",
-          "t": "Das verstehe ich gut, und die Antwort ist ganz klar: Nein, das müssen Sie nicht. Die Nutzung auf dem privaten Handy ist freiwillig. Die App sieht übrigens nur Ihren Namen und Ihre Schichten, nicht Ihre Kontakte oder Fotos."
-        },
-        {
-          "s": "Frau Lehmann",
-          "g": "f",
-          "t": "Wer die App nicht installieren möchte, kann alle Funktionen auf einem Tablet im Pausenraum nutzen. So ein Tablet hängen wir in jeder Filiale auf. Diensthandys können wir leider nicht für alle anschaffen. Die gibt es weiterhin nur für die Filialleitungen."
-        },
-        {
-          "s": "Mitarbeiter",
+          "s": "Herr Petri",
           "g": "m",
-          "t": "Und noch eine Frage: Wenn mir die App am Sonntagabend schreibt, dass sich meine Schicht ändert, muss ich das dann lesen? Und wird die Zeit dafür bezahlt?"
+          "t": "Warum machen wir das überhaupt? Bisher hängt der Schichtplan ja auf Papier im Pausenraum. Wenn sich etwas ändert, ruft die Filialleitung an oder schreibt in die Gruppe. Und dann wissen es zwei Leute, und drei wissen es nicht. Im letzten Jahr hatten wir in den Filialen über sechzig Fälle, in denen jemand zur falschen Zeit gekommen ist oder gar nicht. Und für die Filialleitungen war das jedes Mal viel Arbeit, weil sie alle einzeln anrufen mussten. Mit der App sieht jede und jeder den Plan immer in der neuesten Version, auch am Wochenende oder im Urlaub."
         },
         {
-          "s": "Frau Lehmann",
-          "g": "f",
-          "t": "Also, erst einmal: Zwischen 20 Uhr abends und 7 Uhr morgens verschickt die App gar keine Nachrichten. Und ganz wichtig: Niemand ist verpflichtet, in seiner Freizeit in die App zu schauen. Deshalb wird das Lesen in der Freizeit auch nicht bezahlt."
+          "s": "Herr Petri",
+          "g": "m",
+          "t": "Außerdem bekommen Sie den Plan jetzt früher. Bisher war er zwei Wochen vorher fertig, künftig sind es vier Wochen. Das hat sich der Betriebsrat schon lange gewünscht, vor allem für Kolleginnen und Kollegen mit Kindern."
         },
         {
-          "s": "Frau Lehmann",
+          "s": "Frau Wagner (Kasse)",
           "g": "f",
-          "t": "Wenn sich eine Schicht kurzfristig ändert, also weniger als vier Tage vorher, dann ruft die Filialleitung Sie an, so wie bisher, und fragt, ob Sie können. Solche Änderungen kommen also nicht nur über die App."
+          "t": "Wagner, ich bin an der Kasse. Und wie ist das, wenn ich mit jemandem tauschen will? Bisher haben wir das ja einfach untereinander abgesprochen."
         },
         {
-          "s": "Frau Lehmann",
-          "g": "f",
-          "t": "Zum Schluss noch zum Zeitplan. Wir starten am 1. Februar in fünf Pilotfilialen, und Ihre Filiale ist dabei. Bis Ende Januar bekommen Sie per Post einen Brief mit Ihren Zugangsdaten."
+          "s": "Herr Petri",
+          "g": "m",
+          "t": "Ja, Frau Wagner, das geht jetzt auch über die App. Sie wählen Ihre Schicht aus und fragen eine Kollegin oder einen Kollegen. Wenn die Person zustimmt, ist der Tausch aber noch nicht fertig. Die Filialleitung muss ihn noch freigeben. Das ist wichtig, weil zum Beispiel an der Kasse immer jemand mit Kassenschlüssel da sein muss. Die Filialleitung hat dafür vierundzwanzig Stunden Zeit. Bis dahin gilt der alte Plan. Meistens geht das aber viel schneller. In der Filiale Mitte, wo wir die App schon testen, dauert es im Durchschnitt nur drei Stunden."
         },
         {
-          "s": "Frau Lehmann",
+          "s": "Frau Wagner (Kasse)",
           "g": "f",
-          "t": "Im Februar und März hängt der Plan zusätzlich noch auf Papier aus, damit sich alle in Ruhe an die App gewöhnen können. Ab April gibt es dann nur noch den digitalen Plan, in der App und auf dem Tablet."
+          "t": "Okay, und was ist, wenn ich kurzfristig krank werde?"
         },
         {
-          "s": "Frau Lehmann",
+          "s": "Herr Petri",
+          "g": "m",
+          "t": "Dann rufen Sie bitte wie bisher in der Filiale an. Eine Krankmeldung per App gibt es nicht. Das ist mit dem Betriebsrat so abgesprochen."
+        },
+        {
+          "s": "Frau Nguyen (Warenannahme)",
           "g": "f",
-          "t": "Wenn Sie später noch Fragen haben, schreiben Sie mir gern eine E-Mail oder sprechen Sie Ihre Filialleitung an. Vielen Dank für Ihre Aufmerksamkeit."
+          "t": "Nguyen aus der Warenannahme. Ich will ehrlich gesagt keine Firmen-App auf meinem privaten Handy haben. Muss ich das?"
+        },
+        {
+          "s": "Herr Petri",
+          "g": "m",
+          "t": "Nein, das müssen Sie nicht, Frau Nguyen. Die App ist freiwillig. In jeder Filiale gibt es im Pausenraum ein Tablet. Dort können Sie sich mit Ihrer Personalnummer anmelden und alles genauso machen wie auf dem Handy. Diensthandys bekommen nur die Filialleitungen, für alle anderen ist das leider nicht geplant. Und noch etwas: Die App sieht nicht, wo Sie sind, und hat keinen Zugriff auf Ihre Fotos oder Kontakte."
+        },
+        {
+          "s": "Frau Nguyen (Warenannahme)",
+          "g": "f",
+          "t": "Gut. Und das Tablet, ist das bei uns schon da?"
+        },
+        {
+          "s": "Herr Petri",
+          "g": "m",
+          "t": "In der Filiale Mitte ja. Die anderen Filialen bekommen es im Januar, also rechtzeitig vor dem Start."
+        },
+        {
+          "s": "Herr Petri",
+          "g": "m",
+          "t": "Damit komme ich zum Thema Freizeit. Viele haben Angst, dass sie jetzt immer erreichbar sein müssen. Das ist nicht so. In Ihrer Freizeit müssen Sie nicht in die App schauen, und Sie müssen auch auf keine Nachricht antworten. Zwischen acht Uhr abends und sieben Uhr morgens kommen außerdem automatisch keine Meldungen auf Ihr Handy. Natürlich kann die Filialleitung Sie in einem echten Notfall anrufen, so wie bisher auch. Aber auch dann gilt: Wenn Sie nicht rangehen, hat das keine Folgen für Sie."
+        },
+        {
+          "s": "Herr Petri",
+          "g": "m",
+          "t": "Zum Schluss der Zeitplan. Die Filiale Mitte testet die App schon seit Oktober, mit guten Erfahrungen. Alle anderen Filialen starten im Februar. Vorher gibt es in jeder Filiale zwei kurze Schulungen von je einer halben Stunde. Dort zeigen wir Ihnen, wie Sie sich anmelden, wo Sie Ihren Plan finden und wie ein Tausch funktioniert. Außerdem suchen wir in jeder Filiale eine Person, die sich mit der App gut auskennt und den anderen hilft. Wir haben vierzehn Filialen, gefunden haben wir bis jetzt neun. Wer Lust hat, meldet sich bitte bei seiner Filialleitung."
+        },
+        {
+          "s": "Herr Petri",
+          "g": "m",
+          "t": "So, das war es von mir. Eine kurze Anleitung mit Bildern hängt ab nächster Woche im Pausenraum. Vielen Dank, und einen guten Tag Ihnen allen!"
         }
       ],
       "tasks": [
         {
           "nr": 32,
           "type": "mc",
-          "text": "Warum führt die Firma die App ein?",
+          "text": "Die Schichtplan-App ...",
           "options": {
-            "a": "Die Beschäftigten wollen ihre Schichten früher kennen und leichter tauschen.",
-            "b": "Die Firma möchte die Zeiterfassung modernisieren.",
-            "c": "Der Betriebsrat hat die App verlangt."
+            "a": "soll dafür sorgen, dass alle über Änderungen Bescheid wissen.",
+            "b": "übernimmt künftig die Planung der Schichten.",
+            "c": "wird seit Oktober in allen Filialen genutzt."
           },
           "answer": "a",
-          "explain": "Bei der Befragung haben viele geschrieben, dass der Plan zu spät kommt und Tauschen schwierig ist. Der Betriebsrat hat nur zugestimmt, und die Zeiterfassung ändert sich nicht."
+          "explain": "Bisher wussten oft nicht alle von Änderungen. Mit der App sieht jede und jeder den Plan immer in der neuesten Version. Seit Oktober nutzt sie nur die Filiale Mitte."
         },
         {
           "nr": 33,
           "type": "mc",
-          "text": "Was gilt für den Schichttausch?",
+          "text": "Ein Schichttausch ...",
           "options": {
-            "a": "Der Tausch gilt, sobald eine Kollegin die Schicht annimmt.",
-            "b": "Die Filialleitung muss den Tausch bestätigen.",
-            "c": "Man kann bis 24 Stunden vor Schichtbeginn tauschen."
+            "a": "gilt sofort, wenn beide Kollegen einverstanden sind.",
+            "b": "ist erst gültig, wenn die Vorgesetzten zugestimmt haben.",
+            "c": "muss mindestens vier Wochen vorher beantragt werden."
           },
           "answer": "b",
-          "explain": "Frau Lehmann sagt: Die Filialleitung muss den Tausch bestätigen. Erst dann ist er gültig. Tauschen kann man bis 48 Stunden vorher."
+          "explain": "Herr Petri sagt: Die Filialleitung muss den Tausch noch freigeben. Bis dahin gilt der alte Plan. Die vier Wochen betreffen den neuen Schichtplan."
         },
         {
           "nr": 34,
           "type": "mc",
           "text": "Wer die App nicht auf dem privaten Handy nutzen möchte, ...",
           "options": {
-            "a": "bekommt ein Diensthandy von der Firma.",
-            "b": "sieht den Schichtplan weiterhin nur auf Papier.",
-            "c": "kann die Funktionen auf einem Tablet in der Filiale nutzen."
+            "a": "bekommt ein Diensthandy.",
+            "b": "arbeitet weiter mit dem Papierplan.",
+            "c": "kann ein Gerät in der Filiale benutzen."
           },
           "answer": "c",
-          "explain": "Frau Lehmann sagt: Wer die App nicht installieren möchte, kann alle Funktionen auf einem Tablet im Pausenraum nutzen. Diensthandys gibt es nur für Filialleitungen."
+          "explain": "In jedem Pausenraum gibt es ein Tablet, auf dem man alles genauso machen kann. Diensthandys bekommen nur die Filialleitungen."
         },
         {
           "nr": 35,
           "type": "mc",
-          "text": "Was sagt Frau Lehmann über Nachrichten in der Freizeit?",
+          "text": "Nachrichten in der Freizeit ...",
           "options": {
-            "a": "Kurzfristige Änderungen kommen nur über die App.",
-            "b": "Die Zeit für das Lesen wird bezahlt.",
-            "c": "Man muss sie in der Freizeit nicht lesen."
+            "a": "müssen bis sieben Uhr morgens beantwortet werden.",
+            "b": "dürfen nur die Filialleitungen verschicken.",
+            "c": "gehören nicht zu den Pflichten der Beschäftigten."
           },
           "answer": "c",
-          "explain": "Sie sagt: Niemand ist verpflichtet, in seiner Freizeit in die App zu schauen. Bezahlt wird das nicht, und bei kurzfristigen Änderungen ruft die Filialleitung an."
+          "explain": "In der Freizeit muss man nicht in die App schauen und auf keine Nachricht antworten. Zwischen acht Uhr abends und sieben Uhr morgens kommen gar keine Meldungen."
         }
       ]
     },
@@ -1049,30 +1049,30 @@ window.DTB_TESTS.push({
             {
               "s": "Frau Stein",
               "g": "f",
-              "t": "Guten Morgen, hier ist Melanie Stein von Getränke Wolters. Ich rufe wegen Ihrer Lieferung für morgen an."
+              "t": "Guten Tag, hier ist Stein von der Kita Pusteblume, gleich bei Ihnen um die Ecke. Wir machen gerade ein Projekt zum Thema Essen, und die Kinder wollen wissen, wie das Obst in den Supermarkt kommt."
             },
             {
               "s": "Frau Stein",
               "g": "f",
-              "t": "Unser Lkw hat leider einen Motorschaden. Deshalb kann der Fahrer nicht wie geplant um sieben Uhr bei Ihnen sein. Wir schicken einen Ersatzwagen, der kommt aber erst gegen zehn Uhr."
+              "t": "Dürften wir vielleicht einmal mit zwölf Kindern zu Ihnen kommen, an einem Vormittag, wenn wenig los ist? Toll wäre, wenn jemand den Kindern das Lager oder die Backstation zeigen könnte."
             },
             {
               "s": "Frau Stein",
               "g": "f",
-              "t": "Bitte sorgen Sie dafür, dass die Laderampe dann frei ist. Der Ersatzwagen ist größer und kann nicht auf der Straße warten. Die Ware und die Menge bleiben natürlich gleich. Wenn das nicht klappt, rufen Sie mich bitte heute noch an. Danke!"
+              "t": "Mit Ihrer Filialleitung habe ich noch nicht gesprochen. Rufen Sie mich bitte zurück. Vielen Dank!"
             }
           ],
           "task": {
             "nr": 36,
             "type": "mc",
-            "text": "Was soll die Filiale tun?",
+            "text": "Frau Stein ...",
             "options": {
-              "a": "die Laderampe gegen zehn Uhr freihalten",
-              "b": "die Lieferung auf einen anderen Tag verschieben",
-              "c": "um sieben Uhr jemanden an die Rampe schicken"
+              "a": "fragt, ob eine Kindergruppe den Markt besichtigen darf.",
+              "b": "lädt das Team des Supermarkts in die Kita ein.",
+              "c": "hat den Besuch schon mit der Filialleitung abgesprochen."
             },
             "answer": "a",
-            "explain": "Frau Stein sagt: Der Ersatzwagen kommt gegen zehn Uhr. Bitte sorgen Sie dafür, dass die Laderampe dann frei ist."
+            "explain": "Frau Stein möchte mit zwölf Kindern in den Supermarkt kommen. Mit der Filialleitung hat sie noch nicht gesprochen."
           }
         },
         {
@@ -1081,30 +1081,30 @@ window.DTB_TESTS.push({
             {
               "s": "Jan",
               "g": "m",
-              "t": "Hallo Anja, hier ist Jan. Du, ich bin heute leider krank, ich habe seit heute Nacht Fieber. Ich gehe gleich zum Arzt. Die Krankmeldung bekommt die Firma dann elektronisch, darum musst du dich nicht kümmern."
+              "t": "Hey Lea, hier ist Jan. Ich lieg mit Grippe im Bett und bin die ganze Woche krankgeschrieben. Die Krankmeldung hab ich schon an Frau Brandt geschickt."
             },
             {
               "s": "Jan",
               "g": "m",
-              "t": "Aber eine Sache ist wichtig: Die Bestellung für die Frischetheke muss heute bis zwölf Uhr raus, sonst kommt morgen nichts. Die Liste liegt ausgedruckt in meinem Fach im Büro. Kannst du sie bitte ins System eingeben und abschicken?"
+              "t": "Aber ich sollte ja morgen früh die neuen Preisschilder für das Wochenangebot in der Getränkeabteilung anbringen. Könntest du das vielleicht übernehmen? Die Schilder sind schon ausgedruckt und liegen im Büro in der grünen Kiste."
             },
             {
               "s": "Jan",
               "g": "m",
-              "t": "Die Schlüssel für die Kasse hat übrigens Martin. Danke dir, bis bald!"
+              "t": "Frau Brandt hab ich auch schon gefragt, sie ist einverstanden, wenn du Zeit hast. Sag mir kurz Bescheid. Danke dir!"
             }
           ],
           "task": {
             "nr": 37,
             "type": "mc",
-            "text": "Worum bittet Jan seine Kollegin?",
+            "text": "Jan ...",
             "options": {
-              "a": "seine Krankmeldung an die Firma weiterzuleiten",
-              "b": "die Schlüssel für die Kasse bei ihm abzuholen",
-              "c": "eine Bestellung rechtzeitig abzuschicken"
+              "a": "bittet Lea, seine Krankmeldung weiterzugeben.",
+              "b": "möchte, dass Lea neue Preisschilder ausdruckt.",
+              "c": "fragt, ob Lea eine seiner Aufgaben übernehmen kann."
             },
             "answer": "c",
-            "explain": "Jan sagt: Die Bestellung muss heute bis zwölf Uhr raus. Kannst du sie bitte ins System eingeben und abschicken? Die Krankmeldung geht elektronisch an die Firma."
+            "explain": "Jan ist krank und fragt Lea, ob sie morgen die Preisschilder anbringt. Die Schilder sind schon gedruckt, und die Krankmeldung hat er selbst geschickt."
           }
         },
         {
@@ -1113,94 +1113,94 @@ window.DTB_TESTS.push({
             {
               "s": "Herr Lenz",
               "g": "m",
-              "t": "Guten Tag, Frau Kaya, hier spricht Lenz aus der Personalabteilung. Es geht um Ihren Antrag auf Teilzeit ab März. Den haben wir bekommen, vielen Dank."
+              "t": "Guten Tag, Lenz aus dem Marketing in der Zentrale. Morgen bekommen Sie mit der Warenlieferung die Plakate für unsere Frühlingsaktion."
             },
             {
               "s": "Herr Lenz",
               "g": "m",
-              "t": "Ich würde gern noch mit Ihnen besprechen, wie Ihre Arbeitszeit genau verteilt werden soll. Ich schlage Dienstag nächste Woche um 14 Uhr vor, hier bei mir im Büro im zweiten Stock. Bitte sagen Sie mir kurz Bescheid, ob Ihnen der Termin passt."
+              "t": "Bitte hängen Sie die noch nicht sofort auf. Die Aktion startet erst am 1. März, und vorher dürfen die Kunden die Preise noch nicht sehen. Am Abend vorher, also nach Ladenschluss, ist es genau richtig."
             },
             {
               "s": "Herr Lenz",
               "g": "m",
-              "t": "Ihren Arbeitsvertrag müssen Sie nicht mitbringen, den habe ich hier. Meine Durchwahl ist die 312. Auf Wiederhören."
+              "t": "Die alten Winterplakate können Sie dann wegwerfen. Bei Fragen erreichen Sie mich unter der Durchwahl 318. Danke!"
             }
           ],
           "task": {
             "nr": 38,
             "type": "mc",
-            "text": "Was soll Frau Kaya tun?",
+            "text": "Herr Lenz ...",
             "options": {
-              "a": "ihren Arbeitsvertrag zum Gespräch mitbringen",
-              "b": "mitteilen, ob sie zu dem Termin kommen kann",
-              "c": "einen neuen Antrag auf Teilzeit stellen"
+              "a": "bittet die Filiale, neue Plakate zu bestellen.",
+              "b": "erklärt, ab wann Werbematerial im Laden zu sehen sein darf.",
+              "c": "teilt mit, dass die Frühlingsaktion verschoben wird."
             },
             "answer": "b",
-            "explain": "Herr Lenz sagt: Bitte sagen Sie mir kurz Bescheid, ob Ihnen der Termin passt. Den Antrag hat er schon, und den Vertrag muss sie nicht mitbringen."
+            "explain": "Herr Lenz sagt, dass man die Plakate erst am Abend vor dem 1. März aufhängen soll. Die Plakate kommen von der Zentrale, die Aktion wird nicht verschoben."
           }
         },
         {
           "nr": 39,
           "script": [
             {
-              "s": "Frau Seidel",
+              "s": "Frau Kunze",
               "g": "f",
-              "t": "Guten Tag, hier ist Hannelore Seidel. Ich habe letzte Woche bei Ihnen ein Kochbuch bestellt, „Gemüseküche für jeden Tag“. Heute habe ich Ihre E-Mail bekommen, dass es angekommen ist. Vielen Dank."
+              "t": "Ja, hallo, Kunze hier. Ich habe in Ihrem Prospekt die Gartenstühle aus Holz gesehen, für neunundzwanzig Euro das Stück. Ich hätte gern vier davon."
             },
             {
-              "s": "Frau Seidel",
+              "s": "Frau Kunze",
               "g": "f",
-              "t": "Ich kann leider nicht selbst vorbeikommen, weil ich bis Montag verreist bin. Deshalb holt meine Tochter, Julia Seidel, das Buch am Samstagvormittag für mich ab. Bezahlt habe ich ja schon online."
+              "t": "Könnten Sie mir die bis Samstag zurücklegen? Ich komme dann am Vormittag mit dem Auto und hole sie ab. Bezahlen würde ich natürlich bei der Abholung."
             },
             {
-              "s": "Frau Seidel",
+              "s": "Frau Kunze",
               "g": "f",
-              "t": "Und könnten Sie das Buch bitte als Geschenk einpacken? Es ist für meine Nachbarin. Sie müssen mich nicht zurückrufen. Vielen Dank!"
+              "t": "Wenn das nicht geht, rufen Sie mich bitte kurz zurück. Danke schön."
             }
           ],
           "task": {
             "nr": 39,
             "type": "mc",
-            "text": "Was möchte Frau Seidel?",
+            "text": "Frau Kunze ...",
             "options": {
-              "a": "dass ihre Tochter das Buch für sie abholen kann",
-              "b": "dass man ihr das Buch nach Hause schickt",
-              "c": "dass man sie vor Samstag zurückruft"
+              "a": "möchte Ware für sich reservieren lassen.",
+              "b": "bittet die Filiale, ihr die Stühle nach Hause zu liefern.",
+              "c": "hat die Stühle schon bezahlt."
             },
             "answer": "a",
-            "explain": "Frau Seidel sagt: Meine Tochter holt das Buch am Samstagvormittag für mich ab. Einen Rückruf braucht sie nicht."
+            "explain": "Frau Kunze bittet, vier Stühle bis Samstag zurückzulegen. Sie holt sie selbst ab und bezahlt erst dann."
           }
         },
         {
           "nr": 40,
           "script": [
             {
-              "s": "Herr Brenner",
+              "s": "Herr Voigt",
               "g": "m",
-              "t": "Hallo, hier ist Thomas Brenner aus dem Büro der Regionalleitung. Ich habe eine Nachricht für die Filialleitung."
+              "t": "Guten Tag, Voigt von der Centerverwaltung. Eine Information an alle Läden im Erdgeschoss: Am 21., um halb neun, also vor der Öffnung, machen wir eine Räumungsübung."
             },
             {
-              "s": "Herr Brenner",
+              "s": "Herr Voigt",
               "g": "m",
-              "t": "Frau Haupt kommt morgen wie angekündigt zu Ihnen in die Filiale, aber nicht um zehn Uhr, sondern erst um vierzehn Uhr. Sie hat am Vormittag noch einen kurzfristigen Termin in der Zentrale."
+              "t": "Es gibt einen Probealarm, und alle Mitarbeitenden gehen bitte über den nächsten Notausgang zum Sammelplatz auf dem Parkdeck. Die Feuerwehr ist dabei und schaut zu."
             },
             {
-              "s": "Herr Brenner",
+              "s": "Herr Voigt",
               "g": "m",
-              "t": "Am Thema ändert sich nichts. Es geht um die Planung für das Weihnachtsgeschäft. Bitte legen Sie dafür die Umsatzzahlen vom letzten Dezember bereit. Wenn vierzehn Uhr für Sie gar nicht geht, melden Sie sich bitte bis heute Abend. Danke."
+              "t": "Die Übung dauert ungefähr zwanzig Minuten, danach können Sie ganz normal öffnen. Sie müssen nichts vorbereiten. Sagen Sie es bitte nur Ihrem Team. Vielen Dank."
             }
           ],
           "task": {
             "nr": 40,
             "type": "mc",
-            "text": "Was ändert sich beim Besuch von Frau Haupt?",
+            "text": "Herr Voigt ...",
             "options": {
-              "a": "Der Besuch fällt aus.",
-              "b": "Das Thema des Besuchs ist ein anderes.",
-              "c": "Frau Haupt kommt später als geplant."
+              "a": "bittet die Filiale, die Notausgänge zu prüfen.",
+              "b": "hat den Probealarm schon durchgeführt.",
+              "c": "kündigt eine Übung für den Notfall an."
             },
             "answer": "c",
-            "explain": "Herr Brenner sagt: Frau Haupt kommt nicht um zehn Uhr, sondern erst um vierzehn Uhr. Am Thema ändert sich nichts."
+            "explain": "Herr Voigt kündigt für den 21. eine Räumungsübung mit Probealarm an. Die Übung kommt also erst noch, und prüfen muss die Filiale nichts."
           }
         }
       ]
@@ -1285,18 +1285,18 @@ window.DTB_TESTS.push({
     "teil1": {
       "situation": "Lesen Sie den Text. Welche Wörter a-j passen in die Lücken 46-51? Jedes Wort nur einmal. Nicht alle Wörter passen.",
       "words": {
-        "a": "OBWOHL",
-        "b": "SONST",
-        "c": "DESHALB",
-        "d": "TROTZ",
-        "e": "ALLERDINGS",
-        "f": "AUSSERDEM",
-        "g": "WEIL",
-        "h": "STATTDESSEN",
-        "i": "WEGEN",
-        "j": "TROTZDEM"
+        "a": "SOWOHL",
+        "b": "DARÜBER",
+        "c": "DIE",
+        "d": "OBWOHL",
+        "e": "VOR",
+        "f": "SONDERN",
+        "g": "ZWISCHEN",
+        "h": "AUS DIESEM GRUND",
+        "i": "WORÜBER",
+        "j": "WEITERHIN"
       },
-      "text": "Betreff: Neue Öffnungszeiten am Samstag\n\nLiebe Kolleginnen und Kollegen,\n\nviele Kundinnen und Kunden kaufen am Samstag gern früh ein und haben sich in den letzten Monaten längere Öffnungszeiten gewünscht. {{46}} öffnen wir ab dem 1. Januar samstags schon um 8 Uhr statt um 9 Uhr.\n\nFür Sie bedeutet das: Die Frühschicht am Samstag beginnt nicht mehr um 8:30 Uhr. {{47}} fängt sie schon um 7:30 Uhr an, damit die Ware rechtzeitig in den Regalen ist. Wer samstags früh arbeitet, bekommt dafür einen Zuschlag von 10 Prozent. {{48}} darf er oder sie an diesem Tag bereits um 15 Uhr Feierabend machen.\n\nIch weiß, dass der Samstag für viele von Ihnen ein wichtiger Familientag ist. {{49}} haben sich schon sechs Kolleginnen und Kollegen freiwillig für die neue Frühschicht gemeldet. Vielen Dank dafür! Sie können Ihre Samstagsschicht natürlich mit anderen tauschen. Das geht {{50}} nur bis Mittwoch der Vorwoche, weil ich den Plan rechtzeitig an die Zentrale schicken muss.\n\nWer noch mitmachen möchte, trägt sich bitte bis zum 15. Dezember in die Liste im Pausenraum ein. {{51}} muss ich die restlichen Schichten selbst verteilen.\n\nViele Grüße\nClaudia Behrens\nFilialleitung",
+      "text": "Betreff: Antrag auf weniger Wochenstunden ab Oktober\n\nSehr geehrte Frau Petrović,\n\nseit vier Jahren arbeite ich in Vollzeit in unserer Filiale am Marktplatz. Ab Oktober mache ich eine Weiterbildung zur Handelsfachwirtin, {{46}} an drei Abenden pro Woche stattfindet. {{47}} möchte ich meine Arbeitszeit von 40 auf 30 Stunden pro Woche verringern.\n\nDer Unterricht beginnt dienstags, donnerstags und freitags um 17:30 Uhr. An diesen Tagen könnte ich nicht in der Spätschicht, {{48}} nur in der Frühschicht arbeiten. Montags und mittwochs kann ich {{49}} wie bisher auch die Spätschicht übernehmen.\n\nIch weiß, dass im Handel {{50}} Weihnachten besonders viel zu tun ist. In dieser Zeit arbeite ich gern auch an zusätzlichen Samstagen.\n\nIch würde mich freuen, wenn wir bald {{51}} sprechen könnten.\n\nMit freundlichen Grüßen\nAnja Kessler",
       "answers": {
         "46": "c",
         "47": "h",
@@ -1306,77 +1306,77 @@ window.DTB_TESTS.push({
         "51": "b"
       },
       "explain": {
-        "46": "Die Kunden wünschen sich frühere Öffnungszeiten, das ist der Grund. Die Folge leitet man mit „deshalb“ ein. Danach steht das Verb direkt: „Deshalb öffnen wir ...“.",
-        "47": "Die Schicht beginnt nicht um 8:30 Uhr, sondern um 7:30 Uhr. „Stattdessen“ nennt die neue Lösung an Stelle der alten.",
-        "48": "Zum Zuschlag kommt ein zweiter Vorteil dazu: früher Feierabend. Eine Ergänzung leitet man mit „außerdem“ ein.",
-        "49": "Der Samstag ist ein Familientag, aber die Kollegen melden sich freiwillig. Das ist ein Gegensatz zur Erwartung: „trotzdem“. „Trotz“ braucht ein Nomen, „obwohl“ einen Nebensatz.",
-        "50": "Das Tauschen ist möglich, aber mit einer Einschränkung: nur bis Mittwoch. „Allerdings“ steht hier im Mittelfeld: „Das geht allerdings nur ...“.",
-        "51": "Wenn sich niemand einträgt, verteilt die Filialleiterin die Schichten selbst. Diese Folge leitet man mit „sonst“ ein."
+        "46": "Relativpronomen im Nominativ, feminin: „eine Weiterbildung, die ... stattfindet“.",
+        "47": "Der Satz nennt die Folge der Weiterbildung, und das Verb folgt direkt: „Aus diesem Grund möchte ich ...“.",
+        "48": "„nicht ..., sondern ...“: Nach einer Verneinung kommt die richtige Alternative mit SONDERN.",
+        "49": "„weiterhin“ = auch in Zukunft, ohne Änderung. An diesen zwei Tagen bleibt alles wie bisher.",
+        "50": "Die viele Arbeit kommt in der Zeit vor dem Fest: „vor Weihnachten“. „Zwischen“ braucht zwei Dinge.",
+        "51": "Es heißt „über etwas sprechen“: „wenn wir darüber sprechen könnten“. „Worüber“ ist ein Fragewort."
       }
     },
     "teil2": {
       "situation": "Lesen Sie den Text. Welcher Ausdruck (a, b oder c) passt in die Lücken 52-57?",
-      "text": "Sehr geehrte Frau Winter,\n\nmit großem Interesse habe ich Ihre Stellenanzeige {{52}} der Website der Agentur für Arbeit gelesen und bewerbe mich hiermit als Teamleiterin für Ihren Kundenservice.\n\nSeit fünf Jahren arbeite ich im Kundenservice eines großen Versandhändlers, {{53}} ich vor allem Reklamationen und schriftliche Anfragen bearbeite. Seit dem letzten Jahr vertrete ich außerdem regelmäßig unsere Teamleiterin, wenn sie im Urlaub ist. Dabei habe ich gelernt, Dienstpläne zu {{54}} und neue Kolleginnen und Kollegen einzuarbeiten.\n\nIm Umgang mit Kunden bleibe ich auch in schwierigen Situationen ruhig und freundlich. Von meinen Kolleginnen und Kollegen höre ich oft, dass ich gut zuhören und Konflikte schnell lösen kann. Als Teamleiterin ist mir besonders wichtig, {{55}} sich alle im Team wohlfühlen und offen über Probleme sprechen können. Denn nur ein zufriedenes Team kann Kundinnen und Kunden wirklich gut {{56}}.\n\nZurzeit besuche ich berufsbegleitend einen Kurs zur Mitarbeiterführung bei der IHK, den ich im Juni abschließen werde. Meine Kündigungsfrist beträgt drei Monate zum Quartalsende.\n\nIch würde mich sehr {{57}}, wenn Sie mich zu einem persönlichen Gespräch einladen.\n\nMit freundlichen Grüßen\nAylin Demir",
+      "text": "Betreff: Falsche und unvollständige Lieferung zu Bestellung Nr. 55902\n\nSehr geehrter Herr Lambert,\n\nheute ist Ihre Lieferung zu unserer Bestellung vom 8. März bei uns {{52}}. Beim Auspacken haben wir leider festgestellt, dass die Ware nicht unserer Bestellung {{53}}.\n\nStatt 60 Regenjacken in Dunkelblau haben Sie uns 60 Jacken in Grau geschickt. Außerdem fehlen zwölf der 48 bestellten Rucksäcke, obwohl sie auf dem Lieferschein {{54}} sind.\n\nUnsere Frühjahrsaktion beginnt am 1. April, und die blauen Jacken sind im Prospekt abgebildet. Wir sind also dringend auf die richtige Ware {{55}}. Bitte schicken Sie uns die dunkelblauen Jacken und die fehlenden Rucksäcke bis spätestens 25. März.\n\nDie grauen Jacken senden wir Ihnen zurück. Bitte {{56}} Sie dafür die Abholung durch Ihren Paketdienst.\n\nFalls Sie nicht rechtzeitig liefern können, bitten wir um eine kurze {{57}}, damit wir unsere Werbung noch ändern können.\n\nMit freundlichen Grüßen\nMartina Engel\nEinkauf, Outdoor-Fachgeschäft Gipfelweg",
       "gaps": [
         {
           "nr": 52,
           "options": {
-            "a": "auf",
-            "b": "an",
-            "c": "in"
+            "a": "eingegangen",
+            "b": "eingetreten",
+            "c": "eingetragen"
           },
           "answer": "a",
-          "explain": "Man sagt „auf der Website“ (wie „auf der Seite“)."
+          "explain": "Wenn eine Lieferung ankommt, sagt man im Geschäftsbrief „die Lieferung ist eingegangen“. „Eingetreten“ passt zu Ereignissen, „eingetragen“ zu Daten in einer Liste."
         },
         {
           "nr": 53,
           "options": {
-            "a": "dass",
-            "b": "bei dem",
-            "c": "den"
+            "a": "entsteht",
+            "b": "entspricht",
+            "c": "entscheidet"
           },
           "answer": "b",
-          "explain": "Relativsatz mit Präposition: Ich arbeite bei einem Versandhändler, also „bei dem ich ... bearbeite“."
+          "explain": "„Die Ware entspricht der Bestellung“ heißt: Sie ist genau so wie bestellt. Hier ist das nicht der Fall. „Entstehen“ und „entscheiden“ passen nicht."
         },
         {
           "nr": 54,
           "options": {
-            "a": "darstellen",
-            "b": "bestellen",
-            "c": "erstellen"
+            "a": "aufgehoben",
+            "b": "aufgegeben",
+            "c": "aufgeführt"
           },
           "answer": "c",
-          "explain": "Die feste Verbindung heißt „einen Dienstplan erstellen“."
+          "explain": "Auf dem Lieferschein „aufgeführt“ bedeutet „auf der Liste genannt“. „Aufgehoben“ heißt „gestrichen“ oder „aufbewahrt“, „aufgegeben“ passt zu einer Bestellung oder einem Paket."
         },
         {
           "nr": 55,
           "options": {
-            "a": "dass",
-            "b": "damit",
-            "c": "ob"
+            "a": "angewiesen",
+            "b": "angewendet",
+            "c": "angerufen"
           },
           "answer": "a",
-          "explain": "Nach „Mir ist wichtig, ...“ folgt ein Inhaltssatz mit „dass“."
+          "explain": "Die feste Verbindung heißt „auf etwas angewiesen sein“, also etwas unbedingt brauchen. „Angewendet“ und „angerufen“ passen nicht zu „auf die Ware“."
         },
         {
           "nr": 56,
           "options": {
-            "a": "zu beraten",
-            "b": "beratet",
-            "c": "beraten"
+            "a": "verlassen",
+            "b": "verursachen",
+            "c": "veranlassen"
           },
           "answer": "c",
-          "explain": "Nach dem Modalverb „kann“ steht der Infinitiv ohne „zu“: „kann ... gut beraten“."
+          "explain": "„Etwas veranlassen“ heißt: dafür sorgen, dass es passiert. Der Lieferant soll die Abholung organisieren. „Verlassen“ und „verursachen“ haben eine andere Bedeutung."
         },
         {
           "nr": 57,
           "options": {
-            "a": "freuen",
-            "b": "darüber",
-            "c": "gefreut"
+            "a": "Rückmeldung",
+            "b": "Rückgabe",
+            "c": "Rückzahlung"
           },
           "answer": "a",
-          "explain": "Konjunktiv II: „Ich würde mich sehr freuen, wenn ...“. Nach „würde“ steht der Infinitiv."
+          "explain": "Das Geschäft möchte eine kurze Information, also eine „Rückmeldung“. Eine Rückgabe betrifft Ware, eine Rückzahlung betrifft Geld."
         }
       ]
     }

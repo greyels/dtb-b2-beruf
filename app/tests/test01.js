@@ -3,72 +3,72 @@ window.DTB_TESTS.push({
   "id": "mt01",
   "title": "Modelltest 1",
   "sector": "Logistik und Lager",
-  "summary": "Ein Modelltest aus der Welt von Lager und Logistik: Schichtarbeit, Arbeitsschutz, Weiterbildung, Inventur, Kundenanfragen und neue Technik im Lager.",
+  "summary": "Ein Modelltest aus Logistik und Lager: Schichtarbeit und Pausen, Exoskelette im Warenausgang, Lagerfläche für das Weihnachtsgeschäft, Pick-by-Voice, Jahresinventur und Reklamationen von Onlinekunden.",
   "lesen": {
     "teil1": {
-      "situation": "Sie lesen im Online-Portal einer Fachzeitschrift für Logistik kurze Artikel und möchten Kolleginnen und Kollegen einige davon empfehlen. Entscheiden Sie, welcher Text a-h zu welcher Person 1-5 passt.",
+      "situation": "Sie lesen auf einem Karriereportal für Logistikberufe kurze Texte und möchten Kolleginnen und Kollegen einige davon empfehlen. Entscheiden Sie, welcher Text a-h zu welcher Person 1-5 passt.",
       "persons": [
         {
           "nr": 1,
-          "text": "Dragan arbeitet seit sechs Jahren als Lagerhelfer. Er möchte einen anerkannten Berufsabschluss nachholen, ohne seine Stelle aufzugeben."
+          "text": "Dragan hat gekündigt und fragt sich, wie lange er noch bleiben muss."
         },
         {
           "nr": 2,
-          "text": "Melanie leitet ein kleines Ersatzteillager. Sie sucht Ideen, wie ihr Team beim Heben schwerer Kartons den Rücken schonen kann."
+          "text": "Melanie hat sich im Lager verletzt und weiß nicht, wer die Kosten trägt."
         },
         {
           "nr": 3,
-          "text": "Kemal ist Disponent in einer Spedition und möchte wissen, wann die Fahrer seiner Firma unterwegs Pausen machen müssen."
+          "text": "Kemal möchte nach seiner Ausbildung eine Zeit lang im Ausland arbeiten."
         },
         {
           "nr": 4,
-          "text": "Svenja kommt bald aus der Elternzeit zurück. Sie möchte weniger Stunden arbeiten und fragt sich, ob ihr Chef das ablehnen darf."
+          "text": "Svenja erwartet ein Baby und will wissen, wann sie die Auszeit beantragen muss."
         },
         {
           "nr": 5,
-          "text": "Paul ist neu in der Lagerverwaltung. Er soll ein System einführen, mit dem jede Palette per Scanner gebucht wird."
+          "text": "Paul soll bald ein Team führen und hat das noch nie gemacht."
         }
       ],
       "texts": [
         {
           "key": "a",
-          "title": "Zurück in den Job, aber mit weniger Stunden",
-          "text": "Nach der Elternzeit möchten viele Beschäftigte ihre Arbeitszeit verringern. In Betrieben mit mehr als 15 Mitarbeitenden gibt es unter bestimmten Bedingungen einen Rechtsanspruch auf Teilzeit. Der Arbeitgeber darf den Wunsch nur aus betrieblichen Gründen ablehnen. Ein Fachanwalt für Arbeitsrecht erklärt, wie man den Antrag richtig stellt und was im Streitfall hilft."
+          "title": "Elternzeit: Rechtzeitig Bescheid geben",
+          "text": "Wer nach der Geburt zu Hause bleiben möchte, muss das dem Betrieb spätestens sieben Wochen vor dem Beginn schriftlich mitteilen. Dabei legt man fest, wie viele Monate man in den ersten zwei Jahren nimmt. Ab der Anmeldung, frühestens acht Wochen vor dem Beginn, ist eine Kündigung fast ausgeschlossen."
         },
         {
           "key": "b",
-          "title": "Berufsabschluss neben dem Job",
-          "text": "Wer mehrere Jahre im Lager gearbeitet hat, kann die Abschlussprüfung zur Fachkraft für Lagerlogistik auch ohne klassische Ausbildung ablegen. Voraussetzung ist genügend Berufserfahrung. Abendkurse bei der Industrie- und Handelskammer bereiten auf die Prüfung vor, sodass man weiter Vollzeit arbeiten kann. Wir erklären, wie die Zulassung funktioniert und mit welchen Kosten man rechnen muss."
+          "title": "Jobwechsel: Wann ist Schluss?",
+          "text": "Sie haben eine neue Stelle gefunden und den Vertrag mit Ihrem alten Betrieb beendet? Dann gilt meistens eine Frist von vier Wochen zum 15. oder zum Monatsende. Steht im Vertrag oder im Tarif etwas anderes, zählt das. Und was passiert mit dem Urlaub, den Sie noch nicht beantragt haben?"
         },
         {
           "key": "c",
-          "title": "Elternzeit: Diese Fristen gelten",
-          "text": "Wer nach der Geburt eines Kindes in Elternzeit gehen möchte, muss das spätestens sieben Wochen vorher schriftlich beim Arbeitgeber anmelden. Welche Angaben gehören in den Antrag? Wie können Eltern die Monate sinnvoll untereinander aufteilen? Und wie viel Elterngeld gibt es? Unsere Checkliste hilft werdenden Müttern und Vätern bei der Planung."
+          "title": "Elterngeld: So stellen Sie den Antrag",
+          "text": "Sie erwarten Nachwuchs? Dann sollten Sie das Elterngeld bald nach der Geburt bei der Elterngeldstelle beantragen, denn rückwirkend gibt es höchstens drei Monate. Wir erklären, welche Unterlagen Sie brauchen und wie lange das Geld gezahlt wird. Auch Väter sollten das wissen."
         },
         {
           "key": "d",
-          "title": "Leichter heben, länger gesund",
-          "text": "Rückenschmerzen sind im Lager der häufigste Grund für Krankmeldungen. Dabei helfen oft schon einfache Maßnahmen: höhenverstellbare Packtische, Vakuumheber für schwere Kartons und kurze Schulungen zur richtigen Hebetechnik. Eine Expertin für Arbeitsschutz erklärt, was auch kleine Betriebe ohne großes Budget umsetzen können und wann sich teure technische Hilfsmittel lohnen."
+          "title": "Unfall im Betrieb: Wer zahlt?",
+          "text": "Ein Sturz von der Leiter, ein Fuß unter dem Hubwagen: Bei einem Unfall während der Schicht oder auf dem Weg zur Arbeit springt die Berufsgenossenschaft ein. Sie übernimmt Behandlung, Reha und notfalls eine Rente. Wichtig ist, dass der Betrieb den Vorfall schnell meldet."
         },
         {
           "key": "e",
-          "title": "Ausbildungsstart im Lager: Jetzt bewerben!",
-          "text": "Du bist bald mit der Schule fertig und packst gern mit an? Dann ist eine dreijährige Ausbildung zur Fachkraft für Lagerlogistik vielleicht genau das Richtige für dich. Zahlreiche Betriebe in der Region haben noch freie Plätze für den Ausbildungsbeginn im August. Hier findest du Tipps für deine erste Bewerbung und die Adressen von Ausbildungsbetrieben."
+          "title": "Mit dem Azubi-Programm nach Dänemark",
+          "text": "Schon während der Ausbildung ins Ausland: Unser Betrieb schickt Auszubildende im zweiten Lehrjahr für vier Wochen an einen Partnerstandort in Aarhus. Dort arbeiten sie im Lager mit und lernen dänische Kollegen kennen. Die Kosten trägt die Firma. Bisher haben alle gute Erfahrungen gemacht."
         },
         {
           "key": "f",
-          "title": "Lkw-Maut: Was sich für Speditionen ändert",
-          "text": "Seit diesem Jahr zahlen auch kleinere Lkw ab 3,5 Tonnen auf Autobahnen Maut. Für viele Speditionen steigen damit die Transportkosten deutlich. Wie berechnet man die neuen Sätze richtig? Und wie kann man die Mehrkosten an die Kunden weitergeben, ohne Aufträge zu verlieren? Ein Steuerberater beantwortet die wichtigsten Fragen von Disponenten und Geschäftsführern."
+          "title": "Teamleitung Wareneingang gesucht",
+          "text": "Für unser Verteilzentrum in Kassel suchen wir eine erfahrene Teamleitung. Sie führen 15 Mitarbeitende im Wareneingang, planen die Schichten und sind Ansprechpartner bei allen Fragen. Sie haben schon gezeigt, dass Sie Menschen führen können? Dann freuen wir uns auf Ihre Bewerbung."
         },
         {
           "key": "g",
-          "title": "Wie lange darf ein Lkw-Fahrer am Stück fahren?",
-          "text": "Nach spätestens viereinhalb Stunden am Steuer ist eine Pause von 45 Minuten vorgeschrieben. Die tägliche Lenkzeit liegt in der Regel bei neun Stunden. Trotzdem planen viele Disponenten ihre Touren zu knapp. Unser Überblick erklärt die aktuellen Regeln für Lenk- und Ruhezeiten, zeigt typische Fehler bei der Tourenplanung und nennt die Bußgelder, die Unternehmen drohen."
+          "title": "Erfahrung sammeln in Europa",
+          "text": "Frisch ausgelernt und neugierig auf Norwegen, Irland oder Portugal? Das Programm „Logistik ohne Grenzen“ vermittelt jungen Fachkräften Stellen von drei bis zwölf Monaten in europäischen Verteilzentren. Sprachkurs, Reise und Unterkunft werden gefördert. Wie läuft die Bewerbung ab?"
         },
         {
           "key": "h",
-          "title": "Schluss mit der Zettelwirtschaft",
-          "text": "In vielen Betrieben werden Wareneingänge noch immer auf Papier notiert. Moderne Lagerverwaltungssysteme arbeiten dagegen mit Barcodes und Handscannern: Jede Palette wird beim Eingang gebucht, jeder Lagerplatz ist sofort sichtbar. Ein Praxisbericht zeigt, wie ein mittelständischer Großhändler die Umstellung in acht Wochen geschafft hat und welche Schulungen die Beschäftigten dafür brauchten."
+          "title": "Vom Kollegen zur Chefin",
+          "text": "Gestern noch gemeinsam in der Pause, heute die Vorgesetzte: Der erste Schritt in die Leitung ist für viele schwierig. Unser Seminar zeigt, wie Sie Aufgaben verteilen, klare Ansagen machen und Konflikte offen ansprechen. Für neue Schichtleitungen im Lager, die wenig Erfahrung mitbringen."
         }
       ],
       "answers": {
@@ -79,11 +79,11 @@ window.DTB_TESTS.push({
         "5": "h"
       },
       "explain": {
-        "1": "Text b: Man kann die Prüfung zur Fachkraft für Lagerlogistik ohne klassische Ausbildung ablegen und dabei weiter Vollzeit arbeiten. Text e richtet sich an Schulabgänger.",
-        "2": "Text d nennt Hilfen gegen Rückenschmerzen im Lager, z. B. Vakuumheber für schwere Kartons und Schulungen zur Hebetechnik.",
-        "3": "Text g erklärt die Lenk- und Ruhezeiten: nach viereinhalb Stunden 45 Minuten Pause. Text f geht nur um die Maut.",
-        "4": "Text a: Nach der Elternzeit gibt es einen Rechtsanspruch auf Teilzeit, der Arbeitgeber darf nur aus betrieblichen Gründen ablehnen. Text c geht um den Antrag vor der Elternzeit.",
-        "5": "Text h beschreibt ein Lagerverwaltungssystem mit Barcodes und Handscannern: Jede Palette wird beim Eingang gebucht."
+        "1": "Dragan hat gekündigt. Text b erklärt, welche Frist gilt, wenn man den Vertrag beendet, weil man eine neue Stelle hat.",
+        "2": "Melanie hatte einen Unfall bei der Arbeit. Text d erklärt, dass die Berufsgenossenschaft dann die Behandlung übernimmt.",
+        "3": "Kemal ist mit der Ausbildung fertig und will ins Ausland. Text g bietet „frisch ausgelernten“ Fachkräften Stellen in Europa an. Text e ist nur für Auszubildende.",
+        "4": "Svenja will Elternzeit nehmen. Text a sagt, dass man sie spätestens sieben Wochen vor dem Beginn schriftlich mitteilen muss. Text c ist über Elterngeld, nicht über die Auszeit.",
+        "5": "Paul wird zum ersten Mal Vorgesetzter. Text h ist ein Seminar für den ersten Schritt in die Leitung. Text f sucht dagegen eine erfahrene Teamleitung."
       }
     },
     "teil2": {
@@ -174,60 +174,60 @@ window.DTB_TESTS.push({
       ]
     },
     "teil3": {
-      "situation": "Sie lesen in einem Forum für Beschäftigte in der Logistik Fragen und Antworten. Entscheiden Sie, welche Antwort a-f zu welcher Frage 10-13 passt. Für eine Frage gibt es keine passende Antwort. Markieren Sie dann x.",
-      "forumTitle": "Forum: Arbeitsalltag in Lager und Logistik",
+      "situation": "Sie lesen in einem Forum für Beschäftigte in Lager und Logistik Fragen und Antworten. Welche Antwort a-f passt zu welcher Frage 10-13? Für eine Frage gibt es keine passende Antwort. Markieren Sie dann x.",
+      "forumTitle": "Forum: Schicht, Pause, Feierabend",
       "questions": [
         {
           "nr": 10,
-          "author": "Tobias",
-          "text": "Hallo zusammen! Wir haben im Moment sehr viel zu tun, und ich habe in den letzten sechs Wochen fast 40 Überstunden gesammelt. Eigentlich möchte ich gar kein zusätzliches Geld dafür. Lieber hätte ich im Januar ein paar freie Tage. Geht das überhaupt, oder muss die Firma die Überstunden auszahlen?"
+          "author": "Henrik",
+          "text": "Bei uns im Lager arbeiten wir seit dem Frühjahr pro Schicht neuneinhalb Stunden, die Pause nicht mitgerechnet. Trotzdem haben wir weiterhin nur eine halbe Stunde Pause. Ein Kollege meint, das sei so nicht erlaubt. Stimmt das, oder darf der Betrieb die Pausen frei festlegen?"
         },
         {
           "nr": 11,
-          "author": "Ines",
-          "text": "Seit diesem Monat arbeite ich regelmäßig in der Nachtschicht, von 22 bis 6 Uhr. Auf meiner Abrechnung sehe ich aber keinen Unterschied zu vorher. Bekommt man für Nachtarbeit nicht mehr Geld? Gibt es dafür eine feste Regel, und wie viel ist üblich?"
+          "author": "Imke",
+          "text": "Vor jeder Schicht müssen wir Sicherheitsschuhe, Warnweste und Handschuhe anziehen. Erst danach dürfen wir an der Uhr einstempeln. Das kostet mich jeden Tag ungefähr zehn Minuten. Gehört diese Zeit nicht eigentlich zur Arbeitszeit? Bezahlt wird sie bei uns nämlich nicht."
         },
         {
           "nr": 12,
           "author": "Aylin",
-          "text": "Ich arbeite Vollzeit im Wareneingang. Ein Bekannter hat mir angeboten, am Wochenende für seinen Kurierdienst Pakete auszufahren. Es wären etwa acht Stunden pro Woche, und das würde mir finanziell sehr helfen. Muss ich meinem Arbeitgeber davon erzählen, oder ist das meine Privatsache? Ich möchte keinen Ärger bekommen."
+          "text": "Ich bin Studentin und arbeite als Minijobberin im Versand, immer samstags. Wenn viele Bestellungen kommen, soll ich am Ende der Schicht oft noch eine Stunde länger bleiben. Werden mir diese Überstunden eigentlich bezahlt? In meinem Vertrag steht nur der Stundenlohn."
         },
         {
           "nr": 13,
           "author": "Marco",
-          "text": "Ich hatte zwei Wochen Urlaub und bin am zweiten Tag mit einer starken Grippe im Bett gelandet. Mein Arzt hat mich sechs Tage krankgeschrieben. Sind diese Tage jetzt einfach weg, oder kann ich sie später noch nehmen? Mein Schichtleiter meint, Pech gehabt."
+          "text": "Eine Kollegin möchte nächste Woche mit mir die Schicht tauschen. Ich hätte dann Frühdienst statt Spätdienst, das passt mir gut. Unser Schichtleiter sagt aber, er muss so einen Tausch vorher unterschreiben. Reicht nicht eine kurze Absprache zwischen uns beiden?"
         }
       ],
       "posts": [
         {
           "key": "a",
-          "author": "Jan",
-          "text": "Wir tauschen bei uns oft untereinander die Schichten. Das funktioniert gut, wenn man es rechtzeitig mit der Schichtleitung abspricht. So kann man zum Beispiel einen Arzttermin am Vormittag wahrnehmen. Man darf nur nicht vergessen, den Tausch im System einzutragen, sonst stimmt am Ende die Zeiterfassung nicht."
+          "author": "Volkmar",
+          "text": "Wir haben in unserem Lager feste Schichtgruppen. Tauschen ist deshalb nur innerhalb der eigenen Gruppe möglich. Wer dauerhaft in eine andere Gruppe wechseln möchte, stellt einen Antrag beim Schichtleiter. Das dauert manchmal Wochen, aber dafür sind die Teams stabil, und jeder kennt seine Kollegen."
         },
         {
           "key": "b",
           "author": "Rolf",
-          "text": "Wer krank ist, muss sich am ersten Tag vor Schichtbeginn bei der Firma melden, am besten telefonisch bei der Schichtleitung. Viele Betriebe wollen ab dem ersten Tag eine Bescheinigung vom Arzt sehen, andere erst ab dem vierten Tag. Schau mal in deinen Arbeitsvertrag, da steht meistens, was bei euch gilt."
+          "text": "Bei uns gab es lange Streit um Raucherpausen. Jetzt hat der Betrieb festgelegt: Wer im Lager raucht, muss sich dafür an der Uhr ausstempeln. Die halbe Stunde Pause am Mittag bleibt für alle gleich. Ich finde diese Regel fair, seitdem ist es im Team viel ruhiger."
         },
         {
           "key": "c",
           "author": "Hakan",
-          "text": "Dein Schichtleiter hat nicht recht. Wenn du im Urlaub krank wirst und ein ärztliches Attest hast, werden dir die Krankheitstage nicht als Urlaub angerechnet. Du bekommst sie gutgeschrieben und kannst sie später nehmen. Wichtig ist nur, dass du die Krankmeldung sofort an die Firma schickst, auch wenn du gerade im Urlaub bist."
+          "text": "Leider nein. Bei uns läuft so ein Wechsel über ein Formular, und ohne das Okay des Vorgesetzten gilt er nicht. Die Firma muss ja jederzeit wissen, wer gerade im Haus ist, zum Beispiel bei einem Feueralarm. Lass dir die Unterschrift also lieber geben, dann bist du auf der sicheren Seite."
         },
         {
           "key": "d",
-          "author": "Sabine",
-          "text": "Das kommt auf deinen Vertrag an. Bei uns gibt es ein Arbeitszeitkonto. Überstunden werden dort gesammelt, und man kann sie später als Freizeit nehmen, auch ganze Tage. Ausgezahlt wird nur, wenn man das ausdrücklich möchte. Sprich einfach mit deiner Teamleitung und frag, ob es so ein Konto bei euch auch gibt."
+          "author": "Dörte",
+          "text": "Wer mehr als neun Arbeitsstunden am Tag leistet, hat laut Gesetz Anspruch auf mindestens 45 Minuten Ruhepause. Man darf diese Zeit in Blöcke von je einer Viertelstunde aufteilen. Der Hinweis aus deinem Team ist also richtig. Wende dich am besten an die Arbeitnehmervertretung."
         },
         {
           "key": "e",
-          "author": "Birgit",
-          "text": "Bei uns ist es so: Von Mitte November bis Weihnachten gibt es keinen Urlaub, weil dann die meisten Bestellungen kommen. Das steht sogar in unserer Betriebsvereinbarung. Ich finde das in Ordnung, man weiß es ja vorher. Plant euren Urlaub deshalb am besten schon im Januar, dann gibt es auch keinen Streit im Team."
+          "author": "Ulrike",
+          "text": "Für Auszubildende gilt: Überstunden sind nur in Ausnahmefällen erlaubt und müssen bezahlt oder mit Freizeit ausgeglichen werden. So steht es im Berufsbildungsgesetz. Wenn du in der Ausbildung nach der Schicht regelmäßig länger bleiben sollst, sprich mit deinem Ausbilder oder mit der Kammer."
         },
         {
           "key": "f",
-          "author": "Monika",
-          "text": "Für Nachtarbeit muss der Arbeitgeber einen Ausgleich geben, entweder bezahlte freie Tage oder einen Zuschlag auf den Lohn. Eine genaue Summe steht nicht im Gesetz. In vielen Tarifverträgen sind 25 Prozent üblich. Frag bei der Personalabteilung nach, vielleicht wird der Zuschlag erst mit der nächsten Abrechnung bezahlt."
+          "author": "Gesa",
+          "text": "Wenn die Firma vorschreibt, dass man die Schutzkleidung erst im Betrieb anlegt, zählt das Umziehen normalerweise als Dienst und muss vergütet werden. Bei uns hat der Betriebsrat erreicht, dass das Terminal jetzt direkt neben der Garderobe hängt. Frag doch mal nach, ob ihr das auch so lösen könnt."
         }
       ],
       "answers": {
@@ -237,10 +237,10 @@ window.DTB_TESTS.push({
         "13": "c"
       },
       "explain": {
-        "10": "Sabine (d) erklärt das Arbeitszeitkonto: Überstunden kann man später als Freizeit nehmen, auch ganze Tage. Birgit (e) spricht nur über Urlaubssperren.",
-        "11": "Monika (f): Für Nachtarbeit gibt es einen Ausgleich, in vielen Tarifverträgen 25 Prozent Zuschlag. Jan (a) spricht über Schichttausch.",
-        "12": "Keine Antwort spricht über einen Nebenjob am Wochenende. Deshalb x.",
-        "13": "Hakan (c): Krankheitstage im Urlaub mit Attest werden nicht als Urlaub angerechnet. Rolf (b) spricht nur allgemein über die Krankmeldung."
+        "10": "Dörte schreibt: Wer mehr als neun Arbeitsstunden leistet, hat Anspruch auf mindestens 45 Minuten Ruhepause. Henrik arbeitet neuneinhalb Stunden mit nur 30 Minuten Pause. Deshalb passt d.",
+        "11": "Gesa schreibt: Wenn die Firma vorschreibt, die Schutzkleidung im Betrieb anzulegen, zählt das Umziehen als Dienst und muss bezahlt werden. Das ist die Antwort auf Imkes Frage. Deshalb passt f.",
+        "12": "Keine Antwort passt. Ulrike (e) schreibt auch über Überstunden nach der Schicht, aber nur über Auszubildende. Aylin ist Minijobberin. Deshalb x.",
+        "13": "Hakan schreibt: Ohne das Okay des Vorgesetzten gilt ein Wechsel nicht, man soll sich die Unterschrift geben lassen. Eine Absprache unter Kollegen reicht also nicht. Deshalb passt c."
       }
     },
     "teil4": {
@@ -262,7 +262,7 @@ window.DTB_TESTS.push({
           ],
           [
             "Anwesend",
-            "Frank Hollmann (FH, Lagerleitung), Daniela Krüger (DK, Teamleitung Wareneingang), Murat Yıldız (MY, Teamleitung Kommissionierung), Petra Albers (PA, Teamleitung Versand), Jens Wiechert (JW, Fachkraft für Arbeitssicherheit), Sabine Ortmann (SO, IT / Lagerverwaltungssystem), Tomasz Nowicki (TN, Betriebsrat)"
+            "Frank Hollmann (FH, Lagerleitung), Daniela Krüger (DK, Teamleitung Wareneingang), Mert Yıldız (MY, Teamleitung Kommissionierung), Petra Albers (PA, Teamleitung Versand), Jens Wiechert (JW, Fachkraft für Arbeitssicherheit), Sabine Ortmann (SO, IT / Lagerverwaltungssystem), Tomasz Nowicki (TN, Betriebsrat)"
           ],
           [
             "Entschuldigt",
@@ -429,73 +429,83 @@ window.DTB_TESTS.push({
             {
               "s": "Herr Wolf",
               "g": "m",
-              "t": "Nadine, hast du kurz Zeit? Ich hab gerade einen Anruf von der Spedition Hartmann bekommen. Der Lkw mit den Kühlschränken steht bei Hannover im Stau. Der kommt nicht um zwölf, sondern frühestens um zwei."
+              "t": "Nadine, hast du kurz eine Minute? Ich hatte gerade die Spedition Hartmann am Telefon. Der Lkw mit den Kühlgeräten steht bei Kassel im Stau. Der kommt nicht um zwölf, sondern frühestens um zwei."
             },
             {
               "s": "Nadine",
               "g": "f",
-              "t": "Oh nein, ausgerechnet heute. Um zwei hab ich doch die Schulung zur Ladungssicherung, drüben im Schulungsraum."
+              "t": "Oh nein, ausgerechnet heute. Um zwei hab ich doch die Schulung zur Ladungssicherung."
             },
             {
               "s": "Herr Wolf",
               "g": "m",
-              "t": "Ja, genau, daran hab ich auch gedacht. Ehrlich gesagt wollte ich dich fragen, ob du die Schulung nicht ausfallen lassen kannst. Du kennst die Ware am besten, und der Lkw muss heute noch leer werden."
+              "t": "Ja, genau, deswegen komme ich zu dir. Ich wollte fragen, ob du die Schulung nicht ... na ja, ausfallen lassen kannst. Du kennst die Ware am besten, und der Lkw muss heute noch leer werden."
             },
             {
               "s": "Nadine",
               "g": "f",
-              "t": "Hm, das ist schwierig. Die Schulung ist Pflicht, die Berufsgenossenschaft verlangt das. Ohne die Bescheinigung darf ich ab Dezember keine Lkw mehr beladen. Und der nächste Termin ist erst im Februar."
+              "t": "Hm, das ist schwierig. Die Schulung ist Pflicht. Ohne die Bescheinigung darf ich ab Januar keine Lkw mehr beladen. Und der nächste Termin ist erst im März."
             },
             {
               "s": "Herr Wolf",
               "g": "m",
-              "t": "Ach so, das wusste ich nicht. Dann geht das natürlich vor. Okay. Könntest du dann vielleicht nach der Schulung noch bleiben? Die geht ja bis vier."
+              "t": "Ach so, das wusste ich nicht. Dann geht die Schulung natürlich vor. Und danach? Die geht doch bis vier, oder?"
             },
             {
               "s": "Nadine",
               "g": "f",
-              "t": "Heute leider nicht. Ich muss um halb fünf meinen Sohn von der Kita abholen, mein Mann ist auf Dienstreise. Aber wie wäre es mit Mehmet? Der hat Spätschicht und fängt um zwei an. Und der hat die Kühlschränke letzten Monat auch schon entladen."
+              "t": "Bis halb fünf sogar. Und heute muss ich pünktlich los, ich hol meinen Sohn von der Kita ab. Aber wie wäre es mit Mehmet? Der hat Spätschicht, der fängt um zwei an. Und er hat die Kühlgeräte letzten Monat auch schon entladen."
             },
             {
               "s": "Herr Wolf",
               "g": "m",
-              "t": "Stimmt, gute Idee. Dann nehme ich Mehmet und einen von den Aushilfen. Kannst du Mehmet vorher noch kurz zeigen, wo die Ware hinkommt? Die neuen Lagerplätze sind ja noch nicht im System."
+              "t": "Stimmt, gute Idee. Dann nehme ich Mehmet und einen von den Aushilfen. Das Problem sind nur die Lagerplätze. Die neuen Plätze sind ja noch nicht im System."
             },
             {
               "s": "Nadine",
               "g": "f",
-              "t": "Klar, mach ich. Ich schreib ihm die Plätze auf und leg den Zettel ins Fach an der Rampe. Und in der Mittagspause sag ich ihm Bescheid."
+              "t": "Das ist kein Problem. Ich schreib ihm vor der Schulung auf, wo was hinkommt, und leg den Zettel ins Fach an Rampe drei. Und in der Mittagspause erklär ich's ihm noch mal kurz."
             },
             {
               "s": "Herr Wolf",
               "g": "m",
-              "t": "Super, danke dir. Dann viel Spaß bei der Schulung."
+              "t": "Super. Die Spedition ruf ich auch noch mal an. Die sollen sich melden, wenn der Fahrer an der Ausfahrt ist. Dann steht Mehmet schon bereit."
             },
             {
               "s": "Nadine",
               "g": "f",
-              "t": "Na ja, Spaß... Aber danke."
+              "t": "Gut. Und wenn morgen noch was übrig ist, mach ich das in der Frühschicht."
+            },
+            {
+              "s": "Herr Wolf",
+              "g": "m",
+              "t": "Danke dir, Nadine. Dann viel Erfolg bei der Schulung."
+            },
+            {
+              "s": "Nadine",
+              "g": "f",
+              "t": "Na ja, Erfolg ... Hauptsache, ich bekomme die Bescheinigung."
             }
           ],
           "tasks": [
             {
               "nr": 22,
               "type": "rf",
-              "text": "Nadine bleibt heute länger, um den Lkw zu entladen.",
+              "text": "Herr Wolf möchte mit Nadine über eine Beschwerde bei der Spedition sprechen.",
               "answer": false,
-              "explain": "Nadine sagt: Heute leider nicht, sie muss um halb fünf ihren Sohn abholen. Mehmet entlädt den Lkw. Die Aussage ist falsch."
+              "explain": "Es geht nicht um eine Beschwerde. Der Lkw steht im Stau, und Herr Wolf sucht jemanden, der ihn heute noch entlädt. Die Aussage ist falsch."
             },
             {
               "nr": 23,
               "type": "mc",
-              "text": "Was passiert mit Nadines Schulung?",
+              "text": "Nadine ...",
               "options": {
-                "a": "Sie fällt heute aus.",
-                "b": "Sie wird auf Februar verschoben.",
-                "c": "Nadine nimmt wie geplant daran teil."
+                "a": "lässt ihre Schulung heute ausfallen.",
+                "b": "entlädt den Lkw nach der Schulung.",
+                "c": "bereitet die Arbeit für einen Kollegen vor."
               },
               "answer": "c",
-              "explain": "Die Schulung ist Pflicht. Herr Wolf sagt: Dann geht das natürlich vor. Februar ist nur der nächste mögliche Termin."
+              "explain": "Nadine schreibt für Mehmet auf, wo die Ware hinkommt, und erklärt es ihm in der Mittagspause. Die Schulung ist Pflicht, und danach muss sie zur Kita. Deshalb ist c richtig."
             }
           ]
         },
@@ -503,100 +513,105 @@ window.DTB_TESTS.push({
           "title": "Gespräch 2",
           "script": [
             {
-              "s": "Frau Schulte",
+              "s": "Herr Demir",
+              "g": "m",
+              "t": "Logistikzentrum Nord, Kundenbetreuung, Demir, guten Tag."
+            },
+            {
+              "s": "Frau Lambrecht",
               "g": "f",
-              "t": "Personalabteilung, Schulte, guten Tag."
+              "t": "Guten Tag, Herr Demir, hier ist Kerstin Lambrecht vom Spielwarenhandel Lindholm. Sie lagern ja schon seit zwei Jahren unsere Ware."
             },
             {
               "s": "Herr Demir",
               "g": "m",
-              "t": "Guten Tag, Frau Schulte, hier ist Emre Demir aus dem Wareneingang. Ich hätte eine Frage zu einem Zwischenzeugnis."
+              "t": "Ja, natürlich, Frau Lambrecht. Was kann ich für Sie tun?"
             },
             {
-              "s": "Frau Schulte",
+              "s": "Frau Lambrecht",
               "g": "f",
-              "t": "Ja, gern. Worum geht es denn?"
+              "t": "Also, wir haben ein Problem. Na ja, eigentlich ein gutes Problem. Unser Lieferant schickt die Ware für das Weihnachtsgeschäft dieses Jahr früher. Zwei Container kommen schon Mitte November in Hamburg an. Und dafür brauchen wir Platz."
             },
             {
               "s": "Herr Demir",
               "g": "m",
-              "t": "Also, mein Abteilungsleiter, Herr Krüger, wechselt ja Ende des Monats an den Standort in Dortmund. Er kennt meine Arbeit seit acht Jahren. Ich hätte gern ein Zwischenzeugnis, solange er noch hier ist. Der neue Chef kennt mich ja gar nicht."
+              "t": "Verstehe. Wie viel Platz brauchen Sie denn ungefähr?"
             },
             {
-              "s": "Frau Schulte",
+              "s": "Frau Lambrecht",
               "g": "f",
-              "t": "Das verstehe ich gut, das ist ein ganz typischer Grund. Wenn der Vorgesetzte wechselt, bekommen Sie selbstverständlich ein Zwischenzeugnis."
+              "t": "Ungefähr hundertzwanzig Paletten. Und nur für sechs Wochen, bis Ende Dezember. Danach ist ja alles verkauft, hoffentlich."
             },
             {
               "s": "Herr Demir",
               "g": "m",
-              "t": "Ach, gut. Ich hatte ein bisschen Sorge, dass man denkt, ich will kündigen."
+              "t": "Moment, ich schaue mal ... Also, ehrlich gesagt ist es hier in Celle vor Weihnachten sehr eng. Hundertzwanzig Stellplätze bekomme ich in unserer Halle nicht frei, auch nicht für ein paar Wochen."
             },
             {
-              "s": "Frau Schulte",
+              "s": "Frau Lambrecht",
               "g": "f",
-              "t": "Nein, nein, keine Sorge. Das denkt hier niemand. Das machen viele Kollegen."
+              "t": "Oh. Das ist schlecht."
             },
             {
               "s": "Herr Demir",
               "g": "m",
-              "t": "Und wie läuft das ab? Muss ich ein Formular ausfüllen?"
+              "t": "Warten Sie, es gibt noch eine andere Möglichkeit. Wir haben seit dem Sommer ein zweites Lager in Peine, das ist nur dreißig Kilometer weg. Da ist noch genug Platz. Und ein Lkw fährt jeden Tag zwischen den beiden Lagern hin und her."
             },
             {
-              "s": "Frau Schulte",
+              "s": "Frau Lambrecht",
               "g": "f",
-              "t": "Es gibt zwar ein Formular im Intranet, aber das brauchen Sie nicht. Schicken Sie mir einfach eine kurze E-Mail und schreiben Sie den Grund hinein, also den Wechsel von Herrn Krüger. Dann bitte ich ihn um eine Beurteilung, und wir formulieren daraus das Zeugnis."
+              "t": "Und wie läuft das dann mit den Bestellungen? Unsere Kunden wollen ihre Ware ja schnell haben."
             },
             {
               "s": "Herr Demir",
               "g": "m",
-              "t": "Soll ich vorher selbst mit Herrn Krüger sprechen?"
+              "t": "Die Artikel, die Sie oft brauchen, holen wir jeden Morgen nach Celle. Dann geht alles wie immer am selben Tag raus. Für die Fahrt berechnen wir einen kleinen Betrag pro Palette. Dafür ist der Stellplatz in Peine etwas günstiger."
             },
             {
-              "s": "Frau Schulte",
+              "s": "Frau Lambrecht",
               "g": "f",
-              "t": "Das ist nicht nötig, das übernehme ich. Er bekommt von mir einen Bewertungsbogen."
+              "t": "Das klingt gut. Und die Container? Müssen Sie die im Hafen abholen?"
             },
             {
               "s": "Herr Demir",
               "g": "m",
-              "t": "Und wie lange dauert das ungefähr?"
+              "t": "Nein, das macht wie immer die Spedition von Ihrem Lieferanten. Wir sagen ihr nur die neue Adresse."
             },
             {
-              "s": "Frau Schulte",
+              "s": "Frau Lambrecht",
               "g": "f",
-              "t": "Normalerweise etwa drei Wochen. Aber wenn Ihre Mail heute noch kommt, sorge ich dafür, dass Herr Krüger die Beurteilung schreibt, bevor er geht."
+              "t": "Prima. Schicken Sie mir ein Angebot?"
             },
             {
               "s": "Herr Demir",
               "g": "m",
-              "t": "Prima, dann schreibe ich gleich nach der Schicht. Vielen Dank, Frau Schulte."
+              "t": "Mach ich heute noch. Bitte geben Sie mir bis Freitag Bescheid, dann reserviere ich die Plätze."
             },
             {
-              "s": "Frau Schulte",
+              "s": "Frau Lambrecht",
               "g": "f",
-              "t": "Gern, Herr Demir. Auf Wiederhören."
+              "t": "Gern. Vielen Dank, Herr Demir."
             }
           ],
           "tasks": [
             {
               "nr": 24,
               "type": "rf",
-              "text": "Herr Demir möchte ein Zwischenzeugnis, weil sein Vorgesetzter den Standort wechselt.",
+              "text": "Frau Lambrecht ruft an, weil sie für kurze Zeit mehr Lagerfläche braucht.",
               "answer": true,
-              "explain": "Herr Demir sagt: Mein Abteilungsleiter wechselt Ende des Monats nach Dortmund, ich hätte gern ein Zwischenzeugnis, solange er noch hier ist. Die Aussage ist richtig."
+              "explain": "Frau Lambrecht braucht für sechs Wochen Platz für ungefähr hundertzwanzig Paletten, weil die Ware für Weihnachten früher kommt. Die Aussage ist richtig."
             },
             {
               "nr": 25,
               "type": "mc",
-              "text": "Was soll Herr Demir jetzt tun?",
+              "text": "Herr Demir ...",
               "options": {
-                "a": "Selbst mit seinem Abteilungsleiter über die Beurteilung sprechen.",
-                "b": "Eine kurze E-Mail mit dem Grund an Frau Schulte schicken.",
-                "c": "Ein Formular im Intranet ausfüllen."
+                "a": "kann in der Halle in Celle hundertzwanzig Stellplätze frei machen.",
+                "b": "schlägt vor, die Ware an einem anderen Standort unterzubringen.",
+                "c": "holt die Container selbst im Hafen ab."
               },
               "answer": "b",
-              "explain": "Frau Schulte sagt: Das Formular brauchen Sie nicht, schicken Sie mir einfach eine kurze E-Mail mit dem Grund. Mit Herrn Krüger spricht sie selbst."
+              "explain": "Herr Demir bietet das zweite Lager in Peine an. In Celle ist kein Platz, und die Container holt die Spedition des Lieferanten. Deshalb ist b richtig."
             }
           ]
         },
@@ -606,78 +621,88 @@ window.DTB_TESTS.push({
             {
               "s": "Lisa",
               "g": "f",
-              "t": "Tom, hast du die Info von der Betriebsärztin gelesen? Wegen der Grippeimpfung?"
+              "t": "Tom, hast du kurz Zeit? Ich muss mit dir über gestern Nachmittag sprechen."
             },
             {
               "s": "Tom",
               "g": "m",
-              "t": "Nee, was für eine Info? Ich war die ganze letzte Woche im Urlaub."
+              "t": "Gestern? Was war denn gestern?"
             },
             {
               "s": "Lisa",
               "g": "f",
-              "t": "Ach so. Also, die Betriebsärztin, Frau Doktor Seidel, kommt nächste Woche zu uns ins Haus und impft alle, die wollen. Am Mittwoch und am Donnerstag, jeweils von acht bis zwölf."
+              "t": "Du bist mit dem Stapler durch Gang vier gefahren, und da war gerade Jasmin mit dem Hubwagen unterwegs. Das war ziemlich knapp. Sie hat sich richtig erschrocken."
             },
             {
               "s": "Tom",
               "g": "m",
-              "t": "Und wo? Muss ich da in ihre Praxis in die Stadt fahren?"
+              "t": "Ach, das meinst du. Ja, ich hab sie zu spät gesehen. Aber es ist ja nichts passiert."
             },
             {
               "s": "Lisa",
               "g": "f",
-              "t": "Nein, das ist ja das Gute. Sie kommt in den Sanitätsraum im Verwaltungsgebäude, im Erdgeschoss neben der Pforte."
+              "t": "Zum Glück. Aber genau deshalb spreche ich dich an. Gang vier ist für Stapler gesperrt, das weißt du doch. Das steht seit Jahren so in der Betriebsanweisung, und am Eingang hängt auch ein Schild."
             },
             {
               "s": "Tom",
               "g": "m",
-              "t": "Ah, praktisch. Eigentlich wollte ich morgen meine Hausärztin anrufen und einen Termin machen. Das kann ich mir dann ja sparen. Kostet das was?"
+              "t": "Ja, schon. Aber alle fahren da durch, weil der Weg zur Rampe dann viel kürzer ist. Das macht doch jeder so."
             },
             {
               "s": "Lisa",
               "g": "f",
-              "t": "Nein, die Firma bezahlt alles. Du musst nur deinen Impfpass mitbringen. Und man muss sich vorher in eine Liste eintragen, damit es keine langen Wartezeiten gibt. Die Liste liegt an der Pforte, und ich glaube, es sind nicht mehr viele Plätze frei."
+              "t": "Kann sein. Trotzdem gilt die Regel. Und auf den gelben Wegen haben die Fußgänger immer Vorrang, auch das ist nichts Neues. Ich will dir keinen Ärger machen. Aber wenn wirklich mal was passiert, hast du ein Problem."
             },
             {
               "s": "Tom",
               "g": "m",
-              "t": "Und wie ist das mit der Arbeitszeit? Muss ich dafür Pause machen oder vorher den Schichtleiter um Erlaubnis fragen?"
+              "t": "Okay, okay, ich hab's verstanden. Ab jetzt fahr ich außen rum. Muss ich jetzt irgendwas unterschreiben?"
             },
             {
               "s": "Lisa",
               "g": "f",
-              "t": "Nein, das zählt als Arbeitszeit, und fragen musst du auch niemanden. Das dauert ja nur zehn Minuten oder so."
+              "t": "Nein. Ich trage das Gespräch nur in unser Sicherheitsbuch ein, das machen wir bei jedem Beinahe-Unfall. Aber ich möchte, dass du das Thema in der Teambesprechung am Freitag kurz ansprichst. Du kannst ja erzählen, was passiert ist. Dann denken die anderen auch wieder dran."
             },
             {
               "s": "Tom",
               "g": "m",
-              "t": "Okay. Dann geh ich gleich nach der Pause zur Pforte und trag mich ein. Am liebsten am Donnerstag, da hab ich Frühschicht."
+              "t": "Ich soll das vor allen erzählen? Na ja, das ist mir ein bisschen peinlich."
             },
             {
               "s": "Lisa",
               "g": "f",
-              "t": "Mach das. Ich hab mich für Mittwoch eingetragen."
+              "t": "Du musst nicht lange reden. Zwei, drei Sätze reichen. Ehrlich gesagt bringt das mehr als jeder Aushang."
+            },
+            {
+              "s": "Tom",
+              "g": "m",
+              "t": "Na gut. Dann mach ich das am Freitag."
+            },
+            {
+              "s": "Lisa",
+              "g": "f",
+              "t": "Danke, Tom. Und sag Jasmin vielleicht auch noch kurz was."
             }
           ],
           "tasks": [
             {
               "nr": 26,
               "type": "rf",
-              "text": "Die Impfung findet in der Praxis der Betriebsärztin in der Stadt statt.",
+              "text": "Lisa informiert Tom über neue Sicherheitsregeln in der Lagerhalle.",
               "answer": false,
-              "explain": "Lisa sagt: Die Betriebsärztin kommt in den Sanitätsraum im Verwaltungsgebäude. Die Aussage ist falsch."
+              "explain": "Die Regeln sind nicht neu. Lisa sagt: Das steht seit Jahren so in der Betriebsanweisung. Sie erinnert Tom daran, weil fast ein Unfall passiert ist. Die Aussage ist falsch."
             },
             {
               "nr": 27,
               "type": "mc",
-              "text": "Was macht Tom nach dem Gespräch?",
+              "text": "Tom ...",
               "options": {
-                "a": "Er trägt sich in die Liste an der Pforte ein.",
-                "b": "Er fragt den Schichtleiter um Erlaubnis.",
-                "c": "Er ruft seine Hausärztin an."
+                "a": "soll den anderen im Team von seinem Erlebnis berichten.",
+                "b": "muss eine Erklärung zu dem Vorfall unterschreiben.",
+                "c": "soll einen neuen Aushang für Gang vier machen."
               },
               "answer": "a",
-              "explain": "Tom sagt: Dann geh ich gleich nach der Pause zur Pforte und trag mich ein. Den Anruf bei der Hausärztin kann er sich sparen, und fragen muss er niemanden."
+              "explain": "Lisa möchte, dass Tom in der Teambesprechung erzählt, was passiert ist. Unterschreiben muss er nichts, und Lisa sagt, ein Aushang bringt weniger. Deshalb ist a richtig."
             }
           ]
         }
@@ -688,27 +713,27 @@ window.DTB_TESTS.push({
       "statements": [
         {
           "key": "a",
-          "text": "Die Person hat nach der Nachtschicht schlecht geschlafen und sich Hilfe geholt."
+          "text": "Wenn der Körper unter dem Schichtdienst leidet, sollte man früh fachlichen Rat holen."
         },
         {
           "key": "b",
-          "text": "Die Person hat wegen der Schichtarbeit ihre Stelle gekündigt."
+          "text": "Nachtschichten sollten nur Beschäftigte ohne Kinder übernehmen."
         },
         {
           "key": "c",
-          "text": "Die Person arbeitet nur noch in der Frühschicht, seit sie Kinder hat."
+          "text": "Die Beschäftigten sollten ihre Schichtpläne selbst gemeinsam erstellen."
         },
         {
           "key": "d",
-          "text": "Die Person verdient durch Zuschläge mehr, aber das Geld ist ihr auf Dauer nicht so wichtig."
+          "text": "Für manche gibt es Dinge, die wichtiger sind als ein höheres Einkommen."
         },
         {
           "key": "e",
-          "text": "Die Person tauscht gern Schichten, weil sie so mehrere freie Tage am Stück hat."
+          "text": "Unregelmäßige Arbeitszeiten können im Alltag auch Vorteile haben."
         },
         {
           "key": "f",
-          "text": "Die Person findet es gut, dass die Schichtpläne jetzt früher feststehen."
+          "text": "Man sollte frühzeitig erfahren, wann man arbeiten muss."
         }
       ],
       "dialogues": [
@@ -716,34 +741,44 @@ window.DTB_TESTS.push({
           "nr": 28,
           "script": [
             {
-              "s": "Kollegin",
+              "s": "Claudia",
               "g": "f",
-              "t": "Sag mal, Ömer, du hast schon wieder mit jemandem die Schicht getauscht, oder? Ich hab's im Plan gesehen."
+              "t": "Ömer, stimmt es, dass du schon wieder mit Lukas getauscht hast?"
             },
             {
               "s": "Ömer",
               "g": "m",
-              "t": "Ja, genau, mit Paula. Ich übernehme am Freitag ihre Spätschicht, und sie macht dafür meine Frühschicht am Montag."
+              "t": "Ja, ich mach seine Frühschichten am Montag und Dienstag, und er nimmt dafür meine Spätschichten nächste Woche."
             },
             {
-              "s": "Kollegin",
+              "s": "Claudia",
               "g": "f",
-              "t": "Machst du das nicht ziemlich oft?"
+              "t": "Also, mir wäre das zu chaotisch. Ich will wissen, wann ich arbeite, und fertig. Dieses ständige Tauschen bringt doch nur Unruhe."
             },
             {
               "s": "Ömer",
               "g": "m",
-              "t": "Schon, ja. Aber für mich lohnt sich das. So hab ich von Samstag bis Dienstag frei, vier Tage am Stück. Da kann ich endlich mal wieder zu meinen Eltern nach Bremen fahren. Für zwei Tage lohnt sich die lange Fahrt gar nicht."
+              "t": "Für mich ist das genau richtig. Wenn ich geschickt tausche, hab ich am Ende fünf Tage am Stück frei. Im Oktober bin ich so zu meinen Eltern nach Izmir geflogen, ohne einen einzigen Urlaubstag."
             },
             {
-              "s": "Kollegin",
+              "s": "Claudia",
               "g": "f",
-              "t": "Und der Schichtleiter? Hat der nichts dagegen?"
+              "t": "Hm. Und dein Körper? Der weiß doch irgendwann nicht mehr, wann er schlafen soll."
             },
             {
               "s": "Ömer",
               "g": "m",
-              "t": "Nein, solange wir den Tausch zwei Tage vorher im System eintragen, ist das kein Problem. Das ist eigentlich das Beste an der Schichtarbeit hier, finde ich."
+              "t": "Na ja, ein, zwei Tage sind anstrengend, das stimmt. Aber dafür kann ich Sachen machen, die mit normalen Arbeitszeiten gar nicht gehen. Vormittags zum Amt, ohne lange Schlange. Unter der Woche ins Schwimmbad, wenn es leer ist."
+            },
+            {
+              "s": "Claudia",
+              "g": "f",
+              "t": "Trotzdem. Ich bleib lieber bei meinem festen Rhythmus."
+            },
+            {
+              "s": "Ömer",
+              "g": "m",
+              "t": "Jeder, wie er mag. Für mich ist es ein Gewinn."
             }
           ]
         },
@@ -751,34 +786,44 @@ window.DTB_TESTS.push({
           "nr": 29,
           "script": [
             {
-              "s": "Kollege",
+              "s": "Sven",
               "g": "m",
-              "t": "Katja, du siehst heute viel fitter aus als letzten Monat."
+              "t": "Katja, du warst doch letzte Woche beim Betriebsarzt, oder? Alles in Ordnung?"
             },
             {
               "s": "Katja",
               "g": "f",
-              "t": "Ja, das stimmt. Mir ging's echt nicht gut. Nach den Nachtschichten konnte ich tagsüber kaum schlafen. Höchstens vier Stunden, dann war ich wach. Draußen der Verkehr, die Nachbarn, na ja."
+              "t": "Ja, jetzt schon. Ich konnte nach den Nachtschichten einfach nicht mehr schlafen. Drei, vier Stunden, dann war ich wach. Das ging zwei Monate so."
             },
             {
-              "s": "Kollege",
+              "s": "Sven",
               "g": "m",
-              "t": "Kenn ich. Und was hast du gemacht?"
+              "t": "Und deswegen gehst du gleich zum Arzt? Das kennt doch jeder. Ich trink dann eben einen Kaffee mehr."
             },
             {
               "s": "Katja",
               "g": "f",
-              "t": "Ich war bei der Betriebsärztin. Die hat sich richtig Zeit genommen. Sie hat mir geraten, das Schlafzimmer ganz dunkel zu machen, mit einem Rollo, und das Handy vor dem Schlafen wegzulegen. Und nach der Schicht keinen Kaffee mehr."
+              "t": "Das hab ich am Anfang auch gedacht. Aber ich war so müde, dass ich am Stapler Fehler gemacht habe. Das war mir zu gefährlich."
             },
             {
-              "s": "Kollege",
+              "s": "Sven",
               "g": "m",
-              "t": "Und? Hilft das?"
+              "t": "Und was hat er gesagt?"
             },
             {
               "s": "Katja",
               "g": "f",
-              "t": "Erstaunlich gut. Ich schlafe jetzt meistens sechs Stunden am Stück. Ich hatte schon überlegt, in eine andere Abteilung zu wechseln, aber so geht's."
+              "t": "Ganz viel Praktisches. Das Schlafzimmer richtig dunkel machen, nach der Schicht nicht mehr aufs Handy schauen, nicht mit leerem Magen ins Bett. Und er hat mit Herrn Wendt gesprochen, dass ich nicht mehr als drei Nächte hintereinander arbeite."
+            },
+            {
+              "s": "Sven",
+              "g": "m",
+              "t": "Hm. Also, ich komm noch gut klar."
+            },
+            {
+              "s": "Katja",
+              "g": "f",
+              "t": "Kann sein. Aber warte nicht zu lange, wenn es bei dir anders wird. Ich hätte schon viel früher hingehen sollen."
             }
           ]
         },
@@ -786,34 +831,39 @@ window.DTB_TESTS.push({
           "nr": 30,
           "script": [
             {
-              "s": "Kollegin",
+              "s": "Birgit",
               "g": "f",
-              "t": "Markus, stimmt das, du willst aus der Nachtschicht raus?"
+              "t": "Markus, ich hab gehört, du willst aus der Nachtschicht raus? Ernsthaft? Da verdienst du doch richtig gut."
             },
             {
               "s": "Markus",
               "g": "m",
-              "t": "Ja, ab Januar hoffentlich. Ich hab den Antrag schon abgegeben."
+              "t": "Ja, mit den Zuschlägen sind das fast vierhundert Euro mehr im Monat. Das ist viel, klar."
             },
             {
-              "s": "Kollegin",
+              "s": "Birgit",
               "g": "f",
-              "t": "Aber du verdienst doch in der Nacht viel mehr, oder?"
+              "t": "Eben. Ich würde das nie aufgeben. Wir sparen gerade für eine Wohnung, da zählt jeder Euro."
             },
             {
               "s": "Markus",
               "g": "m",
-              "t": "Klar, mit den Zuschlägen sind das im Monat fast 400 Euro mehr. Das war am Anfang auch der Grund, warum ich das gemacht hab. Aber ehrlich gesagt: Ich seh meine Familie kaum noch. Wenn die Kinder aus der Schule kommen, schlafe ich. Auf Dauer ist mir das Geld einfach nicht so wichtig."
+              "t": "Am Anfang war das bei mir genauso. Aber jetzt sehe ich meine Tochter fast nur noch am Wochenende. Wenn sie aus der Schule kommt, schlafe ich. Und wenn ich aufstehe, macht sie schon mit meiner Frau Hausaufgaben."
             },
             {
-              "s": "Kollegin",
+              "s": "Birgit",
               "g": "f",
-              "t": "Und wenn es mit dem Wechsel nicht klappt? Kündigst du dann?"
+              "t": "Aber das wird doch wieder besser, wenn sie älter ist."
             },
             {
               "s": "Markus",
               "g": "m",
-              "t": "Nein, so weit würde ich nicht gehen. Ich arbeite gern hier. Dann warte ich eben noch ein bisschen."
+              "t": "Dann ist es zu spät. Diese Jahre kommen nicht zurück. Ich hab mit meiner Frau gerechnet: Es wird knapper, aber es geht. Ab Januar bin ich in der Frühschicht."
+            },
+            {
+              "s": "Birgit",
+              "g": "f",
+              "t": "Na ja, ich weiß nicht. Für mich wäre das nichts."
             }
           ]
         },
@@ -821,34 +871,39 @@ window.DTB_TESTS.push({
           "nr": 31,
           "script": [
             {
-              "s": "Kollege",
+              "s": "Dieter",
               "g": "m",
-              "t": "Frau Roth, Sie arbeiten ja schon lange hier im Schichtdienst. Was hat sich denn verändert, seit wir die neue Lagerleitung haben?"
+              "t": "Frau Roth, haben Sie schon den neuen Schichtplan gesehen? Der hängt jetzt schon bis Ende Februar."
             },
             {
               "s": "Frau Roth",
               "g": "f",
-              "t": "Oh, da gibt es einiges. Aber am meisten freut mich der Schichtplan. Früher kam der Plan immer erst am Donnerstag für die nächste Woche. Da konnte man ja gar nichts planen."
+              "t": "Ja, endlich! Seit dem Sommer kommt der Plan sechs Wochen vorher. Früher wussten wir oft erst am Donnerstag, wie die nächste Woche aussieht."
             },
             {
-              "s": "Kollege",
+              "s": "Dieter",
               "g": "m",
-              "t": "Und jetzt?"
+              "t": "Ehrlich gesagt war mir das früher lieber. Da konnte man noch kurzfristig was ändern. Jetzt ist alles so festgelegt."
             },
             {
               "s": "Frau Roth",
               "g": "f",
-              "t": "Jetzt hängt er vier Wochen im Voraus aus. Ich kann endlich Arzttermine machen und die Betreuung für meine Tochter organisieren. Meine Mutter holt sie ab, wenn ich Spätschicht habe, und das muss sie ja auch rechtzeitig wissen."
+              "t": "Aber tauschen kann man doch immer noch. Für mich ist es eine große Erleichterung. Ich kann endlich Arzttermine machen und meinen Sportkurs buchen. Und meine Mutter weiß, wann sie auf die Kinder aufpassen muss."
             },
             {
-              "s": "Kollege",
+              "s": "Dieter",
               "g": "m",
-              "t": "Hätten Sie nicht lieber nur Frühschichten?"
+              "t": "Und wenn dann doch jemand krank wird, ist der schöne Plan sowieso kaputt."
             },
             {
               "s": "Frau Roth",
               "g": "f",
-              "t": "Nein, eigentlich nicht. Der Wechsel ist mir ganz recht. So habe ich auch mal einen Vormittag frei."
+              "t": "Klar, das passiert. Aber das sind Ausnahmen. Früher war das Durcheinander die Regel."
+            },
+            {
+              "s": "Dieter",
+              "g": "m",
+              "t": "Na ja, wir werden sehen, ob das so bleibt."
             }
           ]
         }
@@ -860,140 +915,135 @@ window.DTB_TESTS.push({
         "31": "f"
       },
       "explain": {
-        "28": "Ömer tauscht oft Schichten, weil er so von Samstag bis Dienstag frei hat, vier Tage am Stück.",
-        "29": "Katja konnte nach den Nachtschichten kaum schlafen und war deshalb bei der Betriebsärztin. Ihre Tipps helfen.",
-        "30": "Markus verdient mit Zuschlägen fast 400 Euro mehr, aber auf Dauer ist ihm das Geld nicht so wichtig. Kündigen will er nicht (nicht b).",
-        "31": "Frau Roth freut sich, dass der Schichtplan jetzt vier Wochen im Voraus aushängt. Nur Frühschichten möchte sie nicht (nicht c)."
+        "28": "Ömer findet das Tauschen gut: Er hat mehrere freie Tage am Stück und kann unter der Woche Dinge erledigen, die mit normalen Arbeitszeiten nicht gehen. Claudia sieht das anders.",
+        "29": "Katja konnte nach den Nachtschichten nicht schlafen und ist zum Betriebsarzt gegangen. Sie sagt: Ich hätte schon viel früher hingehen sollen. Sven findet das übertrieben.",
+        "30": "Markus gibt die Zuschläge auf, weil er mehr Zeit mit seiner Tochter haben möchte. Birgit würde das Geld nicht aufgeben.",
+        "31": "Frau Roth findet es eine große Erleichterung, dass der Plan sechs Wochen vorher feststeht. Dieter war die alte Lösung lieber."
       }
     },
     "teil3": {
-      "title": "Pick-by-Voice: Ergebnisse der Testphase und Einführung",
+      "title": "Exoskelette im Warenausgang - Ergebnisse des Tests",
       "slides": [
-        "Was ist Pick-by-Voice?",
-        "Ergebnisse der Testphase in Halle 2",
-        "Zeitplan der Einführung",
-        "Schulung und Datenschutz"
+        "Warum Exoskelette?",
+        "Zwei Modelle im Test",
+        "Exo-Coaches und Tragezeiten",
+        "Entscheidung und nächste Schritte"
       ],
       "script": [
         {
-          "s": "Frau Jansen",
+          "s": "Frau Wessel",
           "g": "f",
-          "t": "Guten Morgen, liebe Kolleginnen und Kollegen. Schön, dass so viele gekommen sind, auch aus der Nachtschicht. Mein Name ist Birte Jansen, ich leite das Projekt Pick-by-Voice. Heute möchte ich Ihnen kurz zeigen, was wir in den letzten drei Monaten getestet haben und wie es jetzt weitergeht."
+          "t": "Guten Morgen, liebe Kolleginnen und Kollegen. Schön, dass so viele gekommen sind, auch aus der Spätschicht. Mein Name ist Anke Wessel, ich bin die Fachkraft für Arbeitssicherheit hier im Logistikzentrum. In den letzten acht Wochen haben wir im Warenausgang Exoskelette getestet. Heute möchte ich Ihnen erzählen, was dabei herausgekommen ist und wie es weitergeht. Wenn Sie Fragen haben, melden Sie sich einfach zwischendurch."
         },
         {
-          "s": "Frau Jansen",
+          "s": "Frau Wessel",
           "g": "f",
-          "t": "Also, zuerst: Was ist Pick-by-Voice überhaupt? Ganz einfach gesagt: Beim Kommissionieren haben Sie keinen Handscanner und keine Papierliste mehr in der Hand. Sie tragen ein Headset, und das System sagt Ihnen, zu welchem Lagerplatz Sie gehen sollen und wie viele Teile Sie nehmen müssen. Sie bestätigen dann mit Ihrer Stimme, zum Beispiel mit einer Prüfzahl, die am Regal steht. So haben Sie beide Hände frei."
+          "t": "Zuerst: Warum machen wir das überhaupt? Im Warenausgang heben Sie jeden Tag sehr viele Kartons, vor allem Getränke. Ein Karton wiegt bis zu fünfundzwanzig Kilo, und pro Schicht kommen schnell sechshundert Hebevorgänge zusammen. Das merkt man im Rücken, besonders nach ein paar Jahren. Im letzten Jahr waren im Warenausgang zwei von zehn Krankheitstagen wegen Rückenschmerzen. Das ist mehr als in jedem anderen Bereich."
         },
         {
-          "s": "Frau Jansen",
+          "s": "Frau Wessel",
           "g": "f",
-          "t": "Jetzt zu unserer Testphase. Wir haben das System von Juli bis September in Halle 2 getestet, mit zwölf Kolleginnen und Kollegen aus allen drei Schichten. Viele hatten am Anfang Sorge, dass das Headset unbequem ist. Aber es wiegt nur etwa 200 Gramm, und nach ein paar Tagen hat es fast niemand mehr gemerkt. Die Rückmeldungen waren insgesamt sehr positiv. Zehn von zwölf Testern möchten nicht mehr zurück zur Papierliste oder zum Scanner."
+          "t": "Was ist ein Exoskelett? Viele denken jetzt an einen Roboteranzug aus dem Kino. Das ist es nicht. Unsere Modelle haben keinen Motor und keinen Akku. Man trägt sie ungefähr wie einen Rucksack. Darin sind Federn. Wenn Sie sich bücken, spannen sich die Federn, und beim Aufrichten helfen sie Ihnen. Stärker werden Sie dadurch nicht. Aber der untere Rücken muss etwa ein Drittel weniger leisten."
         },
         {
-          "s": "Frau Jansen",
+          "s": "Frau Wessel",
           "g": "f",
-          "t": "Und die Ergebnisse? Na ja, ehrlich gesagt hatten wir gehofft, dass alle viel schneller werden. Das war nicht so. Die Kommissionierer waren nur ungefähr fünf Prozent schneller. Aber, und das ist für uns das Entscheidende: Die Fehler sind um die Hälfte zurückgegangen. Weniger falsche Artikel im Paket heißt weniger Reklamationen und weniger Rücksendungen. Und das spart uns am Ende richtig Geld."
+          "t": "Getestet haben wir zwei Modelle, mit zehn Kolleginnen und Kollegen aus allen Schichten. Das erste Modell hat einen breiten Hüftgurt und wiegt etwa drei Kilo. Das zweite ist leichter, eher wie eine Weste. Am Ende fanden sieben von zehn Testpersonen die Weste besser. Das erste Modell war vielen zu warm, besonders im August. Schneller gearbeitet hat übrigens niemand. Aber fast alle haben gesagt, dass der Rücken abends weniger wehtut."
         },
         {
-          "s": "Mitarbeiter",
+          "s": "Frau Wessel",
+          "g": "f",
+          "t": "Ein Problem gab es: Mit dem Exoskelett kann man nicht gut auf den Stapler steigen. Deshalb gilt: Vor dem Staplerfahren wird es ausgezogen. Das dauert zum Glück nur etwa zwanzig Sekunden."
+        },
+        {
+          "s": "Herr Kowalski (Warenausgang)",
           "g": "m",
-          "t": "Entschuldigung, darf ich kurz was fragen? Bei uns in der Halle arbeiten viele Kollegen, die nicht so gut Deutsch sprechen. Versteht das System die überhaupt?"
+          "t": "Kowalski, Warenausgang. Ich war beim Test nicht dabei. Muss ich so ein Ding dann jeden Tag tragen?"
         },
         {
-          "s": "Frau Jansen",
+          "s": "Frau Wessel",
           "g": "f",
-          "t": "Ja, sehr gute Frage, die kam in der Testphase auch. Das System kann man auf verschiedene Sprachen einstellen, im Moment sind es elf, zum Beispiel Polnisch, Rumänisch, Türkisch und Arabisch. Jede Person arbeitet also in ihrer eigenen Sprache. Am Anfang spricht jeder einmal etwa fünfzehn Minuten lang ein paar Wörter ein, damit das System die Stimme kennenlernt. Einen Deutschkurs braucht dafür also niemand."
+          "t": "Nein, Herr Kowalski, niemand muss. Das Tragen ist freiwillig, das entscheidet jede Person selbst. Ich empfehle es aber allen, die schon mal Probleme mit dem Rücken hatten. Probieren Sie es einfach eine Woche aus. Wenn es Ihnen nicht gefällt, geben Sie es zurück."
         },
         {
-          "s": "Mitarbeiter",
+          "s": "Frau Wessel",
+          "g": "f",
+          "t": "Wichtig ist, dass das Exoskelett gut sitzt. Deshalb gibt es die sogenannten Exo-Coaches. Das sind Kolleginnen und Kollegen, die vom Hersteller geschult wurden. Sie stellen die Weste für jede Person einzeln ein, also passend zur Größe und zum Körper. Wir möchten zwei Coaches pro Schicht haben, also sechs. Ausgebildet sind bis jetzt erst drei. Wer Interesse hat, kann sich bei mir melden."
+        },
+        {
+          "s": "Frau Wessel",
+          "g": "f",
+          "t": "Am Anfang tragen Sie die Weste höchstens vier Stunden am Tag. Der Körper muss sich erst daran gewöhnen. Nach zwei Wochen können Sie sie die ganze Schicht tragen, wenn Sie möchten. Jede Person bekommt außerdem eigene Polster, die man waschen kann. Die Weste selbst teilen sich zwei oder drei Leute aus verschiedenen Schichten."
+        },
+        {
+          "s": "Herr Nikolić (Betriebsrat)",
           "g": "m",
-          "t": "Ah, okay. Und die Handscanner, fallen die dann ganz weg?"
+          "t": "Nikolić vom Betriebsrat. Ich habe eine Sorge. Wenn die Leute jetzt Exoskelette haben, erwartet die Firma dann, dass sie mehr Kartons schaffen oder schwerere Sachen heben?"
         },
         {
-          "s": "Frau Jansen",
+          "s": "Frau Wessel",
           "g": "f",
-          "t": "Nein, im Wareneingang bleiben die Handscanner. Pick-by-Voice ist nur für die Kommissionierung."
+          "t": "Gut, dass Sie das fragen, Herr Nikolić. Die Antwort ist klar: Nein. Die Vorgaben für das Heben und die Ziele pro Schicht bleiben genau so, wie sie sind. Das Exoskelett soll den Rücken schützen, nicht die Leistung erhöhen. Das schreiben wir auch so in die Vereinbarung mit dem Betriebsrat. Die Gespräche dazu laufen gerade."
         },
         {
-          "s": "Frau Jansen",
+          "s": "Frau Wessel",
           "g": "f",
-          "t": "Damit komme ich zum Zeitplan. In Halle 2 arbeiten wir ja schon mit dem System, da bleibt es einfach so. In Halle 1 starten wir im Januar. In Halle 3 dauert es etwas länger, nämlich bis nach Ostern. Der Grund ist, dass dort im März die Regale umgebaut werden. Die neuen Lagerplätze müssen ja erst im System angelegt werden, und es macht keinen Sinn, das zweimal zu machen."
+          "t": "Damit komme ich zur Entscheidung. Die Geschäftsführung hat beschlossen, für den Warenausgang fünfzehn Westen zu kaufen, also das leichtere Modell. Die kommen im Februar. Für den Wareneingang ist noch nichts entschieden. Dort sind die Kartons kleiner, aber man arbeitet mehr über Kopf. Wir testen dort im Frühjahr zuerst noch einmal, und erst danach entscheiden wir."
         },
         {
-          "s": "Frau Jansen",
+          "s": "Frau Wessel",
           "g": "f",
-          "t": "Zum Schluss noch zur Schulung. Jede Kollegin und jeder Kollege bekommt eine Schulung von zwei Stunden, direkt am Arbeitsplatz und während der Arbeitszeit. Außerdem ist in den ersten zwei Schichten jemand aus dem Projektteam dabei. Und ganz wichtig: Wenn jemand in der Schulung merkt, dass er mit dem Headset nicht gut zurechtkommt, sagen Sie es bitte. Wir finden dann gemeinsam eine Lösung. Ihr Ansprechpartner ist Herr Lindner aus der IT, Durchwahl zwei eins vier."
-        },
-        {
-          "s": "Mitarbeiterin",
-          "g": "f",
-          "t": "Ich hätte noch eine Frage. Das System weiß ja genau, wie schnell ich arbeite. Kann die Schichtleitung dann sehen, wer langsamer ist als die anderen?"
-        },
-        {
-          "s": "Frau Jansen",
-          "g": "f",
-          "t": "Das ist eine Frage, die viele beschäftigt, und ich verstehe das gut. Nein, das ist ausgeschlossen. Wir haben mit dem Betriebsrat eine Betriebsvereinbarung abgeschlossen. Darin steht, dass die Daten nur für das ganze Team ausgewertet werden, also zum Beispiel: Wie viele Aufträge hat die Frühschicht geschafft? Einzelne Personen werden nicht kontrolliert. Der Betriebsrat hat der Vereinbarung schon im Oktober zugestimmt."
-        },
-        {
-          "s": "Mitarbeiterin",
-          "g": "f",
-          "t": "Gut, das beruhigt mich."
-        },
-        {
-          "s": "Frau Jansen",
-          "g": "f",
-          "t": "Gibt es noch Fragen? Nein? Dann danke ich Ihnen für Ihre Aufmerksamkeit. Die Folien finden Sie ab morgen im Intranet."
+          "t": "Gut, das war's von meiner Seite. Zwei Westen liegen hier vorne auf dem Tisch. Probieren Sie sie gern nach der Präsentation an. Und die Folien finden Sie ab morgen im Intranet. Vielen Dank fürs Zuhören!"
         }
       ],
       "tasks": [
         {
           "nr": 32,
           "type": "mc",
-          "text": "Was war das wichtigste Ergebnis der Testphase?",
+          "text": "Die getesteten Exoskelette ...",
           "options": {
-            "a": "Die Headsets waren zu schwer.",
-            "b": "Die Kommissionierer waren deutlich schneller.",
-            "c": "Es gab nur noch halb so viele Fehler."
+            "a": "haben einen kleinen Motor, der beim Heben hilft.",
+            "b": "haben das Arbeitstempo im Warenausgang erhöht.",
+            "c": "verringern die Belastung beim Bücken."
           },
           "answer": "c",
-          "explain": "Frau Jansen sagt: Das Entscheidende ist, die Fehler sind um die Hälfte zurückgegangen. Schneller waren die Kollegen nur um etwa fünf Prozent, und das Headset wiegt nur 200 Gramm."
+          "explain": "Frau Wessel sagt: Beim Aufrichten helfen die Federn, und der untere Rücken muss etwa ein Drittel weniger leisten. Einen Motor gibt es nicht, und schneller gearbeitet hat niemand."
         },
         {
           "nr": 33,
           "type": "mc",
-          "text": "Was sagt Frau Jansen über Mitarbeitende mit anderen Muttersprachen?",
+          "text": "Beim Test ...",
           "options": {
-            "a": "Sie müssen vorher einen Deutschkurs machen.",
-            "b": "Sie können das System in ihrer Sprache nutzen.",
-            "c": "Sie arbeiten weiter mit dem Handscanner."
+            "a": "waren alle mit dem Modell mit Hüftgurt zufrieden.",
+            "b": "hat die Mehrheit das leichtere Modell vorgezogen.",
+            "c": "wurde das Exoskelett auch beim Staplerfahren getragen."
           },
           "answer": "b",
-          "explain": "Frau Jansen sagt: Jede Person arbeitet in ihrer eigenen Sprache, einen Deutschkurs braucht niemand. Handscanner gibt es nur noch im Wareneingang."
+          "explain": "Sieben von zehn Testpersonen fanden die Weste besser. Das Modell mit Hüftgurt war vielen zu warm, und vor dem Staplerfahren zieht man das Exoskelett aus."
         },
         {
           "nr": 34,
           "type": "mc",
-          "text": "Halle 3 bekommt das System erst nach Ostern, weil",
+          "text": "Die Exo-Coaches ...",
           "options": {
-            "a": "die Testphase dort nicht erfolgreich war.",
-            "b": "dort die meisten neuen Kollegen arbeiten.",
-            "c": "dort vorher die Regale umgebaut werden."
+            "a": "gibt es schon in jeder Schicht in ausreichender Zahl.",
+            "b": "entscheiden, wer ein Exoskelett tragen muss.",
+            "c": "stellen die Ausrüstung individuell ein."
           },
           "answer": "c",
-          "explain": "Frau Jansen sagt: In Halle 3 werden im März die Regale umgebaut. Getestet wurde in Halle 2."
+          "explain": "Die Coaches stellen die Weste für jede Person einzeln ein. Man braucht sechs, ausgebildet sind erst drei. Ob man eine Weste trägt, entscheidet jede Person selbst."
         },
         {
           "nr": 35,
           "type": "mc",
-          "text": "Was antwortet Frau Jansen auf die Frage nach der Leistungskontrolle?",
+          "text": "Für den Wareneingang ...",
           "options": {
-            "a": "Die Schichtleitung kann die Daten jeder Person sehen.",
-            "b": "Die Daten werden nur für das ganze Team ausgewertet.",
-            "c": "Der Betriebsrat muss der Regelung noch zustimmen."
+            "a": "sind bereits fünfzehn Westen bestellt.",
+            "b": "steht noch nicht fest, ob Exoskelette genutzt werden.",
+            "c": "werden die Westen ab Februar Pflicht."
           },
           "answer": "b",
-          "explain": "Frau Jansen sagt: Die Daten werden nur für das ganze Team ausgewertet, einzelne Personen werden nicht kontrolliert. Der Betriebsrat hat schon im Oktober zugestimmt."
+          "explain": "Für den Wareneingang ist noch nichts entschieden, dort wird im Frühjahr erst noch getestet. Die fünfzehn Westen sind für den Warenausgang."
         }
       ]
     },
@@ -1003,160 +1053,160 @@ window.DTB_TESTS.push({
           "nr": 36,
           "script": [
             {
-              "s": "Herr Ludwig",
+              "s": "Herr Jankowski",
               "g": "m",
-              "t": "Ja, guten Tag, hier ist Ludwig von der Spedition Nordkurs. Es geht um die Lieferung für morgen, die zwanzig Paletten Getränke für Ihr Lager."
+              "t": "Guten Tag, Jankowski hier, von der Zollagentur Hansa. Es geht um Ihre Sendung mit Ersatzteilen aus Taiwan, die zwei Paletten. Die liegt seit gestern beim Zoll in Hamburg fest."
             },
             {
-              "s": "Herr Ludwig",
+              "s": "Herr Jankowski",
               "g": "m",
-              "t": "Eigentlich war der Termin ja um neun Uhr. Unser Fahrer hat aber heute Abend schon in der Nähe abgeladen und übernachtet bei Ihnen um die Ecke. Er könnte also schon um halb sieben an der Rampe sein."
+              "t": "Es fehlt die Handelsrechnung, ohne die gibt der Zoll nichts frei. Bitte schicken Sie mir die Rechnung bis heute um drei per Mail. Dann kann ich sie morgen früh einreichen, und die Ware ist übermorgen bei Ihnen."
             },
             {
-              "s": "Herr Ludwig",
+              "s": "Herr Jankowski",
               "g": "m",
-              "t": "Wäre das möglich? Wenn das nicht geht, kommt er natürlich wie besprochen um neun. Rufen Sie mich bitte kurz zurück. Danke!"
+              "t": "An den Zoll selbst müssen Sie nichts schicken, das mache ich. Danke!"
             }
           ],
           "task": {
             "nr": 36,
             "type": "mc",
-            "text": "Herr Ludwig ruft an, weil",
+            "text": "Herr Jankowski ...",
             "options": {
-              "a": "der Lkw morgen später kommt.",
-              "b": "die Lieferung abgesagt wird.",
-              "c": "der Lkw früher als geplant da sein könnte."
+              "a": "möchte, dass das Lager die Ware selbst beim Zoll abholt.",
+              "b": "hat die Rechnung schon beim Zoll eingereicht.",
+              "c": "braucht ein Dokument, damit eine Lieferung weiterkommen kann."
             },
             "answer": "c",
-            "explain": "Herr Ludwig sagt: Der Termin war um neun Uhr, aber der Fahrer könnte schon um halb sieben an der Rampe sein."
+            "explain": "Ohne die Handelsrechnung gibt der Zoll die Sendung nicht frei. Herr Jankowski bittet das Lager, sie ihm zu schicken. Beim Zoll reicht er sie erst danach ein."
           }
         },
         {
           "nr": 37,
           "script": [
             {
-              "s": "Frau Kaiser",
+              "s": "Frau Hoffmann",
               "g": "f",
-              "t": "Hallo Herr Petrović, hier ist Kaiser aus der Personalabteilung. Ich rufe wegen des Erste-Hilfe-Kurses an. Sie sind ja für diesen Samstag angemeldet."
+              "t": "Hallo Herr Nowak, hier ist Hoffmann vom Betriebsrat. Schön, dass Sie sich für unsere Staffel beim Firmenlauf angemeldet haben! Der Lauf ist am 14. Juni, fünf Kilometer durch den Stadtpark."
             },
             {
-              "s": "Frau Kaiser",
+              "s": "Frau Hoffmann",
               "g": "f",
-              "t": "Leider ist der Trainer krank geworden, und der Kurs fällt aus. Der neue Termin ist am Samstag, dem 22. November, wieder von acht bis sechzehn Uhr, im gleichen Raum."
+              "t": "Wir lassen für alle Läuferinnen und Läufer T-Shirts mit unserem Logo drucken. Dafür brauche ich noch Ihre Größe, und zwar bis Freitag. Die Startgebühr übernimmt die Firma."
             },
             {
-              "s": "Frau Kaiser",
+              "s": "Frau Hoffmann",
               "g": "f",
-              "t": "Könnten Sie mir bitte bis Mittwoch sagen, ob Sie an diesem Tag Zeit haben? Sonst gebe ich Ihren Platz an jemand anderen weiter. Die Kosten übernimmt natürlich weiter die Firma. Vielen Dank."
+              "t": "Schreiben Sie mir einfach eine kurze Mail oder sagen Sie es Ihrem Schichtleiter. Danke und bis bald!"
             }
           ],
           "task": {
             "nr": 37,
             "type": "mc",
-            "text": "Was soll Herr Petrović tun?",
+            "text": "Frau Hoffmann ...",
             "options": {
-              "a": "Die Kursgebühr selbst bezahlen.",
-              "b": "Bis Mittwoch mitteilen, ob er am neuen Termin teilnehmen kann.",
-              "c": "Sich für den Kurs an diesem Samstag anmelden."
+              "a": "möchte Herrn Nowak für den Firmenlauf anmelden.",
+              "b": "braucht noch eine Angabe von Herrn Nowak für eine Sportveranstaltung.",
+              "c": "läuft selbst in der Staffel von Herrn Nowak mit."
             },
             "answer": "b",
-            "explain": "Frau Kaiser bittet: Sagen Sie mir bis Mittwoch, ob Sie an diesem Tag Zeit haben. Der Kurs an diesem Samstag fällt aus, und die Firma zahlt."
+            "explain": "Herr Nowak ist schon angemeldet. Frau Hoffmann braucht nur noch seine T-Shirt-Größe bis Freitag."
           }
         },
         {
           "nr": 38,
           "script": [
             {
-              "s": "Benni",
+              "s": "Dennis",
               "g": "m",
-              "t": "Hey Sascha, ich bin's, Benni. Du, ich lieg mit Fieber im Bett, ich schaff es morgen nicht zur Frühschicht."
+              "t": "Hi Sevgi, hier ist Dennis. Du, ich hab heute früh vergessen, dir was zu sagen. Die Firma Lohmann holt nachher um zwei ihre Retouren ab, die drei Gitterboxen in Gang C."
             },
             {
-              "s": "Benni",
+              "s": "Dennis",
               "g": "m",
-              "t": "Ich hab schon zweimal versucht, Herrn Morawe zu erreichen, aber er geht nicht ran. Kannst du ihm bitte Bescheid sagen, wenn du ihn nachher siehst?"
+              "t": "Die Papiere hab ich schon fertig gemacht, die liegen im Büro im blauen Ordner. Du musst nur kurz schauen, ob die Zahl der Kartons stimmt, und den Fahrer unterschreiben lassen."
             },
             {
-              "s": "Benni",
+              "s": "Dennis",
               "g": "m",
-              "t": "Du musst nicht für mich einspringen, das organisiert er schon. Die Krankmeldung vom Arzt schicke ich morgen selbst an die Personalabteilung. Danke dir, und bis bald!"
+              "t": "Ich hätte das ja selbst gemacht, aber ich bin heute Nachmittag beim Arzt. Danke dir, du hast was gut bei mir!"
             }
           ],
           "task": {
             "nr": 38,
             "type": "mc",
-            "text": "Worum bittet Benni seinen Kollegen?",
+            "text": "Dennis ...",
             "options": {
-              "a": "Seine Schicht morgen zu übernehmen.",
-              "b": "Die Krankmeldung abzugeben.",
-              "c": "Den Schichtleiter zu informieren."
+              "a": "bittet Sevgi, die Papiere für die Abholung vorzubereiten.",
+              "b": "holt heute Nachmittag Retouren bei der Firma Lohmann ab.",
+              "c": "möchte, dass Sevgi ihn bei einem Termin im Lager vertritt."
             },
             "answer": "c",
-            "explain": "Benni bittet: Kannst du Herrn Morawe Bescheid sagen? Einspringen muss Sascha nicht, und die Krankmeldung schickt Benni selbst."
+            "explain": "Dennis ist beim Arzt, deshalb soll Sevgi die Abholung übernehmen: Kartons zählen und den Fahrer unterschreiben lassen. Die Papiere hat er schon fertig gemacht, und Lohmann holt die Ware ab, nicht Dennis."
           }
         },
         {
           "nr": 39,
           "script": [
             {
-              "s": "Herr Sommer",
-              "g": "m",
-              "t": "Guten Tag, Sommer hier, von der Firma Regaltechnik Weber. Wir hatten für Dienstag die jährliche Prüfung Ihrer Palettenregale vereinbart. Leider muss ich den Termin auf Donnerstag verschieben, gleiche Uhrzeit, also ab sieben Uhr."
+              "s": "Frau Petersen",
+              "g": "f",
+              "t": "Guten Tag, hier ist Petersen von der Hausverwaltung. Morgen früh wird das Rolltor an Rampe 3 repariert. Der Motor ist kaputt, das wissen Sie ja."
             },
             {
-              "s": "Herr Sommer",
-              "g": "m",
-              "t": "Die Regale müssen Sie nicht ausräumen, und das Lager kann ganz normal weiterarbeiten. Wichtig ist nur, dass die Gänge vier bis sieben frei sind, also keine Paletten oder Rollwagen im Weg stehen. Sonst kann ich die Stützen unten nicht prüfen."
+              "s": "Frau Petersen",
+              "g": "f",
+              "t": "Die Firma kommt um sieben und braucht ungefähr bis zehn. In dieser Zeit kann an Rampe 3 nichts be- oder entladen werden. Bitte nutzen Sie solange Rampe 4."
             },
             {
-              "s": "Herr Sommer",
-              "g": "m",
-              "t": "Bei Fragen erreichen Sie mich auf dem Handy. Danke und bis Donnerstag."
+              "s": "Frau Petersen",
+              "g": "f",
+              "t": "Ihre Lieferanten informieren Sie bitte selbst, ich habe die Kontakte ja nicht. Vielen Dank."
             }
           ],
           "task": {
             "nr": 39,
             "type": "mc",
-            "text": "Was ist für die Regalprüfung wichtig?",
+            "text": "Frau Petersen ...",
             "options": {
-              "a": "Bestimmte Gänge müssen frei sein.",
-              "b": "Die Regale müssen vorher leer geräumt werden.",
-              "c": "Das Lager muss am Donnerstag geschlossen bleiben."
+              "a": "informiert, dass eine Rampe einige Stunden nicht benutzt werden kann.",
+              "b": "bittet das Lager, das Rolltor reparieren zu lassen.",
+              "c": "hat die Lieferanten schon über die Reparatur informiert."
             },
             "answer": "a",
-            "explain": "Herr Sommer sagt: Wichtig ist nur, dass die Gänge vier bis sieben frei sind. Die Regale muss man nicht ausräumen, und das Lager arbeitet normal weiter."
+            "explain": "Wegen der Reparatur kann man Rampe 3 morgen bis etwa zehn Uhr nicht benutzen. Die Reparatur organisiert die Hausverwaltung, die Lieferanten soll das Lager informieren."
           }
         },
         {
           "nr": 40,
           "script": [
             {
-              "s": "Frau Engel",
-              "g": "f",
-              "t": "Hallo, Herr Brückner, hier ist Petra Engel vom Betriebsrat. Sie hatten ja nach unserer Sprechstunde gefragt. Ab nächster Woche ändert sich da etwas."
+              "s": "Herr Gerdes",
+              "g": "m",
+              "t": "Guten Tag, Frau Behrens, Gerdes hier, von der Berufsgenossenschaft. Am 12. gehe ich mit dem Brandschutzbeauftragten durch Ihr Lager. Wir schauen uns vor allem die Notausgänge und die Feuerlöscher an."
             },
             {
-              "s": "Frau Engel",
-              "g": "f",
-              "t": "Die Sprechstunde ist nicht mehr am Donnerstag, sondern am Dienstag, von zwölf bis vierzehn Uhr. Das passt besser, weil dann auch die Kolleginnen und Kollegen aus der Früh- und der Spätschicht kommen können."
+              "s": "Herr Gerdes",
+              "g": "m",
+              "t": "Vorbereiten müssen Sie dafür nichts. Aber es wäre gut, wenn uns jemand aus Ihrem Team begleitet, der sich in den Hallen gut auskennt. Sie selbst müssen nicht mitkommen."
             },
             {
-              "s": "Frau Engel",
-              "g": "f",
-              "t": "Unser Büro bleibt wie bisher im ersten Stock, Zimmer 104. Einen Termin brauchen Sie nicht, kommen Sie einfach vorbei. Bis dann!"
+              "s": "Herr Gerdes",
+              "g": "m",
+              "t": "Sagen Sie mir einfach bis Montag, wer das machen kann. Danke schön."
             }
           ],
           "task": {
             "nr": 40,
             "type": "mc",
-            "text": "Was ändert sich beim Betriebsrat?",
+            "text": "Herr Gerdes ...",
             "options": {
-              "a": "Die Sprechstunde findet an einem anderen Tag statt.",
-              "b": "Das Büro ist in einen anderen Stock umgezogen.",
-              "c": "Man kann nur noch mit Termin kommen."
+              "a": "sucht für eine Kontrolle eine Person, die das Lager gut kennt.",
+              "b": "möchte, dass Frau Behrens die Feuerlöscher prüft.",
+              "c": "bittet Frau Behrens, die Begehung vorzubereiten."
             },
             "answer": "a",
-            "explain": "Frau Engel sagt: Die Sprechstunde ist nicht mehr am Donnerstag, sondern am Dienstag. Das Büro bleibt im ersten Stock, und einen Termin braucht man nicht."
+            "explain": "Herr Gerdes möchte, dass jemand aus dem Team mitgeht, der sich in den Hallen auskennt. Die Feuerlöscher prüft er selbst, und vorbereiten muss Frau Behrens nichts."
           }
         }
       ]
@@ -1243,18 +1293,18 @@ window.DTB_TESTS.push({
     "teil1": {
       "situation": "Lesen Sie den Text. Welche Wörter a-j passen in die Lücken 46-51? Jedes Wort nur einmal. Nicht alle Wörter passen.",
       "words": {
-        "a": "OBWOHL",
-        "b": "DENN",
-        "c": "DAMIT",
-        "d": "SOBALD",
-        "e": "SODASS",
-        "f": "TROTZDEM",
-        "g": "WEIL",
-        "h": "FALLS",
-        "i": "WÄHREND",
-        "j": "DESHALB"
+        "a": "SEIT",
+        "b": "OBWOHL",
+        "c": "ZUNÄCHST",
+        "d": "DESHALB",
+        "e": "DIE",
+        "f": "TROTZ",
+        "g": "DARAUF",
+        "h": "IM VORAUS",
+        "i": "DAVON",
+        "j": "DA"
       },
-      "text": "Betreff: Inventur am Samstag, 27. Dezember\n\nLiebe Kolleginnen und Kollegen,\n\nwie jedes Jahr machen wir zwischen Weihnachten und Neujahr unsere Inventur. Wir haben uns für Samstag, den 27. Dezember, entschieden, {{46}} an diesem Tag normalerweise kaum Lkw kommen.\n\nBitte tragen Sie sich bis zum 10. Dezember in die Liste im Pausenraum ein, {{47}} wir die Zählteams rechtzeitig einteilen können. Jedes Team besteht aus zwei Personen: Eine Person zählt, die andere kontrolliert.\n\nDie Inventur beginnt um 7 Uhr und dauert erfahrungsgemäß bis etwa 15 Uhr. {{48}} bekommen alle Teilnehmenden ein kostenloses Mittagessen in der Kantine. Die Stunden werden Ihrem Arbeitszeitkonto mit einem Zuschlag von 50 Prozent gutgeschrieben.\n\nWir zählen wieder mit den Handscannern. Das hat im letzten Jahr gut funktioniert, {{49}} viele von Ihnen vorher noch nie mit einem Handscanner gearbeitet hatten. Ein Problem gab es aber: An manchen Lagerplätzen fehlten die Etiketten, {{50}} einige Regale zweimal gezählt werden mussten. Prüfen Sie bitte bis Weihnachten, ob in Ihrem Bereich alle Etiketten vorhanden und gut lesbar sind.\n\n{{51}} Sie an diesem Tag nicht kommen können, sagen Sie bitte Ihrer Schichtleitung rechtzeitig Bescheid.\n\nVielen Dank für Ihre Unterstützung!\n\nViele Grüße\nFrank Albers\nLagerleitung",
+      "text": "Betreff: Rückkehr aus der Elternzeit zum 1. März\n\nSehr geehrte Frau Albrecht,\n\nmeine Elternzeit endet am 28. Februar, und ich freue mich schon {{46}}, ab März wieder im Lager in Kassel-Waldau zu arbeiten. Wie im Dezember besprochen, möchte ich {{47}} nur 25 Stunden pro Woche arbeiten und erst ab dem Herbst wieder Vollzeit.\n\n{{48}} unsere Tochter ab März in die Krippe geht, kann ich nur in der Frühschicht arbeiten. Die Krippe schließt um 15 Uhr, und der Weg dorthin dauert etwa 20 Minuten.\n\nVon meinen Kollegen habe ich gehört, dass Sie {{49}} Oktober mit einem neuen Lagerverwaltungssystem arbeiten. Gibt es dazu eine Schulung, {{50}} ich in den ersten Wochen besuchen kann? Ich möchte die Abläufe möglichst schnell wieder sicher beherrschen.\n\nKönnten Sie mir bitte auch mitteilen, wann ich meinen neuen Schichtplan bekomme? Vielen Dank {{51}} für Ihre Antwort.\n\nMit freundlichen Grüßen\nMira Wolski",
       "answers": {
         "46": "g",
         "47": "c",
@@ -1264,77 +1314,77 @@ window.DTB_TESTS.push({
         "51": "h"
       },
       "explain": {
-        "46": "Hier steht ein Grund für die Entscheidung, und das Verb steht am Ende: weil. \"Denn\" braucht die normale Wortstellung (denn an diesem Tag kommen ...).",
-        "47": "Hier steht ein Ziel oder Zweck: Wir möchten die Teams rechtzeitig einteilen. Deshalb passt damit.",
-        "48": "Das Verb steht direkt nach der Lücke (bekommen alle ...). Es folgt eine Konsequenz aus dem langen Tag: deshalb.",
-        "49": "Es funktionierte gut, aber man hätte das nicht erwartet, weil viele noch nie mit einem Scanner gearbeitet hatten. Das ist ein Gegensatz: obwohl.",
-        "50": "Das Zählen war eine Folge der fehlenden Etiketten, kein Ziel: sodass.",
-        "51": "Hier geht es um eine Bedingung (vielleicht kann jemand nicht kommen): falls."
+        "46": "„sich freuen auf“ steht für etwas in der Zukunft: „ich freue mich darauf, ab März wieder ... zu arbeiten“. Deshalb DARAUF.",
+        "47": "„zunächst“ heißt „am Anfang, für die erste Zeit“. Später, ab dem Herbst, will sie wieder Vollzeit arbeiten.",
+        "48": "Hier steht der Grund für die Frühschicht (die Tochter geht in die Krippe), und das Verb steht am Ende: DA.",
+        "49": "Etwas hat im Oktober begonnen und gilt bis heute (Präsens „arbeiten“): „seit Oktober“.",
+        "50": "Relativpronomen im Akkusativ, feminin: „eine Schulung, die ich besuchen kann“.",
+        "51": "Feste Wendung: „Vielen Dank im Voraus“ - man dankt für eine Antwort, die erst noch kommt."
       }
     },
     "teil2": {
       "situation": "Lesen Sie den Text. Welcher Ausdruck (a, b oder c) passt in die Lücken 52-57?",
-      "text": "Betreff: Bewerbung als Fachkraft für Lagerlogistik\n\nSehr geehrte Frau Albrecht,\n\nmit großem Interesse habe ich Ihre Stellenanzeige {{52}} der Website der Bundesagentur für Arbeit gelesen. Hiermit bewerbe ich mich {{53}} die Stelle als Fachkraft für Lagerlogistik in Ihrem Verteilzentrum in Kassel.\n\nNach meiner Ausbildung habe ich zunächst zwei Jahre in einem Getränkegroßhandel gearbeitet. Seit drei Jahren bin ich bei der Spedition Hagedorn in Göttingen beschäftigt, {{54}} ich für den Wareneingang und die Bestandskontrolle zuständig bin. Zu meinen Aufgaben gehören außerdem die Einarbeitung neuer Kolleginnen und Kollegen und die Planung der jährlichen Inventur. In dieser Zeit habe ich gelernt, auch in stressigen Situationen den Überblick zu {{55}}.\n\nIch besitze einen gültigen Staplerschein und habe Erfahrung {{56}} gängigen Lagerverwaltungssystemen. Teamarbeit und Zuverlässigkeit sind für mich selbstverständlich, und auch Schichtarbeit ist für mich kein Problem.\n\nDa mein jetziger Arbeitgeber seinen Standort im nächsten Jahr nach Süddeutschland verlegt, suche ich eine neue Herausforderung in meiner Region. Ich könnte die Stelle zum 1. März antreten.\n\nÜber eine Einladung zu einem persönlichen Gespräch {{57}} ich mich sehr freuen.\n\nMit freundlichen Grüßen\nDaniel Weiß",
+      "text": "Betreff: Ihre Bestellung Nr. 48-2217 - neuer Liefertermin\n\nSehr geehrter Herr Brandt,\n\nvielen Dank für Ihre Bestellung der Palettenregale für Ihr neues Lager in Hameln. Leider müssen wir Ihnen mitteilen, dass sich der vereinbarte Liefertermin um zehn Tage {{52}}. Unser Zulieferer für Stahlträger ist mit seinen Lieferungen in {{53}} geraten.\n\nDie Regale können wir Ihnen deshalb erst am 2. Dezember liefern. Die Montage {{54}} unser Team direkt im Anschluss.\n\nWir wissen, dass Sie die Regale dringend für das Weihnachtsgeschäft brauchen. Deshalb können wir Ihnen eine {{55}} anbieten: Zwei der sechs Regalreihen könnten wir schon am 25. November bringen. Als Ausgleich für die Verspätung {{56}} wir Ihnen außerdem einen Nachlass von 3 % auf den Auftragswert.\n\nBitte teilen Sie uns bis zum 20. November mit, ob Sie mit diesem Vorschlag einverstanden sind. Für die Unannehmlichkeiten bitten wir Sie {{57}} Entschuldigung.\n\nMit freundlichen Grüßen\nBettina Sauer\nAuftragsabwicklung, Kranich Regalsysteme GmbH",
       "gaps": [
         {
           "nr": 52,
           "options": {
-            "a": "in",
-            "b": "an",
-            "c": "auf"
+            "a": "verlängert",
+            "b": "vermindert",
+            "c": "verschiebt"
           },
           "answer": "c",
-          "explain": "Man liest etwas auf einer Website: auf der Website."
+          "explain": "Ein Termin „verschiebt sich“, wenn er später stattfindet. Eine Frist kann sich verlängern, ein Termin nicht; „vermindert“ passt zu Mengen oder Kosten."
         },
         {
           "nr": 53,
           "options": {
-            "a": "über",
-            "b": "mit",
-            "c": "um"
+            "a": "Verspätung",
+            "b": "Ausfall",
+            "c": "Verzug"
           },
           "answer": "c",
-          "explain": "Das Verb heißt: sich um eine Stelle bewerben."
+          "explain": "Die feste Wendung heißt „in Verzug geraten“: Man liefert später als vereinbart. Mit „Verspätung“ sagt man „Verspätung haben“, nicht „in Verspätung geraten“; „in Ausfall geraten“ gibt es nicht."
         },
         {
           "nr": 54,
           "options": {
-            "a": "dem",
-            "b": "wo",
-            "c": "die"
+            "a": "übergibt",
+            "b": "übernimmt",
+            "c": "überlässt"
           },
           "answer": "b",
-          "explain": "Der Nebensatz beschreibt einen Ort (bei der Spedition). Das Relativpronomen müsste \"der\" heißen (Dativ feminin), das steht nicht zur Auswahl. Deshalb passt wo."
+          "explain": "„Die Montage übernimmt unser Team“ heißt: Das Team macht die Montage. „Übergibt“ und „überlässt“ bedeuten, dass jemand anderes die Arbeit bekommt."
         },
         {
           "nr": 55,
           "options": {
-            "a": "behalten",
-            "b": "halten",
-            "c": "machen"
+            "a": "Teillieferung",
+            "b": "Rücklieferung",
+            "c": "Sammellieferung"
           },
           "answer": "a",
-          "explain": "Die feste Verbindung heißt: den Überblick behalten."
+          "explain": "Nur ein Teil der Regale (zwei von sechs Reihen) kommt früher, also eine „Teillieferung“. Eine Rücklieferung geht zurück zum Lieferanten, eine Sammellieferung bündelt mehrere Bestellungen."
         },
         {
           "nr": 56,
           "options": {
-            "a": "über",
-            "b": "mit",
-            "c": "von"
+            "a": "erstatten",
+            "b": "gewähren",
+            "c": "bezahlen"
           },
           "answer": "b",
-          "explain": "Man sagt: Erfahrung mit etwas haben."
+          "explain": "Einen Nachlass oder Rabatt „gewährt“ man. Erstatten kann man nur Geld, das der Kunde schon bezahlt hat; „einen Nachlass bezahlen“ ergibt keinen Sinn."
         },
         {
           "nr": 57,
           "options": {
-            "a": "hätte",
-            "b": "wäre",
-            "c": "würde"
+            "a": "für",
+            "b": "auf",
+            "c": "um"
           },
           "answer": "c",
-          "explain": "\"sich freuen\" bildet den Konjunktiv II mit würde: Ich würde mich sehr freuen."
+          "explain": "Es heißt „jemanden um Entschuldigung bitten“. Die Präpositionen „für“ und „auf“ passen nicht zum Verb „bitten“ in dieser Wendung."
         }
       ]
     }

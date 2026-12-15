@@ -3,72 +3,72 @@ window.DTB_TESTS.push({
   "id": "mt09",
   "title": "Modelltest 9",
   "sector": "Energie, Umwelt und Technik",
-  "summary": "Rufbereitschaft und E-Poolfahrzeuge bei den Stadtwerken, ein Wartungsvertrag für eine Photovoltaikanlage, Weiterbildung, Nachhaltigkeit am Arbeitsplatz und Sensoren zur Früherkennung von Schäden im Klärwerk.",
+  "summary": "Ein Modelltest aus Energie, Umwelt und Technik: Sensoren im Klärwerk, Nachhaltigkeit am Arbeitsplatz, Rufbereitschaft, Elektrofahrzeuge und Ladesäulen, Solarparks, der Weg zur Arbeit und eine Wärmepumpe mit Problemen.",
   "lesen": {
     "teil1": {
-      "situation": "Sie lesen auf dem Internetportal eines Fachverbands für Energie- und Umwelttechnik Hinweise auf Angebote und Artikel. Ihre Kolleginnen und Kollegen suchen Informationen. Entscheiden Sie, welcher Text a-h zu welcher Person 1-5 passt. Drei Texte passen nicht.",
+      "situation": "Sie lesen auf dem Internetportal eines Fachverbands für Energie- und Umwelttechnik kurze Texte. Ihre Kolleginnen und Kollegen suchen Informationen. Entscheiden Sie, welcher Text a-h zu welcher Person 1-5 passt. Drei Texte passen nicht.",
       "persons": [
         {
           "nr": 1,
-          "text": "Leonie ist Elektronikerin. Sie möchte sich neben ihrem Job zur Fachkraft für Batteriespeicher weiterbilden und dafür am liebsten von zu Hause aus lernen."
+          "text": "Leonie ist Bürokauffrau und möchte in einen technischen Beruf umsteigen."
         },
         {
           "nr": 2,
-          "text": "Murat fährt als Servicetechniker für Wärmepumpen jeden Tag zu Kunden. Er möchte wissen, ob diese Fahrten zu seiner bezahlten Arbeitszeit gehören."
+          "text": "Murat heiratet bald und fragt, ob er dann im Monat mehr Geld bekommt."
         },
         {
           "nr": 3,
-          "text": "Katrin leitet ein kleines Ingenieurbüro. Sie sucht finanzielle Unterstützung, um die alten Fenster und die Heizung im Bürogebäude zu modernisieren."
+          "text": "Katrin will zur Konkurrenz wechseln, doch ihr Vertrag verbietet das."
         },
         {
           "nr": 4,
-          "text": "Jannik hat gerade sein Studium der Umwelttechnik abgeschlossen. Er möchte sich bei Firmen der Windenergie bewerben und sucht dafür persönliche Kontakte."
+          "text": "Jannik wohnt in Konstanz und überlegt, eine Stelle in der Schweiz anzunehmen."
         },
         {
           "nr": 5,
-          "text": "Svetlana baut Solarparks und arbeitet im Sommer oft stundenlang in der Sonne. Sie sucht Informationen, wie sie sich dabei besser schützen kann."
+          "text": "Svetlana ist arbeitslos und plant, eine eigene Firma für Solaranlagen zu gründen."
         }
       ],
       "texts": [
         {
           "key": "a",
-          "title": "Zuschuss für Ihr Solardach",
-          "text": "Sie besitzen ein Ein- oder Zweifamilienhaus und möchten Ihren Strom selbst erzeugen? Unser Landesprogramm fördert private Photovoltaikanlagen mit bis zu 2.000 Euro, wenn gleichzeitig ein Batteriespeicher eingebaut wird. Der Antrag muss vor Beginn der Arbeiten gestellt werden. Unternehmen und Vermieter können diese Förderung leider nicht erhalten."
+          "title": "Strom vom eigenen Dach",
+          "text": "Immer mehr Handwerksbetriebe planen eine Solaranlage auf dem Firmendach. Das senkt die Stromkosten und verbessert das Image. Die Förderbank hilft mit günstigen Krediten, und unser Verband beantwortet technische Fragen. Überlegen Sie, ob sich auch ein Speicher für die eigene Werkstatt lohnt."
         },
         {
           "key": "b",
-          "title": "Sommer auf der Baustelle",
-          "text": "Hitze und UV-Strahlung sind bei Arbeiten im Freien ein unterschätztes Risiko. Unsere Broschüre zeigt, welche Kleidung wirklich schützt, wie viel man trinken sollte und wann Pausen im Schatten nötig sind. Außerdem erfahren Sie, welche Schutzmaßnahmen Ihr Arbeitgeber bezahlen muss. Kostenloser Download für Beschäftigte im Bau- und Solarbereich."
+          "title": "Mit Startgeld in die Selbstständigkeit",
+          "text": "Wer gerade Leistungen von der Agentur bekommt und den Sprung in die Unabhängigkeit wagen will, kann einen Zuschuss beantragen. Sechs Monate lang gibt es das bisherige Geld plus 300 Euro im Monat. Voraussetzung ist ein Businessplan, den eine Fachstelle geprüft hat. Wie stellt man den Antrag?"
         },
         {
           "key": "c",
-          "title": "Fahrzeit gleich Arbeitszeit?",
-          "text": "Wer im Außendienst arbeitet, fragt sich oft: Zählt die Fahrt zum Kunden zur Arbeitszeit? Ein Fachanwalt für Arbeitsrecht erklärt, was gilt, wenn Beschäftigte keinen festen Arbeitsort haben, wann schon die Fahrt von zu Hause zum ersten Kunden bezahlt werden muss und was ein Tarifvertrag dazu regeln kann. Mit vielen Beispielen aus Handwerk und Technik."
+          "title": "Nach dem Ja-Wort: Welche Steuerklasse?",
+          "text": "Ehepaare kommen nach dem Standesamt automatisch beide in Klasse IV. Verdient eine Person deutlich mehr, bringt die Kombination III und V oft ein höheres Netto. Dafür kann am Jahresende eine Nachforderung vom Finanzamt kommen. Wie wechselt man, und welche Folgen hat die Wahl bei Arbeitslosigkeit oder in der Elternzeit?"
         },
         {
           "key": "d",
-          "title": "Zertifikatslehrgang Batteriespeichersysteme",
-          "text": "Der Lehrgang richtet sich an Elektrofachkräfte, die Stromspeicher planen, installieren und warten möchten. Der Unterricht findet online statt, immer dienstags und donnerstags von 18 bis 21 Uhr. So können Sie ihn gut neben dem Beruf besuchen. Nur die Abschlussprüfung findet in unserem Schulungszentrum statt. Dauer: fünf Monate, Abschluss mit Zertifikat."
+          "title": "Neustart mit 35: Vom Schreibtisch aufs Dach",
+          "text": "Solarteure und Monteure für Wärmepumpen werden dringend gebraucht. Deshalb fördert die Arbeitsagentur eine zweijährige Umschulung für Menschen, die bisher etwas ganz anderes gemacht haben. Die Umschulung wird voll bezahlt, und es gibt Geld zum Leben. Welche Voraussetzungen muss man mitbringen?"
         },
         {
           "key": "e",
-          "title": "Quereinstieg in die Solarbranche",
-          "text": "In nur sechs Wochen zum Solarmonteur: Unser Vollzeitlehrgang in Kassel richtet sich an Menschen ohne technische Ausbildung, die beruflich neu starten möchten. Sie lernen Montage, Verkabelung und Arbeitssicherheit auf dem Dach, mit viel Praxis auf unserem Übungsgelände. Der Kurs kann über einen Bildungsgutschein der Agentur für Arbeit finanziert werden."
+          "title": "Vor der Unterschrift genau lesen",
+          "text": "Sie wechseln in einen neuen Beruf, ob im Büro oder in der Technik, und der Vertrag liegt schon auf dem Tisch? Prüfen Sie Probezeit, Kündigungsfristen und Überstunden. Auch eine Klausel, die Nebenjobs verbietet, ist nicht immer gültig. Unsere Checkliste hilft, nichts zu übersehen."
         },
         {
           "key": "f",
-          "title": "Effizient im Betrieb",
-          "text": "Das neue Förderprogramm unterstützt kleine und mittlere Unternehmen, die ihre Geschäftsräume energetisch verbessern. Gefördert werden zum Beispiel neue Fenster, eine bessere Dämmung oder moderne Heizungsanlagen. Bis zu 40 Prozent der Kosten können übernommen werden. Eine kostenlose Erstberatung durch eine Energieberaterin hilft Ihnen bei der Antragstellung."
+          "title": "Neuer Job beim Mitbewerber?",
+          "text": "Viele Ingenieure dürfen nach dem Ausscheiden eine Zeit lang nicht für ein Unternehmen derselben Branche tätig sein. Eine solche Klausel gilt aber nur, wenn der alte Betrieb eine Entschädigung zahlt, mindestens die Hälfte des letzten Gehalts. Wann ist sie unwirksam, und was können Sie tun?"
         },
         {
           "key": "g",
-          "title": "Karrieretag Windenergie",
-          "text": "Am 18. Mai öffnet das Messezentrum Brakenhorst seine Türen für alle, die nach dem Studium in die Windbranche einsteigen wollen. Über 40 Betreiber, Hersteller und Servicefirmen stellen sich vor. Absolventinnen und Absolventen können ihre Bewerbungsunterlagen von Fachleuten prüfen lassen und direkt mit Personalverantwortlichen sprechen. Die Teilnahme ist kostenlos, eine Anmeldung auf unserer Website ist aber nötig."
+          "title": "Jeden Tag über die Grenze",
+          "text": "Höhere Löhne locken viele Fachkräfte aus Baden-Württemberg zu Arbeitgebern in Zürich oder Basel. Wer abends nach Hause fährt, gilt als Grenzgänger: Die Steuer wird meist in Deutschland gezahlt, versichert ist man oft im Nachbarland. Welche Krankenversicherung ist die richtige?"
         },
         {
           "key": "h",
-          "title": "Ausbildungsbörse Technik",
-          "text": "Du gehst noch zur Schule und interessierst dich für Technik? Bei unserer Ausbildungsbörse lernst du Berufe wie Mechatroniker/in oder Elektroniker/in für Betriebstechnik kennen. Auszubildende aus Stadtwerken und Energieunternehmen erzählen von ihrem Alltag und beantworten deine Fragen. Bring gern deine Eltern mit! Samstag, 10 bis 15 Uhr, in der Berufsschule am Kanal."
+          "title": "Stadtwerke Konstanz: Wir sind für Sie da",
+          "text": "Ab Januar ist unser Störungsdienst auch nachts erreichbar. Dafür schaffen wir zwei neue Stellen für Elektronikerinnen und Elektroniker. Bei einem Stromausfall erreichen Sie uns rund um die Uhr unter derselben Nummer. Für Fragen zu Ihrer Rechnung bleibt die Hotline wie bisher werktags besetzt."
         }
       ],
       "answers": {
@@ -79,11 +79,11 @@ window.DTB_TESTS.push({
         "5": "b"
       },
       "explain": {
-        "1": "Text d: Der Lehrgang für Batteriespeicher findet online statt, abends neben dem Beruf. Text e ist ein Vollzeitkurs vor Ort für Quereinsteiger.",
-        "2": "Text c erklärt, ob die Fahrt zum Kunden zur Arbeitszeit zählt und bezahlt werden muss.",
-        "3": "Text f: Förderung für kleine und mittlere Unternehmen, z. B. für neue Fenster und Heizungen. Text a gilt nur für private Hausbesitzer, nicht für Unternehmen.",
-        "4": "Text g: Karrieretag für Absolventen der Windbranche mit direkten Gesprächen mit Personalverantwortlichen. Text h ist für Schülerinnen und Schüler.",
-        "5": "Text b gibt Tipps zum Schutz vor Hitze und UV-Strahlung bei Arbeiten im Freien, auch im Solarbereich."
+        "1": "Leonie will den Beruf wechseln. Text d beschreibt eine Umschulung für Menschen, die bisher etwas ganz anderes gemacht haben.",
+        "2": "Murat heiratet. Text c erklärt, dass Ehepaare mit den Steuerklassen III und V oft mehr Netto bekommen. Text b ist ein Zuschuss für Gründer.",
+        "3": "Katrin hat ein Wettbewerbsverbot. Text f erklärt, wann eine solche Klausel gilt und wann sie unwirksam ist.",
+        "4": "Jannik will in der Schweiz arbeiten und in Deutschland wohnen. Text g erklärt die Regeln für Grenzgänger.",
+        "5": "Svetlana ist ohne Job und will sich selbstständig machen. Text b erklärt den Zuschuss für Gründer, die Leistungen von der Agentur bekommen."
       }
     },
     "teil2": {
@@ -174,60 +174,60 @@ window.DTB_TESTS.push({
       ]
     },
     "teil3": {
-      "situation": "Sie lesen in einem Forum für Beschäftigte in der Energie- und Umwelttechnik. Lesen Sie die Fragen 10-13 und die Antworten a-f. Welche Antwort passt zu welcher Frage? Für eine Frage gibt es keine passende Antwort. Markieren Sie dann x.",
-      "forumTitle": "Forum: Weiterbildung im Beruf",
+      "situation": "Sie lesen in einem Forum zum Thema Arbeitsweg Fragen und Antworten. Welche Antwort a-f passt zu welcher Frage 10-13? Für eine Frage gibt es keine passende Antwort. Markieren Sie dann x.",
+      "forumTitle": "Forum: Unterwegs zur Arbeit",
       "questions": [
         {
           "nr": 10,
-          "author": "Anna",
-          "text": "Hallo zusammen, ich arbeite als technische Zeichnerin in einem Planungsbüro und möchte im Frühjahr einen einwöchigen Kurs zur Energieberaterin besuchen. Meine Chefin sagt, ich soll dafür Urlaub nehmen. Ich habe aber gehört, dass man für Weiterbildungen extra freie Tage bekommen kann. Stimmt das? Und was muss ich dafür tun?"
+          "author": "Edda",
+          "text": "Wegen eines Streiks bei der Bahn bin ich diese Woche schon zweimal über eine Stunde zu spät ins Planungsbüro gekommen. Meine Chefin will, dass ich die fehlende Zeit nacharbeite. Ich kann doch nichts dafür, dass die Züge nicht fahren, oder?"
         },
         {
           "nr": 11,
           "author": "Mehmet",
-          "text": "Meine Firma hat mir letztes Jahr einen teuren Lehrgang für Hochvolttechnik bezahlt. Jetzt habe ich ein gutes Angebot von einem anderen Arbeitgeber bekommen. Mein Chef sagt, ich muss dann einen Teil der Kosten zurückzahlen. Darf er das verlangen? In meinem Arbeitsvertrag steht dazu nichts, ich habe aber damals etwas unterschrieben."
+          "text": "Ich fahre jeden Tag 45 Kilometer mit meinem eigenen Auto zu unserem Umspannwerk. Bei den hohen Spritpreisen wird das langsam teuer. Muss mein Arbeitgeber mir für diese Fahrten nicht etwas dazuzahlen? Und wie viel ist da üblich?"
         },
         {
           "nr": 12,
-          "author": "Lisa",
-          "text": "In unserem Serviceteam arbeiten wir immer mehr mit internationalen Herstellern von Windkraftanlagen. Die Handbücher und viele Telefonate sind auf Englisch, und da fühle ich mich ziemlich unsicher. Mein Arbeitgeber bezahlt leider keinen Sprachkurs. Kennt ihr günstige Möglichkeiten, wie ich mein technisches Englisch neben der Arbeit verbessern kann?"
+          "author": "Romy",
+          "text": "Unsere Firma bietet allen ab Januar ein Deutschlandticket als Jobticket an. Ich nutze sowieso jeden Tag Bus und Bahn zur Arbeit. Muss ich auf das Ticket eigentlich Steuern zahlen, und wird es später bei der Steuererklärung irgendwie berücksichtigt?"
         },
         {
           "nr": 13,
           "author": "Tobias",
-          "text": "Ich arbeite in einer Biogasanlage im Schichtdienst, also abwechselnd Früh-, Spät- und Nachtschicht. Jetzt möchte ich mich zum staatlich geprüften Techniker weiterbilden. Die Abendschule in meiner Stadt kann ich wegen der Spätschichten aber nicht regelmäßig besuchen. Hat jemand von euch eine Weiterbildung trotz Schichtarbeit geschafft? Wie habt ihr das organisiert?"
+          "text": "Ich fahre seit dem Sommer ein geleastes E-Bike, die Rate wird direkt von meinem Gehalt abgezogen. Letzte Nacht wurde es vor dem Bahnhof gestohlen, obwohl es abgeschlossen war. Muss ich jetzt die restlichen Raten trotzdem weiterzahlen?"
         }
       ],
       "posts": [
         {
           "key": "a",
           "author": "Ayşe",
-          "text": "Vor meiner Meisterprüfung hatte ich große Angst, vor allem vor dem mündlichen Teil. Geholfen hat mir eine Lerngruppe mit drei Kollegen. Wir haben uns gegenseitig Fragen gestellt und Prüfungssituationen geübt. Außerdem habe ich gelernt, wie wichtig genug Schlaf vor der Prüfung ist. Lasst euch nicht verrückt machen, das schafft ihr!"
+          "text": "Mein E-Bike über die Firma war die beste Entscheidung. Die Rate wird vom Gehalt abgezogen, und ich spare dadurch Steuern. Jeden Tag fahre ich jetzt die 12 Kilometer zur Arbeit, statt mit dem Auto im Stau zu stehen. Kann ich nur empfehlen!"
         },
         {
           "key": "b",
-          "author": "Sandra",
-          "text": "Bei mir war das Problem eher die Anerkennung. Ich habe meine Ausbildung als Elektrotechnikerin in Polen gemacht und hier lange gewartet, bis mein Abschluss anerkannt wurde. Mein Tipp: Lasst euch früh bei einer Beratungsstelle informieren und reicht alle Zeugnisse übersetzt ein. Sonst dauert das Verfahren noch länger, und ihr verliert wertvolle Zeit."
+          "author": "Selin",
+          "text": "Bei uns gibt es eine Börse für Fahrgemeinschaften im Intranet. Seitdem fahren wir zu dritt zum Werk. Das ist gut für die Umwelt, und unterwegs reden wir über alles Mögliche. Ich möchte nicht mehr allein im Auto sitzen."
         },
         {
           "key": "c",
-          "author": "Holger",
-          "text": "Ja, das stimmt. In den meisten Bundesländern gibt es einen Anspruch auf Bildungsurlaub, meistens fünf Arbeitstage pro Jahr. Der Kurs muss aber offiziell anerkannt sein, das steht meistens auf der Website des Anbieters. Du musst den Antrag rechtzeitig schriftlich bei deinem Arbeitgeber stellen, oft sechs Wochen vorher. Dann darf deine Chefin nicht einfach verlangen, dass du Urlaub nimmst."
+          "author": "Volker",
+          "text": "Das Risiko, pünktlich anzukommen, trägt leider jeder Beschäftigte selbst. Rechtlich muss der Betrieb die verpassten Minuten nicht bezahlen. Fair ist es trotzdem, darüber zu reden. Vielleicht kannst du bei Ausfällen früher losfahren, ins Homeoffice wechseln oder Gleitzeit nutzen."
         },
         {
           "key": "d",
           "author": "Dennis",
-          "text": "Ich war in der gleichen Lage, ich arbeite in einem Kraftwerk mit Wechselschicht. Ich habe die Technikerschule dann als Fernstudium gemacht. Man lernt mit Online-Material, wann man Zeit hat, und nur einmal im Monat gibt es einen Präsenzsamstag. Mit meinem Schichtleiter habe ich abgesprochen, dass ich an diesen Samstagen frei bekomme. Es war anstrengend, aber es hat geklappt."
+          "text": "Schau mal in den Überlassungsvertrag, den du unterschrieben hast. Bei den meisten Anbietern ist eine Versicherung gegen Diebstahl schon dabei. Bei mir hat sie nach einer Anzeige bei der Polizei ein neues Rad bezahlt, und die Monatsbeträge liefen einfach weiter."
         },
         {
           "key": "e",
           "author": "Patrick",
-          "text": "Mir ging es genauso. Ich habe an der Volkshochschule einen Abendkurs Englisch für technische Berufe gemacht, der hat für zehn Termine nur 120 Euro gekostet. Außerdem habe ich mir einen Tandempartner gesucht, einen Ingenieur aus Irland, der Deutsch lernt. Wir telefonieren einmal pro Woche eine Stunde, halb Deutsch, halb Englisch. Das kostet gar nichts und bringt sehr viel."
+          "text": "Wenn der Betrieb es zusätzlich zum Lohn übernimmt, bleibt der Fahrschein abgabenfrei. Beim Finanzamt musst du die Summe aber in der Erklärung angeben, sie wird mit der Entfernungspauschale verrechnet. Auf deiner Lohnabrechnung steht der Betrag, frag notfalls im Personalbüro nach."
         },
         {
           "key": "f",
           "author": "Martina",
-          "text": "Ich hatte Glück: Meine Firma hat die Weiterbildung zur Meisterin komplett bezahlt, nur die Prüfungsgebühr musste ich selbst übernehmen. Fragt bei euren Vorgesetzten einfach nach, viele Firmen suchen dringend Fachkräfte und investieren gern in ihre Leute. Bei uns gibt es dafür sogar ein eigenes Budget für jedes Team."
+          "text": "Wer mit dem privaten Auto zu Kunden oder auf Baustellen fährt, bekommt bei uns 30 Cent pro Kilometer. Das sind ja Dienstfahrten, die der Arbeitgeber anordnet. Schreib dir für jede Fahrt Datum, Ziel und Kilometerstand auf, sonst gibt es Ärger mit der Abrechnung."
         }
       ],
       "answers": {
@@ -237,10 +237,10 @@ window.DTB_TESTS.push({
         "13": "d"
       },
       "explain": {
-        "10": "Holger (c) erklärt den Bildungsurlaub: meist fünf Arbeitstage pro Jahr, der Antrag muss rechtzeitig schriftlich gestellt werden.",
-        "11": "Keine Antwort spricht über das Zurückzahlen von Weiterbildungskosten beim Wechsel des Arbeitgebers. Martina (f) spricht nur darüber, dass ihre Firma die Kosten bezahlt hat. Deshalb x.",
-        "12": "Patrick (e) nennt günstige Möglichkeiten für technisches Englisch: einen Volkshochschulkurs und einen kostenlosen Tandempartner.",
-        "13": "Dennis (d) hat die Technikerschule trotz Wechselschicht als Fernstudium gemacht und die Präsenzsamstage mit dem Schichtleiter abgesprochen."
+        "10": "Volker schreibt: Das Risiko, pünktlich anzukommen, trägt jeder Beschäftigte selbst, der Betrieb muss die verpasste Zeit nicht bezahlen. Deshalb passt c.",
+        "11": "Keine Antwort passt. Martina (f) schreibt auch über Geld pro Kilometer mit dem eigenen Auto, aber nur für Dienstfahrten zu Kunden. Mehmet fragt nach seinem täglichen Weg zur Arbeit. Deshalb x.",
+        "12": "Patrick schreibt: Das Ticket bleibt abgabenfrei, muss aber beim Finanzamt angegeben werden und wird mit der Entfernungspauschale verrechnet. Das beantwortet beide Fragen von Romy. Deshalb passt e.",
+        "13": "Dennis schreibt: Bei den meisten Anbietern ist eine Versicherung gegen Diebstahl dabei, man soll in den Vertrag schauen. Deshalb passt d."
       }
     },
     "teil4": {
@@ -425,93 +425,93 @@ window.DTB_TESTS.push({
             {
               "s": "Frau Hartwig",
               "g": "f",
-              "t": "Malte, hast du kurz Zeit? Es geht um die Höhenrettungsschulung."
+              "t": "Malte, hast du kurz Zeit? Ich hab gerade die Liste mit den Zertifikaten durchgesehen. Dein Nachweis für die Höhenrettung läuft Ende nächsten Monats ab."
             },
             {
               "s": "Malte",
               "g": "m",
-              "t": "Ja, klar. Ist die nicht erst im Frühjahr?"
+              "t": "Echt? Schon wieder? Ich dachte, das gilt drei Jahre."
             },
             {
               "s": "Frau Hartwig",
               "g": "f",
-              "t": "Na ja, es gibt zwei Termine. Einen am 9. und 10. Dezember und einen im März. Ich hab gerade in der Liste gesehen: Dein Zertifikat läuft Ende Januar ab."
+              "t": "Nein, das muss man jedes Jahr auffrischen. Und ohne gültigen Nachweis darfst du nicht mehr in die Anlagen steigen. Dann könntest du keine Wartung mehr oben in der Gondel machen."
             },
             {
               "s": "Malte",
               "g": "m",
-              "t": "Oh. Echt? Das wusste ich gar nicht. Und was heißt das jetzt?"
+              "t": "Okay, dann muss ich das natürlich machen. Gibt es schon Termine?"
             },
             {
               "s": "Frau Hartwig",
               "g": "f",
-              "t": "Ohne gültiges Zertifikat darfst du ab Februar nicht mehr in die Windräder steigen. Also, März ist zu spät, du musst im Dezember mit. Das geht leider nicht anders."
+              "t": "Zwei. Einer ist in Bremerhaven, Anfang des Monats. Aber da bist du ja im Urlaub, oder?"
             },
             {
               "s": "Malte",
               "g": "m",
-              "t": "Hm, das ist blöd. Ich hab vom 8. bis zum 12. Dezember Urlaub eingetragen. Und der ist auch schon genehmigt."
+              "t": "Ja, genau. Die Reise ist schon gebucht, die möchte ich ungern verschieben."
             },
             {
               "s": "Frau Hartwig",
               "g": "f",
-              "t": "Ach so, stimmt, den hab ich ja selbst unterschrieben. Wofür brauchst du die Tage denn?"
+              "t": "Musst du auch nicht. Der zweite Termin ist in Husum, zwei Wochen später. Das ist für dich sogar näher. Den buche ich dir heute noch, das läuft über mich."
             },
             {
               "s": "Malte",
               "g": "m",
-              "t": "Wir ziehen um. Der Umzugswagen ist schon für den 9. gebucht, und meine Freunde haben sich extra freigenommen."
+              "t": "Super, danke. Muss ich da noch was vorbereiten?"
             },
             {
               "s": "Frau Hartwig",
               "g": "f",
-              "t": "Okay, verstehe. Und könntest du den Urlaub vielleicht eine Woche nach vorne schieben?"
+              "t": "Ja, eine Sache. Du bringst deine eigene Ausrüstung mit, also Gurt, Helm und das Abseilgerät. Und der Trainer schaut genau, ob alles geprüft ist. Bei Thomas war letztes Jahr die Prüfung vom Gurt abgelaufen, und er durfte am ersten Tag nicht mitmachen."
             },
             {
               "s": "Malte",
               "g": "m",
-              "t": "Nee, leider nicht. Die neue Wohnung ist erst ab dem 8. frei."
+              "t": "Oh. Mein Gurt ist, glaube ich, schon ziemlich alt. Ich schau mir morgen früh im Lager alles an, auch das Prüfetikett."
             },
             {
               "s": "Frau Hartwig",
               "g": "f",
-              "t": "Hm. Dann versuchen wir es anders. Der Schulungsanbieter hat noch einen Standort in Bremerhaven. Das ist zwar weiter weg, aber da gibt es am 16. und 17. Dezember auch einen Kurs."
+              "t": "Gut. Und wenn was fehlt oder abgelaufen ist, sag mir sofort Bescheid. Dann bestellen wir neu, das dauert manchmal zwei Wochen."
             },
             {
               "s": "Malte",
               "g": "m",
-              "t": "Das wäre super. Soll ich mich da gleich anmelden?"
+              "t": "Mach ich. Und die Kursgebühr zahlt die Firma, oder?"
             },
             {
               "s": "Frau Hartwig",
               "g": "f",
-              "t": "Nein, das läuft über mich, weil die Firma das bezahlt. Ich frage heute noch nach, ob es freie Plätze gibt. Du kümmerst dich bitte um etwas anderes: Schau mal nach, ob dein Gurt und dein Helm noch geprüft sind. Die Prüfplakette muss aktuell sein, sonst darfst du bei der Schulung nicht mitmachen."
+              "t": "Klar, das ist eine Pflichtschulung. Die zwei Tage sind ganz normale Arbeitszeit."
             },
             {
               "s": "Malte",
               "g": "m",
-              "t": "Mach ich. Ich geh gleich nach der Pause ins Lager und schau mir alles an."
+              "t": "Prima. Dann sag ich dir morgen, wie es mit dem Gurt aussieht."
             }
           ],
           "tasks": [
             {
               "nr": 22,
               "type": "rf",
-              "text": "Maltes Zertifikat für die Höhenrettung ist bald nicht mehr gültig.",
+              "text": "Frau Hartwig spricht mit Malte über eine Schulung, die er wiederholen muss.",
               "answer": true,
-              "explain": "Frau Hartwig sagt: Dein Zertifikat läuft Ende Januar ab. Die Aussage ist also richtig."
+              "explain": "Frau Hartwig sagt: Dein Nachweis für die Höhenrettung läuft ab, das muss man jedes Jahr auffrischen. Es geht also um eine Schulung, die Malte noch einmal machen muss. Die Aussage ist richtig."
             },
             {
               "nr": 23,
               "type": "mc",
-              "text": "Was macht Malte als Nächstes?",
+              "text": "Malte ...",
               "options": {
-                "a": "Er verschiebt seinen Urlaub um eine Woche.",
-                "b": "Er kontrolliert seine Schutzausrüstung.",
-                "c": "Er meldet sich für den Kurs in Bremerhaven an."
+                "a": "verschiebt seinen Urlaub um zwei Wochen.",
+                "b": "sieht sich zuerst seine eigenen Sicherheitssachen an.",
+                "c": "meldet sich selbst für den Kurs in Bremerhaven an."
               },
               "answer": "b",
-              "explain": "Malte soll prüfen, ob Gurt und Helm noch geprüft sind, und sagt: Ich geh gleich nach der Pause ins Lager. Die Anmeldung macht Frau Hartwig, den Urlaub kann er nicht verschieben."
+              "explain": "Malte sagt: Ich schau mir morgen früh im Lager alles an, auch das Prüfetikett. Den Urlaub verschiebt er nicht, und den Kurs in Husum bucht Frau Hartwig. Deshalb ist b richtig."
             }
           ]
         },
@@ -521,83 +521,83 @@ window.DTB_TESTS.push({
             {
               "s": "Jana",
               "g": "f",
-              "t": "Paul, hast du die Mail von der Geschäftsführung gelesen? Wegen der neuen Büroregeln?"
+              "t": "Paul, hast du die Mail von der Geschäftsführung gelesen? Wegen der Arbeitsplätze im zweiten Stock?"
             },
             {
               "s": "Paul",
               "g": "m",
-              "t": "Nur kurz überflogen. Ab Januar gibt's keine festen Schreibtische mehr, oder?"
+              "t": "Nur kurz. Irgendwas mit einer App, oder?"
             },
             {
               "s": "Jana",
               "g": "f",
-              "t": "Genau, Desksharing. Wir buchen unseren Platz dann über eine App. Und dafür dürfen alle bis zu drei Tage pro Woche zu Hause arbeiten."
+              "t": "Genau. Ab März hat niemand mehr einen festen Schreibtisch. Man bucht sich jeden Tag einen Platz über die App. Es sind ja sowieso nie alle gleichzeitig da."
             },
             {
               "s": "Paul",
               "g": "m",
-              "t": "Drei Tage? Bisher waren es doch nur zwei."
+              "t": "Hm. Und am Homeoffice ändert sich auch was?"
             },
             {
               "s": "Jana",
               "g": "f",
-              "t": "Ja, das ist mehr geworden. Aber, und das ist der Haken: Dienstag ist Präsenztag für alle. Da ist die Teambesprechung, und die soll wieder vor Ort sein."
+              "t": "Nein, das bleibt, wie es ist. Zwei Tage pro Woche, wie bisher. Es geht wirklich nur um die Plätze hier im Büro."
             },
             {
               "s": "Paul",
               "g": "m",
-              "t": "Okay, damit kann ich leben. Was mich mehr stört: Wohin mit meinen ganzen Unterlagen? Ich hab hier ja die Pläne von den Windparkprojekten, die Normen, alles Mögliche."
+              "t": "Und meine Sachen? Ich hab den ganzen Schrank voll mit Ordnern."
             },
             {
               "s": "Jana",
               "g": "f",
-              "t": "Jeder bekommt einen Rollcontainer mit Schloss. Und die alten Ordner werden bis Ende November eingescannt. Das macht ein Dienstleister. Du musst deine Ordner nur beschriften und ins Archiv im Keller bringen."
+              "t": "Jeder bekommt ein Schließfach. Und die Ordner sollen ins Archiv oder eingescannt werden. Dafür gibt es im Februar extra einen Aufräumtag."
             },
             {
               "s": "Paul",
               "g": "m",
-              "t": "Na gut. Und was ist mit den Bildschirmen? Ich arbeite für die CAD-Programme mit zwei großen Monitoren."
+              "t": "Na toll. Und wie ist das mit den Plätzen mit zwei Monitoren? Die brauche ich für die Netzplanung. Auf einem Bildschirm kann ich mit den Karten nicht arbeiten."
             },
             {
               "s": "Jana",
               "g": "f",
-              "t": "Daran haben sie gedacht. Im zweiten Stock gibt es sechs Plätze speziell für CAD, mit zwei Monitoren. Die musst du aber früh buchen, sonst sind sie weg. Die sind bestimmt sehr beliebt."
+              "t": "Davon gibt es nur sechs. Die sind nicht für ein bestimmtes Team reserviert, die kann jeder buchen. Und dienstags und donnerstags, wenn die meisten da sind, sind die bestimmt schnell weg. Also trag dich am besten schon in der Woche vorher ein."
             },
             {
               "s": "Paul",
               "g": "m",
-              "t": "Hm. Und zu Hause? Da hab ich nur meinen Laptop."
+              "t": "Das heißt, ich muss jetzt eine Woche im Voraus planen, wo ich sitze."
             },
             {
               "s": "Jana",
               "g": "f",
-              "t": "Steht auch in der Mail: Man kann einen zweiten Monitor fürs Homeoffice bekommen. Die Firma bezahlt ihn. Du musst nur ein Formular an die IT schicken."
+              "t": "Na ja, so schlimm ist es nicht. Man kann bis zu zwei Wochen vorher buchen. Und wenn man doch nicht kommt, gibt man den Platz einfach wieder frei."
             },
             {
               "s": "Paul",
               "g": "m",
-              "t": "Ah, das ist gut. Dann schick ich das Formular gleich heute ab."
+              "t": "Na gut. Ich probier's aus. Aber begeistert bin ich nicht."
             }
           ],
           "tasks": [
             {
               "nr": 24,
               "type": "rf",
-              "text": "In Zukunft dürfen die Mitarbeitenden zwei Tage pro Woche im Homeoffice arbeiten.",
+              "text": "Jana informiert Paul über neue Regeln für das Homeoffice.",
               "answer": false,
-              "explain": "Jana sagt: Alle dürfen bis zu drei Tage pro Woche zu Hause arbeiten. Zwei Tage waren es bisher. Die Aussage ist also falsch."
+              "explain": "Jana sagt: Das Homeoffice bleibt, wie es ist. Neu sind nur die Regeln für die Plätze im Büro, die man über eine App bucht. Die Aussage ist falsch."
             },
             {
               "nr": 25,
               "type": "mc",
-              "text": "Was erfährt Paul über die Arbeitsplätze mit zwei Monitoren?",
+              "text": "Die Arbeitsplätze mit zwei Monitoren ...",
               "options": {
-                "a": "Er muss sie früh reservieren.",
-                "b": "Sie stehen nur dienstags zur Verfügung.",
-                "c": "Sie sind für das Windpark-Team reserviert."
+                "a": "sollte man möglichst früh reservieren.",
+                "b": "gibt es nur dienstags und donnerstags.",
+                "c": "sind für das Team der Netzplanung reserviert."
               },
               "answer": "a",
-              "explain": "Jana sagt über die CAD-Plätze: Die musst du aber früh buchen, sonst sind sie weg."
+              "explain": "Jana sagt: Trag dich am besten schon in der Woche vorher ein, die Plätze sind schnell weg. Sie sind für kein bestimmtes Team reserviert. Deshalb ist a richtig."
             }
           ]
         },
@@ -605,95 +605,105 @@ window.DTB_TESTS.push({
           "title": "Gespräch 3",
           "script": [
             {
-              "s": "Svenja",
+              "s": "Herr Demir",
+              "g": "m",
+              "t": "Stadtwerke Elmsfeld, Kundenservice, Demir, guten Tag."
+            },
+            {
+              "s": "Frau Roth",
               "g": "f",
-              "t": "Hallo, Herr Demir, haben Sie kurz Zeit? Ich hätte eine Frage zur Meisterschule."
+              "t": "Guten Tag, hier ist Svenja Roth. Ich habe gestern meine Jahresabrechnung bekommen, und ehrlich gesagt bin ich ein bisschen erschrocken."
             },
             {
               "s": "Herr Demir",
               "g": "m",
-              "t": "Ja, kommen Sie rein. Worum geht's denn?"
+              "t": "Das tut mir leid. Haben Sie Ihre Kundennummer da?"
             },
             {
-              "s": "Svenja",
+              "s": "Frau Roth",
               "g": "f",
-              "t": "Ich möchte nächstes Jahr die Meisterprüfung machen, im Bereich Sanitär, Heizung und Klima. Der Kurs ist in Teilzeit, also freitags und samstags, ungefähr zwei Jahre lang."
+              "t": "Ja, Moment ... vier, sieben, eins, eins, null, acht."
             },
             {
               "s": "Herr Demir",
               "g": "m",
-              "t": "Schön. Haben Sie schon mit Ihrem Vorgesetzten gesprochen?"
+              "t": "Danke. Frau Roth, Schillerstraße zwölf, richtig? Was genau ist denn das Problem?"
             },
             {
-              "s": "Svenja",
+              "s": "Frau Roth",
               "g": "f",
-              "t": "Ja, Herr Lorenz findet die Idee gut. Aber er meint, die Stadtwerke bezahlen den Kurs nicht, weil das eine private Weiterbildung ist. Und freitags müsste ich ja eigentlich arbeiten."
+              "t": "Die Nachzahlung ist okay, die zahle ich. Aber mein Abschlag soll jetzt von achtzig auf hundertfünfzig Euro im Monat steigen. Das ist fast das Doppelte. Ich wollte schon kündigen und zu einem anderen Anbieter gehen."
             },
             {
               "s": "Herr Demir",
               "g": "m",
-              "t": "Also, zuerst zu den Kosten: Da hat Herr Lorenz recht. Die Kursgebühren übernehmen wir nicht. Aber es gibt das Aufstiegs-BAföG vom Staat. Da bekommen Sie einen großen Teil der Gebühren als Zuschuss und den Rest als günstiges Darlehen."
+              "t": "Ich sehe es. Der neue Abschlag ist aus dem Verbrauch vom letzten Jahr berechnet. Und der war ziemlich hoch."
             },
             {
-              "s": "Svenja",
+              "s": "Frau Roth",
               "g": "f",
-              "t": "Ah, davon hab ich schon gehört. Und das Darlehen muss ich zurückzahlen?"
+              "t": "Ja, aber das hatte einen Grund. Mein Sohn hat bis zum Sommer bei mir gewohnt, mit seiner Freundin. Seit August bin ich allein. Ich verbrauche also deutlich weniger."
             },
             {
               "s": "Herr Demir",
               "g": "m",
-              "t": "Ja, aber erst nach dem Kurs. Und wenn Sie die Prüfung bestehen, wird Ihnen noch ein Teil davon erlassen."
+              "t": "Ach so, das erklärt einiges. Dann können wir den Abschlag anpassen. Dafür brauche ich aber den aktuellen Zählerstand. Können Sie den ablesen?"
             },
             {
-              "s": "Svenja",
+              "s": "Frau Roth",
               "g": "f",
-              "t": "Das klingt gut. Und die Freitage?"
+              "t": "Ich hab heute Morgen sogar ein Foto davon gemacht. Soll ich Ihnen das schicken?"
             },
             {
               "s": "Herr Demir",
               "g": "m",
-              "t": "Dafür haben wir eine Betriebsvereinbarung. Für eine Meisterausbildung können Sie Ihre Arbeitszeit auf vier Tage reduzieren. Dann verdienen Sie natürlich etwas weniger. Oder Sie arbeiten an den anderen Tagen länger und gleichen das über Ihr Gleitzeitkonto aus."
+              "t": "Das ist nicht nötig. Lesen Sie mir die Zahl einfach vor."
             },
             {
-              "s": "Svenja",
+              "s": "Frau Roth",
               "g": "f",
-              "t": "Dann lieber das mit dem Gleitzeitkonto. Weniger Geld wäre für mich im Moment schwierig."
+              "t": "Gut. Also, das sind ... zweiundvierzigtausenddreihundertfünfzehn."
             },
             {
               "s": "Herr Demir",
               "g": "m",
-              "t": "Verstehe. Dafür müssen Sie einen Antrag bei der Personalabteilung stellen, spätestens drei Monate vor Kursbeginn. Ihr Vorgesetzter muss auch unterschreiben."
+              "t": "Danke. Dann ... ja, dann würde ich einen Abschlag von hundert Euro vorschlagen. Ist das in Ordnung?"
             },
             {
-              "s": "Svenja",
+              "s": "Frau Roth",
               "g": "f",
-              "t": "Der Kurs fängt im April an. Dann habe ich ja noch etwas Zeit."
+              "t": "Ja, das klingt schon besser."
             },
             {
               "s": "Herr Demir",
               "g": "m",
-              "t": "Ja, aber warten Sie nicht zu lange. Ich schicke Ihnen den Link zum Antrag per Mail."
+              "t": "Sie bekommen die Bestätigung in den nächsten Tagen per Post. Und wenn Sie möchten, kann ich Ihnen auch unsere anderen Tarife schicken."
+            },
+            {
+              "s": "Frau Roth",
+              "g": "f",
+              "t": "Nein, danke, im Moment nicht. Hauptsache, der Abschlag passt jetzt."
             }
           ],
           "tasks": [
             {
               "nr": 26,
               "type": "rf",
-              "text": "Die Stadtwerke bezahlen Svenjas Gebühren für den Meisterkurs.",
+              "text": "Frau Roth ruft an, weil sie ihren Stromvertrag kündigen möchte.",
               "answer": false,
-              "explain": "Herr Demir sagt: Die Kursgebühren übernehmen wir nicht. Svenja kann aber Aufstiegs-BAföG vom Staat bekommen. Die Aussage ist also falsch."
+              "explain": "Frau Roth wollte zuerst kündigen. Sie ruft aber an, weil der neue Abschlag zu hoch ist, und am Ende wird er angepasst. Die Aussage ist falsch."
             },
             {
               "nr": 27,
               "type": "mc",
-              "text": "Wie möchte Svenja die Freitage organisieren?",
+              "text": "Frau Roth ...",
               "options": {
-                "a": "Sie nimmt an den Freitagen Urlaub.",
-                "b": "Sie arbeitet an den anderen Tagen länger.",
-                "c": "Sie reduziert ihre Arbeitszeit auf vier Tage."
+                "a": "schickt den Stadtwerken ein Foto von ihrem Zähler.",
+                "b": "gibt Herrn Demir am Telefon die Angabe, die er für die Änderung braucht.",
+                "c": "lässt sich Informationen über andere Tarife schicken."
               },
               "answer": "b",
-              "explain": "Svenja sagt: Dann lieber das mit dem Gleitzeitkonto. Sie arbeitet also an den anderen Tagen länger, weil weniger Geld für sie schwierig wäre."
+              "explain": "Herr Demir braucht den Zählerstand, und Frau Roth liest ihm die Zahl am Telefon vor. Das Foto muss sie nicht schicken, und die Tarife möchte sie im Moment nicht. Deshalb ist b richtig."
             }
           ]
         }
@@ -704,27 +714,27 @@ window.DTB_TESTS.push({
       "statements": [
         {
           "key": "a",
-          "text": "Ein neues System macht es leichter, Abfall zu vermeiden."
+          "text": "Je weniger Aufwand eine umweltfreundliche Lösung macht, desto mehr Menschen nutzen sie."
         },
         {
           "key": "b",
-          "text": "Seit weniger gedruckt wird, sind die Kosten für Papier deutlich gesunken."
+          "text": "Dienstreisen sollte man so oft wie möglich durch Videokonferenzen ersetzen."
         },
         {
           "key": "c",
-          "text": "Eine Maßnahme zum Energiesparen hat bei der Arbeit ein Problem verursacht."
+          "text": "Gut gemeinte Ideen für die Umwelt können im Arbeitsalltag auch zu Schwierigkeiten führen."
         },
         {
           "key": "d",
-          "text": "Fehlende Ausstattung im Betrieb verhindert einen umweltfreundlichen Arbeitsweg."
+          "text": "Beim Essen lassen sich viele nicht gern vorschreiben, was gut für die Umwelt ist."
         },
         {
           "key": "e",
-          "text": "Für gute Ideen zum Umweltschutz bekommen die Beschäftigten eine Prämie."
+          "text": "Wer sich im Betrieb für die Umwelt einsetzt, sollte dafür belohnt werden."
         },
         {
           "key": "f",
-          "text": "Eine neue Reiseregel ist angenehmer als erwartet."
+          "text": "Manche Neuerungen gefallen einem besser, als man zuerst gedacht hat."
         }
       ],
       "dialogues": [
@@ -732,39 +742,44 @@ window.DTB_TESTS.push({
           "nr": 28,
           "script": [
             {
-              "s": "Frau",
-              "g": "f",
-              "t": "Na, du hast ja heute gar keinen Pappbecher. Ist das neu?"
-            },
-            {
-              "s": "Mann",
+              "s": "Stefan",
               "g": "m",
-              "t": "Ja, hast du das noch nicht gesehen? Seit Montag gibt's in der Kantine Mehrwegbecher. Man zahlt einen Euro Pfand und bekommt das Geld zurück, wenn man den Becher wieder abgibt."
+              "t": "Nicole, was hast du denn da für eine Dose? Gibt's das Mittagessen jetzt zum Mitnehmen?"
             },
             {
-              "s": "Frau",
+              "s": "Nicole",
               "g": "f",
-              "t": "Ach so. Ich bring ja immer meine eigene Tasse von zu Hause mit."
+              "t": "Das ist die neue Mehrwegbox aus der Kantine. Seit Montag gibt es keine Einwegverpackungen mehr. Du zahlst einmal fünf Euro Pfand, nimmst das Essen mit an den Schreibtisch und bringst die Box am nächsten Tag zurück."
             },
             {
-              "s": "Mann",
+              "s": "Stefan",
               "g": "m",
-              "t": "Das hab ich auch versucht, ehrlich. Aber ich hab sie ständig vergessen, und dann hab ich doch wieder einen Pappbecher genommen. Jetzt muss ich an nichts mehr denken. Ich nehme einfach einen Becher an der Theke, und die Rückgabe ist direkt neben dem Fahrstuhl."
+              "t": "Klingt kompliziert. Und wenn ich sie zu Hause vergesse? Dann bekomme ich kein Essen?"
             },
             {
-              "s": "Frau",
+              "s": "Nicole",
               "g": "f",
-              "t": "Und das funktioniert? Die Leute bringen die Becher wirklich zurück?"
+              "t": "Doch, dann nimmst du eine neue und zahlst noch mal Pfand. Das Geld bekommst du ja wieder. Ehrlich, das dauert keine zehn Sekunden. Vorher war der Mülleimer in der Teeküche jeden Tag voll mit Plastikschalen. Und jetzt? Fast leer."
             },
             {
-              "s": "Mann",
+              "s": "Stefan",
               "g": "m",
-              "t": "Ja, meistens schon. Wegen dem Pfand, glaub ich. Die Kantine sagt, sie hat in der ersten Woche schon über tausend Pappbecher weniger gebraucht."
+              "t": "Na ja. Ich esse sowieso lieber unten in der Kantine."
             },
             {
-              "s": "Frau",
+              "s": "Nicole",
               "g": "f",
-              "t": "Nicht schlecht. Dann probier ich das auch mal, wenn ich meine Tasse vergesse."
+              "t": "Umso besser. Aber guck mal, die Kollegen vom Vertrieb machen alle mit. Die haben sich vorher nie um so was gekümmert. Wenn es so unkompliziert ist, denkt eben keiner lange darüber nach."
+            },
+            {
+              "s": "Stefan",
+              "g": "m",
+              "t": "Mal sehen, wie lange das hält. In drei Monaten liegen die Boxen alle in den Schubladen."
+            },
+            {
+              "s": "Nicole",
+              "g": "f",
+              "t": "Das glaube ich nicht."
             }
           ]
         },
@@ -772,34 +787,44 @@ window.DTB_TESTS.push({
           "nr": 29,
           "script": [
             {
-              "s": "Mann",
-              "g": "m",
-              "t": "Sag mal, du wohnst doch nur acht Kilometer von hier. Warum kommst du eigentlich nicht mit dem Fahrrad?"
-            },
-            {
-              "s": "Frau",
+              "s": "Ines",
               "g": "f",
-              "t": "Würde ich ja gern. Im Sommer hab ich es auch zweimal probiert. Aber wir haben hier keine Duschen, und ich komme total verschwitzt an. Das geht einfach nicht, wenn ich danach Kundentermine habe."
+              "t": "Holger, warum isst du denn heute im Auto? Die Kantine hat doch auf."
             },
             {
-              "s": "Mann",
+              "s": "Holger",
               "g": "m",
-              "t": "Hm, stimmt. Und abschließen kann man sein Rad auch nur am Zaun vor dem Eingang."
+              "t": "Heute ist Mittwoch. Seit Oktober gibt es mittwochs nur noch vegetarisches Essen. Da hol ich mir lieber was beim Bäcker."
             },
             {
-              "s": "Frau",
+              "s": "Ines",
               "g": "f",
-              "t": "Genau, das ist das andere Problem. Mein E-Bike war ziemlich teuer, das lasse ich da nicht den ganzen Tag stehen. Dann fahre ich lieber mit dem Auto."
+              "t": "Ach komm, das ist doch nur ein Tag pro Woche. Für das Klima ist das wirklich gut. Und die Gerichte sind richtig lecker, heute gibt es zum Beispiel Lasagne mit Linsen."
             },
             {
-              "s": "Mann",
+              "s": "Holger",
               "g": "m",
-              "t": "Vielleicht sollten wir das mal beim Betriebsrat ansprechen. Die Firma will doch immer so umweltfreundlich sein."
+              "t": "Darum geht es mir gar nicht. Ich esse sowieso nicht jeden Tag Fleisch. Aber ich mag es nicht, wenn andere für mich entscheiden, was auf meinen Teller kommt. Ich bin erwachsen."
             },
             {
-              "s": "Frau",
+              "s": "Ines",
               "g": "f",
-              "t": "Gute Idee. Ein abschließbarer Fahrradraum und eine Dusche, mehr braucht es gar nicht. Ich wette, dann würden viel mehr Leute mit dem Rad kommen."
+              "t": "Aber wenn man es den Leuten überlässt, ändert sich nie etwas."
+            },
+            {
+              "s": "Holger",
+              "g": "m",
+              "t": "Dann sollen sie jeden Tag ein richtig gutes vegetarisches Gericht anbieten, und jeder wählt selbst. Da würde ich oft mitmachen. Und ich bin nicht allein. Schau mal, wie leer die Kantine mittwochs ist. Die halbe Abteilung geht zum Bäcker."
+            },
+            {
+              "s": "Ines",
+              "g": "f",
+              "t": "Na ja, ich finde das trotzdem ein bisschen kindisch."
+            },
+            {
+              "s": "Holger",
+              "g": "m",
+              "t": "Kann sein. Aber zwingen lasse ich mich nicht."
             }
           ]
         },
@@ -807,39 +832,39 @@ window.DTB_TESTS.push({
           "nr": 30,
           "script": [
             {
-              "s": "Frau",
+              "s": "Frau Kaya",
               "g": "f",
-              "t": "Du siehst aber müde aus. Ist was passiert?"
+              "t": "Gregor, warum stehst du denn auf und winkst? Machst du Gymnastik?"
             },
             {
-              "s": "Mann",
+              "s": "Gregor",
               "g": "m",
-              "t": "Frag lieber nicht. Du weißt doch, dass die Rechner seit diesem Monat um 20 Uhr automatisch heruntergefahren werden. Wegen dem Stromsparen."
+              "t": "Sehr witzig. Das Licht ist wieder ausgegangen. Seit die neuen Bewegungsmelder da sind, geht es nach fünf Minuten einfach aus, wenn man sich nicht bewegt."
             },
             {
-              "s": "Frau",
+              "s": "Frau Kaya",
               "g": "f",
-              "t": "Ja, das stand im Newsletter. Eigentlich eine gute Sache, finde ich."
+              "t": "Aber das spart doch richtig Strom. Früher hat hier abends oft noch das Licht gebrannt, obwohl keiner mehr da war."
             },
             {
-              "s": "Mann",
+              "s": "Gregor",
               "g": "m",
-              "t": "Eigentlich ja. Aber gestern lief bei mir eine Strömungssimulation für das neue Turbinenmodell. Die dauert sechs Stunden. Um acht war der Rechner aus, und alles war weg. Ich musste heute ganz von vorne anfangen."
+              "t": "Ja, das verstehe ich. Aber ich sitze hier am Prüfstand und löte ganz kleine Teile. Dabei bewege ich mich kaum. Und plötzlich ist es dunkel. Gestern ist mir deshalb eine Platine kaputtgegangen."
             },
             {
-              "s": "Frau",
+              "s": "Frau Kaya",
               "g": "f",
-              "t": "Oh nein. Kann man das nicht irgendwie ausschalten?"
+              "t": "Echt? Hm. Ich finde die Idee trotzdem richtig. Man muss ja nur ab und zu den Arm heben."
             },
             {
-              "s": "Mann",
+              "s": "Gregor",
               "g": "m",
-              "t": "Doch, angeblich kann die IT einzelne Rechner als Ausnahme eintragen. Aber das hat mir vorher keiner gesagt. Ich hab jetzt einen Antrag gestellt."
+              "t": "Beim Löten? Nein, danke. Für die Büros ist das gut. Aber an den Arbeitsplätzen mit Feinarbeit sollte das Licht anbleiben. Ich hab schon eine Mail an die Haustechnik geschrieben."
             },
             {
-              "s": "Frau",
+              "s": "Frau Kaya",
               "g": "f",
-              "t": "Na, hoffentlich klappt das schnell."
+              "t": "Na gut. Aber die Bewegungsmelder ganz abschalten würde ich nicht."
             }
           ]
         },
@@ -847,34 +872,44 @@ window.DTB_TESTS.push({
           "nr": 31,
           "script": [
             {
-              "s": "Mann",
+              "s": "Rainer",
               "g": "m",
-              "t": "Und, wie war deine Reise nach München? Bist du wieder geflogen?"
+              "t": "Und, Frau Lehmann, wie war die Reise nach München? Das erste Mal mit dem Zug statt mit dem Flugzeug, oder?"
             },
             {
-              "s": "Frau",
+              "s": "Frau Lehmann",
               "g": "f",
-              "t": "Nein, das darf man ja nicht mehr. Seit Oktober müssen wir bei Dienstreisen unter 600 Kilometern den Zug nehmen."
+              "t": "Ja, wegen der neuen Regel. Ehrlich gesagt hab ich mich vorher ziemlich geärgert. Sechs Stunden im Zug statt einer Stunde im Flieger. Ich dachte, das ist verlorene Zeit."
             },
             {
-              "s": "Mann",
+              "s": "Rainer",
               "g": "m",
-              "t": "Oh je. Das dauert doch ewig, oder?"
+              "t": "Sehe ich genauso. Ich muss nächste Woche nach Wien. Das ist doch absurd."
             },
             {
-              "s": "Frau",
+              "s": "Frau Lehmann",
               "g": "f",
-              "t": "Das hab ich auch gedacht, und ich hab mich ehrlich gesagt ziemlich geärgert. Aber es war wirklich gut. Ich hatte einen Platz mit Tisch und Steckdose und hab die ganze Fahrt an meinem Bericht gearbeitet. Im Flugzeug geht das ja kaum."
+              "t": "Na ja, warten Sie mal ab. Ich hatte einen ruhigen Platz mit Tisch und Steckdose und habe den ganzen Bericht für den Kunden fertig geschrieben. Kein Sicherheitscheck, kein Warten am Gate, kein Taxi vom Flughafen. Ich bin direkt im Zentrum angekommen."
             },
             {
-              "s": "Mann",
+              "s": "Rainer",
               "g": "m",
-              "t": "Und die Zeit zum Flughafen und das Warten fallen auch weg."
+              "t": "Und wenn der Zug Verspätung hat?"
             },
             {
-              "s": "Frau",
+              "s": "Frau Lehmann",
               "g": "f",
-              "t": "Genau. Ich bin mitten in der Stadt angekommen und war ganz entspannt. Beim nächsten Mal nehme ich den Zug freiwillig."
+              "t": "Hatte er auch, zwanzig Minuten. Aber das war mir egal, ich habe ja gearbeitet. Ich war am Ende viel entspannter als nach einem Flug."
+            },
+            {
+              "s": "Rainer",
+              "g": "m",
+              "t": "Hm. Für Wien ist mir das trotzdem zu lang. Ich stelle einen Antrag auf eine Ausnahme."
+            },
+            {
+              "s": "Frau Lehmann",
+              "g": "f",
+              "t": "Probieren Sie es doch einfach einmal aus."
             }
           ]
         }
@@ -886,160 +921,135 @@ window.DTB_TESTS.push({
         "31": "f"
       },
       "explain": {
-        "28": "Der Mann erzählt von den neuen Mehrwegbechern mit Pfand. Er muss an nichts mehr denken, und die Kantine braucht viel weniger Pappbecher. Also a.",
-        "29": "Die Frau würde gern mit dem Fahrrad kommen, aber es gibt keine Duschen und keinen sicheren Platz für das Rad. Also d.",
-        "30": "Die Rechner werden zum Stromsparen um 20 Uhr ausgeschaltet. Dadurch war die Simulation des Mannes weg. Also c.",
-        "31": "Die Frau musste wegen der neuen Regel mit dem Zug fahren. Sie hat sich zuerst geärgert, aber die Fahrt war gut und entspannt. Also f."
+        "28": "Nicole sagt: Die Box zu nehmen dauert keine zehn Sekunden, und weil es so unkompliziert ist, machen sogar die Kollegen vom Vertrieb mit. Stefan ist skeptisch.",
+        "29": "Holger isst mittwochs nicht in der Kantine, weil er nicht möchte, dass andere für ihn entscheiden, was er isst. Auch viele Kollegen gehen dann zum Bäcker. Ines findet den vegetarischen Tag gut.",
+        "30": "Gregor erklärt: Wegen der neuen Bewegungsmelder geht beim Löten das Licht aus, und eine Platine ist kaputtgegangen. Frau Kaya findet die Idee trotzdem richtig.",
+        "31": "Frau Lehmann hat sich zuerst über die Zugfahrt geärgert, war am Ende aber entspannter als nach einem Flug. Rainer bleibt skeptisch."
       }
     },
     "teil3": {
-      "title": "Pilotprojekt: Sensoren an den Pumpen im Klärwerk Ostheide",
+      "title": "Pilotprojekt: Sensoren an den Pumpen im Klärwerk",
       "slides": [
-        "Ausgangslage",
+        "Ausgangslage: zwei teure Ausfälle",
         "So arbeiten die Sensoren",
         "Ergebnisse der Pilotphase",
-        "Nächste Schritte und Schulungen"
+        "Alarme, Rundgänge und nächste Schritte"
       ],
       "script": [
         {
-          "s": "Frau Vossberg",
-          "g": "f",
-          "t": "Guten Morgen zusammen, schön, dass so viele gekommen sind. Mein Name ist Ilka Vossberg, ich leite die Instandhaltung hier im Klärwerk Ostheide. Heute möchte ich Ihnen unser Pilotprojekt mit den neuen Sensoren an den Pumpen vorstellen."
-        },
-        {
-          "s": "Frau Vossberg",
-          "g": "f",
-          "t": "Ich spreche zuerst über die Ausgangslage, dann erkläre ich, wie die Sensoren funktionieren. Danach kommen die Ergebnisse der Pilotphase, und am Ende geht es um die nächsten Schritte und die Schulungen."
-        },
-        {
-          "s": "Frau Vossberg",
-          "g": "f",
-          "t": "Also, zur Ausgangslage. Viele von Ihnen erinnern sich bestimmt an den letzten Sommer. Da sind innerhalb von drei Wochen zwei große Pumpen im Zulaufbereich ausgefallen, ganz ohne Vorwarnung. Wir mussten am Wochenende eine Fachfirma im Notdienst holen und Ersatzteile per Express bestellen. Das hat am Ende fast 40.000 Euro gekostet."
-        },
-        {
-          "s": "Frau Vossberg",
-          "g": "f",
-          "t": "Ich weiß, dass es im Haus Gerüchte gibt, dass mit dem Projekt Personal eingespart werden soll. Das ist nicht der Fall. Es geht darum, dass wir Schäden früher erkennen und Reparaturen planen können, statt immer nur zu reagieren."
-        },
-        {
-          "s": "Frau Vossberg",
-          "g": "f",
-          "t": "Jetzt zur Technik. Wir haben im Mai an acht Pumpen kleine Sensoren angebracht. Die messen rund um die Uhr Schwingungen und Temperatur. Wenn ein Lager langsam kaputtgeht, verändert sich die Schwingung, und zwar oft schon Wochen, bevor man etwas hört oder sieht. Die Daten gehen per Funk an einen Server, und eine Software vergleicht sie mit den normalen Werten."
-        },
-        {
-          "s": "Herr Kaminski",
+          "s": "Herr Harms",
           "g": "m",
-          "t": "Entschuldigung, darf ich kurz was fragen? Wer bekommt denn die Meldung, wenn die Software etwas findet? Kriegen wir das dann alle aufs Handy?"
+          "t": "Guten Morgen, liebe Kolleginnen und Kollegen. Ich bin Jens Harms, technischer Leiter hier im Klärwerk. Ich möchte Ihnen heute die Ergebnisse unseres Pilotprojekts mit den Sensoren vorstellen. Ich weiß, dass einige von Ihnen skeptisch sind. Deshalb nehme ich mir auch Zeit für Ihre Fragen."
         },
         {
-          "s": "Frau Vossberg",
-          "g": "f",
-          "t": "Gute Frage, Herr Kaminski. Nein, nicht alle. Die Warnung geht zuerst an die Leitwarte. Die Kollegen dort schauen sich die Werte an und entscheiden dann, ob ein Techniker rausfahren muss oder ob das bis zur nächsten geplanten Wartung warten kann. Wir wollten auf keinen Fall, dass bei jedem kleinen Ausschlag zehn Handys klingeln."
-        },
-        {
-          "s": "Herr Kaminski",
+          "s": "Herr Harms",
           "g": "m",
-          "t": "Okay, danke. Das beruhigt mich."
+          "t": "Warum haben wir das Projekt überhaupt gestartet? Sie erinnern sich bestimmt an das letzte Jahr. Zweimal ist eine der großen Pumpen im Zulaufpumpwerk plötzlich ausgefallen. Beide Male musste eine Firma am Wochenende kommen, und jede Notreparatur hat über vierzigtausend Euro gekostet. Beim zweiten Mal wäre außerdem fast ungereinigtes Wasser in den Fluss gelaufen. Unsere Pumpen werden ja nur zweimal im Jahr gründlich geprüft. Der Schaden ist aber zwischen zwei Prüfungen entstanden. So etwas wollen wir in Zukunft früher sehen."
         },
         {
-          "s": "Frau Vossberg",
-          "g": "f",
-          "t": "Gut, dann zu den Ergebnissen. Die Pilotphase lief von Mai bis Oktober. Am Anfang hatten wir, ehrlich gesagt, einige Fehlalarme, weil die Software die normalen Werte noch nicht kannte. Nach ungefähr sechs Wochen war das aber deutlich besser."
-        },
-        {
-          "s": "Frau Vossberg",
-          "g": "f",
-          "t": "Und dann kam der wichtigste Punkt: Die Sensoren haben bei zwei Pumpen beschädigte Lager entdeckt, und zwar lange bevor es zu einem Ausfall kam. Wir konnten die Lager ganz normal während der Arbeitszeit austauschen, mit Teilen, die wir in Ruhe bestellt hatten."
-        },
-        {
-          "s": "Frau Vossberg",
-          "g": "f",
-          "t": "Was die Sensoren nicht ersetzen, sind Ihre Rundgänge. Die Sichtkontrolle, ob irgendwo etwas undicht ist, auf Geruch achten und so weiter, das bleibt alles wie bisher. Die Sensoren sind eine Ergänzung, kein Ersatz."
-        },
-        {
-          "s": "Frau Petersen",
-          "g": "f",
-          "t": "Darf ich da kurz einhaken? Haben Sie auch ausgerechnet, ob wir jetzt weniger Strom verbrauchen? Das war doch am Anfang auch mal ein Thema."
-        },
-        {
-          "s": "Frau Vossberg",
-          "g": "f",
-          "t": "Das ist ein Punkt, den wir uns im nächsten Jahr genauer anschauen wollen. Es kann sein, dass gut gewartete Pumpen etwas effizienter laufen. Aber dazu haben wir noch keine belastbaren Zahlen, und ich möchte da nichts versprechen."
-        },
-        {
-          "s": "Frau Vossberg",
-          "g": "f",
-          "t": "Damit komme ich zum letzten Punkt, den nächsten Schritten. Im Frühjahr bekommen alle 46 Pumpen im Werk solche Sensoren. Und damit Sie mit den Daten auch arbeiten können, gibt es Schulungen."
-        },
-        {
-          "s": "Frau Vossberg",
-          "g": "f",
-          "t": "Die finden hier bei uns im Schulungsraum statt, in kleinen Gruppen mit höchstens sechs Personen, und natürlich während der Arbeitszeit. Jede Schulung dauert einen halben Tag. Bitte tragen Sie sich bis Ende des Monats in die Liste ein, die bei Ihrer Teamleitung liegt."
-        },
-        {
-          "s": "Frau Vossberg",
-          "g": "f",
-          "t": "Für die Kolleginnen und Kollegen aus der Leitwarte gibt es zusätzlich noch einen Termin beim Hersteller. Den sprechen wir aber direkt mit dem Team ab."
-        },
-        {
-          "s": "Herr Kaminski",
+          "s": "Herr Harms",
           "g": "m",
-          "t": "Und wenn man an keinem der Termine kann, wegen der Schicht zum Beispiel?"
+          "t": "Wie funktioniert das? An sechs Pumpen haben wir kleine Sensoren angebracht. Sie sind ungefähr so groß wie eine Streichholzschachtel und laufen mit Batterie. Man muss also keine neuen Kabel verlegen, und die Batterie hält etwa fünf Jahre. Sie messen jede Minute, wie stark die Pumpe vibriert und wie warm sie wird. Die Daten gehen an eine Software. Die lernt in den ersten Wochen, was für jede Pumpe normal ist. Wenn dann etwas anders ist als sonst, schlägt sie Alarm."
         },
         {
-          "s": "Frau Vossberg",
+          "s": "Herr Harms",
+          "g": "m",
+          "t": "Und die Ergebnisse nach sechs Monaten? Wir hatten zwei Warnungen. Bei der ersten hat die Software bei Pumpe 3 einen beginnenden Lagerschaden erkannt, ungefähr drei Wochen bevor es kritisch geworden wäre. Wir konnten das Lager ganz normal in der Woche tauschen, ohne Stress und viel billiger. Die zweite Warnung war leider ein Fehlalarm. Da hatte sich einfach ein Sensor gelockert. Das ist bei einem Test normal, finde ich. Insgesamt hat uns die Pilotphase rund fünfzehntausend Euro gekostet. Allein durch den rechtzeitigen Tausch bei Pumpe 3 haben wir das Geld fast schon wieder eingespart."
+        },
+        {
+          "s": "Frau Reimann (Schichtdienst)",
           "g": "f",
-          "t": "Dann sprechen Sie mich bitte direkt an. Wir finden eine Lösung, notfalls machen wir einen Nachholtermin. Gut, das war's von meiner Seite. Vielen Dank fürs Zuhören."
+          "t": "Reimann, Schichtdienst. Heißt das dann, dass wir unsere Rundgänge nicht mehr machen müssen? Die Sensoren sehen ja alles."
+        },
+        {
+          "s": "Herr Harms",
+          "g": "m",
+          "t": "Nein, Frau Reimann, ganz klar nicht. Die Sensoren sehen eben nicht alles. Ob irgendwo etwas undicht ist, ob es komisch riecht oder ob ein Deckel offen steht, das merken nur Sie. Die Rundgänge bleiben genau so, wie sie sind, also zweimal pro Schicht. Die Sensoren sind eine Ergänzung, kein Ersatz."
+        },
+        {
+          "s": "Frau Reimann (Schichtdienst)",
+          "g": "f",
+          "t": "Okay, das beruhigt mich. Ich dachte schon, wir sollen nur noch auf den Bildschirm schauen."
+        },
+        {
+          "s": "Herr Harms",
+          "g": "m",
+          "t": "Was passiert bei einem Alarm? Die Meldung geht nicht direkt auf irgendein Handy, sondern zuerst an die Leitwarte. Die Kollegen dort schauen sich die Werte an und entscheiden, ob es eilig ist. Erst dann rufen sie bei Bedarf die Bereitschaft an. In der Pilotphase hat das im Durchschnitt zehn Minuten gedauert, auch nachts. Die Pumpe läuft in dieser Zeit weiter. Automatisch abgeschaltet wird nichts, das wäre zu riskant."
+        },
+        {
+          "s": "Herr Harms",
+          "g": "m",
+          "t": "Jetzt zu den nächsten Schritten. Die Werkleitung hat beschlossen, dass bis zum Sommer alle vierundzwanzig Pumpen Sensoren bekommen. Die Sensoren dafür sind schon bestellt und kommen im März. Ob wir auch die Gebläse in der Belüftung ausstatten, ist noch offen. Darüber wird erst im Herbst entschieden, wenn klar ist, wie viel Geld wir nächstes Jahr haben."
+        },
+        {
+          "s": "Frau Schulz (Elektrowerkstatt)",
+          "g": "f",
+          "t": "Schulz aus der Elektrowerkstatt. Wer baut die Sensoren an den anderen Pumpen ein? Beim Pilotprojekt war das ja die Firma."
+        },
+        {
+          "s": "Herr Harms",
+          "g": "m",
+          "t": "Richtig, die sechs ersten Sensoren hat der Hersteller montiert. Die restlichen achtzehn machen Sie in der Elektrowerkstatt selbst. Das spart Geld, und Sie kennen die Anlagen sowieso am besten. Dafür bekommt Ihr Team im Februar einen ganzen Schulungstag beim Hersteller. Für alle anderen im Schichtdienst gibt es eine kurze Schulung von zwei Stunden hier im Haus."
+        },
+        {
+          "s": "Frau Schulz (Elektrowerkstatt)",
+          "g": "f",
+          "t": "Gut, dann planen wir das ein."
+        },
+        {
+          "s": "Herr Harms",
+          "g": "m",
+          "t": "Prima. Dann danke ich Ihnen für Ihre Aufmerksamkeit. Die Folien hänge ich ans schwarze Brett, und wer mehr über die Technik wissen will, kann gern in der Leitwarte vorbeischauen. Dort kann man sich die Werte live ansehen. Und wenn Ihnen in den nächsten Wochen etwas auffällt, sagen Sie es mir bitte direkt."
         }
       ],
       "tasks": [
         {
           "nr": 32,
           "type": "mc",
-          "text": "Warum hat das Klärwerk das Projekt gestartet?",
+          "text": "Das Projekt mit den Sensoren ...",
           "options": {
-            "a": "Unerwartete Ausfälle von Pumpen haben hohe Kosten verursacht.",
-            "b": "Es soll weniger Personal gebraucht werden.",
-            "c": "Die Pumpen haben zu viel Strom verbraucht."
+            "a": "soll helfen, teure Notfalleinsätze zu vermeiden.",
+            "b": "wurde wegen neuer Umweltvorschriften gestartet.",
+            "c": "soll die Zahl der Rundgänge verringern."
           },
           "answer": "a",
-          "explain": "Frau Vossberg erzählt: Zwei Pumpen sind ohne Vorwarnung ausgefallen, das hat fast 40.000 Euro gekostet. Personal soll nicht eingespart werden, und zum Strom gibt es noch keine Zahlen."
+          "explain": "Zwei Notreparaturen haben je über vierzigtausend Euro gekostet. Mit den Sensoren will man Schäden früher sehen. Die Rundgänge bleiben."
         },
         {
           "nr": 33,
           "type": "mc",
-          "text": "Was war ein Ergebnis der Pilotphase?",
+          "text": "In der Pilotphase ...",
           "options": {
-            "a": "Die Rundgänge der Techniker sind nicht mehr nötig.",
-            "b": "Schäden an zwei Pumpen wurden rechtzeitig entdeckt.",
-            "c": "Die Software hat von Anfang an ohne Fehler funktioniert."
+            "a": "gab es keinen einzigen Fehlalarm.",
+            "b": "hat das System einmal rechtzeitig vor einem Defekt gewarnt.",
+            "c": "wurden alle vierundzwanzig Pumpen überwacht."
           },
           "answer": "b",
-          "explain": "Sie sagt: Die Sensoren haben bei zwei Pumpen beschädigte Lager entdeckt, lange bevor es zu einem Ausfall kam. Am Anfang gab es Fehlalarme, und die Rundgänge bleiben."
+          "explain": "Die Software hat einen Lagerschaden an Pumpe 3 drei Wochen vorher erkannt. Es gab auch einen Fehlalarm, und getestet wurden nur sechs Pumpen."
         },
         {
           "nr": 34,
           "type": "mc",
-          "text": "Was passiert, wenn die Software auffällige Werte findet?",
+          "text": "Wenn die Software ungewöhnliche Werte meldet, ...",
           "options": {
-            "a": "Ein Techniker fährt sofort zu der Pumpe.",
-            "b": "Alle Techniker bekommen eine Nachricht auf ihr Handy.",
-            "c": "Die Leitwarte prüft die Werte und entscheidet über einen Einsatz."
+            "a": "bekommt die Bereitschaft automatisch eine Nachricht aufs Handy.",
+            "b": "wird die Pumpe sofort abgeschaltet.",
+            "c": "prüfen zuerst die Kollegen in der Leitwarte, wie dringend es ist."
           },
           "answer": "c",
-          "explain": "Frau Vossberg antwortet Herrn Kaminski: Die Warnung geht zuerst an die Leitwarte. Die Kollegen dort entscheiden, ob ein Techniker rausfahren muss."
+          "explain": "Die Meldung geht zuerst an die Leitwarte. Dort entscheidet man, ob es eilig ist, und ruft erst dann die Bereitschaft an. Die Pumpe läuft weiter."
         },
         {
           "nr": 35,
           "type": "mc",
-          "text": "Was sagt Frau Vossberg über die Schulungen?",
+          "text": "Die Sensoren für die übrigen Pumpen ...",
           "options": {
-            "a": "Alle Mitarbeitenden werden beim Hersteller geschult.",
-            "b": "Die Schulungen finden außerhalb der Arbeitszeit statt.",
-            "c": "Man trägt sich bis Ende des Monats in eine Liste ein."
+            "a": "werden von der Herstellerfirma eingebaut.",
+            "b": "werden erst nach einer Entscheidung im Herbst bestellt.",
+            "c": "werden von Fachleuten aus dem eigenen Haus eingebaut."
           },
           "answer": "c",
-          "explain": "Sie sagt: Bitte tragen Sie sich bis Ende des Monats in die Liste ein, die bei Ihrer Teamleitung liegt. Die Schulungen sind im Werk und während der Arbeitszeit; zum Hersteller geht nur die Leitwarte."
+          "explain": "Herr Harms sagt: Die restlichen achtzehn machen Sie in der Elektrowerkstatt selbst. Die Sensoren sind schon bestellt, die Entscheidung im Herbst betrifft nur die Gebläse."
         }
       ]
     },
@@ -1051,62 +1061,62 @@ window.DTB_TESTS.push({
             {
               "s": "Herr Matthies",
               "g": "m",
-              "t": "Ja, guten Tag, hier ist Gregor Matthies vom Elektrogroßhandel Kessler. Es geht um Ihre Bestellung mit den Wechselrichtern und den Kabeltrommeln."
+              "t": "Guten Tag, Matthies vom Netzbetrieb der Stadtwerke. Eine Information für Ihr Gewerbegebiet: Am 14. tauschen wir in der Umspannstation einen Transformator aus."
             },
             {
               "s": "Herr Matthies",
               "g": "m",
-              "t": "Also, die Kabeltrommeln sind da, die können wir morgen früh wie geplant liefern. Bei den Wechselrichtern gibt es leider ein Problem beim Hersteller. Die kommen erst nächste Woche Mittwoch."
+              "t": "Dafür müssen wir den Strom bei Ihnen von acht bis ungefähr zwölf Uhr abschalten. Bitte fahren Sie Ihre Rechner und empfindliche Maschinen vorher herunter."
             },
             {
               "s": "Herr Matthies",
               "g": "m",
-              "t": "Wenn Sie die schneller brauchen, hätten wir ein anderes Modell mit der gleichen Leistung auf Lager. Das wäre sogar etwas günstiger. Rufen Sie mich doch bitte bis morgen Mittag zurück, dann kann ich das noch ändern. Danke und tschüss."
+              "t": "Einen schriftlichen Hinweis bekommen Sie zusätzlich per Post. Bei Fragen erreichen Sie uns unter der Servicenummer. Vielen Dank für Ihr Verständnis."
             }
           ],
           "task": {
             "nr": 36,
             "type": "mc",
-            "text": "Was teilt Herr Matthies mit?",
+            "text": "Herr Matthies ...",
             "options": {
-              "a": "Die gesamte Lieferung kommt eine Woche später.",
-              "b": "Ein Teil der Bestellung wird später geliefert.",
-              "c": "Die Wechselrichter sind teurer geworden."
+              "a": "meldet einen Stromausfall, der gerade passiert ist.",
+              "b": "informiert über eine geplante Unterbrechung der Versorgung.",
+              "c": "bittet die Firma, den Transformator zu prüfen."
             },
             "answer": "b",
-            "explain": "Herr Matthies sagt: Die Kabeltrommeln kommen morgen, die Wechselrichter erst nächste Woche Mittwoch. Nur ein Teil kommt also später."
+            "explain": "Am 14. wird der Strom wegen Arbeiten an der Umspannstation für einige Stunden abgeschaltet. Die Arbeiten machen die Stadtwerke selbst."
           }
         },
         {
           "nr": 37,
           "script": [
             {
-              "s": "Frau Brückner",
+              "s": "Frau Lammers",
               "g": "f",
-              "t": "Guten Tag, Herr Novak, hier spricht Ulrike Brückner aus der Personalabteilung. Ich habe gerade Ihre Reisekostenabrechnung für die Montage in Kiel auf dem Tisch."
+              "t": "Ja, hallo, Lammers hier, aus der Birkenallee 4. Wir haben ein altes Haus von 1965 gekauft und wollen es nächstes Jahr sanieren, also Dach, Fenster und vielleicht die Heizung."
             },
             {
-              "s": "Frau Brückner",
+              "s": "Frau Lammers",
               "g": "f",
-              "t": "Die Hotelrechnung und die Bahntickets sind dabei, danke. Was aber fehlt, ist der Beleg für das Parkhaus am Bahnhof. Ohne den kann ich Ihnen die 36 Euro leider nicht erstatten."
+              "t": "Eine Bekannte hat gesagt, dass man vorher eine Energieberatung machen sollte, auch wegen der Förderung. Bieten Sie so etwas an? Ich hätte gern einen Termin bei uns im Haus und wüsste auch gern, was das ungefähr kostet."
             },
             {
-              "s": "Frau Brückner",
+              "s": "Frau Lammers",
               "g": "f",
-              "t": "Sie können ihn einfach einscannen und mir per Mail schicken, das Original brauche ich nicht. Wenn ich ihn bis Donnerstag habe, ist das Geld noch mit dem Novembergehalt auf Ihrem Konto. Vielen Dank!"
+              "t": "Den Antrag auf Förderung habe ich noch nicht gestellt, da bräuchte ich auch Hilfe. Rufen Sie mich bitte zurück. Danke!"
             }
           ],
           "task": {
             "nr": 37,
             "type": "mc",
-            "text": "Was soll Herr Novak tun?",
+            "text": "Frau Lammers ...",
             "options": {
-              "a": "die Hotelrechnung im Original vorbeibringen",
-              "b": "die Abrechnung bis Donnerstag neu ausfüllen",
-              "c": "einen fehlenden Beleg per E-Mail schicken"
+              "a": "bietet der Firma eine Energieberatung an.",
+              "b": "hat den Förderantrag schon gestellt.",
+              "c": "möchte sich vor einer Sanierung fachlich beraten lassen."
             },
             "answer": "c",
-            "explain": "Frau Brückner sagt: Der Beleg für das Parkhaus fehlt. Sie können ihn einscannen und mir per Mail schicken."
+            "explain": "Frau Lammers möchte vor der Sanierung einen Termin für eine Energieberatung. Den Förderantrag hat sie noch nicht gestellt."
           }
         },
         {
@@ -1115,62 +1125,62 @@ window.DTB_TESTS.push({
             {
               "s": "Frau Schuster",
               "g": "f",
-              "t": "Guten Tag, hier ist Lea Schuster vom Hotel Am Hafenkran in Rostock. Sie haben für Ihr Team drei Einzelzimmer für die Fachmesse Offshore Nord gebucht, vom 3. bis zum 6. März."
+              "t": "Guten Tag, Schuster von der Klimaschutzagentur des Landkreises. Wir organisieren im Mai eine Fachtagung zum Thema Wasserstoff im Mittelstand."
             },
             {
               "s": "Frau Schuster",
               "g": "f",
-              "t": "Ihre Reservierung ist bestätigt, und eine Anzahlung ist nicht nötig. Wir brauchen aber bis Freitag noch die Namen der drei Gäste, sonst kann ich die Zimmer leider nicht fest reservieren."
+              "t": "Ihre Firma hat ja letztes Jahr die erste Wasserstofftankstelle in der Region gebaut. Wir würden uns sehr freuen, wenn jemand von Ihnen darüber einen kurzen Vortrag hält, so zwanzig Minuten."
             },
             {
               "s": "Frau Schuster",
               "g": "f",
-              "t": "Einchecken können Sie jederzeit, unsere Rezeption ist rund um die Uhr besetzt. Ach ja, und Parkplätze in der Tiefgarage müssen Sie bitte extra buchen. Vielen Dank und auf Wiederhören."
+              "t": "Das Programm ist noch nicht fertig. Deshalb wäre eine Antwort bis Ende des Monats toll. Vielen Dank!"
             }
           ],
           "task": {
             "nr": 38,
             "type": "mc",
-            "text": "Was braucht das Hotel bis Freitag?",
+            "text": "Frau Schuster ...",
             "options": {
-              "a": "die Namen der Gäste",
-              "b": "die Ankunftszeit",
-              "c": "eine Anzahlung"
+              "a": "sucht jemanden aus der Firma, der bei einer Veranstaltung spricht.",
+              "b": "hat das Programm der Tagung schon verschickt.",
+              "c": "möchte selbst einen Vortrag in der Firma halten."
             },
             "answer": "a",
-            "explain": "Frau Schuster sagt: Wir brauchen bis Freitag noch die Namen der drei Gäste. Eine Anzahlung ist nicht nötig, und einchecken kann man jederzeit."
+            "explain": "Frau Schuster möchte, dass jemand aus der Firma auf der Tagung einen Vortrag hält. Das Programm ist noch nicht fertig."
           }
         },
         {
           "nr": 39,
           "script": [
             {
-              "s": "Praxis",
-              "g": "f",
-              "t": "Guten Tag, Frau Albers, hier ist die Praxis Dr. Seifert, arbeitsmedizinischer Dienst. Sie haben am Montag um acht Uhr einen Termin für die Vorsorgeuntersuchung für Arbeiten in der Höhe."
+              "s": "Herr Wendt",
+              "g": "m",
+              "t": "Guten Tag, Wendt von Entsorgung Mittelweser. Sie hatten letzte Woche gefragt, ob Sie einen zweiten Container für Elektroschrott bekommen können."
             },
             {
-              "s": "Praxis",
-              "g": "f",
-              "t": "Den müssen wir leider auf Mittwoch verschieben, gleiche Uhrzeit. Wichtig: Bitte kommen Sie nüchtern, also ohne Frühstück, weil wir Blut abnehmen. Trinken dürfen Sie natürlich, am besten Wasser."
+              "s": "Herr Wendt",
+              "g": "m",
+              "t": "Das geht. Der Container kostet neunzig Euro Miete im Monat, und jede Leerung kostet hundertzwanzig Euro. Aufstellen könnten wir ihn frühestens in drei Wochen."
             },
             {
-              "s": "Praxis",
-              "g": "f",
-              "t": "Ihren Impfpass brauchen wir diesmal nicht. Falls Sie eine Brille haben, bringen Sie die bitte mit, wegen des Sehtests. Wenn Mittwoch nicht passt, rufen Sie uns kurz an. Danke schön."
+              "s": "Herr Wendt",
+              "g": "m",
+              "t": "Wenn Sie das möchten, schicken Sie mir bitte eine kurze Bestellung per Mail. Dann reserviere ich Ihnen gleich einen Termin. Danke und schönen Tag noch!"
             }
           ],
           "task": {
             "nr": 39,
             "type": "mc",
-            "text": "Was soll Frau Albers beachten?",
+            "text": "Herr Wendt ...",
             "options": {
-              "a": "Sie muss ihren Impfpass mitbringen.",
-              "b": "Sie darf vor der Untersuchung nichts essen.",
-              "c": "Sie soll am Montag früher kommen."
+              "a": "möchte einen zweiten Container bestellen.",
+              "b": "nennt die Kosten für einen zusätzlichen Behälter.",
+              "c": "hat den Container schon aufgestellt."
             },
             "answer": "b",
-            "explain": "Die Praxis sagt: Bitte kommen Sie nüchtern, also ohne Frühstück. Der Termin ist jetzt am Mittwoch, und den Impfpass braucht sie nicht."
+            "explain": "Herr Wendt antwortet auf die Anfrage der Firma und nennt Miete und Kosten für die Leerung. Aufstellen kann er den Container erst in drei Wochen."
           }
         },
         {
@@ -1179,30 +1189,30 @@ window.DTB_TESTS.push({
             {
               "s": "Herr Holtkamp",
               "g": "m",
-              "t": "Guten Morgen, hier ist Rainer Holtkamp, der Hausmeister von der Gesamtschule Birkenfeld. Die Lüftungsanlage in unserer Sporthalle macht seit gestern so ein lautes Pfeifen. Sie läuft aber noch."
+              "t": "Moin, Holtkamp hier, vom Hof Holtkamp in Rehden. Bei uns ist am 3. September die jährliche Wartung der Biogasanlage geplant."
             },
             {
               "s": "Herr Holtkamp",
               "g": "m",
-              "t": "Ihr Techniker wollte ja eigentlich erst im Januar zur Wartung kommen. Könnte er vielleicht schon diese Woche vorbeischauen? Am besten nachmittags, da ist die Halle frei. Vormittags ist Sportunterricht."
+              "t": "Da sind wir aber mitten in der Maisernte, da hab ich wirklich keine Zeit. Könnte Ihr Techniker vielleicht Ende September kommen? Oder Anfang Oktober, das wäre auch gut."
             },
             {
               "s": "Herr Holtkamp",
               "g": "m",
-              "t": "Abschalten möchte ich die Anlage eigentlich nicht, sonst wird es in der Halle zu stickig. Rufen Sie mich bitte kurz zurück, unter null fünf sechs eins, zwei drei, vier vier, null acht. Danke."
+              "t": "Mit Ihrem Techniker, Herrn Brinkmann, hab ich noch nicht gesprochen. Rufen Sie mich bitte zurück, am besten abends. Danke."
             }
           ],
           "task": {
             "nr": 40,
             "type": "mc",
-            "text": "Was möchte Herr Holtkamp?",
+            "text": "Herr Holtkamp ...",
             "options": {
-              "a": "Die Wartung im Januar soll ausfallen.",
-              "b": "Die Anlage soll sofort abgeschaltet werden.",
-              "c": "Ein Techniker soll früher als geplant kommen."
+              "a": "möchte die Wartung selbst durchführen.",
+              "b": "hat den neuen Termin schon mit dem Techniker vereinbart.",
+              "c": "möchte, dass eine regelmäßige Kontrolle später stattfindet."
             },
             "answer": "c",
-            "explain": "Herr Holtkamp fragt: Könnte er vielleicht schon diese Woche vorbeischauen? Eigentlich war die Wartung erst im Januar geplant."
+            "explain": "Wegen der Ernte bittet Herr Holtkamp, die Wartung auf Ende September oder Anfang Oktober zu legen. Mit dem Techniker hat er noch nicht gesprochen."
           }
         }
       ]
@@ -1288,18 +1298,18 @@ window.DTB_TESTS.push({
     "teil1": {
       "situation": "Lesen Sie den Text. Welche Wörter a-j passen in die Lücken 46-51? Jedes Wort nur einmal. Nicht alle Wörter passen.",
       "words": {
-        "a": "DADURCH",
-        "b": "ES SEI DENN",
-        "c": "FALLS",
-        "d": "INDEM",
-        "e": "OBWOHL",
-        "f": "OHNE DASS",
-        "g": "SODASS",
-        "h": "SONST",
-        "i": "DAMIT",
-        "j": "STATTDESSEN"
+        "a": "OBWOHL",
+        "b": "WAS",
+        "c": "IM ANHANG",
+        "d": "DENN",
+        "e": "BEVOR",
+        "f": "NACH",
+        "g": "DENNOCH",
+        "h": "ERFOLGREICH",
+        "i": "DAS",
+        "j": "WOMIT"
       },
-      "text": "Betreff: Energiesparen in der kalten Jahreszeit\n\nLiebe Kolleginnen und Kollegen,\n\nals Firma für Umwelttechnik wollen wir beim Energiesparen mit gutem Beispiel vorangehen. Im letzten Winter liefen die Heizungen in vielen Räumen auch am Wochenende, {{46}} unser Verbrauch fast 20 Prozent über dem des Vorjahres lag. Das wollen wir in diesem Jahr ändern.\n\nAb dem 1. November werden deshalb alle Heizkörper mit digitalen Thermostaten ausgestattet. Diese senken die Temperatur ab 18 Uhr und am Wochenende automatisch ab, {{47}} Sie selbst etwas einstellen müssen. Die Heizkörper in den Besprechungsräumen bleiben grundsätzlich auf niedriger Stufe, {{48}} ein Raum ist für einen Termin gebucht. Dann wird er eine Stunde vorher automatisch aufgeheizt.\n\nWie können Sie selbst helfen? Ganz einfach: {{49}} Sie die Fenster nicht dauerhaft kippen, sondern mehrmals am Tag für fünf Minuten weit öffnen. Bitte schließen Sie außerdem abends die Türen zum Treppenhaus, {{50}} entweicht die warme Luft aus den Büros.\n\n{{51}} es in Ihrem Büro trotzdem zu kalt ist, melden Sie sich bitte bei der Haustechnik unter der Durchwahl 214.\n\nVielen Dank für Ihre Unterstützung!\n\nBeste Grüße\nMiriam Achterberg\nEnergiemanagement",
+      "text": "Betreff: Initiativbewerbung als Elektronikerin für Energie- und Gebäudetechnik\n\nSehr geehrte Damen und Herren,\n\nauf der Energiemesse in Freiburg habe ich mich an Ihrem Stand lange mit Ihrem Montageleiter, Herrn Feld, unterhalten. Zurzeit haben Sie zwar keine Stelle ausgeschrieben. Herr Feld hat mir {{46}} empfohlen, mich bei Ihnen zu bewerben.\n\n{{47}} meiner Ausbildung bin ich bei einem Elektrobetrieb in Offenburg geblieben. Seit einem Jahr leite ich dort kleine Montageteams, {{48}} mir viel Freude macht. Jetzt möchte ich mich ganz auf Photovoltaik und Batteriespeicher konzentrieren, {{49}} in diesem Bereich sehe ich meine berufliche Zukunft. Einen Lehrgang zu Batteriespeichern habe ich im letzten Herbst {{50}} abgeschlossen.\n\nIch könnte ab dem 1. Juli bei Ihnen anfangen. Meinen Lebenslauf und meine Zeugnisse finden Sie {{51}}.\n\nÜber eine Einladung zu einem persönlichen Gespräch würde ich mich sehr freuen.\n\nMit freundlichen Grüßen\nTheresa Brunnhuber",
       "answers": {
         "46": "g",
         "47": "f",
@@ -1309,77 +1319,77 @@ window.DTB_TESTS.push({
         "51": "c"
       },
       "explain": {
-        "46": "Der hohe Verbrauch ist eine Folge davon, dass die Heizungen auch am Wochenende liefen. Für eine Folge steht \"sodass\" mit Verb am Ende.",
-        "47": "Die Thermostate arbeiten automatisch, Sie müssen nichts tun. \"ohne dass\" zeigt, dass etwas nicht passiert.",
-        "48": "Die Heizung bleibt niedrig, außer ein Raum ist gebucht. \"es sei denn\" bedeutet \"außer wenn\" und steht mit Verb an zweiter Stelle (\"ein Raum ist ... gebucht\").",
-        "49": "Die Frage lautet \"Wie können Sie helfen?\". Die Antwort mit der Art und Weise beginnt mit \"indem\".",
-        "50": "Wenn man die Türen nicht schließt, entweicht die warme Luft. \"sonst\" steht hier mit dem Verb direkt danach (\"sonst entweicht\").",
-        "51": "Das ist eine Bedingung: nur wenn es zu kalt ist, soll man sich melden. Deshalb \"falls\" mit Verb am Ende."
+        "46": "„zwar ... dennoch“: Es gibt keine freie Stelle, aber Herr Feld empfiehlt trotzdem eine Bewerbung.",
+        "47": "„nach“ + Dativ nennt die Zeit danach: „nach meiner Ausbildung“. „Bevor“ ist eine Konjunktion und braucht einen Nebensatz.",
+        "48": "„was“ bezieht sich auf den ganzen Satz davor (dass sie Teams leitet). „Das“ passt nicht zu „Montageteams“ (Plural).",
+        "49": "Nach der Lücke steht die normale Wortstellung (sehe ich): DENN nennt den Grund.",
+        "50": "„erfolgreich abschließen“ = den Lehrgang mit Erfolg beenden.",
+        "51": "Feste Wendung in E-Mails: Die Unterlagen finden Sie „im Anhang“."
       }
     },
     "teil2": {
       "situation": "Lesen Sie den Text. Welcher Ausdruck (a, b oder c) passt in die Lücken 52-57?",
-      "text": "Sehr geehrter Herr Okafor,\n\nvielen Dank für Ihre Bewerbung {{52}} die Stelle als Servicetechniker für Windenergieanlagen. Ihre Unterlagen haben uns überzeugt, und wir freuen uns, Sie zu einem persönlichen Gespräch {{53}}.\n\nDas Gespräch findet am Dienstag, dem 14. Januar, um 10 Uhr in unserem Servicezentrum statt, {{54}} sich direkt neben dem Umspannwerk in Brakenhorst befindet. Neben mir nehmen auch der Leiter unseres Serviceteams, Herr Wollenberg, und eine Vertreterin des Betriebsrats an dem Gespräch teil.\n\nBitte bringen Sie Ihre Zeugnisse im Original mit, {{55}} wir bisher nur Kopien erhalten haben. Da die Arbeit oft in großer Höhe stattfindet, möchten wir außerdem gern wissen, ob Sie schon Erfahrung mit Höhenrettung haben.\n\nIm Anschluss an das Gespräch zeigt Ihnen ein Kollege unsere Werkstatt und das Ersatzteillager, {{56}} Sie einen Eindruck von Ihrem künftigen Arbeitsumfeld bekommen. Planen Sie bitte insgesamt etwa zwei Stunden ein. Ihre Fahrtkosten erstatten wir Ihnen selbstverständlich.\n\n{{57}} Sie den Termin nicht wahrnehmen können, bitten wir Sie um eine kurze Nachricht. Wir vereinbaren dann gern einen neuen Termin.\n\nWir freuen uns darauf, Sie kennenzulernen.\n\nMit freundlichen Grüßen\n\nCarola Brenninkamp\nPersonalabteilung\nNordwind Service GmbH",
+      "text": "Betreff: Ihre Reklamation vom 6. Mai - Wechselrichter SW 10\n\nSehr geehrter Herr Lindqvist,\n\nvielen Dank für Ihr Schreiben. Es tut uns sehr leid, dass drei der gelieferten Wechselrichter kurz nach der Installation {{52}} sind und Ihre Kunden keinen Solarstrom nutzen konnten.\n\nWir haben Ihre Reklamation sofort an unsere technische Abteilung {{53}}. Die Prüfung hat ergeben, dass ein Bauteil aus einer fehlerhaften Serie stammt. Selbstverständlich {{54}} wir die Kosten für den Austausch.\n\nDrei neue Geräte schicken wir Ihnen noch in dieser Woche. Die defekten Wechselrichter holt unser Kurierdienst bei Ihnen ab. Ihren Aufwand für die zusätzliche Montage {{55}} wir Ihnen mit einer Gutschrift über 450 Euro.\n\nIhren Hinweis haben wir außerdem zum {{56}} genommen, unsere Qualitätskontrolle zu verbessern. Seit dieser Woche testen wir jedes Gerät vor dem Versand zwei Stunden lang.\n\nWir hoffen, dass Sie uns weiter vertrauen, und danken Ihnen für die gute {{57}}.\n\nMit freundlichen Grüßen\nMiriam Faber\nKundendienst, Sonnwerk Energietechnik GmbH",
       "gaps": [
         {
           "nr": 52,
           "options": {
-            "a": "von",
-            "b": "um",
-            "c": "über"
+            "a": "ausgeblieben",
+            "b": "ausgefallen",
+            "c": "ausgelaufen"
           },
           "answer": "b",
-          "explain": "Man sagt \"sich um eine Stelle bewerben\", also \"die Bewerbung um die Stelle\"."
+          "explain": "Ein Gerät, das plötzlich nicht mehr funktioniert, ist „ausgefallen“. „Ausgelaufen“ sagt man von Flüssigkeiten oder Verträgen, „ausgeblieben“ bedeutet „nicht gekommen“."
         },
         {
           "nr": 53,
           "options": {
-            "a": "einzuladen",
-            "b": "einladen",
-            "c": "eingeladen"
+            "a": "weitergeleitet",
+            "b": "weitergegangen",
+            "c": "weitergemacht"
           },
           "answer": "a",
-          "explain": "Nach \"wir freuen uns, ...\" folgt ein Infinitiv mit \"zu\": \"Sie zu einem Gespräch einzuladen\"."
+          "explain": "Eine Reklamation schickt man an eine andere Abteilung, man „leitet sie weiter“. „Weitergehen“ und „weitermachen“ haben kein Objekt."
         },
         {
           "nr": 54,
           "options": {
-            "a": "dem",
-            "b": "der",
-            "c": "das"
+            "a": "überziehen",
+            "b": "übertreffen",
+            "c": "übernehmen"
           },
           "answer": "c",
-          "explain": "Das Relativpronomen bezieht sich auf \"das Servicezentrum\" (neutral) und ist Subjekt im Nebensatz, also Nominativ: \"das\"."
+          "explain": "Die feste Verbindung heißt „die Kosten übernehmen“, also selbst bezahlen. Ein Konto kann man überziehen, und „übertreffen“ heißt „besser sein als“."
         },
         {
           "nr": 55,
           "options": {
-            "a": "obwohl",
-            "b": "da",
-            "c": "damit"
+            "a": "vergeben",
+            "b": "vergüten",
+            "c": "vergelten"
           },
           "answer": "b",
-          "explain": "Der Nebensatz nennt den Grund: Die Firma hat nur Kopien. Für einen Grund passt \"da\"."
+          "explain": "„Den Aufwand vergüten“ heißt: für die Arbeit bezahlen. „Vergeben“ bedeutet „verzeihen“ oder „einen Auftrag geben“, „vergelten“ bedeutet „zurückzahlen“ im Sinn von Rache oder Dank."
         },
         {
           "nr": 56,
           "options": {
-            "a": "damit",
-            "b": "weil",
-            "c": "deshalb"
+            "a": "Anlass",
+            "b": "Anfang",
+            "c": "Anschluss"
           },
           "answer": "a",
-          "explain": "Der Rundgang hat ein Ziel: Herr Okafor soll einen Eindruck bekommen. Für ein Ziel steht \"damit\" mit Verb am Ende."
+          "explain": "Die feste Wendung heißt „etwas zum Anlass nehmen“: Der Hinweis ist der Grund, etwas zu ändern. „Zum Anfang“ und „zum Anschluss nehmen“ gibt es nicht."
         },
         {
           "nr": 57,
           "options": {
-            "a": "Hätten",
-            "b": "Würden",
-            "c": "Sollten"
+            "a": "Zusammensetzung",
+            "b": "Zusammenfassung",
+            "c": "Zusammenarbeit"
           },
           "answer": "c",
-          "explain": "\"Sollten Sie ... nicht können\" ist eine höfliche Bedingung ohne \"wenn\" (= \"Falls Sie ... nicht können\")."
+          "explain": "Am Ende eines Geschäftsbriefs dankt man „für die gute Zusammenarbeit“. Eine Zusammensetzung beschreibt Bestandteile, eine Zusammenfassung ist ein kurzer Text."
         }
       ]
     }

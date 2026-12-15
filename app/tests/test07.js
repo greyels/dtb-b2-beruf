@@ -3,72 +3,72 @@ window.DTB_TESTS.push({
   "id": "mt07",
   "title": "Modelltest 7",
   "sector": "Industrie und Produktion",
-  "summary": "Ein Modelltest aus der industriellen Fertigung: Weiterbildung, Arbeitsschutz, Urlaub, Arbeitszeitkonten, Reklamationen, Ideenmanagement sowie Automatisierung und Digitalisierung in der Produktion.",
+  "summary": "Ein Modelltest aus Industrie und Produktion: Energie sparen bei Druckluft und Stand-by, Automatisierung, Weiterbildung, Schutzausrüstung, Betriebsruhe im Sommer, Arbeitszeitkonten und ein Lieferengpass bei Verpackungen.",
   "lesen": {
     "teil1": {
-      "situation": "Sie lesen im Intranet Ihrer Firma Angebote der Personalabteilung und der Weiterbildungsakademie. Fünf Kolleginnen und Kollegen suchen ein passendes Angebot. Entscheiden Sie, welcher Text a-h zu welcher Person 1-5 passt.",
+      "situation": "Sie lesen im Intranet Ihrer Firma kurze Texte der Personalabteilung und des Betriebsrats. Fünf Kolleginnen und Kollegen suchen Informationen. Entscheiden Sie, welcher Text a-h zu welcher Person 1-5 passt.",
       "persons": [
         {
           "nr": 1,
-          "text": "Dragan Ilić arbeitet in der Montage. Er möchte Industriemeister werden, kann aber wegen seiner Schichten nur am Wochenende lernen."
+          "text": "Dragan war ein halbes Jahr krank und kehrt bald an die Maschine zurück."
         },
         {
           "nr": 2,
-          "text": "Svenja Rothe leitet eine Schicht mit zwölf Leuten. Sie möchte lernen, wie sie Streit in ihrem Team besser lösen kann."
+          "text": "Svenja möchte eine Woche lang ein Seminar besuchen und dafür bezahlt freinehmen."
         },
         {
           "nr": 3,
-          "text": "Tobias Wendl arbeitet an einer Verpackungslinie und hat oft Rückenschmerzen. Er sucht Hilfe, die er direkt im Betrieb bekommen kann."
+          "text": "Tobias ist Leiharbeiter und hofft, fest übernommen zu werden."
         },
         {
           "nr": 4,
-          "text": "Aylin Demir spricht gut Deutsch, hat aber Probleme, wenn sie Prüfberichte und Arbeitsanweisungen auf Deutsch schreiben muss."
+          "text": "Aylin will wissen, wie sie schon jetzt fürs Alter vorsorgen kann."
         },
         {
           "nr": 5,
-          "text": "Marco Feldhaus war ein Jahr in Elternzeit. Er möchte wieder arbeiten, braucht aber wegen seiner kleinen Tochter flexible Arbeitszeiten."
+          "text": "Marco möchte künftig mit dem Fahrrad zur Arbeit fahren."
         }
       ],
       "texts": [
         {
           "key": "a",
-          "title": "Ergonomie-Check für Ihren Büroarbeitsplatz",
-          "text": "Sitzen Sie den ganzen Tag am Bildschirm? Unsere Betriebsärztin und eine Fachkraft für Arbeitssicherheit prüfen Ihren Schreibtisch, Ihren Stuhl und die Position Ihres Monitors. Danach erhalten Sie konkrete Tipps gegen Nacken- und Rückenschmerzen. Das Angebot gilt für alle Beschäftigten in der Verwaltung, im Einkauf und in der Konstruktion. Termine buchen Sie direkt im Gesundheitsportal."
+          "title": "Neue Linie in Halle 3",
+          "text": "Ab März läuft in Halle 3 eine zweite Montagelinie. Dafür suchen wir Leute, die künftig in drei Schichten arbeiten möchten. Wer lange krank war, kann zunächst in der Frühschicht anfangen. Die neuen Maschinen erklären wir vorher."
         },
         {
           "key": "b",
-          "title": "Am Telefon überzeugen - Training für den Kundenservice",
-          "text": "Reklamationen, Lieferverzögerungen, verärgerte Kunden: Im Kundenservice braucht man gute Nerven. In diesem eintägigen Training lernen Mitarbeitende aus Vertrieb und Auftragsabwicklung, auch unangenehme Telefonate ruhig und freundlich zu führen. Sie üben, Beschwerden aufzunehmen und passende Lösungen anzubieten. Das Training richtet sich nicht an Führungskräfte, sondern an Beschäftigte mit direktem Kundenkontakt."
+          "title": "Das neue Seminarprogramm ist da",
+          "text": "Von Excel bis Konfliktmanagement: Die Akademie bietet im Frühjahr 24 Seminare an. Jede Woche gibt es neue Termine, meist abends nach der Schicht. Die Kosten trägt die Akademie. Auch Beschäftigte in Leiharbeit können sich bis Ende Januar anmelden. Auch wer gerade aus der Elternzeit zurückkommt, ist willkommen."
         },
         {
           "key": "c",
-          "title": "Führen ohne Streit - Konflikte im Team klären",
-          "text": "Unterschiedliche Meinungen, Spannungen zwischen den Schichten, unzufriedene Mitarbeitende: Wer ein Team leitet, muss mit Konflikten umgehen können. In diesem zweitägigen Seminar für Vorarbeiter, Schicht- und Teamleitungen lernen Sie, Konflikte früh zu erkennen und schwierige Gespräche fair zu führen. Mit vielen Rollenspielen aus dem Produktionsalltag. Termine im März und im Mai im Schulungszentrum Werk Süd."
+          "title": "Bildungsurlaub: Lernen ohne Lohnverlust",
+          "text": "In den meisten Bundesländern stehen Beschäftigten jedes Jahr fünf Arbeitstage zu, an denen sie sich weiterbilden dürfen, ohne Lohn zu verlieren. Ob Sprachkurs, Rhetorik oder Gesundheit: Die Veranstaltung muss staatlich anerkannt sein. Wie früh muss der Antrag beim Betrieb liegen? Das sollten Sie wissen."
         },
         {
           "key": "d",
-          "title": "Zurück in den Job - Wiedereinstieg nach der Familienpause",
-          "text": "Sie waren in Elternzeit oder haben Angehörige gepflegt und möchten wieder arbeiten? Unser Programm für Rückkehrerinnen und Rückkehrer bietet Ihnen verschiedene Teilzeitmodelle, Gleitzeit ohne feste Kernzeit und einen Platz in der Kita am Werk, solange Plätze frei sind. In einem Gespräch mit der Personalabteilung planen wir gemeinsam Ihre ersten Wochen. Eine Patin aus Ihrem Team hilft beim Einstieg."
+          "title": "Zwei Räder, wenig Kosten",
+          "text": "Ab sofort können Sie ein Dienstrad leasen, auch mit Elektromotor. Die Raten werden direkt vom Bruttolohn abgezogen, das spart Steuern. Nach drei Jahren dürfen Sie das Rad günstig kaufen. So kommen Sie gesund und ohne Stau in die Firma. Wie läuft die Bestellung?"
         },
         {
           "key": "e",
-          "title": "Deutsch im Beruf: Technische Texte sicher schreiben",
-          "text": "Sie sprechen schon gut Deutsch, haben aber Schwierigkeiten mit Prüfberichten, Arbeitsanweisungen oder Wartungsprotokollen? In diesem Kurs üben Sie die typische Sprache technischer Dokumente: genaue Beschreibungen, Passivformen und Fachbegriffe aus Maschinenbau und Fertigung. Voraussetzung ist das Niveau B1. Der Kurs findet zweimal pro Woche nach der Frühschicht statt, die Hälfte der Kurszeit gilt als Arbeitszeit."
+          "title": "Mehr Geld im Ruhestand",
+          "text": "Die gesetzliche Rente allein reicht oft nicht. Unser Unternehmen legt deshalb für jeden Euro, den Sie vom Bruttogehalt in die Betriebsrente einzahlen, weitere 30 Cent dazu. Steuern und Abgaben sinken dadurch. Wer berät Sie, und werden die Beiträge bei einem Wechsel übernommen?"
         },
         {
           "key": "f",
-          "title": "Meisterkurs am Wochenende",
-          "text": "Beruf und Weiterbildung lassen sich verbinden: Zusammen mit der Industrie- und Handelskammer bieten wir einen berufsbegleitenden Lehrgang zum Industriemeister Metall an. Der Unterricht findet samstags von 8 bis 15 Uhr statt, die Prüfungsvorbereitung zum Teil auch sonntags. So arbeiten Sie unter der Woche ganz normal in Ihren Schichten weiter. Die Lernplattform können Sie auch zu Hause nutzen."
+          "title": "Schrittweise wieder einsteigen",
+          "text": "Nach einer langen Erkrankung beginnt der Neustart im Betrieb oft mit zwei oder vier Stunden täglich. Beim Hamburger Modell steigert man die Zeit über einige Wochen, während die Krankenkasse weiter zahlt. Wer plant das mit Ihnen, und können Sie den Vorschlag ablehnen?"
         },
         {
           "key": "g",
-          "title": "Rückenfit direkt in der Werkhalle",
-          "text": "Heben, Tragen, langes Stehen: Die Arbeit an Maschinen und Bändern belastet den Rücken. Deshalb kommt ab sofort jeden Dienstag und Donnerstag eine Physiotherapeutin in die Produktion. Sie zeigt kurze Übungen, die man direkt an der Linie machen kann, und berät Sie bei Beschwerden auch persönlich. Die Teilnahme ist kostenlos und zählt als Arbeitszeit. Den Plan bekommen Sie bei Ihrer Schichtleitung."
+          "title": "Vom Personaldienstleister in die Stammbelegschaft",
+          "text": "Viele Firmen nutzen Zeitarbeit, um neue Leute in Ruhe kennenzulernen. Nach 18 Monaten im selben Betrieb ist Schluss, dann muss das Unternehmen sich entscheiden. Wie erhöht man seine Chancen auf einen eigenen Vertrag, und ab wann gibt es den gleichen Lohn wie für die Stammkräfte?"
         },
         {
           "key": "h",
-          "title": "Industriemeister Metall in Vollzeit",
-          "text": "Sie möchten schnell zum Abschluss kommen? Unser Vollzeitlehrgang zum Industriemeister Metall dauert nur sieben Monate. Der Unterricht findet von Montag bis Freitag jeweils von 8 bis 16 Uhr statt. Für die Dauer des Lehrgangs werden Sie von der Arbeit freigestellt, die Firma übernimmt einen Teil der Gebühren. Pro Jahr vergeben wir nur zwei Plätze, sprechen Sie deshalb früh mit Ihrer Abteilungsleitung."
+          "title": "Vorsorge beim Werksarzt",
+          "text": "Ab einem Alter von 40 Jahren können alle Beschäftigten alle zwei Jahre einen kostenlosen Gesundheits-Check beim Werksarzt machen. Die Untersuchung findet in der Arbeitszeit statt und wird bezahlt. Wer wissen möchte, wie es um Blutdruck, Herz und Gelenke steht, meldet sich im Portal an."
         }
       ],
       "answers": {
@@ -79,11 +79,11 @@ window.DTB_TESTS.push({
         "5": "d"
       },
       "explain": {
-        "1": "Text f: Der Unterricht ist samstags und zum Teil sonntags. Text h passt nicht, denn dort ist der Unterricht von Montag bis Freitag.",
-        "2": "Text c ist ein Seminar für Schicht- und Teamleitungen zum Thema Konflikte im Team. Text b richtet sich nicht an Führungskräfte.",
-        "3": "Text g: Eine Physiotherapeutin kommt direkt in die Produktion. Text a gilt nur für Büroarbeitsplätze.",
-        "4": "Text e: Der Kurs übt die Sprache von Prüfberichten, Arbeitsanweisungen und Wartungsprotokollen.",
-        "5": "Text d ist ein Programm für den Wiedereinstieg nach der Elternzeit mit Teilzeit und Gleitzeit."
+        "1": "Dragan kommt nach langer Krankheit zurück. Text f erklärt den schrittweisen Wiedereinstieg nach dem Hamburger Modell.",
+        "2": "Svenja will sich weiterbilden und dabei ihren Lohn bekommen. Text c erklärt den Bildungsurlaub. Text b sind Abendkurse nach der Schicht, keine freien Tage.",
+        "3": "Tobias ist in der Zeitarbeit und will fest angestellt werden. Text g erklärt seine Chancen auf einen eigenen Vertrag.",
+        "4": "Aylin will Geld für die Rente sparen. Text e erklärt die Betriebsrente. Text h ist über Gesundheitsvorsorge.",
+        "5": "Marco will mit dem Rad fahren. Text d bietet ein Dienstrad über das Gehalt an."
       }
     },
     "teil2": {
@@ -204,60 +204,60 @@ window.DTB_TESTS.push({
       ]
     },
     "teil3": {
-      "situation": "Sie lesen in einem Forum für Beschäftigte in der Industrie Fragen und Antworten. Welche Antwort a-f passt zu welcher Frage 10-13? Für eine Frage gibt es keine passende Antwort. Markieren Sie diese Frage mit x.",
-      "forumTitle": "Forum: Arbeitsplatz Produktion - Kolleginnen und Kollegen fragen",
+      "situation": "Sie lesen in einem Forum für Beschäftigte in der Industrie zum Thema Weiterbildung Fragen und Antworten. Welche Antwort a-f passt zu welcher Frage 10-13? Für eine Frage gibt es keine passende Antwort. Markieren Sie dann x.",
+      "forumTitle": "Forum: Weiterbildung in der Produktion",
       "questions": [
         {
           "nr": 10,
           "author": "Bernd",
-          "text": "Nach acht Jahren als Maschinenführer wechsle ich im Sommer zu einer anderen Firma. Mein Abteilungsleiter hat mir jetzt gesagt, ich soll mein Arbeitszeugnis selbst vorschreiben, er unterschreibt es dann. So etwas habe ich noch nie gemacht. Ist das überhaupt üblich? Und worauf sollte ich achten, damit mir das Zeugnis später bei Bewerbungen nicht schadet?"
+          "text": "Unser Werk bekommt eine neue Fertigungsanlage, und die Firma schickt mich deshalb an zwei Samstagen zu einer Schulung beim Hersteller. Eigentlich habe ich am Wochenende frei. Muss ich da hin, und zählt das als Arbeitszeit?"
         },
         {
           "nr": 11,
           "author": "Kerstin",
-          "text": "Hallo zusammen, ich arbeite seit drei Monaten im Dreischichtsystem bei einem Autozulieferer. Früh- und Spätschicht sind kein Problem. Aber nach der Nachtschicht kann ich tagsüber höchstens vier Stunden schlafen. Ich bin dann die ganze Woche müde und gereizt. Wie macht ihr das? Gibt es Tricks, mit denen man nach der Nachtschicht besser zur Ruhe kommt?"
+          "text": "Ich möchte meinen Industriemeister machen. Der Lehrgang kostet mit Prüfung rund 8.000 Euro, und mein Arbeitgeber beteiligt sich nicht daran. So viel Geld habe ich nicht gespart. Gibt es irgendeine Unterstützung, oder muss ich alles allein bezahlen?"
         },
         {
           "nr": 12,
-          "author": "Rüdiger",
-          "text": "Unsere Sicherheitsfachkraft hat mich gefragt, ob ich Ersthelfer in unserer Halle werden möchte. Grundsätzlich finde ich die Idee gut, aber ich weiß nicht genau, was auf mich zukommt. Muss ich die Ausbildung in meiner Freizeit machen und vielleicht sogar selbst bezahlen? Und wie oft muss man so einen Kurs eigentlich wiederholen? Danke für eure Erfahrungen!"
+          "author": "Tanja",
+          "text": "Ich will in den nächsten zwei Jahren nebenbei die Technikerschule besuchen und deshalb meine Stelle auf 30 Stunden reduzieren. Mein Problem: Ich habe Angst, dass ich danach nicht mehr auf eine volle Stelle zurückkann. Gibt es da eine Sicherheit?"
         },
         {
           "nr": 13,
-          "author": "Nadine",
-          "text": "Meine Firma bezahlt mir die zweijährige Weiterbildung zur staatlich geprüften Technikerin, das sind fast 6.000 Euro. Jetzt soll ich einen Zusatzvertrag unterschreiben: Wenn ich innerhalb von drei Jahren nach dem Abschluss kündige, muss ich die Kosten zurückzahlen. Ist so eine Regelung überhaupt erlaubt? Und muss ich wirklich alles zurückzahlen, wenn ich zum Beispiel nach zwei Jahren gehe?"
+          "author": "Corinna",
+          "text": "Ich habe neben der Arbeit eine Weiterbildung zur Fachkraft für Arbeitssicherheit gemacht und letzten Monat die Prüfung bestanden. Mein Gehalt ist aber gleich geblieben. Muss die Firma mich jetzt besser bezahlen, oder ist das ihre freie Entscheidung?"
         }
       ],
       "posts": [
         {
           "key": "a",
-          "author": "Monika",
-          "text": "Das ist in vielen Betrieben ganz normal, gerade wenn der Chef wenig Zeit hat. Wichtig ist: Ein Zeugnis hat eine eigene Sprache. Der Satz „zu unserer Zufriedenheit“ klingt freundlich, ist aber eher eine schwache Bewertung. Schau dir Beispiele für sehr gute Formulierungen an und beschreibe deine Aufgaben genau. Am Ende muss dein Vorgesetzter mit dem Text einverstanden sein, denn er unterschreibt ihn."
+          "author": "Gesa",
+          "text": "Wenn der Betrieb die Teilnahme anordnet, ist das ganz normaler Dienst. Die Stunden werden also wie jede andere Schicht vergütet, oft sogar mit Zuschlag, falls ihr einen Tarifvertrag habt. Ablehnen kannst du meistens nicht, aber frag nach einem Ausgleichstag unter der Woche."
         },
         {
           "key": "b",
-          "author": "Torsten",
-          "text": "Wenn du die Firma wechselst, achte unbedingt auf deine Kündigungsfrist. Nach acht Jahren im Betrieb beträgt sie laut Gesetz drei Monate zum Monatsende, im Tarifvertrag kann aber etwas anderes stehen. Kündige auf jeden Fall schriftlich mit Unterschrift und lass dir den Empfang bestätigen. Eine Kündigung per E-Mail oder WhatsApp ist nicht gültig, auch wenn das viele glauben."
+          "author": "Ruben",
+          "text": "Viele vergessen den Bildungsurlaub. In den meisten Bundesländern habt ihr pro Jahr fünf Tage bezahlte Freistellung für Weiterbildung, auch für Sprachkurse. Die Firma muss die Kursgebühr aber nicht übernehmen, nur den Lohn weiterzahlen. Den Antrag stellt man ein paar Wochen vorher."
         },
         {
           "key": "c",
-          "author": "Holger",
-          "text": "Das Problem kenne ich gut. Mir hilft Folgendes: Auf dem Heimweg trage ich eine Sonnenbrille, damit mich das Tageslicht nicht wach macht. Zu Hause gehe ich sofort ins Bett, ohne Handy und ohne Fernsehen. Das Schlafzimmer habe ich komplett abgedunkelt, und ich trage Ohrstöpsel. Und ganz wichtig: Kaffee trinke ich in der Nachtschicht nur bis etwa zwei Uhr. Seitdem schlafe ich sechs bis sieben Stunden."
+          "author": "Timo",
+          "text": "Schau dir das Aufstiegs-BAföG an. Der Staat übernimmt die Hälfte der Kurs- und Prüfungsgebühren als Zuschuss, den Rest bekommst du als günstiges Darlehen. Wer besteht, muss davon später nur noch einen Teil zurückzahlen. Den Antrag stellt man bei einem Amt in der Stadt oder im Landkreis."
         },
         {
           "key": "d",
-          "author": "Petra",
-          "text": "Ich bin seit fünf Jahren Ersthelferin. Der Grundkurs dauert einen Tag und findet während der Arbeitszeit statt. Die Kosten übernimmt in der Regel die Berufsgenossenschaft, nicht du. Alle zwei Jahre musst du eine Fortbildung machen, sonst darfst du nicht mehr als Ersthelfer eingesetzt werden. Ich finde die Aufgabe sinnvoll, man fühlt sich im Notfall viel sicherer."
+          "author": "Vesna",
+          "text": "Dafür gibt es die Brückenteilzeit. Man verkürzt für ein bis fünf Jahre und kehrt danach automatisch zum alten Umfang zurück. Voraussetzung: Die Firma hat mehr als 45 Beschäftigte, und du bist schon länger als ein halbes Jahr dabei. Stell den Antrag drei Monate vorher."
         },
         {
           "key": "e",
-          "author": "Sabine",
-          "text": "Bei uns gibt es für die Nachtschicht einen Zuschlag von 25 Prozent, am Sonntag sogar 50 Prozent. Diese Zuschläge sind bis zu einer bestimmten Grenze steuerfrei, deshalb lohnt sich die Nachtschicht finanziell. Schau mal in deinen Tarifvertrag oder frag den Betriebsrat, welche Zuschläge bei euch gelten. Viele Kolleginnen und Kollegen wissen gar nicht, worauf sie Anspruch haben."
+          "author": "Jule",
+          "text": "Meine Firma hat mir die Weiterbildung zur Technikerin komplett bezahlt. Dafür musste ich unterschreiben, dass ich danach drei Jahre bleibe. Sonst muss ich einen Teil der Kosten zurückzahlen. Lest so einen Vertrag genau, bevor ihr unterschreibt, und fragt im Zweifel den Betriebsrat."
         },
         {
           "key": "f",
           "author": "Ercan",
-          "text": "In den meisten Bundesländern hast du Anspruch auf Bildungsurlaub, meistens fünf Tage im Jahr. In dieser Zeit zahlt die Firma dein Gehalt weiter, die Seminarkosten musst du aber selbst tragen. Der Kurs muss offiziell anerkannt sein, und du musst den Antrag rechtzeitig stellen, oft sechs Wochen vorher. Ich habe so schon zwei Englischkurse und einen Kurs in Projektmanagement gemacht."
+          "text": "Bei uns gilt der Tarifvertrag: Wer als Azubi die Abschlussprüfung bestanden hat, wird übernommen und kommt sofort in eine höhere Entgeltgruppe. Das Gehalt steigt dann ziemlich deutlich. Es lohnt sich also, sich in der Ausbildung anzustrengen und gute Noten zu haben."
         }
       ],
       "answers": {
@@ -267,10 +267,10 @@ window.DTB_TESTS.push({
         "13": "x"
       },
       "explain": {
-        "10": "Monika (a) sagt, dass das Vorschreiben normal ist, und erklärt, worauf man bei der Zeugnissprache achten muss. Torsten (b) schreibt über die Kündigungsfrist, nicht über das Zeugnis.",
-        "11": "Holger (c) gibt Tipps, wie man nach der Nachtschicht besser schläft: Sonnenbrille, dunkles Zimmer, Ohrstöpsel, wenig Kaffee. Sabine (e) schreibt nur über Zuschläge.",
-        "12": "Petra (d) beantwortet alle Fragen: Der Kurs ist in der Arbeitszeit, die Berufsgenossenschaft zahlt, Fortbildung alle zwei Jahre.",
-        "13": "Keine Antwort erklärt, ob eine Rückzahlung der Weiterbildungskosten erlaubt ist. Ercan (f) schreibt nur über Bildungsurlaub."
+        "10": "Gesa schreibt: Wenn der Betrieb die Teilnahme anordnet, ist das normaler Dienst und wird wie eine Schicht bezahlt. Deshalb passt a.",
+        "11": "Timo schreibt: Beim Aufstiegs-BAföG übernimmt der Staat die Hälfte der Kurs- und Prüfungsgebühren, den Rest gibt es als Darlehen. Deshalb passt c.",
+        "12": "Vesna schreibt: Bei der Brückenteilzeit kehrt man nach ein bis fünf Jahren automatisch zum alten Umfang zurück. Das ist die Sicherheit, die Tanja sucht. Deshalb passt d.",
+        "13": "Keine Antwort passt. Ercan (f) schreibt auch über mehr Gehalt nach einer bestandenen Prüfung, aber nur über Azubis nach der Abschlussprüfung. Corinna hat eine Weiterbildung neben dem Beruf gemacht. Deshalb x."
       }
     },
     "teil4": {
@@ -309,8 +309,8 @@ window.DTB_TESTS.push({
             "text": "GW stellt den Vorschlag der Geschäftsleitung vor, in der Spritzgießerei ab dem 1. September von drei auf vier Schichtgruppen umzustellen. Damit könnten die Maschinen auch samstags laufen, ohne dass Überstunden nötig sind. Jede Gruppe hätte nach dem neuen Plan im Durchschnitt mehr freie Wochenenden als heute, aber auch mehr Nachtschichten am Stück. IP berichtet, dass viele Kolleginnen und Kollegen die geplanten Blöcke mit vier Nachtschichten hintereinander ablehnen. Der Betriebsrat stimmt dem Plan in dieser Form nicht zu. Beschluss: Eine Arbeitsgruppe aus IP, SB und zwei Vertretern der Geschäftsleitung erarbeitet bis zum 30. Juni einen geänderten Vorschlag mit höchstens drei Nachtschichten hintereinander."
           },
           {
-            "heading": "TOP 3: Stillstand der Anlagen im August",
-            "text": "GW informiert, dass die Anlagen in Halle 1 in den ersten beiden Augustwochen modernisiert werden. In dieser Zeit steht die Produktion dort still. Die Geschäftsleitung möchte für die betroffenen Beschäftigten zwei Wochen Betriebsurlaub festlegen. RD weist darauf hin, dass dafür eine Betriebsvereinbarung nötig ist und dass Beschäftigte mit schulpflichtigen Kindern bei der Urlaubsplanung Vorrang haben müssen. Wer im August keinen Urlaub nehmen kann oder möchte, soll in der Instandhaltung oder in Halle 2 eingesetzt werden. SB klärt mit der Instandhaltung, wie viele Personen dort während der Modernisierung helfen können. RD und AK bereiten einen Entwurf der Betriebsvereinbarung vor."
+            "heading": "TOP 3: Ersthelfer in den Schichten",
+            "text": "GW berichtet, dass in der Spätschicht und in der Nachtschicht an manchen Tagen kein ausgebildeter Ersthelfer im Werk ist. Vorgeschrieben sind in jeder Schicht mindestens zehn Prozent der anwesenden Beschäftigten. Die Geschäftsleitung möchte deshalb zwölf weitere Beschäftigte ausbilden lassen. Der Kurs dauert einen Tag, findet in der Arbeitszeit statt, und die Kosten übernimmt die Berufsgenossenschaft. RD schlägt vor, vor allem Kolleginnen und Kollegen aus der Spät- und Nachtschicht anzusprechen. SB klärt mit den Schichtleitungen, wie viele Personen sich freiwillig melden. Die ersten Kurse sollen im Juli stattfinden. Wer schon Ersthelfer ist, muss alle zwei Jahre eine Fortbildung besuchen. AK prüft, bei wem diese Frist abgelaufen ist."
           },
           {
             "heading": "TOP 4: Lärmschutz in Halle 2",
@@ -344,12 +344,12 @@ window.DTB_TESTS.push({
           "type": "mc",
           "text": "Herr Brauer ...",
           "options": {
-            "a": "arbeitet im August in Halle 2.",
-            "b": "schließt eine Vereinbarung über den Betriebsurlaub ab.",
-            "c": "findet heraus, wie viele Beschäftigte bei der Wartung mithelfen können."
+            "a": "lässt sich im Juli zum Ersthelfer ausbilden.",
+            "b": "prüft, bei wem die Fortbildung fällig ist.",
+            "c": "findet heraus, wie viele Beschäftigte bereit sind, an dem Kurs teilzunehmen."
           },
           "answer": "c",
-          "explain": "Herr Brauer ist laut Teilnehmerliste SB. Unter TOP 3 steht: „SB klärt mit der Instandhaltung, wie viele Personen dort ... helfen können.“ Die Betriebsvereinbarung bereiten RD und AK vor. Deshalb ist c richtig."
+          "explain": "Herr Brauer ist laut Teilnehmerliste SB. Unter TOP 3 steht: „SB klärt mit den Schichtleitungen, wie viele Personen sich freiwillig melden.“ Die Fristen prüft AK. Deshalb ist c richtig."
         },
         {
           "nr": 16,
@@ -454,7 +454,7 @@ window.DTB_TESTS.push({
     "teil1": {
       "dialogues": [
         {
-          "title": "Im Pausenraum: Schichttausch",
+          "title": "Gespräch 1",
           "script": [
             {
               "s": "Jana",
@@ -469,179 +469,184 @@ window.DTB_TESTS.push({
             {
               "s": "Jana",
               "g": "f",
-              "t": "Also, ich hab ein Problem mit nächster Woche. Am Donnerstag hab ich Spätschicht, aber mein Sohn hat an dem Abend seine Abschlussfeier in der Schule. Da möchte ich natürlich unbedingt dabei sein."
+              "t": "Ich hab eine Bitte. Nächsten Donnerstag hab ich Spätschicht, und genau an dem Abend hat meine Tochter ihren ersten Auftritt mit der Theatergruppe von der Schule. Das möchte ich auf keinen Fall verpassen. Du hast doch Donnerstag Frühschicht, oder?"
             },
             {
               "s": "Mehmet",
               "g": "m",
-              "t": "Verstehe. Und jetzt willst du tauschen?"
+              "t": "Ja, von sechs bis zwei. Du meinst, wir tauschen einfach? Ich mache deine Spätschicht, und du kommst morgens?"
             },
             {
               "s": "Jana",
               "g": "f",
-              "t": "Genau. Du hast doch am Donnerstag Frühschicht, oder? Könntest du vielleicht meine Spätschicht übernehmen?"
+              "t": "Genau, das war meine Idee. Der Auftritt ist um sieben, dann wäre ich rechtzeitig zu Hause."
             },
             {
               "s": "Mehmet",
               "g": "m",
-              "t": "Hm, Donnerstag ist schwierig. Ich hab nachmittags einen Termin beim Zahnarzt."
+              "t": "Hm, eigentlich geht das. Morgens ist mir sowieso zu früh. Aber ich hab auch eine Bitte. Am vierzehnten bin ich für die Samstagsschicht eingeteilt, diese Sonderschicht wegen dem großen Auftrag. Und an dem Tag heiratet mein Cousin."
             },
             {
               "s": "Jana",
               "g": "f",
-              "t": "Oh, das wusste ich nicht. Und wenn ich dafür am Freitag deine Frühschicht mache ... ach nein, Quatsch, das hilft mir ja gar nicht. Ich brauche ja den Donnerstagabend."
+              "t": "Und du willst, dass ich die übernehme?"
             },
             {
               "s": "Mehmet",
               "g": "m",
-              "t": "Warte mal. Eigentlich ist das beim Zahnarzt nur eine Kontrolle, keine Behandlung. Die kann ich auch verschieben. Okay, ich übernehme deine Spätschicht am Donnerstag."
+              "t": "Wenn das geht ... Dann hätten wir beide was davon."
             },
             {
               "s": "Jana",
               "g": "f",
-              "t": "Echt? Das ist total lieb von dir! Und was mache ich dafür für dich?"
+              "t": "Lass mich kurz überlegen. Am vierzehnten ... ja, da hab ich nichts vor. Und die Samstage werden ja extra bezahlt. Okay, abgemacht."
             },
             {
               "s": "Mehmet",
               "g": "m",
-              "t": "In zwei Wochen hab ich am Samstag eine Sonderschicht, Frühschicht, wegen dem großen Auftrag. Wenn du die übernimmst, wäre ich echt froh. Da hat meine Frau nämlich Geburtstag."
+              "t": "Super! Müssen wir das irgendwo melden?"
             },
             {
               "s": "Jana",
               "g": "f",
-              "t": "Samstag in zwei Wochen ... ja, das geht. Abgemacht."
+              "t": "Ja, Herr Grabowski muss jeden Tausch genehmigen, wegen der Qualifikationen an den Anlagen. Ich fülle heute das Tauschformular aus, und du unterschreibst auch. Dann gebe ich es ihm vor der Pause."
             },
             {
               "s": "Mehmet",
               "g": "m",
-              "t": "Gut. Aber vergiss nicht, du musst das noch mit Herrn Grabowski klären. Ohne seine Zustimmung läuft gar nichts, er muss das ja auch im System ändern."
+              "t": "Glaubst du, er sagt ja?"
             },
             {
               "s": "Jana",
               "g": "f",
-              "t": "Ja, ich weiß. Er will die Tauschwünsche immer bis Mittwochmittag haben. Ich geh gleich nach der Pause zu ihm."
+              "t": "Bestimmt. Wir können ja beide an der Linie zwei arbeiten. Das ist für ihn das Wichtigste."
             },
             {
               "s": "Mehmet",
               "g": "m",
-              "t": "Mach das. Und sag ihm, dass ich einverstanden bin. Sonst ruft er mich wieder extra an."
+              "t": "Gut. Und viel Spaß beim Theater!"
             },
             {
               "s": "Jana",
               "g": "f",
-              "t": "Mach ich. Danke dir, wirklich!"
+              "t": "Danke! Ich erzähl dir dann, wie es war."
             }
           ],
           "tasks": [
             {
               "nr": 22,
               "type": "rf",
-              "text": "Der Schichttausch muss von Herrn Grabowski genehmigt werden.",
+              "text": "Jana möchte mit Mehmet eine Schicht tauschen.",
               "answer": true,
-              "explain": "Mehmet sagt: Ohne seine Zustimmung läuft gar nichts, er muss das im System ändern. Die Aussage ist richtig."
+              "explain": "Jana möchte am Donnerstag nicht in der Spätschicht arbeiten und fragt Mehmet, ob er mit ihr tauscht. Die Aussage ist richtig."
             },
             {
               "nr": 23,
               "type": "mc",
-              "text": "Was vereinbaren Jana und Mehmet?",
+              "text": "Jana ...",
               "options": {
-                "a": "Jana übernimmt dafür Mehmets Frühschicht am Freitag.",
-                "b": "Jana arbeitet dafür an einem Samstag für Mehmet.",
-                "c": "Mehmet verschiebt seine Schicht auf die nächste Woche."
+                "a": "übernimmt dafür Mehmets Frühschicht am Freitag.",
+                "b": "springt dafür an einem Wochenende für Mehmet ein.",
+                "c": "bittet Herrn Grabowski, den Schichtplan selbst zu ändern."
               },
               "answer": "b",
-              "explain": "Mehmet übernimmt die Spätschicht am Donnerstag. Jana übernimmt dafür seine Sonderschicht am Samstag in zwei Wochen. Den Freitag verwirft Jana selbst."
+              "explain": "Mehmet möchte, dass Jana seine Samstagsschicht am vierzehnten übernimmt, und Jana sagt: Okay, abgemacht. Herrn Grabowski gibt sie nur das Tauschformular. Deshalb ist b richtig."
             }
           ]
         },
         {
-          "title": "Gespräch in der Personalabteilung",
+          "title": "Gespräch 2",
           "script": [
             {
               "s": "Frau Okafor",
               "g": "f",
-              "t": "Herr Pavlović, kommen Sie rein. Sie wollten wegen der Weiterbildung in SPS-Programmierung mit mir sprechen?"
+              "t": "Herr Pavlović, kommen Sie rein. Sie hatten mir geschrieben, es geht um die Stelle in der Qualitätssicherung?"
             },
             {
               "s": "Herr Pavlović",
               "g": "m",
-              "t": "Ja, genau. Mein Meister hat mir erzählt, dass die Firma solche Kurse unterstützt. Ich arbeite ja an den neuen Montageanlagen, und da wäre es gut, wenn ich kleinere Fehler in der Steuerung selbst beheben könnte."
+              "t": "Ja, genau. Die Ausschreibung hängt seit Montag bei uns am Schwarzen Brett. Prüfer in der Qualitätssicherung, Tagschicht. Ich überlege, ob ich mich bewerben soll."
             },
             {
               "s": "Frau Okafor",
               "g": "f",
-              "t": "Das sehen wir genauso. Es gibt einen Kurs bei der Technischen Akademie in Bielefeld. Zwölf Termine, immer freitags von acht bis sechzehn Uhr. Der nächste Kurs beginnt im März."
+              "t": "Das freut mich. Sie sind jetzt seit sechs Jahren in der Montage, oder?"
             },
             {
               "s": "Herr Pavlović",
               "g": "m",
-              "t": "Freitags ... Das heißt, ich müsste mir dafür Urlaub nehmen?"
+              "t": "Sieben. Und ehrlich gesagt möchte ich gern weg aus der Wechselschicht. Mein Rücken macht das nicht mehr lange mit. Aber ich weiß nicht, ob ich Chancen habe. Ich hab ja keine Ausbildung in Messtechnik."
             },
             {
               "s": "Frau Okafor",
               "g": "f",
-              "t": "Nein, nein. Die Kurstage gelten als Arbeitszeit. Sie werden an diesen Tagen einfach aus dem Schichtplan genommen."
+              "t": "Das ist kein Problem. Wer genommen wird, macht im ersten halben Jahr einen Kurs in Messtechnik. Wichtiger ist, dass man die Produkte kennt. Und die kennen Sie nach sieben Jahren Montage besser als jeder Bewerber von außen."
             },
             {
               "s": "Herr Pavlović",
               "g": "m",
-              "t": "Ah, das ist gut. Und was kostet der Kurs?"
+              "t": "Stimmt schon. Wie läuft das mit der Bewerbung? Muss ich alle Zeugnisse noch mal einreichen?"
             },
             {
               "s": "Frau Okafor",
               "g": "f",
-              "t": "Die Kursgebühr liegt bei zweitausendvierhundert Euro. Die übernimmt die Firma komplett. Nur die Fahrtkosten nach Bielefeld können wir leider nicht erstatten. Aber vielleicht finden Sie Kollegen für eine Fahrgemeinschaft. Es haben sich schon zwei Leute aus der Instandhaltung angemeldet."
+              "t": "Nein, die haben wir ja in Ihrer Personalakte. Ein kurzes Anschreiben und ein aktueller Lebenslauf reichen. Einfach per Mail an mich, bis zum zwanzigsten."
             },
             {
               "s": "Herr Pavlović",
               "g": "m",
-              "t": "Okay, das ist kein Problem. Und wie melde ich mich an? Muss ich das selbst bei der Akademie machen?"
+              "t": "Und mein Meister? Muss der zustimmen?"
             },
             {
               "s": "Frau Okafor",
               "g": "f",
-              "t": "Nein, die Anmeldung beim Bildungsträger machen wir hier in der Personalabteilung. Sie brauchen nur dieses Formular. Füllen Sie es aus, und dann muss Ihr Abteilungsleiter, also Herr Szymanski, unterschreiben. Ohne seine Unterschrift kann ich leider nichts machen."
+              "t": "Zustimmen nicht, aber es ist fair, wenn Sie ihn informieren. Das muss aber nicht sofort sein."
             },
             {
               "s": "Herr Pavlović",
               "g": "m",
-              "t": "Verstehe. Bis wann brauchen Sie das Formular?"
+              "t": "Okay. Gibt es sonst noch etwas, was Sie mir raten würden?"
             },
             {
               "s": "Frau Okafor",
               "g": "f",
-              "t": "Spätestens bis zum fünfzehnten Februar. Und noch etwas: Nach dem Kurs schreiben Sie bitte einen kurzen Bericht. Eine Seite reicht. Was Sie gelernt haben und wie Sie es im Betrieb einsetzen können."
+              "t": "Ja. Gehen Sie vor der Bewerbung mal zu Herrn Kunze, dem Leiter der Qualitätssicherung. Er zeigt Ihnen gern den Messraum und erklärt, was man da den ganzen Tag macht. Dann wissen Sie, ob Ihnen das gefällt. Und im Gespräch macht das auch einen guten Eindruck."
             },
             {
               "s": "Herr Pavlović",
               "g": "m",
-              "t": "Mach ich. Dann gehe ich gleich mal zu Herrn Szymanski. Vielen Dank, Frau Okafor!"
+              "t": "Das ist eine gute Idee. Dann rufe ich ihn heute noch an."
+            },
+            {
+              "s": "Frau Okafor",
+              "g": "f",
+              "t": "Machen Sie das. Ich drücke Ihnen die Daumen."
             }
           ],
           "tasks": [
             {
               "nr": 24,
               "type": "rf",
-              "text": "Herr Pavlović muss einen Teil der Kursgebühr selbst bezahlen.",
+              "text": "Herr Pavlović informiert sich über eine Stelle bei einer anderen Firma.",
               "answer": false,
-              "explain": "Frau Okafor sagt: Die Kursgebühr übernimmt die Firma komplett. Nur die Fahrtkosten zahlt er selbst. Die Aussage ist falsch."
+              "explain": "Die Stelle ist in der eigenen Firma: Die Ausschreibung hängt bei uns am Schwarzen Brett, und seine Zeugnisse liegen schon in der Personalakte. Die Aussage ist falsch."
             },
             {
               "nr": 25,
               "type": "mc",
-              "text": "Was muss Herr Pavlović als Nächstes tun?",
+              "text": "Herr Pavlović ...",
               "options": {
-                "a": "Sich bei der Technischen Akademie anmelden.",
-                "b": "Einen Bericht über seine Arbeit schreiben.",
-                "c": "Die Unterschrift seines Abteilungsleiters holen."
+                "a": "schickt seine Zeugnisse noch einmal an die Personalabteilung.",
+                "b": "macht vor der Bewerbung einen Kurs in Messtechnik.",
+                "c": "schaut sich vorher seinen möglichen neuen Arbeitsplatz an."
               },
               "answer": "c",
-              "explain": "Frau Okafor sagt: Ihr Abteilungsleiter muss unterschreiben, ohne seine Unterschrift kann ich nichts machen. Die Anmeldung macht die Personalabteilung, der Bericht kommt erst nach dem Kurs."
+              "explain": "Frau Okafor rät ihm, vor der Bewerbung zu Herrn Kunze zu gehen und sich den Messraum zeigen zu lassen. Er will ihn heute noch anrufen. Die Zeugnisse sind schon da, und der Kurs kommt erst nach der Einstellung. Deshalb ist c richtig."
             }
           ]
         },
         {
-          "title": "Telefonat mit der Instandhaltung",
+          "title": "Gespräch 3",
           "script": [
             {
               "s": "Herr Brückner",
@@ -649,9 +654,9 @@ window.DTB_TESTS.push({
               "t": "Instandhaltung, Brückner."
             },
             {
-              "s": "Frau Lehner",
+              "s": "Frau Sommerfeld",
               "g": "f",
-              "t": "Hallo Herr Brückner, hier ist Lehner aus der Halle 3. Wir haben ein Problem an der Spritzgießmaschine 4. Da tritt seit einer halben Stunde Hydrauliköl aus, unten links am Gehäuse."
+              "t": "Hallo, Herr Brückner, hier Sommerfeld aus Halle zwei. Ich hab ein Problem an der Maschine vier. Da läuft seit einer halben Stunde Öl aus, unten an der Presse. Es ist schon eine richtige Pfütze."
             },
             {
               "s": "Herr Brückner",
@@ -659,85 +664,80 @@ window.DTB_TESTS.push({
               "t": "Oh. Viel Öl oder nur ein paar Tropfen?"
             },
             {
-              "s": "Frau Lehner",
+              "s": "Frau Sommerfeld",
               "g": "f",
-              "t": "Na ja, am Anfang waren es nur Tropfen, aber jetzt ist schon eine kleine Pfütze da. Wir haben Bindemittel draufgestreut, damit keiner ausrutscht."
+              "t": "Schon ziemlich viel. Wir haben Bindemittel draufgestreut, damit niemand ausrutscht. Die Maschine läuft aber noch."
             },
             {
               "s": "Herr Brückner",
               "g": "m",
-              "t": "Gut, das war richtig. Wahrscheinlich ist eine Dichtung kaputt. Das kommt bei der Maschine leider öfter vor."
+              "t": "Bitte stellen Sie sie sofort ab. Das klingt nach der Hauptdichtung am Hydraulikzylinder. Wenn der Druck zu stark fällt, kann das Werkzeug kaputtgehen."
             },
             {
-              "s": "Frau Lehner",
+              "s": "Frau Sommerfeld",
               "g": "f",
-              "t": "Können Sie gleich vorbeikommen? Wir müssen heute noch dreitausend Gehäuse für den Kunden in Österreich fertig machen."
+              "t": "Sofort? Wir haben einen Eilauftrag drauf, die Gehäuse für Bergmann. Kann sie nicht wenigstens langsamer weiterlaufen, bis Sie kommen?"
             },
             {
               "s": "Herr Brückner",
               "g": "m",
-              "t": "Sofort geht leider nicht. Wir haben in Halle 2 einen Notfall an der Presse, da steht die ganze Linie. Ich kann frühestens um zwei bei Ihnen sein."
+              "t": "Nein, auf keinen Fall, auch nicht langsam. Das ist zu riskant. Ich komme gleich mit einem Kollegen und schaue mir das an. Aber ich sag Ihnen gleich: Wenn es die Dichtung ist, haben wir die nicht auf Lager. Die muss ich bestellen, und sie kommt frühestens morgen Mittag."
             },
             {
-              "s": "Frau Lehner",
+              "s": "Frau Sommerfeld",
               "g": "f",
-              "t": "Hm. Und bis dahin? Ich dachte, wir lassen die Maschine einfach langsamer laufen, dann ist der Druck doch geringer."
+              "t": "So ein Mist. Und der Auftrag muss morgen früh raus."
             },
             {
               "s": "Herr Brückner",
               "g": "m",
-              "t": "Nein, bitte nicht. Schalten Sie die Maschine sofort ab. Wenn die Dichtung ganz kaputtgeht, wird es gefährlich, und dann ist der Schaden viel größer."
+              "t": "Wie sieht es mit der Maschine sechs aus? Das ist der gleiche Typ."
             },
             {
-              "s": "Frau Lehner",
+              "s": "Frau Sommerfeld",
               "g": "f",
-              "t": "Okay, verstehe. Aber was machen wir dann mit dem Auftrag?"
+              "t": "Die sechs ... die steht gerade. Da ist der nächste Auftrag erst für Donnerstag geplant."
             },
             {
               "s": "Herr Brückner",
               "g": "m",
-              "t": "Die Maschine 6 steht doch gerade still, oder? Die ist baugleich. Stellen Sie den Auftrag einfach auf die 6 um. Ihr Einrichter muss nur das Werkzeug umbauen, das dauert ungefähr eine Stunde."
+              "t": "Dann stellen Sie den Bergmann-Auftrag doch auf die sechs um. Das Werkzeug passt, das haben wir letztes Jahr schon mal gemacht. Umrüsten dauert vielleicht eine Stunde."
             },
             {
-              "s": "Frau Lehner",
+              "s": "Frau Sommerfeld",
               "g": "f",
-              "t": "Ja, stimmt, die 6 ist frei. Gut, dann machen wir das. Und die Dichtung, haben Sie die da?"
+              "t": "Gut, das mache ich. Ich sage der Spätschicht Bescheid, die kann dann länger laufen."
             },
             {
               "s": "Herr Brückner",
               "g": "m",
-              "t": "Ich schau gleich im Lager nach. Wenn nicht, bestelle ich sie, dann ist sie morgen früh da. Darum müssen Sie sich nicht kümmern."
+              "t": "Und schreiben Sie bitte eine Störmeldung im System. Dann kann ich die Dichtung gleich bestellen."
             },
             {
-              "s": "Frau Lehner",
+              "s": "Frau Sommerfeld",
               "g": "f",
-              "t": "Prima. Dann bis um zwei."
-            },
-            {
-              "s": "Herr Brückner",
-              "g": "m",
-              "t": "Bis dann."
+              "t": "Mach ich. Danke, Herr Brückner."
             }
           ],
           "tasks": [
             {
               "nr": 26,
               "type": "rf",
-              "text": "Die Maschine 4 darf bis zur Reparatur langsamer weiterlaufen.",
+              "text": "Herr Brückner ruft an, um Frau Sommerfeld einen Defekt zu melden.",
               "answer": false,
-              "explain": "Frau Lehner schlägt das vor, aber Herr Brückner sagt: Nein, bitte nicht. Schalten Sie die Maschine sofort ab. Die Aussage ist falsch."
+              "explain": "Es ist umgekehrt: Frau Sommerfeld ruft in der Instandhaltung an und meldet, dass an der Maschine vier Öl ausläuft. Die Aussage ist falsch."
             },
             {
               "nr": 27,
               "type": "mc",
-              "text": "Was soll Frau Lehner tun?",
+              "text": "Frau Sommerfeld ...",
               "options": {
-                "a": "Den Auftrag auf eine andere Maschine umstellen.",
-                "b": "Den Auftrag auf morgen verschieben.",
-                "c": "Eine neue Dichtung bestellen."
+                "a": "lässt den Eilauftrag auf einer anderen Anlage weiterlaufen.",
+                "b": "verschiebt den Eilauftrag auf morgen.",
+                "c": "bestellt eine neue Dichtung."
               },
               "answer": "a",
-              "explain": "Herr Brückner sagt: Stellen Sie den Auftrag einfach auf die 6 um. Die Dichtung bestellt er selbst."
+              "explain": "Herr Brückner schlägt vor, den Auftrag auf die Maschine sechs umzustellen, und Frau Sommerfeld sagt: Gut, das mache ich. Die Dichtung bestellt Herr Brückner. Deshalb ist a richtig."
             }
           ]
         }
@@ -748,27 +748,27 @@ window.DTB_TESTS.push({
       "statements": [
         {
           "key": "a",
-          "text": "Eine Person ist froh, dass sie keine Formulare auf Papier mehr ausfüllen muss."
+          "text": "Ohne Formulare aus Papier wird die Arbeit in der Halle für alle einfacher."
         },
         {
           "key": "b",
-          "text": "Eine Person findet, dass sie nicht gut genug auf die neue Technik vorbereitet wurde."
+          "text": "Neue Technik nützt nur etwas, wenn die Beschäftigten gründlich darauf vorbereitet werden."
         },
         {
           "key": "c",
-          "text": "Eine Person befürchtet, dass sie ihren Arbeitsplatz verliert."
+          "text": "Durch Maschinen werden in Zukunft viele Arbeitsplätze verschwinden."
         },
         {
           "key": "d",
-          "text": "Eine Person hat wegen der Digitalisierung eine zusätzliche Aufgabe übernommen."
+          "text": "Die Digitalisierung kann auch berufliche Aufstiegschancen eröffnen."
         },
         {
           "key": "e",
-          "text": "Eine Person hat Bedenken, dass mit den neuen Daten die Leistung einzelner Beschäftigter kontrolliert wird."
+          "text": "Messwerte von Maschinen sollten nicht dazu dienen, einzelne Beschäftigte zu überwachen."
         },
         {
           "key": "f",
-          "text": "Eine Person merkt, dass die Arbeit körperlich weniger anstrengend geworden ist."
+          "text": "Wenn Maschinen schwere Arbeit übernehmen, schont das die Beschäftigten."
         }
       ],
       "dialogues": [
@@ -778,42 +778,42 @@ window.DTB_TESTS.push({
             {
               "s": "Uwe",
               "g": "m",
-              "t": "Na, Sandra, wie läuft's mit der neuen Schweißzelle?"
+              "t": "Sandra, kommst du mit der neuen Verpackungsanlage klar? Ich nicht."
             },
             {
               "s": "Sandra",
               "g": "f",
-              "t": "Ehrlich gesagt, nicht so toll. Die Anlage an sich ist super, die schweißt viel gleichmäßiger, als wir das früher von Hand gemacht haben."
+              "t": "Doch, eigentlich ganz gut. Was ist denn los?"
             },
             {
               "s": "Uwe",
               "g": "m",
-              "t": "Aber?"
+              "t": "Wir hatten genau eine Stunde Einweisung, und der Techniker hat so schnell geklickt, dass keiner mitgekommen ist. Heute früh hab ich dreimal die falsche Folie eingestellt, und die Anlage stand jedes Mal zwanzig Minuten."
             },
             {
               "s": "Sandra",
               "g": "f",
-              "t": "Aber die Einweisung vom Hersteller hat genau zwei Stunden gedauert. Zwei Stunden! Der Techniker hat uns ganz schnell das Bedienfeld gezeigt, und dann war er weg. Wenn jetzt eine Fehlermeldung kommt, weiß ich oft nicht, was ich machen soll."
+              "t": "Ach, das ist am Anfang normal. Ich hab nach der Schicht einfach ein bisschen in den Menüs rumprobiert. So lernt man das am schnellsten."
             },
             {
               "s": "Uwe",
               "g": "m",
-              "t": "Und was machst du dann?"
+              "t": "Du vielleicht. Du bist mit Handys groß geworden. Ich arbeite seit dreißig Jahren an Maschinen mit Knöpfen. Die Firma gibt eine Million für die Anlage aus und spart dann an der Schulung. Das verstehe ich nicht."
             },
             {
               "s": "Sandra",
               "g": "f",
-              "t": "Ich ruf jedes Mal die Instandhaltung an. Und bis die kommen, steht die Zelle still. Das kann doch nicht der Sinn der Sache sein."
+              "t": "Na ja. Aber du kannst doch fragen."
             },
             {
               "s": "Uwe",
               "g": "m",
-              "t": "Sag das doch mal dem Meister. Vielleicht kann man noch eine richtige Schulung organisieren."
+              "t": "Wen denn? Der Techniker ist wieder in Stuttgart. Ich sag dir, ohne eine richtige Einarbeitung bringt die beste Maschine nichts."
             },
             {
               "s": "Sandra",
               "g": "f",
-              "t": "Hab ich schon. Er will sich drum kümmern. Mal sehen, ob was passiert."
+              "t": "Ich finde, ein bisschen muss man sich auch selbst kümmern."
             }
           ]
         },
@@ -821,34 +821,44 @@ window.DTB_TESTS.push({
           "nr": 29,
           "script": [
             {
-              "s": "Petra",
-              "g": "f",
-              "t": "Hast du schon gesehen? An jeder Maschine hängt jetzt so ein Bildschirm vom neuen Produktionssystem."
-            },
-            {
               "s": "Dennis",
               "g": "m",
-              "t": "Ja, seit Montag. Da muss man sich mit dem Werksausweis anmelden, und jede Störung wird automatisch gespeichert. Mit Uhrzeit, mit Dauer und mit dem Namen von dem, der gerade an der Maschine war."
+              "t": "Petra, hast du die neuen Bildschirme an der Linie gesehen? Da sieht man jetzt live, wie viele Teile jede Station pro Stunde schafft."
             },
             {
               "s": "Petra",
               "g": "f",
-              "t": "Ist doch praktisch. Dann sieht die Instandhaltung gleich, was los war."
+              "t": "Ja, hab ich. Und ehrlich gesagt gefällt mir das gar nicht."
             },
             {
               "s": "Dennis",
               "g": "m",
-              "t": "Schon. Und um meinen Job mache ich mir auch keine Sorgen, die Maschinen brauchen immer noch Leute. Aber ich frag mich, wer sich die Daten sonst noch anschaut. Wenn der Chef am Monatsende eine Liste hat, wer wie lange für einen Werkzeugwechsel gebraucht hat ... also, das gefällt mir nicht."
+              "t": "Warum? Ich finde das motivierend. Man sieht sofort, wenn irgendwo ein Problem ist."
             },
             {
               "s": "Petra",
               "g": "f",
-              "t": "Hm, so hab ich das noch gar nicht gesehen."
+              "t": "Bei den Maschinen, okay. Aber auf dem Bildschirm steht auch, wer an welcher Station arbeitet. Gestern hat der Schichtleiter zu Olga gesagt, sie sei langsamer als die anderen. Dabei hatte sie das schwierigste Teil."
             },
             {
               "s": "Dennis",
               "g": "m",
-              "t": "Ich hab schon beim Betriebsrat nachgefragt. Die verhandeln gerade darüber, was mit den Daten gemacht werden darf."
+              "t": "Na ja, so sind die Zahlen eben."
+            },
+            {
+              "s": "Petra",
+              "g": "f",
+              "t": "Die Zahlen sagen nicht alles. Die Anlage soll zeigen, wo es hakt, aber nicht, welche Kollegin eine Pause zu viel gemacht hat. Ich spreche das beim Betriebsrat an."
+            },
+            {
+              "s": "Dennis",
+              "g": "m",
+              "t": "Übertreib mal nicht. Wer gut arbeitet, hat doch nichts zu befürchten."
+            },
+            {
+              "s": "Petra",
+              "g": "f",
+              "t": "Das sagen alle, bis es sie selbst trifft."
             }
           ]
         },
@@ -856,39 +866,44 @@ window.DTB_TESTS.push({
           "nr": 30,
           "script": [
             {
+              "s": "Ilona",
+              "g": "f",
+              "t": "Frank, sag mal, vermisst du die alte Arbeit nicht? Seit der Roboter die Kartons stapelt, stehen wir doch nur noch am Bildschirm."
+            },
+            {
               "s": "Frank",
               "g": "m",
-              "t": "Ilona, du arbeitest doch jetzt mit dem neuen Roboter in der Gussputzerei, oder? Wie ist das so?"
+              "t": "Vermissen? Nee, wirklich nicht. Ich hab zwölf Jahre lang jeden Tag Kartons mit fünfzehn Kilo auf Paletten gehoben. Mein Rücken war fertig. Ich war jedes Jahr wochenlang krankgeschrieben."
             },
             {
               "s": "Ilona",
               "g": "f",
-              "t": "Am Anfang war ich skeptisch, ehrlich. Ich dachte, der steht mir nur im Weg. Aber inzwischen möchte ich ihn nicht mehr hergeben."
+              "t": "Und jetzt?"
             },
             {
               "s": "Frank",
               "g": "m",
-              "t": "Warum?"
+              "t": "Jetzt seit einem Jahr kein einziger Tag. Abends kann ich wieder mit meinem Sohn Fußball spielen."
             },
             {
               "s": "Ilona",
               "g": "f",
-              "t": "Na ja, früher mussten wir die Gussteile alle selbst aus der Kiste heben und auf den Tisch legen. Manche wiegen fünfzehn Kilo. Nach acht Stunden hab ich jeden Knochen gespürt. Jetzt hebt der Roboter die Teile, und ich prüfe nur noch und mache die Feinarbeit."
+              "t": "Das freut mich für dich. Aber mir ist das zu langweilig. Früher war ich nach der Schicht müde, aber zufrieden. Jetzt schaue ich acht Stunden auf Zahlen und warte, dass eine Fehlermeldung kommt."
             },
             {
               "s": "Frank",
               "g": "m",
-              "t": "Und dein Rücken?"
+              "t": "Dann lass dich doch an der neuen Anlage einweisen. Da gibt es mehr zu tun."
             },
             {
               "s": "Ilona",
               "g": "f",
-              "t": "Viel besser. Früher war ich fast jeden Monat bei der Physiotherapie, seit dem Sommer gar nicht mehr. Und abends bin ich auch nicht mehr so kaputt."
+              "t": "Vielleicht. Aber mir fehlt einfach das Gefühl, etwas mit den eigenen Händen gemacht zu haben."
             },
             {
               "s": "Frank",
               "g": "m",
-              "t": "Klingt gut. Vielleicht bekommen wir so was auch mal bei uns im Versand."
+              "t": "Ich tausche das gern gegen einen Rücken, der nicht mehr wehtut."
             }
           ]
         },
@@ -898,32 +913,37 @@ window.DTB_TESTS.push({
             {
               "s": "Ralf",
               "g": "m",
-              "t": "Melanie, ich hab gehört, du bist jetzt unsere Digitalisierungspatin? Was heißt das denn genau?"
+              "t": "Melanie, stimmt das, du bist jetzt die Ansprechpartnerin für das neue Produktionssystem?"
             },
             {
               "s": "Melanie",
               "g": "f",
-              "t": "Ja, seit zwei Monaten. Wir bekommen ja in der ganzen Halle Tablets, auf denen die Arbeitsanweisungen und die Prüfschritte stehen. Und ich bin in unserer Schicht die Ansprechpartnerin dafür."
+              "t": "Ja, seit drei Wochen. Ich erkläre den Kollegen das Programm, und wenn etwas nicht funktioniert, rufe ich den Support an. Zwei Tage in der Woche mache ich nur das."
             },
             {
               "s": "Ralf",
               "g": "m",
-              "t": "Zusätzlich zu deiner normalen Arbeit an der Linie?"
+              "t": "Also ehrlich, ich würde mir das nicht antun. Am Ende bist du schuld, wenn das System spinnt."
             },
             {
               "s": "Melanie",
               "g": "f",
-              "t": "Genau. Ich hab dafür drei Tage Schulung bekommen. Jetzt zeige ich den Kollegen, wie die Tablets funktionieren. Und wenn was nicht klappt, sammle ich die Probleme und gebe sie an die IT weiter. Dafür habe ich jede Woche zwei Stunden eingeplant."
+              "t": "Das sehe ich anders. Ich war zehn Jahre an derselben Maschine. Jetzt hab ich einen Kurs beim Hersteller gemacht, ich lerne jeden Tag was Neues, und ab Januar bekomme ich eine höhere Eingruppierung."
             },
             {
               "s": "Ralf",
               "g": "m",
-              "t": "Und, macht dir das Spaß?"
+              "t": "Für doppelte Arbeit, oder was?"
             },
             {
               "s": "Melanie",
               "g": "f",
-              "t": "Ja, eigentlich schon. Es ist mal was anderes. Und ich lerne selbst eine Menge dabei."
+              "t": "Nein, meine Schichten an der Maschine hat jemand anders übernommen. Mein Teamleiter sagt, wenn das gut läuft, kann ich in zwei Jahren in die Planung wechseln. Ohne das neue System hätte ich diese Möglichkeit nie bekommen."
+            },
+            {
+              "s": "Ralf",
+              "g": "m",
+              "t": "Na, wenn du meinst. Ich bleibe lieber an meiner Maschine."
             }
           ]
         }
@@ -935,145 +955,135 @@ window.DTB_TESTS.push({
         "31": "d"
       },
       "explain": {
-        "28": "Sandra sagt: Die Einweisung hat nur zwei Stunden gedauert, bei Fehlermeldungen weiß ich oft nicht, was ich machen soll. Sie fühlt sich schlecht vorbereitet.",
-        "29": "Dennis hat keine Angst um seinen Job. Aber er fürchtet, dass der Chef mit den Daten sieht, wer wie lange für einen Werkzeugwechsel braucht.",
-        "30": "Ilona sagt: Der Roboter hebt die schweren Teile, ihr Rücken ist viel besser und sie ist abends nicht mehr so kaputt.",
-        "31": "Melanie ist zusätzlich zu ihrer Arbeit an der Linie Digitalisierungspatin. Sie erklärt die Tablets und gibt Probleme an die IT weiter."
+        "28": "Uwe hatte nur eine Stunde Einweisung und macht Fehler an der neuen Anlage. Er sagt: Ohne eine richtige Einarbeitung bringt die beste Maschine nichts. Sandra findet, man muss sich selbst kümmern.",
+        "29": "Petra stört es, dass der Bildschirm zeigt, wer an welcher Station arbeitet, und dass der Schichtleiter Kolleginnen vergleicht. Dennis findet die Zahlen motivierend.",
+        "30": "Frank musste früher schwere Kartons heben und war oft krank. Seit der Roboter das macht, hat er keine Rückenprobleme mehr. Ilona findet die Arbeit jetzt langweilig.",
+        "31": "Melanie ist Ansprechpartnerin für das neue System geworden, bekommt mehr Geld und kann später in die Planung wechseln. Ralf würde das nicht machen."
       }
     },
     "teil3": {
-      "title": "Das neue Ideenmanagement bei Rehbach",
+      "title": "Energie sparen im Werk: Druckluft und Stand-by",
       "slides": [
-        "Warum ein neues Ideenmanagement?",
-        "So reichen Sie Ihre Idee ein",
-        "Bewertung und Prämien",
-        "Erste Ergebnisse aus dem Pilotbereich"
+        "Warum Energie sparen?",
+        "Lecks in der Druckluft",
+        "Gelbe Anhänger und Kontrollgänge",
+        "Wochenende, Solardach und Abwärme"
       ],
       "script": [
         {
-          "s": "Frau Vogelsang",
-          "g": "f",
-          "t": "Guten Morgen, liebe Kolleginnen und Kollegen. Mein Name ist Birgit Vogelsang. Ich leite seit einem halben Jahr das Ideenmanagement hier bei Rehbach. Ich möchte Ihnen heute kurz vorstellen, wie unser neues System für Verbesserungsvorschläge funktioniert. Das Ganze dauert ungefähr zwanzig Minuten, und Fragen können Sie gern zwischendurch stellen."
-        },
-        {
-          "s": "Frau Vogelsang",
-          "g": "f",
-          "t": "Also, zuerst: Warum ändern wir überhaupt etwas? Viele von Ihnen kennen ja noch den Briefkasten in der Kantine. Da konnte man seine Idee auf einen Zettel schreiben und einwerfen. Die Idee an sich war gut, aber in der Praxis hat es leider nicht funktioniert."
-        },
-        {
-          "s": "Frau Vogelsang",
-          "g": "f",
-          "t": "Das größte Problem war die Bearbeitungszeit. Oft hat es sechs Monate oder sogar länger gedauert, bis jemand eine Antwort bekommen hat. Manche haben überhaupt nichts gehört. Kein Wunder, dass im letzten Jahr nur noch knapp vierzig Vorschläge eingegangen sind, und das bei über achthundert Beschäftigten."
-        },
-        {
-          "s": "Frau Vogelsang",
-          "g": "f",
-          "t": "Jetzt zum neuen Ablauf. Sie können Ihre Idee ab sofort auf drei Wegen einreichen: über die App auf dem Smartphone, an den Terminals in den Pausenräumen oder auf einem Formular, das Sie bei Ihrer Schichtleitung abgeben. Wichtig ist, dass Sie zwei Dinge beschreiben. Erstens das Problem, das Sie sehen, und zweitens Ihren Vorschlag zur Lösung."
-        },
-        {
-          "s": "Frau Vogelsang",
-          "g": "f",
-          "t": "Und jetzt das Entscheidende: Innerhalb von vier Wochen bekommen Sie eine Rückmeldung. Das versprechen wir Ihnen. Wenn die Prüfung länger dauert, zum Beispiel weil wir erst einen Test an der Maschine machen müssen, dann sagen wir Ihnen wenigstens Bescheid, wie es weitergeht."
-        },
-        {
-          "s": "Mitarbeiter",
+          "s": "Herr Bohlen",
           "g": "m",
-          "t": "Entschuldigung, darf ich kurz was fragen? Kann man die Vorschläge auch anonym abgeben? Manche Kollegen trauen sich nämlich nicht. Die haben Angst, dass der Vorgesetzte sauer ist, wenn man Kritik übt."
+          "t": "Guten Tag, liebe Kolleginnen und Kollegen aus der Früh- und der Spätschicht. Danke, dass Sie in der Übergabezeit gekommen sind. Mein Name ist Volker Bohlen, ich bin seit dem Sommer Energiemanager hier im Werk. Ich möchte Ihnen heute zeigen, wo wir im Werk Energie verschwenden und was wir dagegen tun. Fragen können Sie gern sofort stellen."
         },
         {
-          "s": "Frau Vogelsang",
-          "g": "f",
-          "t": "Gute Frage, die höre ich oft. Anonym geht es leider nicht. Wir brauchen Ihren Namen, weil wir manchmal Rückfragen haben und weil wir Ihnen ja auch die Prämie auszahlen wollen. Aber: Ihre Führungskraft sieht den Namen erst, wenn die Kommission die Idee bewertet hat. Und den Briefkasten gibt es übrigens nicht mehr, den haben wir letzte Woche abgebaut."
+          "s": "Herr Bohlen",
+          "g": "m",
+          "t": "Zuerst ein paar Zahlen. Unsere Stromkosten haben sich in zwei Jahren fast verdoppelt. Ein großer Teil davon geht in die Druckluft. Unsere Kompressoren brauchen ungefähr zwanzig Prozent des ganzen Stroms im Werk. Druckluft ist also eine sehr teure Energie, auch wenn man sie nicht sieht. Und es geht nicht nur ums Geld. Die Geschäftsführung hat im Frühjahr beschlossen, dass wir bis 2030 ein Viertel weniger Energie verbrauchen wollen."
         },
         {
-          "s": "Frau Vogelsang",
-          "g": "f",
-          "t": "Damit sind wir schon bei der Bewertung. Über jede Idee entscheidet eine Kommission aus fünf Personen: zwei vom Betriebsrat, zwei aus der Werkleitung und, je nach Thema, eine Fachexpertin oder ein Fachexperte."
+          "s": "Herr Bohlen",
+          "g": "m",
+          "t": "Im Oktober hat eine Fachfirma alle Leitungen mit einem Ultraschallgerät untersucht. Das Ergebnis war ehrlich gesagt erschreckend. Etwa ein Drittel der Druckluft, die wir erzeugen, kommt nie an einer Maschine an. Sie geht durch kleine Lecks einfach verloren. Das hört man übrigens nachts, wenn die Produktion steht. Dann zischt es an vielen Stellen."
         },
         {
-          "s": "Frau Vogelsang",
-          "g": "f",
-          "t": "Und jetzt kommt der Teil, der Sie wahrscheinlich am meisten interessiert, nämlich die Prämien. Wenn Ihre Idee Kosten spart, bekommen Sie zwanzig Prozent der Einsparung, die im ersten Jahr entsteht. Höchstens aber zehntausend Euro. Bei Ideen, deren Nutzen man nicht in Euro berechnen kann, zum Beispiel bei mehr Arbeitssicherheit, gibt es eine Pauschale zwischen fünfzig und fünfhundert Euro."
+          "s": "Herr Bohlen",
+          "g": "m",
+          "t": "Gefunden wurden insgesamt hundertvierzig Lecks. Neunzig davon sind schon repariert, die meisten waren nur alte Schläuche oder lockere Kupplungen. Allein diese neunzig Reparaturen sparen uns schon etwa achtzehntausend Euro im Jahr. Die restlichen fünfzig sollen bis Ende Januar dicht sein."
         },
         {
-          "s": "Frau Vogelsang",
+          "s": "Frau Schmitt (Instandhaltung)",
           "g": "f",
-          "t": "Eine Einschränkung gibt es allerdings. Wer eine Verbesserung in seinem eigenen Aufgabenbereich vorschlägt, bekommt dafür keine Prämie. Also zum Beispiel eine Ingenieurin, die sowieso für die Optimierung einer Anlage zuständig ist. Das gehört dann einfach zu ihrer Arbeit."
+          "t": "Schmitt, Instandhaltung. Darf ich kurz was sagen? Wir haben im Moment so viel zu tun, wir schaffen nicht mal die normalen Wartungen. Wer soll denn die fünfzig Lecks noch machen?"
         },
         {
-          "s": "Mitarbeiterin",
-          "g": "f",
-          "t": "Darf ich auch was fragen? Was passiert eigentlich, wenn zwei Leute die gleiche Idee haben? Bei uns in der Montage reden ja alle miteinander, da kann das schnell passieren."
+          "s": "Herr Bohlen",
+          "g": "m",
+          "t": "Das weiß ich, Frau Schmitt, und das ist auch mit Ihrem Meister besprochen. Die restlichen Lecks repariert eine Fremdfirma. Die kommt ab nächster Woche jeden Samstag. Ihr Team muss sich darum also nicht kümmern. Sie bekommen nur die Liste, damit Sie wissen, wo gearbeitet wurde."
         },
         {
-          "s": "Frau Vogelsang",
+          "s": "Frau Schmitt (Instandhaltung)",
           "g": "f",
-          "t": "Ja, das kommt tatsächlich vor. Also, wenn Sie zusammen an einer Idee gearbeitet haben, dann reichen Sie sie am besten gleich als Gruppe ein. Dann wird die Prämie unter allen geteilt. Wenn aber zwei Personen unabhängig voneinander denselben Vorschlag machen, dann zählt einfach, wer ihn zuerst eingereicht hat. Das System speichert Datum und Uhrzeit, da gibt es keine Diskussion."
+          "t": "Gut, das ist eine Erleichterung."
         },
         {
-          "s": "Frau Vogelsang",
-          "g": "f",
-          "t": "Zum Schluss noch ein paar Zahlen aus unserem Pilotbereich. Wir haben das neue System drei Monate lang in der Montage in Halle 3 getestet. In dieser Zeit sind dort dreiundsechzig Ideen eingegangen. Das sind mehr als im ganzen letzten Jahr im gesamten Werk."
+          "s": "Herr Bohlen",
+          "g": "m",
+          "t": "Damit wir in Zukunft nicht wieder so viele Lecks haben, gibt es zwei neue Regeln. Erstens: Wer an seinem Arbeitsplatz ein Zischen hört, hängt dort einen gelben Anhänger auf und meldet es am Terminal. Die Anhänger liegen an jeder Maschine. Bitte nehmen Sie das ernst. Ein einziges kleines Leck kostet im Jahr schnell ein paar hundert Euro. Zweitens: Bisher hat bei uns niemand regelmäßig nach Lecks gesucht. Wir haben immer erst repariert, wenn etwas kaputt war. Ab jetzt macht die Instandhaltung alle drei Monate einen Kontrollgang mit dem Ultraschallgerät. Das Gerät haben wir gekauft."
         },
         {
-          "s": "Frau Vogelsang",
-          "g": "f",
-          "t": "Die beste Idee kam von einem Team aus der Frühschicht. Die Kollegen haben vorgeschlagen, die Werkzeuge für den Umbau schon während der laufenden Produktion auf einem Wagen bereitzustellen. Dadurch spart die Linie jetzt pro Schicht etwa vierzig Minuten."
+          "s": "Herr Bohlen",
+          "g": "m",
+          "t": "Der zweite große Punkt ist das Wochenende. Viele Maschinen laufen von Freitagabend bis Montagfrüh im Stand-by-Modus. Sie produzieren nichts, brauchen aber Strom. Deshalb schaltet ab sofort die Schichtleitung der letzten Schicht am Freitag alle Anlagen nach einer Checkliste aus. Nur die Öfen in der Härterei bleiben an, die dürfen nicht kalt werden. Die Checkliste hängt ab Montag an jeder Anlage. Wer am Freitag die letzte Schicht leitet, unterschreibt sie und gibt sie beim Pförtner ab."
         },
         {
-          "s": "Frau Vogelsang",
+          "s": "Frau Krüger (Lackiererei)",
           "g": "f",
-          "t": "So, das war's von meiner Seite. Die Folien finden Sie im Intranet. Ich freue mich auf viele Ideen von Ihnen. Vielen Dank."
+          "t": "Krüger, Lackiererei. Und unsere Lackierkabinen? Die laufen am Wochenende immer durch, damit am Montag die Temperatur stimmt."
+        },
+        {
+          "s": "Herr Bohlen",
+          "g": "m",
+          "t": "Ja, Frau Krüger, das haben wir uns angeschaut. Die Kabinen brauchen nur etwa zwei Stunden, bis sie wieder warm sind. Sie können also auch ausgeschaltet werden. Am Montag schaltet sie die Frühschicht um vier Uhr ein, dann ist um sechs alles bereit. Das steht auch so auf der Checkliste."
+        },
+        {
+          "s": "Herr Bohlen",
+          "g": "m",
+          "t": "Zum Schluss noch zwei Projekte für die Zukunft. Erstens: Auf das Dach der neuen Halle 3 kommt eine Solaranlage. Das ist beschlossen, gebaut wird im Sommer. Zweitens: Unsere Kompressoren werden sehr warm. Mit dieser Wärme könnte man vielleicht Halle 2 heizen. Ob das technisch geht und ob es sich lohnt, prüft gerade ein Ingenieurbüro. Eine Entscheidung gibt es erst im Frühjahr."
+        },
+        {
+          "s": "Herr Bohlen",
+          "g": "m",
+          "t": "Gut, das war's von mir. Die gelben Anhänger verteilen Ihre Meister heute noch. Wenn Sie Ideen haben, wo wir noch Energie sparen können, sprechen Sie mich gern an. Im Sommer zeige ich Ihnen dann, wie viel wir gespart haben. Vielen Dank fürs Zuhören!"
         }
       ],
       "tasks": [
         {
           "nr": 32,
           "type": "mc",
-          "text": "Was war das Problem mit dem alten System?",
+          "text": "Die Druckluft im Werk ...",
           "options": {
-            "a": "Es wurden zu niedrige Prämien gezahlt.",
-            "b": "Nur Führungskräfte durften Vorschläge machen.",
-            "c": "Die Beschäftigten mussten oft sehr lange auf eine Antwort warten."
+            "a": "wird nur noch tagsüber erzeugt.",
+            "b": "macht die Hälfte der Stromkosten aus.",
+            "c": "entweicht zu einem großen Teil, ohne genutzt zu werden."
           },
           "answer": "c",
-          "explain": "Frau Vogelsang sagt: Das größte Problem war die Bearbeitungszeit. Oft hat es sechs Monate oder länger gedauert, bis jemand eine Antwort bekommen hat."
+          "explain": "Herr Bohlen sagt: Etwa ein Drittel der Druckluft kommt nie an einer Maschine an. Die Kompressoren brauchen zwanzig Prozent des Stroms, nicht die Hälfte."
         },
         {
           "nr": 33,
           "type": "mc",
-          "text": "Welche Prämie gibt es für eine Idee, die Kosten spart?",
+          "text": "Die übrigen Lecks ...",
           "options": {
-            "a": "Zwanzig Prozent der Einsparung in den ersten drei Jahren.",
-            "b": "Eine Pauschale von bis zu 500 Euro.",
-            "c": "Ein Fünftel der Einsparung im ersten Jahr, höchstens 10.000 Euro."
+            "a": "sind inzwischen alle repariert.",
+            "b": "muss die Instandhaltung zusätzlich reparieren.",
+            "c": "werden von Fachleuten von außen beseitigt."
           },
           "answer": "c",
-          "explain": "Sie sagt: zwanzig Prozent der Einsparung im ersten Jahr, höchstens zehntausend Euro. Zwanzig Prozent ist ein Fünftel. Die Pauschale gilt nur für Ideen ohne Nutzen in Euro."
+          "explain": "Neunzig von hundertvierzig Lecks sind repariert. Die restlichen fünfzig repariert eine Fremdfirma, nicht die Instandhaltung."
         },
         {
           "nr": 34,
           "type": "mc",
-          "text": "Was antwortet Frau Vogelsang auf die Frage nach anonymen Vorschlägen?",
+          "text": "Kontrollgänge mit dem Ultraschallgerät ...",
           "options": {
-            "a": "Der Name ist nötig, aber die Führungskraft sieht ihn erst nach der Bewertung.",
-            "b": "Anonyme Vorschläge kann man weiter in den Briefkasten werfen.",
-            "c": "Anonym geht es nur mit dem Formular bei der Schichtleitung."
+            "a": "gibt es künftig viermal im Jahr.",
+            "b": "machen alle Beschäftigten an ihrem Arbeitsplatz.",
+            "c": "gab es auch früher schon regelmäßig."
           },
           "answer": "a",
-          "explain": "Sie sagt: Anonym geht es nicht, wir brauchen Ihren Namen. Aber Ihre Führungskraft sieht den Namen erst, wenn die Kommission die Idee bewertet hat. Der Briefkasten ist abgebaut."
+          "explain": "Ab jetzt macht die Instandhaltung alle drei Monate einen Kontrollgang. Früher hat niemand regelmäßig nach Lecks gesucht."
         },
         {
           "nr": 35,
           "type": "mc",
-          "text": "Was gilt, wenn zwei Personen unabhängig voneinander dieselbe Idee einreichen?",
+          "text": "Die Nutzung der Wärme aus den Kompressoren ...",
           "options": {
-            "a": "Die Prämie wird zwischen beiden geteilt.",
-            "b": "Die Person, die die Idee zuerst eingereicht hat, bekommt die Prämie.",
-            "c": "Die Kommission entscheidet, welcher Vorschlag besser beschrieben ist."
+            "a": "ist für den Sommer beschlossen.",
+            "b": "wird von externen Fachleuten noch bewertet.",
+            "c": "spart schon jetzt Heizkosten in Halle 2."
           },
           "answer": "b",
-          "explain": "Sie sagt: Dann zählt, wer ihn zuerst eingereicht hat. Geteilt wird die Prämie nur, wenn man die Idee als Gruppe einreicht."
+          "explain": "Ein Ingenieurbüro prüft noch, ob das geht. Entschieden wird erst im Frühjahr. Beschlossen ist nur die Solaranlage."
         }
       ]
     },
@@ -1083,64 +1093,64 @@ window.DTB_TESTS.push({
           "nr": 36,
           "script": [
             {
-              "s": "Herr Kowalczyk",
+              "s": "Herr Sander",
               "g": "m",
-              "t": "Guten Tag, hier ist Kowalczyk von der Spedition Lorenzen. Es geht um die Abholung für Ihren Kunden in Linz, also die sechs Paletten."
+              "t": "Guten Tag, Sander von der Firma Lindmann Möbel, Einkauf. Wir möchten am 22. mit drei Kollegen aus unserer Qualitätsabteilung zu Ihnen ins Werk kommen und uns die Fertigung ansehen, bevor wir den neuen Rahmenvertrag unterschreiben."
             },
             {
-              "s": "Herr Kowalczyk",
+              "s": "Herr Sander",
               "g": "m",
-              "t": "Wir wollten ja morgen früh um acht kommen. Leider hat unser Lkw einen Defekt, deshalb kommen wir erst morgen Nachmittag, so gegen fünfzehn Uhr."
+              "t": "Wir wären um neun Uhr da und bleiben bis etwa zwei. Sicherheitsschuhe haben wir leider nicht für alle. Können wir bei Ihnen welche ausleihen? Wir haben die Größen 42, 44 und 45."
             },
             {
-              "s": "Herr Kowalczyk",
+              "s": "Herr Sander",
               "g": "m",
-              "t": "Und noch was: Der Fahrer sagt, an Tor 2 ist die Rampe zu niedrig für den großen Lkw. Bitte stellen Sie die Paletten deshalb an Tor 5 bereit. Beim Kunden kommt die Ware trotzdem pünktlich am Donnerstag an. Danke und tschüss."
+              "t": "Bitte bestätigen Sie mir den Termin kurz per Mail. Vielen Dank."
             }
           ],
           "task": {
             "nr": 36,
             "type": "mc",
-            "text": "Was soll die Firma tun?",
+            "text": "Herr Sander ...",
             "options": {
-              "a": "Die Lieferung an den Kunden um einen Tag verschieben.",
-              "b": "Die Paletten an einem anderen Tor bereitstellen.",
-              "c": "Die Ware schon heute verpacken."
+              "a": "lädt die Firma zu einer Besichtigung seines Werks ein.",
+              "b": "kündigt einen Besuch mit einer kleinen Gruppe an.",
+              "c": "hat für alle Besucher schon Sicherheitsschuhe besorgt."
             },
             "answer": "b",
-            "explain": "Herr Kowalczyk sagt: Bitte stellen Sie die Paletten an Tor 5 bereit, weil die Rampe an Tor 2 zu niedrig ist. Die Lieferung kommt trotzdem pünktlich an."
+            "explain": "Herr Sander möchte am 22. mit drei Kollegen die Fertigung besichtigen. Sicherheitsschuhe haben nicht alle, deshalb fragt er nach Leihschuhen."
           }
         },
         {
           "nr": 37,
           "script": [
             {
-              "s": "Frau Seidel",
+              "s": "Frau Weinert",
               "g": "f",
-              "t": "Guten Tag, Frau Kaminski, hier ist Seidel vom betriebsärztlichen Dienst. Ich rufe an wegen Ihrer Vorsorgeuntersuchung nächsten Dienstag um halb zehn."
+              "t": "Hallo Herr Kaminski, hier ist Weinert aus der Kantine. Wie Sie wissen, wird unsere Küche ab dem 3. zwei Wochen lang renoviert. In dieser Zeit liefert ein Caterer das Essen."
             },
             {
-              "s": "Frau Seidel",
+              "s": "Frau Weinert",
               "g": "f",
-              "t": "Der Termin bleibt so. Aber bitte bringen Sie unbedingt Ihre Brille mit, weil wir dieses Mal auch einen Sehtest machen. Ihren Impfpass brauchen Sie nicht, den haben wir uns schon letztes Jahr angesehen. Und die Versichertenkarte auch nicht, die Untersuchung läuft ja über die Firma."
+              "t": "Für die Nachtschicht gibt es dann warme Mahlzeiten in Boxen. Der Caterer braucht aber die genaue Zahl, sonst bringt er zu wenig oder zu viel. Wie viele Essen brauchen Sie in Ihrer Schicht pro Nacht? Und wie viele davon vegetarisch?"
             },
             {
-              "s": "Frau Seidel",
+              "s": "Frau Weinert",
               "g": "f",
-              "t": "Kommen Sie bitte zehn Minuten früher, Sie müssen noch einen kurzen Fragebogen ausfüllen. Danke, auf Wiederhören."
+              "t": "Bestellen muss Ihre Schicht nichts, das mache ich. Ich brauche nur bis Freitag die Zahlen. Danke!"
             }
           ],
           "task": {
             "nr": 37,
             "type": "mc",
-            "text": "Was soll Frau Kaminski zur Untersuchung mitbringen?",
+            "text": "Frau Weinert ...",
             "options": {
-              "a": "Ihre Versichertenkarte.",
-              "b": "Ihren Impfpass.",
-              "c": "Ihre Brille."
+              "a": "bittet Herrn Kaminski, das Essen für seine Schicht zu bestellen.",
+              "b": "hat die Zahlen der Nachtschicht schon an den Caterer gegeben.",
+              "c": "fragt nach dem Bedarf an Essen in einer Schicht."
             },
             "answer": "c",
-            "explain": "Frau Seidel sagt: Bitte bringen Sie unbedingt Ihre Brille mit. Impfpass und Versichertenkarte braucht sie nicht."
+            "explain": "Während der Renovierung liefert ein Caterer. Frau Weinert braucht von Herrn Kaminski die Zahl der Essen für seine Schicht. Bestellen macht sie selbst."
           }
         },
         {
@@ -1149,30 +1159,30 @@ window.DTB_TESTS.push({
             {
               "s": "Herr Behrendt",
               "g": "m",
-              "t": "Hallo Frau Nowak, Behrendt hier aus der Qualitätssicherung. Es geht um die Schulung an der neuen Koordinatenmessmaschine."
+              "t": "Hallo Frau Nowak, Behrendt hier, Schichtleiter an Linie 2. Uns geht gerade die Stretchfolie für die Paletten aus. Wir haben noch höchstens zwei Rollen, und das reicht nur bis etwa neun."
             },
             {
               "s": "Herr Behrendt",
               "g": "m",
-              "t": "Der Trainer vom Hersteller kommt am zwölften und dreizehnten. Den Schulungsraum im ersten Stock habe ich schon reserviert. Es können aber höchstens sechs Leute teilnehmen."
+              "t": "Ich hab im System gesehen, dass bei Ihnen im Lager noch genug da ist. Könnten Sie uns bitte eine Palette Folie an die Linie bringen lassen, bevor um zehn die Nachtschicht anfängt?"
             },
             {
               "s": "Herr Behrendt",
               "g": "m",
-              "t": "Könnten Sie mir bitte bis Donnerstag eine Liste mit den Namen aus Ihrer Abteilung schicken? Am besten per E-Mail. Den Trainer müssen Sie nicht kontaktieren, das mache ich. Danke schön!"
+              "t": "Selbst holen kann ich sie leider nicht, mein Staplerfahrer ist heute krank. Danke, Durchwahl 240!"
             }
           ],
           "task": {
             "nr": 38,
             "type": "mc",
-            "text": "Was soll Frau Nowak bis Donnerstag tun?",
+            "text": "Herr Behrendt ...",
             "options": {
-              "a": "Eine Liste mit Teilnehmenden schicken.",
-              "b": "Einen Schulungsraum reservieren.",
-              "c": "Den Trainer anrufen."
+              "a": "braucht für die Produktion dringend Nachschub aus dem Lager.",
+              "b": "hat die Folie schon selbst im Lager geholt.",
+              "c": "bietet dem Lager Folie aus der Produktion an."
             },
             "answer": "a",
-            "explain": "Herr Behrendt bittet: Schicken Sie mir bis Donnerstag eine Liste mit den Namen. Den Raum hat er schon reserviert, den Trainer kontaktiert er selbst."
+            "explain": "An Linie 2 geht die Folie aus, und Herr Behrendt bittet das Lager, eine Palette zu bringen. Selbst holen kann er sie nicht."
           }
         },
         {
@@ -1181,62 +1191,62 @@ window.DTB_TESTS.push({
             {
               "s": "Frau Haberkorn",
               "g": "f",
-              "t": "Guten Tag, hier spricht Haberkorn von der Firma Metallhandel Kranich. Es geht um Ihre Bestellung über vierhundert Aluminiumstangen."
+              "t": "Guten Tag, Herr Lindner, Haberkorn aus der Personalabteilung. Ich habe gerade Ihr Arbeitszeitkonto angeschaut. Sie haben im Moment zweiundsechzig Plusstunden."
             },
             {
               "s": "Frau Haberkorn",
               "g": "f",
-              "t": "Leider haben wir im Moment nur zweihundertfünfzig auf Lager. Der Rest kommt erst Ende nächster Woche von unserem Werk. Wir könnten Ihnen die zweihundertfünfzig Stangen schon morgen schicken und den Rest dann ohne zusätzliche Versandkosten nachliefern."
+              "t": "Erlaubt sind laut Betriebsvereinbarung aber nur fünfzig. Bis Ende des Quartals müssen Sie mindestens zwölf Stunden abbauen. Sonst plant Ihr Meister die freien Tage für Sie ein."
             },
             {
               "s": "Frau Haberkorn",
               "g": "f",
-              "t": "Wenn Sie lieber alles zusammen haben möchten, rufen Sie mich bitte bis morgen um zehn Uhr zurück. Wenn ich nichts von Ihnen höre, schicken wir die Teillieferung los. Auf Wiederhören."
+              "t": "Am besten sprechen Sie mit Ihrem Meister, wann Sie freie Tage nehmen können. Er weiß noch nichts davon. Wenn Sie Fragen haben, rufen Sie mich gern an."
             }
           ],
           "task": {
             "nr": 39,
             "type": "mc",
-            "text": "Was passiert, wenn sich die Firma nicht meldet?",
+            "text": "Frau Haberkorn ...",
             "options": {
-              "a": "Ein Teil der Stangen wird morgen verschickt.",
-              "b": "Die ganze Bestellung kommt Ende nächster Woche.",
-              "c": "Die Bestellung wird storniert."
+              "a": "macht Herrn Lindner auf ein Problem mit seinem Stundenkonto aufmerksam.",
+              "b": "muss selbst Überstunden abbauen.",
+              "c": "hat mit dem Meister schon freie Tage für Herrn Lindner geplant."
             },
             "answer": "a",
-            "explain": "Frau Haberkorn sagt: Wenn ich nichts von Ihnen höre, schicken wir die Teillieferung los. Sie meint die 250 Stangen, die morgen kommen können."
+            "explain": "Herr Lindner hat zweiundsechzig Plusstunden, erlaubt sind nur fünfzig. Mit dem Meister soll er selbst noch sprechen."
           }
         },
         {
           "nr": 40,
           "script": [
             {
-              "s": "Herr Lindner",
+              "s": "Herr Stock",
               "g": "m",
-              "t": "Guten Tag, Herr Hollatz, hier ist Lindner aus der Personalabteilung. Es geht um Ihren Antrag auf Bildungsurlaub für das Seminar Projektmanagement im Mai."
+              "t": "Guten Tag, Stock hier, ich bin Klassenlehrer an der Berufsschule. Es geht um Ihren Auszubildenden, Kevin Brehm. Er hat in diesem Monat schon dreimal im Unterricht gefehlt, ohne Entschuldigung."
             },
             {
-              "s": "Herr Lindner",
+              "s": "Herr Stock",
               "g": "m",
-              "t": "Ihr Abteilungsleiter hat schon zugestimmt, das ist also kein Problem. Aber mir fehlt noch die Anmeldebestätigung vom Seminaranbieter. Ohne die kann ich den Antrag nicht abschließen."
+              "t": "Ich habe versucht, ihn selbst zu erreichen, aber er geht nicht ans Telefon. Bitte sprechen Sie doch einmal mit ihm. Bald sind Prüfungen, und er verpasst gerade wichtigen Stoff."
             },
             {
-              "s": "Herr Lindner",
+              "s": "Herr Stock",
               "g": "m",
-              "t": "Schicken Sie sie mir bitte, sobald Sie sie haben, am besten als PDF. Bei Fragen erreichen Sie mich unter der Durchwahl zwei eins vier. Vielen Dank."
+              "t": "Sie erreichen mich vormittags im Lehrerzimmer. Vielen Dank."
             }
           ],
           "task": {
             "nr": 40,
             "type": "mc",
-            "text": "Warum ruft Herr Lindner an?",
+            "text": "Herr Stock ...",
             "options": {
-              "a": "Der Abteilungsleiter hat den Antrag abgelehnt.",
-              "b": "Das Seminar wurde auf einen anderen Termin verschoben.",
-              "c": "Für den Antrag fehlt noch ein Dokument."
+              "a": "meldet, dass Kevin im Betrieb gefehlt hat.",
+              "b": "hat mit Kevin schon über das Problem gesprochen.",
+              "c": "informiert den Ausbildungsbetrieb über Fehlzeiten in der Schule."
             },
             "answer": "c",
-            "explain": "Herr Lindner sagt: Mir fehlt noch die Anmeldebestätigung vom Seminaranbieter. Der Abteilungsleiter hat schon zugestimmt."
+            "explain": "Kevin hat dreimal in der Berufsschule gefehlt, und Herr Stock bittet den Betrieb, mit ihm zu sprechen. Er selbst hat Kevin nicht erreicht."
           }
         }
       ]
@@ -1321,18 +1331,18 @@ window.DTB_TESTS.push({
     "teil1": {
       "situation": "Lesen Sie den Text. Welche Wörter a-j passen in die Lücken 46-51? Jedes Wort nur einmal. Nicht alle Wörter passen.",
       "words": {
-        "a": "SOWOHL",
-        "b": "WEDER",
-        "c": "ENTWEDER",
-        "d": "JE",
-        "e": "DESTO",
-        "f": "ZWAR",
-        "g": "NICHT NUR",
-        "h": "INDEM",
-        "i": "OBWOHL",
-        "j": "SONDERN"
+        "a": "ALLERDINGS",
+        "b": "FÜR",
+        "c": "OBWOHL",
+        "d": "DARAN",
+        "e": "OB",
+        "f": "DAZU",
+        "g": "UM",
+        "h": "WEIL",
+        "i": "MIR",
+        "j": "MICH"
       },
-      "text": "Betreff: Neue App für die Schichtplanung\n\nLiebe Schichtleiterinnen und Schichtleiter,\n\nab dem 1. April planen wir die Schichten nicht mehr mit Excel-Listen, sondern mit der neuen App SchichtPilot. Die App kann {{46}} an den Terminals in den Hallen als auch auf dem privaten Smartphone genutzt werden. Die Nutzung auf dem eigenen Handy ist {{47}} freiwillig, wir empfehlen sie aber, weil Ihre Teams Änderungen im Plan dann sofort sehen.\n\nWer kein privates Gerät verwenden möchte, muss {{48}} Nachteile befürchten noch längere Wege in Kauf nehmen: In jedem Pausenraum steht ab März ein zusätzliches Terminal.\n\nIhre Mitarbeiterinnen und Mitarbeiter tragen ihre Schichtwünsche künftig {{49}} selbst in der App ein oder geben sie wie bisher schriftlich bei Ihnen ab. In diesem Fall übertragen Sie die Wünsche bitte bis zur Monatsmitte ins System. Je früher die Wünsche vorliegen, {{50}} besser können wir sie bei der Planung berücksichtigen.\n\nWichtig ist uns: Die App soll das persönliche Gespräch im Team nicht ersetzen, {{51}} nur einfacher machen. Für Fragen bieten wir im März zwei Schulungen an. Die Termine finden Sie im Intranet.\n\nViele Grüße\nThomas Ebeling\nProduktionsleitung",
+      "text": "Betreff: Fragen zu meinem Arbeitsvertrag\n\nSehr geehrte Frau Szabo,\n\nvielen Dank für den Arbeitsvertrag, der gestern bei mir angekommen ist. Ich freue mich sehr auf die Stelle als Mechatroniker in Ihrer Montage, {{46}} habe ich vor der Unterschrift noch zwei Fragen.\n\nIm Vorstellungsgespräch haben Sie erwähnt, dass es für die Nachtschicht eine Zulage von 25 Prozent gibt. Im Vertrag finde ich {{47}} leider keine Angabe. Gilt die Zulage auch {{48}} Schichten am Wochenende?\n\nMeine zweite Frage betrifft die Probezeit. Im Vertrag stehen sechs Monate, {{49}} in der Stellenanzeige von drei Monaten die Rede war. Ich bin nicht sicher, {{50}} es sich um einen Fehler handelt.\n\nWenn es für Sie einfacher ist, können wir die Fragen auch am Telefon besprechen. Sie erreichen {{51}} werktags ab 16 Uhr unter 0761 4482913.\n\nMit freundlichen Grüßen\nLukas Brenner",
       "answers": {
         "46": "a",
         "47": "f",
@@ -1342,77 +1352,77 @@ window.DTB_TESTS.push({
         "51": "j"
       },
       "explain": {
-        "46": "Im Satz steht später „als auch“. Die feste Verbindung heißt „sowohl ... als auch“.",
-        "47": "Nach der Lücke folgt „wir empfehlen sie aber“. Die feste Verbindung heißt „zwar ... aber“.",
-        "48": "Nach der Lücke folgt „noch“. Die feste Verbindung heißt „weder ... noch“.",
-        "49": "Nach der Lücke folgt „oder“. Die feste Verbindung heißt „entweder ... oder“.",
-        "50": "Der Satz beginnt mit „Je früher“. Die feste Verbindung heißt „je ... desto“.",
-        "51": "Vorher steht „nicht ersetzen“. Nach einer Verneinung folgt die Korrektur mit „sondern“."
+        "46": "„allerdings“ schränkt die positive Aussage ein: Er freut sich, hat aber noch Fragen. Nach dem Komma folgt direkt das Verb (habe ich).",
+        "47": "„zu etwas eine Angabe finden“: zur Zulage steht nichts im Vertrag. Deshalb DAZU.",
+        "48": "„gelten für“: Die Zulage gilt für bestimmte Schichten.",
+        "49": "Gegensatz mit Verb am Ende: Im Vertrag stehen sechs Monate, in der Anzeige drei. „Weil“ passt nicht, denn das ist kein Grund.",
+        "50": "Nach „nicht sicher“ folgt eine indirekte Ja/Nein-Frage: OB.",
+        "51": "„jemanden erreichen“ braucht den Akkusativ: „Sie erreichen mich“."
       }
     },
     "teil2": {
       "situation": "Lesen Sie den Text. Welcher Ausdruck (a, b oder c) passt in die Lücken 52-57?",
-      "text": "Betreff: Ihre Werksbesichtigung am 14. Mai\n\nSehr geehrte Frau Lindemann,\n\nvielen Dank für Ihre Anfrage {{52}} einer Werksbesichtigung für Ihre Klasse der Berufsschule. Gerne {{53}} wir Ihnen und Ihren Schülerinnen und Schülern am Dienstag, dem 14. Mai, unser Werk. Treffpunkt ist um 9:00 Uhr am Empfang im Verwaltungsgebäude A.\n\nBitte beachten Sie, dass die Gruppe aus Sicherheitsgründen auf 15 Personen {{54}} ist. Sollten mehr Schülerinnen und Schüler teilnehmen wollen, bieten wir gern einen zweiten Termin an.\n\nAlle Teilnehmenden erhalten am Empfang eine Schutzbrille und einen Gehörschutz. Für die Produktionshallen sind außerdem Sicherheitsschuhe vorgeschrieben. Wir stellen Besucherschuhe in allen Größen bereit; eigene Sicherheitsschuhe {{55}} selbstverständlich ebenfalls getragen werden.\n\n{{56}} der Führung durch die Fertigung ist das Fotografieren leider nicht gestattet, da wir auch Teile für Kunden aus der Medizintechnik herstellen. Im Anschluss an den Rundgang stehen Ihnen zwei unserer Auszubildenden für Fragen zu den Ausbildungsberufen {{57}} Verfügung. Die Besichtigung endet gegen 12:00 Uhr mit einem kleinen Imbiss in unserer Kantine.\n\nBitte senden Sie mir bis zum 30. April eine Liste mit den Namen aller Teilnehmenden.\n\nMit freundlichen Grüßen\nKathrin Wolff\nPersonalentwicklung, Rehbach Präzisionsteile GmbH",
+      "text": "Betreff: Neue Preise für Aluminiumprofile ab 1. Juli\n\nSehr geehrte Frau Hoffmann,\n\nseit vielen Jahren beliefern wir Ihr Werk in Siegen mit Aluminiumprofilen. Leider sind die Kosten für Rohstoffe und Energie in den letzten Monaten stark {{52}}. Diese Mehrkosten können wir nicht länger allein {{53}}.\n\nDeshalb müssen wir unsere Preise zum 1. Juli um durchschnittlich 6 % {{54}}. Die neue Preisliste {{55}} wir diesem Schreiben bei. Für alle Bestellungen, die bis zum 30. Juni bei uns {{56}}, gelten selbstverständlich noch die bisherigen Preise.\n\nWir wissen, dass diese Nachricht für Sie nicht erfreulich ist, und bitten um Ihr {{57}}. Auch in Zukunft garantieren wir Ihnen kurze Lieferzeiten und die gewohnte Qualität.\n\nGern stellt Ihnen unser Außendienstmitarbeiter, Herr Brandl, die neuen Konditionen in einem persönlichen Gespräch vor. Er wird sich in den nächsten Tagen bei Ihnen melden.\n\nMit freundlichen Grüßen\nHeike Lohmann\nVertriebsleitung, Hartwig Aluminium GmbH",
       "gaps": [
         {
           "nr": 52,
           "options": {
-            "a": "auf",
-            "b": "an",
-            "c": "nach"
+            "a": "gestellt",
+            "b": "gesteigert",
+            "c": "gestiegen"
           },
           "answer": "c",
-          "explain": "Es heißt „eine Anfrage nach etwas“. Deshalb ist c richtig."
+          "explain": "Kosten „steigen“, und im Perfekt heißt es „sind gestiegen“. „Steigern“ braucht ein Objekt und „haben“ (die Firma hat den Umsatz gesteigert), „gestellt“ passt nicht."
         },
         {
           "nr": 53,
           "options": {
-            "a": "besichtigen",
-            "b": "zeigen",
-            "c": "führen"
+            "a": "halten",
+            "b": "tragen",
+            "c": "bringen"
           },
           "answer": "b",
-          "explain": "„Wir zeigen Ihnen unser Werk“: zeigen hat einen Dativ (Ihnen) und einen Akkusativ (unser Werk). „Besichtigen“ passt nicht, weil die Gäste das Werk besichtigen, nicht die Firma."
+          "explain": "Die feste Verbindung heißt „die Kosten tragen“, also selbst bezahlen. „Kosten halten“ und „Kosten bringen“ sagt man in diesem Sinn nicht."
         },
         {
           "nr": 54,
           "options": {
-            "a": "begrenzt",
-            "b": "gezählt",
-            "c": "bestimmt"
+            "a": "anheben",
+            "b": "aufheben",
+            "c": "abheben"
           },
           "answer": "a",
-          "explain": "Es heißt „auf 15 Personen begrenzt sein“. Das bedeutet: Es dürfen höchstens 15 Personen kommen."
+          "explain": "„Die Preise anheben“ heißt „die Preise erhöhen“. „Aufheben“ bedeutet „beenden“ oder „aufbewahren“, „abheben“ sagt man von Geld am Automaten."
         },
         {
           "nr": 55,
           "options": {
-            "a": "können",
-            "b": "werden",
-            "c": "haben"
+            "a": "fügen",
+            "b": "stellen",
+            "c": "tragen"
           },
           "answer": "a",
-          "explain": "Das Passiv mit Modalverb heißt „können getragen werden“. Die Gäste dürfen also ihre eigenen Schuhe tragen."
+          "explain": "Die feste Wendung heißt „einem Schreiben etwas beifügen“. „Beitragen“ bedeutet „mithelfen“, und „beistellen“ passt hier nicht."
         },
         {
           "nr": 56,
           "options": {
-            "a": "Bevor",
-            "b": "Während",
-            "c": "Solange"
+            "a": "eintreten",
+            "b": "eingehen",
+            "c": "einziehen"
           },
           "answer": "b",
-          "explain": "Vor „der Führung“ steht ein Nomen im Genitiv. Nur die Präposition „während“ passt. „Bevor“ und „solange“ sind Konjunktionen und brauchen einen Nebensatz."
+          "explain": "Im Geschäftsbrief sagt man „Bestellungen gehen ein“, wenn sie ankommen. „Eintreten“ passt zu Personen oder Ereignissen, „einziehen“ zu einer Wohnung."
         },
         {
           "nr": 57,
           "options": {
-            "a": "in",
-            "b": "zu",
-            "c": "zur"
+            "a": "Verhältnis",
+            "b": "Verständigung",
+            "c": "Verständnis"
           },
           "answer": "c",
-          "explain": "Der feste Ausdruck heißt „zur Verfügung stehen“."
+          "explain": "Die feste Wendung heißt „um Verständnis bitten“. „Verhältnis“ bedeutet „Beziehung“, „Verständigung“ bedeutet „Kommunikation“."
         }
       ]
     }

@@ -3,72 +3,72 @@ window.DTB_TESTS.push({
   "id": "mt05",
   "title": "Modelltest 5",
   "sector": "Handwerk und Bau",
-  "summary": "Arbeiten in Handwerk und Bau: Weiterbildung, Arbeitszeit, Arbeitsschutz auf der Baustelle, Ausbildung oder Studium und Kommunikation mit Kunden.",
+  "summary": "Ein Modelltest aus Handwerk und Bau: Rückengesundheit, Lärmschutz auf der Baustelle, Rechte in Ausbildung und Praktikum, eine Fortbildung zu Wärmepumpen, die Baubesprechung für ein Ärztehaus und Kundenreklamationen.",
   "lesen": {
     "teil1": {
-      "situation": "Sie arbeiten bei der Kreishandwerkerschaft und beraten Mitglieder. Sie lesen Anzeigen in einem Handwerkerportal. Entscheiden Sie, welcher Text a-h zu welcher Person 1-5 passt. Drei Texte passen nicht.",
+      "situation": "Sie lesen auf einem Portal der Handwerkskammer kurze Texte zu Beruf und Arbeit. Sie möchten Kolleginnen und Kollegen passende Texte empfehlen. Entscheiden Sie, welcher Text a-h zu welcher Person 1-5 passt. Drei Texte passen nicht.",
       "persons": [
         {
           "nr": 1,
-          "text": "Dennis Albrecht ist Malergeselle. Er will Meister werden, möchte aber weiter Vollzeit arbeiten und kann deshalb nur am Wochenende lernen."
+          "text": "Dennis will die Meisterschule machen, kann sie sich aber nicht leisten."
         },
         {
           "nr": 2,
-          "text": "Kemal Yilmaz leitet einen Elektrobetrieb. Er sucht für das nächste Jahr zwei Auszubildende und möchte seinen Betrieb jungen Leuten persönlich vorstellen."
+          "text": "Yusuf möchte den Betrieb seines Chefs übernehmen, der bald in Rente geht."
         },
         {
           "nr": 3,
-          "text": "Leonie Hartwig ist Zimmerin. Ihr neuer Arbeitgeber verlangt von ihr einen Nachweis, dass sie für Arbeiten in großer Höhe geschult ist."
+          "text": "Leonie arbeitet auf dem Dach und leidet im Sommer unter der Hitze."
         },
         {
           "nr": 4,
-          "text": "Tobias Neumann ist Bauleiter. Für eine Abrissbaustelle braucht er schnell einen Container für Bauschutt, den er bequem im Internet bestellen kann."
+          "text": "Tobias wird im Team ständig von einem älteren Gesellen vor anderen bloßgestellt."
         },
         {
           "nr": 5,
-          "text": "Marta Kowalczyk hat vor einem halben Jahr einen eigenen Fliesenbetrieb gegründet. Sie weiß nicht genau, wie sie ihre Preise für Kunden berechnen soll."
+          "text": "Marta hat ihren Lohn seit zwei Monaten nicht bekommen."
         }
       ],
       "texts": [
         {
           "key": "a",
-          "title": "Meisterschule in Vollzeit - in sechs Monaten zum Ziel",
-          "text": "Wer schnell vorankommen will, ist in unserer Vollzeit-Meisterschule für Maler, Tischler und Installateure richtig. Der Unterricht findet von Montag bis Freitag zwischen 8 und 15 Uhr statt. Nach nur sechs Monaten können Sie alle vier Teile der Meisterprüfung ablegen. Bitte beachten Sie, dass eine Arbeit neben dem Kurs kaum möglich ist. Anmeldeschluss ist der 31. Januar."
+          "title": "Winterbau: Geld, wenn der Frost kommt",
+          "text": "Im Sommer gibt es auf dem Bau mehr Aufträge als Leute, doch bei Frost ruht oft die Arbeit. Damit niemand entlassen wird, bekommen Beschäftigte von Dezember bis März Saison-Kurzarbeitergeld. In diesen Monaten zahlt die Arbeitsagentur einen Teil des Lohns. Wer muss den Antrag stellen?"
         },
         {
           "key": "b",
-          "title": "Ausbildungsmesse „Zukunft Handwerk“ - Aussteller gesucht",
-          "text": "Am 14. März treffen sich in der Stadthalle Celle über 2000 Schülerinnen und Schüler, die einen Ausbildungsplatz suchen. Handwerksbetriebe können hier einen eigenen Stand buchen, ihre Berufe vorstellen und direkt mit möglichen Auszubildenden ins Gespräch kommen. Kleine Betriebe teilen sich auf Wunsch einen Gemeinschaftsstand und zahlen nur 150 Euro. Anmeldung bis Ende Januar bei der Kreishandwerkerschaft."
+          "title": "Wenn der Inhaber aufhört",
+          "text": "In den nächsten Jahren suchen tausende Handwerksfirmen eine Nachfolge. Für Gesellen oder Meisterinnen aus dem eigenen Team ist das eine große Chance. Wie viel ist die Firma wert, wie finanziert man den Kauf, und wie bleiben die Kunden treu? Ein Leitfaden der Kammer hilft."
         },
         {
           "key": "c",
-          "title": "Rechnen, bevor es teuer wird - Kalkulation für Handwerksbetriebe",
-          "text": "Viele junge Betriebe verlieren Geld, weil ihre Angebote zu knapp berechnet sind. In diesem Abendseminar der Handwerkskammer zeigen erfahrene Betriebswirte, wie Sie Material, Arbeitszeit und Gemeinkosten richtig einplanen und daraus ein überzeugendes Angebot erstellen. Das Seminar richtet sich besonders an Gründerinnen und Gründer in den ersten Jahren der Selbstständigkeit. Vier Abende, jeweils dienstags von 18 bis 21 Uhr."
+          "title": "Das Konto bleibt leer",
+          "text": "Ihr Arbeitgeber zahlt seit Wochen kein Gehalt? Dann sollten Sie ihm schriftlich eine Frist setzen. Bleibt das Geld weiter aus, dürfen Sie unter Umständen die Arbeit verweigern. Ist die Firma pleite, springt die Agentur mit dem Insolvenzgeld ein. Was ist jetzt zu tun?"
         },
         {
           "key": "d",
-          "title": "Schutt weg - Container in 24 Stunden",
-          "text": "Bauschutt, Holz oder gemischte Abfälle? Bestellen Sie Ihren Container einfach über unser Online-Formular. Wir liefern Container von 3 bis 10 Kubikmetern innerhalb von 24 Stunden direkt auf Ihre Baustelle und holen sie nach Ihrem Anruf wieder ab. Die fachgerechte Entsorgung ist im Preis enthalten. Rehberg Entsorgung - Ihr Partner für Baustellen im ganzen Landkreis."
+          "title": "Wenn Sprüche verletzen",
+          "text": "Abfällige Bemerkungen, Spott vor der ganzen Mannschaft, wichtige Infos, die angeblich vergessen wurden: Wer so etwas über Wochen erlebt, sollte jeden Vorfall mit Datum notieren. Der Arbeitgeber ist verpflichtet, seine Beschäftigten davor zu schützen. Wann hilft ein offenes Gespräch, und wann sollte man den Betriebsrat einschalten?"
         },
         {
           "key": "e",
-          "title": "Maschinenverleih Ostheide - Technik für jede Baustelle",
-          "text": "Sie brauchen einen Minibagger, eine Rüttelplatte oder ein Fahrgerüst nur für ein paar Tage? Bei uns mieten Sie Baumaschinen tage- oder wochenweise zu fairen Preisen. Alle Geräte sind gewartet und sofort einsatzbereit. Bitte beachten Sie: Die Maschinen müssen an unserem Standort in Uelzen abgeholt und dorthin zurückgebracht werden. Eine Einweisung bekommen Sie bei der Abholung kostenlos."
+          "title": "Früher in Rente: Geht das?",
+          "text": "Wer seit der Ausbildung auf dem Bau gearbeitet hat, möchte oft früher aufhören. Mit 45 Beitragsjahren ist das ohne Abzüge möglich. Doch was passiert, wenn der Betrieb zwischendurch pleite war? Und darf man als Rentner beim alten Chef noch aushelfen?"
         },
         {
           "key": "f",
-          "title": "Sicher in der Höhe - Tageskurs Absturzsicherung",
-          "text": "Arbeiten auf Dächern, Gerüsten und Hubarbeitsbühnen gehören für Zimmerer, Dachdecker und Gerüstbauer zum Alltag. In unserem eintägigen Kurs lernen Sie, die persönliche Schutzausrüstung gegen Absturz richtig anzulegen, Anschlagpunkte zu prüfen und im Notfall richtig zu handeln. Nach der praktischen Prüfung erhalten Sie eine Bescheinigung, die viele Arbeitgeber und Bauherren als Nachweis verlangen. Termine jeden Monat im Bildungszentrum Lüneburg."
+          "title": "Wenn das Thermometer steigt",
+          "text": "Bei 35 Grad auf Gerüst und Ziegeln wird es gefährlich. Betriebe müssen die Gefahr dann beurteilen und für Schutz sorgen, zum Beispiel mit Schatten, Wasser, zusätzlichen Pausen oder einem früheren Arbeitsbeginn. Welche Kleidung schützt vor Sonnenbrand, und welche Anzeichen deuten auf einen Hitzschlag hin?"
         },
         {
           "key": "g",
-          "title": "Schnuppertage im Handwerk - probier es aus!",
-          "text": "Du gehst noch zur Schule und weißt nicht, welcher Beruf zu dir passt? In den Osterferien öffnen über 40 Betriebe aus Bau, Elektro und Holz ihre Werkstätten für dich. An einem Tag lernst du drei Berufe kennen und darfst selbst mitarbeiten. Die Anmeldung läuft direkt über deine Schule. Die Teilnahme ist kostenlos, Arbeitskleidung wird gestellt."
+          "title": "Azubis halten: So gelingt es",
+          "text": "Jede vierte Ausbildung im Bauhandwerk endet vorzeitig. Viele junge Leute wechseln schon im ersten oder zweiten Lehrjahr. Betriebe, die regelmäßig Feedback geben und später die Meisterschule bezahlen, verlieren weniger Nachwuchs. Wie können Chefs hier mehr Verantwortung übernehmen?"
         },
         {
           "key": "h",
-          "title": "Meisterkurs Maler und Lackierer - berufsbegleitend",
-          "text": "Sie möchten Meisterin oder Meister werden, ohne Ihren Job aufzugeben? Unser Vorbereitungskurs für die Teile I und II der Meisterprüfung findet freitags ab 16 Uhr und samstags ganztägig statt. So können Sie unter der Woche weiter in Ihrem Betrieb arbeiten. Der Kurs dauert 18 Monate. Eine Förderung über das Aufstiegs-BAföG ist möglich, wir beraten Sie gern."
+          "title": "Aufstieg mit Unterstützung vom Staat",
+          "text": "Lehrgangskosten von mehreren Tausend Euro schrecken viele Gesellinnen und Gesellen ab. Dabei übernimmt das Aufstiegs-BAföG einen großen Teil der Gebühren, und wer die Prüfung besteht, muss weniger zurückzahlen. Auch für den Lebensunterhalt bekommen Sie Geld. Wo stellt man den Antrag?"
         }
       ],
       "answers": {
@@ -79,11 +79,11 @@ window.DTB_TESTS.push({
         "5": "c"
       },
       "explain": {
-        "1": "Text h: Der Kurs findet „freitags ab 16 Uhr und samstags ganztägig“ statt, man kann „unter der Woche weiter in Ihrem Betrieb arbeiten“. Text a passt nicht, weil der Unterricht von Montag bis Freitag ist.",
-        "2": "Text b: Betriebe können auf der Messe „einen eigenen Stand buchen“ und „mit möglichen Auszubildenden ins Gespräch kommen“. Text g richtet sich an Schüler, nicht an Betriebe.",
-        "3": "Text f: Kurs zur Absturzsicherung mit einer Bescheinigung, „die viele Arbeitgeber ... als Nachweis verlangen“.",
-        "4": "Text d: Container für Bauschutt, Bestellung „über unser Online-Formular“, Lieferung in 24 Stunden. Text e bietet Maschinen, aber keine Container.",
-        "5": "Text c: Das Seminar zeigt, wie man Material, Arbeitszeit und Kosten richtig einplant, und ist „besonders an Gründerinnen und Gründer“ gerichtet."
+        "1": "Dennis hat kein Geld für die Meisterschule. Text h erklärt, dass das Aufstiegs-BAföG einen großen Teil der Kosten übernimmt.",
+        "2": "Yusuf will die Firma seines Chefs weiterführen. Text b ist ein Leitfaden zur Nachfolge, wenn der Inhaber aufhört.",
+        "3": "Leonie hat Probleme mit der Hitze. Text f erklärt, was Betriebe bei 35 Grad tun müssen.",
+        "4": "Tobias wird von einem Kollegen immer wieder vor anderen lächerlich gemacht. Text d erklärt, was man bei Spott und abfälligen Sprüchen am Arbeitsplatz tun kann. Text b ist über die Nachfolge in einer Firma.",
+        "5": "Marta bekommt kein Geld. Text c erklärt, was man tun kann, wenn der Arbeitgeber kein Gehalt zahlt."
       }
     },
     "teil2": {
@@ -192,60 +192,60 @@ window.DTB_TESTS.push({
       ]
     },
     "teil3": {
-      "situation": "Sie lesen in einem Forum für Beschäftigte im Handwerk. Welche Antwort a-f passt zu welcher Frage 10-13? Für eine Frage gibt es keine passende Antwort. Markieren Sie dann x.",
-      "forumTitle": "Forum: Rund um Arbeit und Ausbildung im Handwerk",
+      "situation": "Sie lesen in einem Forum zu Ausbildung und Praktikum im Handwerk Fragen und Antworten. Welche Antwort a-f passt zu welcher Frage 10-13? Für eine Frage gibt es keine passende Antwort. Markieren Sie dann x.",
+      "forumTitle": "Forum: Ausbildung und Praktikum im Handwerk",
       "questions": [
         {
           "nr": 10,
-          "author": "Miriam",
-          "text": "Ich arbeite als Tischlerin in einem kleinen Betrieb. Seit zwei Monaten verlangt mein Chef, dass wir fast jeden Samstag in die Werkstatt kommen, weil so viele Aufträge da sind. Bezahlt werden diese Stunden aber nicht extra, und freie Tage gibt es dafür auch nicht. Ist das überhaupt erlaubt? Ich möchte gern wissen, welche Rechte ich habe."
+          "author": "Enno",
+          "text": "Ich bin im zweiten Lehrjahr als Kfz-Mechatroniker. Dienstags habe ich von acht bis halb zwei Berufsschule. Mein Meister verlangt, dass ich danach noch in die Werkstatt komme und bis 17 Uhr arbeite. Muss ich das wirklich machen?"
         },
         {
           "nr": 11,
-          "author": "Petra",
-          "text": "Ich habe letztes Jahr meine Gesellenprüfung als Malerin bestanden und würde gern ein oder zwei Jahre in Österreich arbeiten. Eine Firma in Graz hat schon Interesse gezeigt. Weiß jemand, ob mein deutscher Gesellenbrief dort einfach anerkannt wird oder ob ich noch eine Prüfung machen muss? Und brauche ich für die Zeit eine besondere Versicherung?"
+          "author": "Vesna",
+          "text": "Ich möchte Tischlerin werden und mache vor der Bewerbung ein freiwilliges Praktikum in einer Schreinerei, sechs Wochen lang. Ich arbeite dort ganz normal mit, bekomme aber kein Geld. Ist das überhaupt erlaubt, oder steht mir der Mindestlohn zu?"
         },
         {
           "nr": 12,
-          "author": "Jonas",
-          "text": "Ich bin im zweiten Ausbildungsjahr als Anlagenmechaniker für Sanitär- und Heizungstechnik. Leider lerne ich in meinem Betrieb kaum etwas. Meistens soll ich Material holen, den Transporter aufräumen oder die Baustelle fegen. Richtige Installationsarbeiten darf ich fast nie machen. Ich habe Angst, dass ich die Gesellenprüfung nicht schaffe. Was kann ich tun, ohne gleich Ärger mit meinem Chef zu bekommen?"
+          "author": "Kornelia",
+          "text": "Ich bin im ersten Lehrjahr als Elektronikerin, merke aber immer mehr, dass mir Holz viel besser liegt als Kabel. Ein Tischler in meinem Ort würde mich sofort nehmen. Kann ich jetzt einfach kündigen, oder muss ich die angefangene Lehre erst beenden?"
         },
         {
           "nr": 13,
-          "author": "Andreas",
-          "text": "Ich bin seit über 30 Jahren Dachdecker und inzwischen 54. Mein Knie macht nicht mehr mit, und der Arzt sagt, ich soll nicht mehr auf Leitern und Dächer steigen. Aber ich kenne mich in meinem Beruf sehr gut aus und möchte nicht einfach aufhören. Hat jemand Erfahrung damit, wie man in so einer Situation im Handwerk bleiben kann?"
+          "author": "Kevin",
+          "text": "Ich muss jede Woche mein Berichtsheft schreiben. Mein Chef hat aber seit Monaten keinen einzigen Eintrag unterschrieben, er sagt, er hat keine Zeit. Im Frühjahr ist meine Gesellenprüfung. Ist das ein Problem, oder reicht es, wenn das Heft vollständig ist?"
         }
       ],
       "posts": [
         {
           "key": "a",
-          "author": "Sabine",
-          "text": "Zuerst solltest du dir deinen betrieblichen Ausbildungsplan anschauen. Darin steht, was du in welchem Jahr lernen musst. Sprich mit deinem Ausbilder ganz sachlich darüber, welche Inhalte noch fehlen. Wenn sich danach nichts ändert, kannst du dich an die Ausbildungsberatung der Handwerkskammer wenden. Die Beratung ist kostenlos und vertraulich, dein Chef erfährt nur davon, wenn du es möchtest."
+          "author": "Ute",
+          "text": "Wenn du noch in den ersten Monaten bist, geht das ohne Frist. Danach kannst du mit vier Wochen Vorlauf aufhören, sofern du schriftlich erklärst, dass du einen anderen Beruf erlernen möchtest. Ruf am besten vorher bei der Handwerkskammer an, die helfen bei so einem Wechsel gern."
         },
         {
           "key": "b",
-          "author": "Katrin",
-          "text": "Bei uns im Betrieb gibt es jedes Jahr Streit um die Arbeitskleidung. Ich habe nachgelesen: Schutzkleidung wie Sicherheitsschuhe und Helm muss der Arbeitgeber bezahlen. Normale Arbeitshosen und T-Shirts dagegen nicht unbedingt, das hängt vom Tarifvertrag ab. Wir haben jetzt eine Lösung gefunden: Die Firma zahlt jedem Mitarbeiter 200 Euro im Jahr für Kleidung."
+          "author": "Theresa",
+          "text": "In der Berufsschule hatte ich am Anfang schlechte Noten, besonders in Mathe. Mein Meister hat mir dann erlaubt, einmal pro Woche eine Stunde früher aus der Werkstatt zu gehen, damit ich Nachhilfe nehmen kann. Fragt ruhig nach, viele Betriebe unterstützen so etwas."
         },
         {
           "key": "c",
-          "author": "Holger",
-          "text": "Im Sommer war es auf unseren Baustellen oft über 35 Grad. Unser Chef hat dann die Arbeitszeit verschoben: Wir haben um sechs Uhr angefangen und waren mittags fertig. Außerdem stellt die Firma jetzt Wasser und Sonnencreme. Ich finde, das sollte in jedem Betrieb selbstverständlich sein, denn Hitze ist am Bau ein echtes Gesundheitsrisiko."
+          "author": "Timo",
+          "text": "Wer mit der Gesellenprüfung fertig ist, sollte über ein Praktikum im Ausland nachdenken. Ich war drei Monate in einer Schreinerei in Dänemark, finanziert über ein EU-Programm. Geld gab es auch, und gelernt habe ich unglaublich viel, nicht nur fachlich."
         },
         {
           "key": "d",
           "author": "Rolf",
-          "text": "Schau zuerst in deinen Arbeitsvertrag und in den Tarifvertrag, falls einer gilt. Samstag ist zwar ein normaler Werktag, aber wenn du dadurch mehr als deine vereinbarte Wochenarbeitszeit arbeitest, sind das Überstunden. Die müssen bezahlt oder mit Freizeit ausgeglichen werden, wenn im Vertrag nichts anderes steht. Notiere dir genau, wann du gearbeitet hast. Gibt es einen Betriebsrat, sprich ihn an."
+          "text": "Bei mehr als fünf Unterrichtsstunden an einem Tag zählt dieser Tag einmal pro Woche als voller Arbeitstag. Danach darf dich der Betrieb nicht mehr einsetzen, egal wie alt du bist. Zeig deinem Chef am besten die passende Regel im Gesetz."
         },
         {
           "key": "e",
           "author": "Uwe",
-          "text": "Mir ging es ähnlich wie dir. Nach einem Bandscheibenvorfall konnte ich nicht mehr auf dem Gerüst arbeiten. Ich habe mich bei der Berufsgenossenschaft beraten lassen und eine Weiterbildung zum Bauleiter gemacht. Heute plane ich Baustellen und kontrolliere die Qualität. Meine Erfahrung als Handwerker hilft mir dabei jeden Tag. Sprich mit der BG, die unterstützt so etwas oft auch finanziell."
+          "text": "Ohne die Unterschrift des Ausbilders kann es bei der Zulassung zur Abschlussprüfung Probleme geben. Leg ihm deshalb die Blätter regelmäßig vor, am besten mit festem Termin. Wenn sich nichts ändert, informier den Ausbildungsberater bei der Kammer. Der regelt das meistens mit einem kurzen Anruf."
         },
         {
           "key": "f",
           "author": "Dariusz",
-          "text": "Ich habe meine Ausbildung als Fliesenleger in Polen gemacht und wollte in Deutschland als Geselle arbeiten. Dafür musste ich meinen Abschluss von der Handwerkskammer anerkennen lassen. Das hat etwa drei Monate gedauert, und ich musste alle Zeugnisse übersetzen lassen. Am Ende wurde alles anerkannt. Mein Tipp: Fangt früh mit den Unterlagen an!"
+          "text": "Für Auszubildende gibt es seit einigen Jahren eine Mindestvergütung. Im ersten Lehrjahr darf der Betrieb nicht weniger zahlen, als im Gesetz steht, und jedes Jahr wird der Betrag höher. Wer in der Ausbildung zu wenig bekommt, sollte sich an die Kammer wenden."
         }
       ],
       "answers": {
@@ -255,10 +255,10 @@ window.DTB_TESTS.push({
         "13": "e"
       },
       "explain": {
-        "10": "Rolf (d) erklärt, dass Arbeit über die vereinbarte Wochenarbeitszeit hinaus Überstunden sind, die bezahlt oder mit Freizeit ausgeglichen werden müssen.",
-        "11": "Keine Antwort passt. Dariusz (f) schreibt über die Anerkennung eines ausländischen Abschlusses in Deutschland, nicht über Arbeit in Österreich. Zur Versicherung schreibt niemand etwas.",
-        "12": "Sabine (a) rät, den Ausbildungsplan anzusehen, mit dem Ausbilder zu sprechen und sich an die Ausbildungsberatung zu wenden. Die Beratung ist vertraulich, also kein Ärger mit dem Chef.",
-        "13": "Uwe (e) konnte aus gesundheitlichen Gründen nicht mehr auf dem Gerüst arbeiten und ist durch eine Weiterbildung zum Bauleiter im Handwerk geblieben."
+        "10": "Rolf schreibt: Bei mehr als fünf Unterrichtsstunden zählt der Tag als voller Arbeitstag, danach darf der Betrieb den Azubi nicht mehr einsetzen. Deshalb passt d.",
+        "11": "Keine Antwort passt. Dariusz (f) schreibt auch über Mindestbeträge, aber nur über Auszubildende. Vesna macht ein freiwilliges Praktikum. Deshalb x.",
+        "12": "Ute schreibt: Man kann mit vier Wochen Frist aufhören, wenn man schriftlich erklärt, dass man einen anderen Beruf lernen will. Das ist Kornelias Fall. Deshalb passt a.",
+        "13": "Uwe schreibt: Ohne die Unterschrift des Ausbilders kann es bei der Zulassung zur Abschlussprüfung Probleme geben. Kevins Problem ist also ernst. Deshalb passt e."
       }
     },
     "teil4": {
@@ -442,98 +442,98 @@ window.DTB_TESTS.push({
     "teil1": {
       "dialogues": [
         {
-          "title": "Gespräch 1: Der erste Tag auf der Baustelle",
+          "title": "Gespräch 1",
           "script": [
             {
-              "s": "Polierin Kessler",
+              "s": "Frau Kessler",
               "g": "f",
-              "t": "Guten Morgen! Sie müssen Herr Hoxha sein, der neue Maurer, oder? Ich bin Birgit Kessler, die Polierin hier."
+              "t": "Morgen, Elias. Hast du kurz eine Minute? Bevor die anderen kommen."
             },
             {
-              "s": "Elias Hoxha",
+              "s": "Elias",
               "g": "m",
-              "t": "Ja, genau, Elias Hoxha. Guten Morgen! Im Büro hat man mir gesagt, ich soll mich bei Ihnen melden."
+              "t": "Klar. Ist was passiert?"
             },
             {
-              "s": "Polierin Kessler",
+              "s": "Frau Kessler",
               "g": "f",
-              "t": "Richtig. Also, kurz zum Ablauf. Wir fangen um sieben an. Frühstückspause ist um neun, eine Viertelstunde, und Mittag machen wir von zwölf bis halb eins. Umziehen können Sie sich im Container da drüben, im grauen. Da gibt's auch Spinde. Ein Schloss müssen Sie aber selbst mitbringen."
+              "t": "Gestern Abend hat mich die Nachbarin von gegenüber angerufen, Frau Hübner. Sie hat sich beschwert, und zwar wegen Lärm am frühen Morgen."
             },
             {
-              "s": "Elias Hoxha",
+              "s": "Elias",
               "g": "m",
-              "t": "Okay. Und die Arbeitszeiten, schreibe ich die auf einen Zettel?"
+              "t": "Wegen uns? Wir fangen doch erst um sieben an."
             },
             {
-              "s": "Polierin Kessler",
+              "s": "Frau Kessler",
               "g": "f",
-              "t": "Nee, nee, das läuft bei uns über eine App. Die haben Sie hoffentlich schon aufs Handy bekommen?"
+              "t": "Offiziell schon. Aber gestern lief um Viertel nach sechs schon die Kreissäge, und das Radio im Container war auch ziemlich laut. Frau Hübner arbeitet nachts im Krankenhaus und schläft morgens. Sie war richtig wütend."
             },
             {
-              "s": "Elias Hoxha",
+              "s": "Elias",
               "g": "m",
-              "t": "Ähm, das Büro hat mir eine E-Mail geschickt, aber das Passwort funktioniert noch nicht."
+              "t": "Oh. Die Säge war Hakan, glaube ich. Der wollte früher fertig werden."
             },
             {
-              "s": "Polierin Kessler",
+              "s": "Frau Kessler",
               "g": "f",
-              "t": "Na ja, das passiert öfter. Dann schreiben Sie heute ausnahmsweise Ihre Zeiten auf Papier auf, und ich trage sie heute Abend selbst ins System ein. Rufen Sie aber bitte morgen früh im Büro an, bei Frau Lenz. Die schickt Ihnen dann ein neues Passwort."
+              "t": "Ich will jetzt niemanden beschuldigen. Wir haben alle nicht darauf geachtet. Aber hier im Wohngebiet dürfen laute Maschinen erst ab sieben laufen. Das steht auch in unserer Genehmigung. Und wenn sich die Nachbarn beim Ordnungsamt melden, wird es teuer."
             },
             {
-              "s": "Elias Hoxha",
+              "s": "Elias",
               "g": "m",
-              "t": "Mach ich. Und was mache ich heute konkret?"
+              "t": "Verstehe. Was soll ich machen?"
             },
             {
-              "s": "Polierin Kessler",
+              "s": "Frau Kessler",
               "g": "f",
-              "t": "Heute sind Sie mit Tomasz im zweiten Obergeschoss. Ihr mauert die Innenwände, Kalksandstein. Tomasz ist schon zwanzig Jahre dabei, der zeigt Ihnen, wie wir hier arbeiten. Morgen kommt dann der Kran, da brauchen wir alle Leute unten beim Abladen."
+              "t": "Du bist ja diese Woche immer der Erste hier und schließt den Container auf. Bitte achte darauf, dass vor sieben nichts Lautes läuft. Keine Säge, kein Kompressor, und das Radio bleibt aus. Vorher könnt ihr Material vorbereiten oder das Gerüst kontrollieren."
             },
             {
-              "s": "Elias Hoxha",
+              "s": "Elias",
               "g": "m",
-              "t": "Gut. Ach, eine Frage noch: Meine Sicherheitsschuhe sind ziemlich alt. Bekomme ich hier neue?"
+              "t": "Okay, mach ich. Soll ich bei Frau Hübner vorbeigehen und mich entschuldigen?"
             },
             {
-              "s": "Polierin Kessler",
+              "s": "Frau Kessler",
               "g": "f",
-              "t": "Ja, klar, die zahlt die Firma. Gehen Sie in der Mittagspause zum Magazin und sagen Sie Ihre Größe, dann bekommen Sie welche. Einen Helm haben Sie ja schon, sehe ich."
+              "t": "Nein, das mache ich selbst, heute Nachmittag. Ich bringe ihr auch den Zeitplan mit, damit sie weiß, wann es besonders laut wird. Und die Kreissäge stellen wir ab morgen auf die andere Seite vom Haus. Das organisiere ich mit Hakan."
             },
             {
-              "s": "Elias Hoxha",
+              "s": "Elias",
               "g": "m",
-              "t": "Super, danke. Dann geh ich mal hoch zu Tomasz."
+              "t": "Gut. Dann sag ich den anderen gleich Bescheid, wenn sie kommen."
             },
             {
-              "s": "Polierin Kessler",
+              "s": "Frau Kessler",
               "g": "f",
-              "t": "Machen Sie das. Und wenn was ist: Ich bin den ganzen Tag hier, rufen Sie einfach an."
+              "t": "Danke, Elias."
             }
           ],
           "tasks": [
             {
               "nr": 22,
               "type": "rf",
-              "text": "Elias trägt seine Arbeitszeiten heute selbst in die App ein.",
+              "text": "Frau Kessler spricht mit Elias über eine Beschwerde wegen Schmutz vor der Baustelle.",
               "answer": false,
-              "explain": "Das Passwort funktioniert noch nicht. Frau Kessler sagt: „Dann schreiben Sie heute ausnahmsweise Ihre Zeiten auf Papier auf, und ich trage sie heute Abend selbst ins System ein.“ Die Aussage ist falsch."
+              "explain": "Die Nachbarin hat sich nicht über Schmutz beschwert, sondern über Lärm am frühen Morgen: Kreissäge und Radio vor sieben Uhr. Die Aussage ist falsch."
             },
             {
               "nr": 23,
               "type": "mc",
-              "text": "Was soll Elias in der Mittagspause machen?",
+              "text": "Elias ...",
               "options": {
-                "a": "Ein Schloss für seinen Spind kaufen.",
-                "b": "Neue Sicherheitsschuhe im Magazin holen.",
-                "c": "Im Büro bei Frau Lenz anrufen."
+                "a": "entschuldigt sich heute Nachmittag bei der Nachbarin.",
+                "b": "sorgt dafür, dass es morgens auf der Baustelle noch ruhig bleibt.",
+                "c": "stellt die Kreissäge auf die andere Seite des Hauses."
               },
               "answer": "b",
-              "explain": "Frau Kessler sagt: „Gehen Sie in der Mittagspause zum Magazin und sagen Sie Ihre Größe.“ Bei Frau Lenz soll er erst morgen früh anrufen. Deshalb ist b richtig."
+              "explain": "Frau Kessler sagt: Bitte achte darauf, dass vor sieben nichts Lautes läuft. Zur Nachbarin geht sie selbst, und die Säge organisiert sie mit Hakan. Deshalb ist b richtig."
             }
           ]
         },
         {
-          "title": "Gespräch 2: Gespräch über eine Weiterbildung",
+          "title": "Gespräch 2",
           "script": [
             {
               "s": "Nina Wolff",
@@ -543,88 +543,88 @@ window.DTB_TESTS.push({
             {
               "s": "Herr Petersen",
               "g": "m",
-              "t": "Ja, setzen Sie sich. Ich hab mir das Programm angeschaut. Klingt gut, ehrlich gesagt. Wir bekommen ja immer mehr Anfragen zu Wärmepumpen, und im Moment kennt sich bei uns eigentlich nur Herr Brosig damit aus."
+              "t": "Ja, klar, kommen Sie rein. Haben Sie die Unterlagen dabei?"
             },
             {
               "s": "Nina Wolff",
               "g": "f",
-              "t": "Eben. Der Kurs geht über fünf Wochen, immer freitags und samstags, und am Ende gibt es eine Prüfung beim Hersteller. Die Kosten sind 1400 Euro."
+              "t": "Ja, hier. Der Kurs ist beim Hersteller in Kassel, sechs Samstage, von Februar bis April. Am Ende gibt es eine Prüfung und ein Zertifikat. Ich glaube, das wäre für uns wirklich wichtig. Die Kunden fragen fast nur noch nach Wärmepumpen, und im Moment müssen wir viele Anfragen ablehnen."
             },
             {
               "s": "Herr Petersen",
               "g": "m",
-              "t": "Also, die Kursgebühren übernimmt die Firma komplett. Und die Freitage gelten als Arbeitszeit, die müssen Sie nicht mit Urlaub abdecken."
+              "t": "Da haben Sie recht. Letzte Woche hab ich selbst zwei Aufträge abgesagt. Was kostet das denn?"
             },
             {
               "s": "Nina Wolff",
               "g": "f",
-              "t": "Oh, das ist super. Und die Samstage?"
+              "t": "Achtzehnhundert Euro mit Prüfung. Plus die Fahrt."
             },
             {
               "s": "Herr Petersen",
               "g": "m",
-              "t": "Tja, die Samstage gehen auf Ihre eigene Zeit. Ich finde, das ist fair, Sie haben ja auch was davon. Mit dem Zertifikat sind Sie auf dem Arbeitsmarkt einiges wert."
+              "t": "Hm. Das ist nicht wenig. Aber gut, das übernimmt die Firma. Alles, auch die Prüfung und die Fahrtkosten."
             },
             {
               "s": "Nina Wolff",
               "g": "f",
-              "t": "Ja, okay, das verstehe ich."
+              "t": "Oh, super, danke! Und die Samstage? Zählen die als Arbeitszeit?"
             },
             {
               "s": "Herr Petersen",
               "g": "m",
-              "t": "Eine Sache muss ich aber noch ansprechen. Wir machen dafür eine kleine schriftliche Vereinbarung. Wenn Sie innerhalb von einem Jahr nach dem Kurs kündigen, zahlen Sie die Hälfte der Kursgebühren zurück. Danach nichts mehr. Das machen wir bei allen teuren Weiterbildungen so."
+              "t": "Teilweise. Für jeden Samstag schreibe ich Ihnen vier Stunden gut. Den Rest investieren Sie selbst. Ist das fair?"
             },
             {
               "s": "Nina Wolff",
               "g": "f",
-              "t": "Hm, verstehe. Aber ich hab nicht vor zu gehen, keine Sorge."
+              "t": "Ja, das finde ich fair."
             },
             {
               "s": "Herr Petersen",
               "g": "m",
-              "t": "Das hoffe ich doch. Wann ist denn der erste Termin?"
+              "t": "Eine Bedingung hab ich aber, das ist bei uns üblich. Sie unterschreiben eine Vereinbarung: Wenn Sie innerhalb von einem Jahr nach dem Kurs kündigen, zahlen Sie einen Teil der Kursgebühr zurück. Direkt nach dem Kurs ist es die Hälfte, und mit jedem Monat wird der Betrag kleiner. Nach einem Jahr ist das erledigt."
             },
             {
               "s": "Nina Wolff",
               "g": "f",
-              "t": "Am 9. Januar. Der Anmeldeschluss ist allerdings schon nächste Woche."
+              "t": "Das ist kein Problem. Ich habe nicht vor zu gehen. Im Gegenteil, ich würde später gern die Wärmepumpen-Kunden betreuen."
             },
             {
               "s": "Herr Petersen",
               "g": "m",
-              "t": "Dann machen wir das gleich. Melden Sie sich bitte selbst an und schicken Sie die Rechnung direkt an Frau Hübner in der Buchhaltung. Die Vereinbarung lege ich Ihnen bis Mittwoch ins Fach."
+              "t": "Das hören wir gern. Dann melden Sie sich an, und die Rechnung geht direkt an uns. Die Vereinbarung bereitet Frau Lenz im Büro vor."
             },
             {
               "s": "Nina Wolff",
               "g": "f",
-              "t": "Prima, vielen Dank, Herr Petersen!"
+              "t": "Mach ich heute noch. Vielen Dank, Herr Petersen."
             }
           ],
           "tasks": [
             {
               "nr": 24,
               "type": "rf",
-              "text": "Die Firma übernimmt die Kursgebühren vollständig.",
+              "text": "Nina möchte sich fortbilden und bittet ihren Chef um Unterstützung.",
               "answer": true,
-              "explain": "Herr Petersen sagt: „Die Kursgebühren übernimmt die Firma komplett.“ Die Aussage ist richtig."
+              "explain": "Nina erzählt von einem Kurs zu Wärmepumpen und fragt, ob die Firma ihn bezahlt und ob die Samstage als Arbeitszeit zählen. Die Aussage ist richtig."
             },
             {
               "nr": 25,
               "type": "mc",
-              "text": "Was passiert, wenn Nina im ersten Jahr nach dem Kurs kündigt?",
+              "text": "Nina ...",
               "options": {
-                "a": "Sie bekommt das Zertifikat des Herstellers nicht.",
-                "b": "Sie muss die Hälfte der Kursgebühren zurückzahlen.",
-                "c": "Sie muss die Samstage als Arbeitszeit nacharbeiten."
+                "a": "muss die Samstage später als Arbeitszeit nachholen.",
+                "b": "muss Geld zurückzahlen, wenn sie die Firma bald nach dem Kurs verlässt.",
+                "c": "bezahlt die Prüfung für das Zertifikat selbst."
               },
               "answer": "b",
-              "explain": "Herr Petersen sagt: „Wenn Sie innerhalb von einem Jahr nach dem Kurs kündigen, zahlen Sie die Hälfte der Kursgebühren zurück.“ Deshalb ist b richtig."
+              "explain": "Herr Petersen sagt: Wenn Sie innerhalb von einem Jahr nach dem Kurs kündigen, zahlen Sie einen Teil der Kursgebühr zurück. Die Prüfung zahlt die Firma. Deshalb ist b richtig."
             }
           ]
         },
         {
-          "title": "Gespräch 3: Telefonat mit einer Kundin",
+          "title": "Gespräch 3",
           "script": [
             {
               "s": "Herr Vogt",
@@ -634,73 +634,83 @@ window.DTB_TESTS.push({
             {
               "s": "Frau Lamprecht",
               "g": "f",
-              "t": "Ah, Herr Vogt, hallo. Ich hoffe, es gibt keine schlechten Nachrichten? Sie wollten doch nächsten Dienstag einbauen."
+              "t": "Ah, Herr Vogt, guten Tag. Ist alles in Ordnung?"
             },
             {
               "s": "Herr Vogt",
               "g": "m",
-              "t": "Tja, leider doch. Also, die Stufen sind fertig, die sehen wirklich schön aus. Aber das Geländer aus Edelstahl, das wir bei einem Partnerbetrieb bestellt haben, kommt später. Der Lieferant hat Probleme mit einer Maschine."
+              "t": "Leider nicht ganz. Die Stufen aus Eiche sind fertig, die sehen wirklich schön aus. Aber für das Geländer fehlt uns das Holz. Unser Lieferant hat Probleme, und das Holz kommt erst in drei Wochen."
             },
             {
               "s": "Frau Lamprecht",
               "g": "f",
-              "t": "Oh nein. Und was heißt später?"
+              "t": "Drei Wochen? Oh je. Wir wollen doch Ende des Monats einziehen. Die Umzugsfirma ist schon bestellt."
             },
             {
               "s": "Herr Vogt",
               "g": "m",
-              "t": "Er hat mir gesagt, ungefähr zehn Tage. Jetzt haben wir zwei Möglichkeiten. Entweder wir bauen am Dienstag die Stufen ein, wie geplant, und das Geländer kommt dann in der Woche danach. Oder wir warten und machen alles zusammen."
+              "t": "Ja, das weiß ich. Deshalb hab ich zwei Vorschläge. Erstens: Wir bauen nächsten Dienstag schon die Stufen ein und montieren ein provisorisches Geländer aus Metall. Das ist stabil und sicher. Das richtige Geländer kommt dann später."
             },
             {
               "s": "Frau Lamprecht",
               "g": "f",
-              "t": "Hm. Wenn die Stufen drin sind, aber kein Geländer, ist das nicht gefährlich? Meine Mutter wohnt bei uns, und die ist achtzig."
+              "t": "Und was kostet das provisorische Geländer?"
             },
             {
               "s": "Herr Vogt",
               "g": "m",
-              "t": "Da haben Sie recht, das wollte ich auch ansprechen. Wir würden in dem Fall ein provisorisches Geländer aus Holz anbringen. Das ist stabil, sieht aber natürlich nicht schön aus."
+              "t": "Nichts. Die Verzögerung ist ja unser Problem, nicht Ihres."
             },
             {
               "s": "Frau Lamprecht",
               "g": "f",
-              "t": "Na ja, besser als gar nichts. Wissen Sie was, dann machen Sie die Stufen am Dienstag. Wir wollen nämlich unbedingt Ende des Monats einziehen, und der Maler kommt auch schon nächste Woche."
+              "t": "Das ist fair. Und der zweite Vorschlag?"
             },
             {
               "s": "Herr Vogt",
               "g": "m",
-              "t": "Gut, dann machen wir das so. Wir kommen am Dienstag um halb acht. Und das Holzgeländer kostet Sie natürlich nichts extra. Das ist unser Problem, nicht Ihres."
+              "t": "Sie nehmen statt Holz ein Geländer aus Edelstahl. Das haben wir auf Lager, es wäre in einer Woche fertig. Es kostet allerdings etwa dreihundert Euro mehr."
             },
             {
               "s": "Frau Lamprecht",
               "g": "f",
-              "t": "Das ist nett. Rufen Sie mich an, sobald Sie wissen, wann das richtige Geländer kommt?"
+              "t": "Hm, Edelstahl ... Nein, das passt nicht zu den Holzstufen, finde ich. Wir bleiben beim Holz. Dann machen wir das mit dem Provisorium. Hauptsache, wir können die Treppe benutzen, wenn die Möbel kommen. Meine Mutter zieht ja auch mit ein, und sie braucht unbedingt etwas zum Festhalten."
             },
             {
               "s": "Herr Vogt",
               "g": "m",
-              "t": "Mache ich, versprochen. Bis Dienstag dann, Frau Lamprecht. Auf Wiederhören."
+              "t": "Verstehe. Dann kommen wir am Dienstag um acht. Ist da jemand im Haus?"
+            },
+            {
+              "s": "Frau Lamprecht",
+              "g": "f",
+              "t": "Ja, mein Mann ist da. Ich sage ihm Bescheid."
+            },
+            {
+              "s": "Herr Vogt",
+              "g": "m",
+              "t": "Wunderbar. Dann bis Dienstag, Frau Lamprecht."
             }
           ],
           "tasks": [
             {
               "nr": 26,
               "type": "rf",
-              "text": "Für das provisorische Geländer muss Frau Lamprecht nichts bezahlen.",
+              "text": "Herr Vogt ruft an, weil sich ein Auftrag verzögert.",
               "answer": true,
-              "explain": "Herr Vogt sagt: „Das Holzgeländer kostet Sie natürlich nichts extra.“ Die Aussage ist richtig."
+              "explain": "Herr Vogt sagt: Für das Geländer fehlt uns das Holz, es kommt erst in drei Wochen. Deshalb ruft er an und macht Vorschläge. Die Aussage ist richtig."
             },
             {
               "nr": 27,
               "type": "mc",
-              "text": "Warum lässt Frau Lamprecht die Stufen schon am Dienstag einbauen?",
+              "text": "Frau Lamprecht ...",
               "options": {
-                "a": "Weil die Familie Ende des Monats einziehen möchte.",
-                "b": "Weil das Holzgeländer schöner aussieht als das aus Edelstahl.",
-                "c": "Weil ihre Mutter die Treppe dringend benutzen muss."
+                "a": "entscheidet sich für eine Zwischenlösung, damit man beim Einzug sicher nach oben kommt.",
+                "b": "möchte lieber ein Geländer aus Edelstahl.",
+                "c": "lässt die Stufen erst Ende des Monats einbauen."
               },
               "answer": "a",
-              "explain": "Frau Lamprecht sagt: „Wir wollen nämlich unbedingt Ende des Monats einziehen.“ Wegen ihrer Mutter hat sie eher Bedenken. Deshalb ist a richtig."
+              "explain": "Frau Lamprecht nimmt das provisorische Geländer, weil sie die Treppe beim Umzug benutzen möchte. Edelstahl passt ihr nicht, und die Stufen kommen schon am Dienstag. Deshalb ist a richtig."
             }
           ]
         }
@@ -711,27 +721,27 @@ window.DTB_TESTS.push({
       "statements": [
         {
           "key": "a",
-          "text": "Ein duales Studium ist für die meisten jungen Leute zu anstrengend."
+          "text": "Ein duales Studium ist die beste Lösung für alle, die sich nicht entscheiden können."
         },
         {
           "key": "b",
-          "text": "Ein Studium bringt nicht automatisch ein höheres Einkommen."
+          "text": "Wer studiert hat, bekommt nicht automatisch ein besseres Gehalt."
         },
         {
           "key": "c",
-          "text": "Eltern sollten bei der Berufswahl ihrer Kinder nicht mitentscheiden."
+          "text": "Eltern sollten ihren Kindern bei der Berufswahl nicht hineinreden."
         },
         {
           "key": "d",
-          "text": "Wer eine Ausbildung macht, kann später trotzdem noch studieren."
+          "text": "Auch nach einer Berufsausbildung kann man noch ein Studium beginnen."
         },
         {
           "key": "e",
-          "text": "Man sollte erst herausfinden, was man wirklich will, und dann entscheiden."
+          "text": "Bevor man sich festlegt, sollte man wissen, was einem selbst liegt."
         },
         {
           "key": "f",
-          "text": "Praktische Erfahrung ist wichtiger als gute Schulnoten."
+          "text": "Für einen Handwerksberuf sind praktische Kenntnisse wichtiger als Erfolge in der Schule."
         }
       ],
       "dialogues": [
@@ -746,32 +756,32 @@ window.DTB_TESTS.push({
             {
               "s": "Pascal",
               "g": "m",
-              "t": "Ehrlich gesagt, den Leon. Ich weiß, der andere hat ein Einser-Zeugnis. Mathe, Physik, alles super."
+              "t": "Ehrlich gesagt den Leon. Ich weiß, der andere hat lauter Einsen. Mathe, Physik, alles super."
             },
             {
               "s": "Meisterin Roth",
               "g": "f",
-              "t": "Eben. Das hat mich schon beeindruckt."
+              "t": "Eben. Das hat mich schon beeindruckt. Wer so gute Noten hat, kommt in der Berufsschule leicht mit."
             },
             {
               "s": "Pascal",
               "g": "m",
-              "t": "Ja, schon. Aber Leon hat schon drei Praktika gemacht, bei einem Zimmerer und bei zwei Dachdeckern. Und in den Ferien hilft er bei seinem Onkel auf dem Bau. Der weiß, was es heißt, um sechs Uhr morgens bei Regen auf dem Gerüst zu stehen."
+              "t": "Mag sein. Aber Leon hat schon drei Praktika gemacht, bei einem Zimmerer und bei zwei Dachdeckern. Und in den Ferien hilft er bei seinem Onkel auf dem Bau. Der weiß, wie es ist, um sechs Uhr morgens bei Regen auf dem Gerüst zu stehen."
             },
             {
               "s": "Meisterin Roth",
               "g": "f",
-              "t": "Hm, stimmt. Der andere hat ja noch nie einen Hammer in der Hand gehabt, das hat er selbst gesagt."
+              "t": "Hm. Der andere hat ja noch nie einen Hammer in der Hand gehabt, das hat er selbst gesagt."
             },
             {
               "s": "Pascal",
               "g": "m",
-              "t": "Genau. Gute Noten sind schön, aber was man auf der Baustelle wirklich braucht, lernt man nicht in der Schule. Ich würde jedes Mal den nehmen, der schon mal richtig mitgearbeitet hat."
+              "t": "Genau. Was man hier wirklich braucht, steht in keinem Schulbuch. Ich würde jedes Mal den nehmen, der schon mal richtig mit angepackt hat."
             },
             {
               "s": "Meisterin Roth",
               "g": "f",
-              "t": "Okay, du hast mich überzeugt. Ich rufe Leon morgen an."
+              "t": "Ich bin mir noch nicht sicher. Ich lade beide zu einem Probetag ein, dann sehen wir weiter."
             }
           ]
         },
@@ -786,27 +796,27 @@ window.DTB_TESTS.push({
             {
               "s": "Marek",
               "g": "m",
-              "t": "Ja, er will unbedingt studieren. Bauingenieurwesen. Er sagt, mit einem Studium verdient man später viel mehr."
+              "t": "Ja, er will unbedingt studieren. Bauingenieurwesen. Er sagt, mit einem Studium verdient man später viel mehr. Und ich finde, er hat recht."
             },
             {
               "s": "Jana",
               "g": "f",
-              "t": "Na ja, so einfach ist das nicht. Mein Bruder hat Architektur studiert, fünf Jahre lang. Jetzt ist er in einem Büro angestellt und verdient weniger als ich als Meisterin."
+              "t": "Na ja, so einfach ist das nicht. Mein Bruder hat Architektur studiert, fünf Jahre lang. Jetzt ist er in einem Büro angestellt und hat am Monatsende weniger auf dem Konto als ich als Meisterin."
             },
             {
               "s": "Marek",
               "g": "m",
-              "t": "Echt? Das hätte ich nicht gedacht."
+              "t": "Das ist doch eine Ausnahme. Im Durchschnitt liegen Akademiker vorne, das liest man überall."
             },
             {
               "s": "Jana",
               "g": "f",
-              "t": "Doch, wirklich. Und ich hab mit sechzehn schon mein eigenes Geld verdient, während er noch BAföG bekommen hat. Klar, es gibt Ingenieure, die richtig gut verdienen. Aber ein Abschluss von der Uni ist keine Garantie für ein hohes Gehalt."
+              "t": "Im Durchschnitt, ja. Aber ich hab mit sechzehn schon mein eigenes Geld bekommen, während er noch BAföG hatte. Klar, es gibt Ingenieure, die sehr gut verdienen. Aber ein Abschluss von der Uni heißt noch lange nicht, dass man reich wird."
             },
             {
               "s": "Marek",
               "g": "m",
-              "t": "Hm. Das erzähle ich ihm heute Abend mal."
+              "t": "Hm. Ich sehe das trotzdem anders. Aber ich erzähl ihm mal von deinem Bruder."
             }
           ]
         },
@@ -816,7 +826,7 @@ window.DTB_TESTS.push({
             {
               "s": "Henning",
               "g": "m",
-              "t": "Sophie, du bist doch jetzt im dritten Lehrjahr. Wie war das eigentlich bei dir, wolltest du schon immer Malerin werden?"
+              "t": "Sophie, du bist doch jetzt im dritten Lehrjahr. Wolltest du eigentlich schon immer Malerin werden?"
             },
             {
               "s": "Sophie",
@@ -836,12 +846,17 @@ window.DTB_TESTS.push({
             {
               "s": "Henning",
               "g": "m",
-              "t": "Aber jetzt bist du zufrieden, oder?"
+              "t": "Verloren? Das finde ich nicht. Du kannst jetzt kalkulieren und Rechnungen schreiben, das hilft dir später als Meisterin. Manchmal muss man einfach losgehen und schauen, was passiert."
             },
             {
               "s": "Sophie",
               "g": "f",
-              "t": "Total. Aber hätte ich mir vorher ein Jahr Zeit genommen, ein paar Praktika gemacht und mal überlegt, was mir wirklich Spaß macht, dann hätte ich mir den Umweg gespart. Das sage ich heute jedem: Erst klären, was man selbst will, und dann entscheiden. Nicht einfach das machen, was alle machen."
+              "t": "Kann sein. Aber hätte ich mir vorher ein Jahr Zeit genommen, ein paar Praktika gemacht und überlegt, was mir Spaß macht, dann hätte ich mir den Umweg gespart. Das sage ich heute jedem: Erst klären, was man selbst will. Nicht einfach das machen, was alle machen."
+            },
+            {
+              "s": "Henning",
+              "g": "m",
+              "t": "Na ja, ich bleibe dabei: Umwege gehören dazu."
             }
           ]
         },
@@ -861,22 +876,27 @@ window.DTB_TESTS.push({
             {
               "s": "Anke",
               "g": "f",
-              "t": "Wow. Und das schaffst du neben der Arbeit?"
+              "t": "Also, ich weiß nicht. Ich finde, wer an die Uni will, sollte das gleich nach der Schule machen. Mit dreißig hat man doch Familie und eine volle Stelle."
             },
             {
               "s": "Felix",
               "g": "m",
-              "t": "Ich hoffe es. Der Chef unterstützt mich, ich kann im Semester etwas weniger arbeiten. Mein Neffe macht übrigens ein duales Studium. Der hat auch kaum Freizeit, aber er findet es super."
+              "t": "Klar, das wird anstrengend. Aber der Chef unterstützt mich, ich kann im Semester etwas weniger arbeiten."
             },
             {
               "s": "Anke",
               "g": "f",
-              "t": "Und warum hast du nicht gleich nach der Schule studiert?"
+              "t": "Und warum bist du nicht gleich an die Hochschule gegangen?"
             },
             {
               "s": "Felix",
               "g": "m",
-              "t": "Ich wollte erst mal was mit den Händen machen und Geld verdienen. Und das war genau richtig. Die Ausbildung ist kein Ende, der Weg an die Hochschule steht einem danach immer noch offen."
+              "t": "Ich wollte erst mal was mit den Händen machen und Geld verdienen. Und das war genau richtig. Heute weiß ich, was ich lernen will und wofür. Die Lehre war kein Ende, sondern ein Anfang."
+            },
+            {
+              "s": "Anke",
+              "g": "f",
+              "t": "Trotzdem. Ich hätte keine Lust mehr, abends noch zu lernen."
             }
           ]
         }
@@ -888,145 +908,135 @@ window.DTB_TESTS.push({
         "31": "d"
       },
       "explain": {
-        "28": "Pascal sagt: „Gute Noten sind schön, aber was man auf der Baustelle wirklich braucht, lernt man nicht in der Schule.“ Er würde den Bewerber mit Praxiserfahrung nehmen.",
-        "29": "Jana sagt: „Ein Abschluss von der Uni ist keine Garantie für ein hohes Gehalt.“ Ihr Bruder verdient als Architekt weniger als sie.",
-        "30": "Sophie sagt: „Erst klären, was man selbst will, und dann entscheiden.“ Sie hat ein Studium angefangen, nur weil alle es gemacht haben.",
-        "31": "Felix studiert nach der Ausbildung mit dem Meisterbrief: „Der Weg an die Hochschule steht einem danach immer noch offen.“"
+        "28": "Pascal würde den Bewerber mit Praktika nehmen: Was man hier wirklich braucht, steht in keinem Schulbuch. Meisterin Roth ist von den guten Noten des anderen beeindruckt.",
+        "29": "Jana erzählt von ihrem Bruder, der nach dem Studium weniger verdient als sie. Ein Abschluss von der Uni heißt nicht, dass man reich wird. Marek sieht das anders.",
+        "30": "Sophie sagt: Erst klären, was man selbst will, und nicht einfach das machen, was alle machen. Henning findet, Umwege gehören dazu.",
+        "31": "Felix geht nach Lehre und Meisterbrief an die Hochschule: Die Lehre war kein Ende, sondern ein Anfang. Anke findet, man sollte gleich nach der Schule studieren."
       }
     },
     "teil3": {
-      "title": "Rückengesundheit am Bau - das neue Gesundheitsprogramm der Wiegand Hochbau GmbH",
+      "title": "Rückengesundheit am Bau - das neue Gesundheitsprogramm",
       "slides": [
-        "Warum haben so viele Bauleute Rückenprobleme?",
-        "Technische Hilfen: Hebegeräte und Böcke",
-        "Das Trainingsprogramm: zehn Minuten am Morgen",
-        "Organisation: Rückenlotsen und Einzeltermine"
+        "Was belastet den Rücken am meisten?",
+        "Technische Hilfen auf der Baustelle",
+        "Zehn Minuten Training am Morgen",
+        "Rückenlotsen und Physiotherapie"
       ],
       "script": [
         {
-          "s": "Referentin",
+          "s": "Frau Pfaff",
           "g": "f",
-          "t": "Guten Morgen zusammen! Schön, dass so viele gekommen sind. Mein Name ist Carla Mendes, ich bin Physiotherapeutin und arbeite in der Praxis Physio Aktiv hier in Celle. Ihre Geschäftsleitung hat uns gebeten, zusammen mit Ihrer Krankenkasse ein Programm für die Rückengesundheit aufzubauen. Und das möchte ich Ihnen heute vorstellen."
+          "t": "Guten Morgen, meine Herren, und guten Morgen an die zwei Kolleginnen in der ersten Reihe. Mein Name ist Melanie Pfaff, ich bin Präventionsberaterin bei der Berufsgenossenschaft. Ihr Chef hat mich gebeten, Ihnen heute das neue Gesundheitsprogramm vorzustellen. Keine Sorge, es dauert nicht lange. Und wenn Sie Fragen haben, rufen Sie einfach dazwischen."
         },
         {
-          "s": "Referentin",
+          "s": "Frau Pfaff",
           "g": "f",
-          "t": "Ich habe vier Punkte mitgebracht. Erstens: Warum haben so viele Leute am Bau Rückenprobleme? Zweitens: Welche technischen Hilfen gibt es? Drittens: unser Trainingsprogramm. Und zum Schluss: wie das Ganze organisiert ist. Fragen können Sie übrigens jederzeit stellen, Sie müssen nicht bis zum Ende warten."
+          "t": "Fangen wir mit einer Zahl an. Im letzten Jahr war in Ihrem Betrieb jeder vierte Krankheitstag wegen Rückenschmerzen. Das ist sehr viel. Viele denken jetzt: Klar, wir tragen ja jeden Tag schwere Sachen. Aber das einmalige schwere Heben ist gar nicht das größte Problem. Viel schlimmer ist es, wenn man stundenlang vorgebeugt oder auf den Knien arbeitet. Das belastet die Bandscheiben am stärksten. Auch die langen Fahrten im Transporter sind nicht gut für den Rücken, aber das ist ein kleinerer Teil."
         },
         {
-          "s": "Referentin",
+          "s": "Frau Pfaff",
           "g": "f",
-          "t": "Also, zum ersten Punkt. Rückenbeschwerden sind im Baugewerbe einer der häufigsten Gründe für Krankmeldungen. Bei Ihnen in der Firma waren es im letzten Jahr fast ein Drittel aller Fehltage. Viele denken jetzt sofort an das schwere Heben, an Zementsäcke und Steine. Das spielt natürlich eine Rolle. Aber noch schlimmer für den Rücken ist etwas anderes, nämlich das stundenlange Arbeiten in gebückter oder verdrehter Haltung. Denken Sie an das Verlegen von Fliesen, an das Flechten von Bewehrung am Boden oder an Arbeiten über Kopf. Genau diese Haltungen belasten die Bandscheiben auf Dauer am meisten."
+          "t": "Was macht Ihr Betrieb jetzt konkret? Erstens: technische Hilfen. Es gibt jetzt Vakuum-Hebegeräte für schwere Platten und Fenster. Ein Fenster mit dreifacher Verglasung wiegt schnell über hundert Kilo. Früher haben das vier Leute getragen. Mit dem Gerät schaffen das zwei, und keiner muss sich dabei bücken. Zwei Geräte hat die Firma schon gekauft, drei weitere sind bestellt. Die kommen aber erst im März. Bis dahin müssen sich die Baustellen die Geräte also teilen. Bedienen darf sie jeder, der vorher eine Einweisung von einer Stunde bekommen hat. Außerdem gibt es neue Arbeitsböcke, die man in der Höhe verstellen kann."
         },
         {
-          "s": "Mitarbeiter",
+          "s": "Herr Marković (Fliesenleger)",
           "g": "m",
-          "t": "Entschuldigung, darf ich kurz was fragen? Wir können die Fliesen ja nicht im Stehen verlegen. Was sollen wir da machen?"
+          "t": "Entschuldigung, Marković, ich bin Fliesenleger. Das klingt alles schön, aber wir können die Fliesen ja nicht im Stehen verlegen. Wir sind den ganzen Tag auf den Knien. Was sollen wir da machen?"
         },
         {
-          "s": "Referentin",
+          "s": "Frau Pfaff",
           "g": "f",
-          "t": "Gute Frage. Nein, natürlich nicht. Aber man kann die Haltung öfter wechseln, zum Beispiel mit Knieschonern und einem niedrigen Hocker arbeiten. Und alle zwanzig, dreißig Minuten kurz aufstehen und sich strecken. Das klingt einfach, macht aber einen großen Unterschied. Dazu komme ich gleich noch beim Training."
+          "t": "Ja, das ist ein wichtiger Punkt, Herr Marković. Ganz vermeiden kann man das Knien bei Ihnen natürlich nicht. Aber es gibt zwei Dinge. Jeder Fliesenleger bekommt jetzt kostenlos gute Knieschoner mit Gelpolster und ein Rollbrett. Und wir empfehlen, die Arbeit öfter zu wechseln. Also zum Beispiel nach einer Stunde auf dem Boden eine halbe Stunde Fugen an der Wand machen. Das ist für den Rücken schon eine große Hilfe."
         },
         {
-          "s": "Referentin",
-          "g": "f",
-          "t": "Damit sind wir beim zweiten Punkt, den technischen Hilfen. Ihre Firma hat zwei Vakuum-Hebegeräte gekauft. Damit kann man große Steine ansaugen und versetzen, ohne sie mit der Hand zu heben. Die Geräte werden ab Mai zunächst nur auf der Baustelle Am Lindenhof eingesetzt. Dort sammeln wir drei Monate lang Erfahrungen. Wenn das Team zufrieden ist, sollen weitere Geräte für die anderen Baustellen gekauft werden. Außerdem bekommt ab sofort jede Kolonne höhenverstellbare Böcke, damit man das Material nicht mehr vom Boden aufheben muss."
-        },
-        {
-          "s": "Mitarbeiterin",
-          "g": "f",
-          "t": "Und wer zeigt uns, wie diese Hebegeräte funktionieren?"
-        },
-        {
-          "s": "Referentin",
-          "g": "f",
-          "t": "Der Hersteller macht vor dem ersten Einsatz eine Schulung direkt auf der Baustelle. Ohne diese Einweisung darf niemand mit den Geräten arbeiten."
-        },
-        {
-          "s": "Referentin",
-          "g": "f",
-          "t": "Jetzt zum dritten Punkt, unserem Trainingsprogramm. Wir haben uns bewusst gegen Kurse am Abend im Fitnessstudio entschieden. Die Erfahrung zeigt nämlich: Nach einem langen Tag auf der Baustelle hat kaum jemand noch Lust auf Sport. Deshalb machen wir es anders. Jeden Morgen vor Arbeitsbeginn gibt es zehn Minuten Übungen, direkt auf der Baustelle, in Arbeitskleidung. Dehnen, ein bisschen Kräftigung, nichts Kompliziertes. Und diese zehn Minuten zählen als Arbeitszeit. Angeleitet werden die Übungen von Kolleginnen und Kollegen, die wir vorher geschult haben, den sogenannten Rückenlotsen. Pro Baustelle brauchen wir also mindestens eine Person, die das übernimmt."
-        },
-        {
-          "s": "Mitarbeiter",
+          "s": "Herr Marković (Fliesenleger)",
           "g": "m",
-          "t": "Müssen da alle mitmachen? Ich kenne ein paar Kollegen, die finden so was eher peinlich."
+          "t": "Okay, die Knieschoner nehme ich gern. Unsere alten sind schon ganz kaputt."
         },
         {
-          "s": "Referentin",
+          "s": "Frau Pfaff",
           "g": "f",
-          "t": "Das höre ich oft. Nein, das Programm ist freiwillig, niemand wird gezwungen. Aber wir haben in anderen Betrieben gesehen: Nach zwei, drei Wochen machen fast alle mit, weil sie merken, dass es ihnen guttut."
+          "t": "Zweitens: das Training. Jeden Morgen gibt es vor Arbeitsbeginn zehn Minuten Übungen direkt auf der Baustelle, also nicht einmal pro Woche, sondern jeden Tag. Das sind einfache Übungen, da braucht man keine Sportsachen. Mitmachen ist freiwillig, aber die zehn Minuten zählen als Arbeitszeit. In anderen Betrieben hat man damit gute Erfahrungen gemacht. Dort sind die Rückenschmerzen nach einem Jahr um ein Viertel zurückgegangen."
         },
         {
-          "s": "Referentin",
+          "s": "Frau Pfaff",
           "g": "f",
-          "t": "Und damit zum letzten Punkt, der Organisation. Die Ausbildung zum Rückenlotsen dauert einen Tag und findet im April statt. Wer Interesse hat, meldet sich bitte bis Ende März bei Frau Ostendorf. Zusätzlich bietet unsere Praxis allen Mitarbeitenden Einzeltermine an, zum Beispiel wenn jemand schon Beschwerden hat. Jede und jeder kann bis zu sechs Termine im Jahr bekommen."
+          "t": "Die Übungen leiten die sogenannten Rückenlotsen. Das sind Kolleginnen und Kollegen aus Ihren Kolonnen, die wir zwei Tage lang geschult haben. Sie haben zehn Kolonnen, ausgebildet sind bis jetzt sieben Rückenlotsen. Die anderen drei Kolonnen machen bis April bei einer Nachbarkolonne mit. Im April gibt es dann die nächste Schulung."
         },
         {
-          "s": "Mitarbeiterin",
-          "g": "f",
-          "t": "Brauchen wir dafür ein Rezept vom Arzt? Bei meinem Hausarzt wartet man nämlich ewig auf einen Termin."
+          "s": "Herr Schreiber (Polier)",
+          "g": "m",
+          "t": "Schreiber, ich bin Polier. Ich hab gehört, es gibt auch Termine beim Physiotherapeuten. Ist das nur für Leute, die schon Probleme mit dem Rücken haben?"
         },
         {
-          "s": "Referentin",
+          "s": "Frau Pfaff",
           "g": "f",
-          "t": "Nein, das ist ja das Gute daran. Die Kosten teilen sich Ihre Firma und die Krankenkasse, deshalb brauchen Sie kein Rezept. Sie rufen einfach bei uns in der Praxis an und sagen, dass Sie von Wiegand Hochbau kommen. Die Termine liegen allerdings außerhalb der Arbeitszeit, also früh morgens oder nach Feierabend."
+          "t": "Nein, Herr Schreiber, das ist für alle. Ihr Betrieb arbeitet mit der Praxis Mobil hier in der Stadt zusammen. Jeder kann dort sechs Einzeltermine bekommen. Die Kosten übernimmt die Firma komplett, Sie zahlen also nichts. Die Termine liegen allerdings außerhalb der Arbeitszeit, also abends oder am Samstagvormittag. Das ging leider nicht anders, weil die Praxis tagsüber voll ist."
         },
         {
-          "s": "Referentin",
+          "s": "Herr Schreiber (Polier)",
+          "g": "m",
+          "t": "Und wie meldet man sich da an?"
+        },
+        {
+          "s": "Frau Pfaff",
           "g": "f",
-          "t": "Gut, ich glaube, das war es von meiner Seite. Vielen Dank fürs Zuhören! Wenn Sie noch Fragen haben, ich bin noch eine halbe Stunde hier im Raum."
+          "t": "Ganz einfach im Personalbüro bei Frau Kranich. Sie vereinbart dann den ersten Termin für Sie. Ein Rezept vom Arzt brauchen Sie dafür nicht. Wichtig ist nur: Sagen Sie bitte rechtzeitig ab, wenn Sie einmal nicht können. Sonst muss die Firma den Termin trotzdem bezahlen."
+        },
+        {
+          "s": "Frau Pfaff",
+          "g": "f",
+          "t": "Gut, damit bin ich am Ende. Auf dem Tisch am Ausgang liegen Flyer mit allen Übungen, mit Bildern. Nehmen Sie sich gern einen mit. Und in einem halben Jahr komme ich wieder und schaue, ob sich bei den Krankheitstagen etwas verändert hat. Vielen Dank und einen guten Tag auf der Baustelle!"
         }
       ],
       "tasks": [
         {
           "nr": 32,
           "type": "mc",
-          "text": "Was belastet den Rücken laut der Referentin am meisten?",
+          "text": "Die größte Belastung für den Rücken ...",
           "options": {
-            "a": "Lange Arbeit in gebückter oder verdrehter Haltung.",
-            "b": "Das Heben von schweren Zementsäcken und Steinen.",
-            "c": "Zu wenig Sport nach Feierabend."
+            "a": "kommt von einer ungünstigen Körperhaltung über längere Zeit.",
+            "b": "entsteht beim Tragen von schweren Platten.",
+            "c": "kommt von den langen Fahrten zur Baustelle."
           },
           "answer": "a",
-          "explain": "Die Referentin sagt, das schwere Heben spiele eine Rolle, aber „noch schlimmer für den Rücken ist ... das stundenlange Arbeiten in gebückter oder verdrehter Haltung“. Deshalb ist a richtig."
+          "explain": "Frau Pfaff sagt: Viel schlimmer ist es, wenn man stundenlang vorgebeugt oder auf den Knien arbeitet. Das schwere Heben und die Fahrten sind ein kleineres Problem."
         },
         {
           "nr": 33,
           "type": "mc",
-          "text": "Die neuen Vakuum-Hebegeräte",
+          "text": "Die Vakuum-Hebegeräte ...",
           "options": {
-            "a": "bekommt ab sofort jede Kolonne.",
-            "b": "werden zuerst auf einer Baustelle ausprobiert.",
-            "c": "darf man ohne Schulung benutzen, wenn ein Kollege hilft."
+            "a": "sind schon auf allen Baustellen im Einsatz.",
+            "b": "reichen im Moment noch nicht für jede Baustelle.",
+            "c": "dürfen nur von den Polieren bedient werden."
           },
           "answer": "b",
-          "explain": "Die Geräte werden „ab Mai zunächst nur auf der Baustelle Am Lindenhof eingesetzt“. Jede Kolonne bekommt nur Böcke. Deshalb ist b richtig."
+          "explain": "Es gibt erst zwei Geräte, drei weitere kommen im März. Bis dahin müssen sich die Baustellen die Geräte teilen. Bedienen darf sie jeder nach einer Einweisung."
         },
         {
           "nr": 34,
           "type": "mc",
-          "text": "Das Trainingsprogramm",
+          "text": "Die Übungen am Morgen ...",
           "options": {
-            "a": "findet morgens auf der Baustelle während der Arbeitszeit statt.",
-            "b": "findet abends in einem Fitnessstudio statt.",
-            "c": "ist für alle Mitarbeitenden Pflicht."
+            "a": "werden von dafür geschulten Kollegen angeleitet.",
+            "b": "sind für alle Beschäftigten verpflichtend.",
+            "c": "finden einmal pro Woche statt."
           },
           "answer": "a",
-          "explain": "Es gibt „jeden Morgen vor Arbeitsbeginn ... zehn Minuten Übungen, direkt auf der Baustelle“, und „diese zehn Minuten zählen als Arbeitszeit“. Das Programm ist freiwillig. Deshalb ist a richtig."
+          "explain": "Die Übungen leiten die Rückenlotsen, also Kollegen, die zwei Tage geschult wurden. Mitmachen ist freiwillig, und das Training ist jeden Tag."
         },
         {
           "nr": 35,
           "type": "mc",
-          "text": "Wer Einzeltermine in der Praxis möchte,",
+          "text": "Die Termine in der Physiotherapiepraxis ...",
           "options": {
-            "a": "bekommt sie während der Arbeitszeit.",
-            "b": "braucht dafür kein Rezept vom Arzt.",
-            "c": "muss sie selbst bezahlen."
+            "a": "gibt es nur für Beschäftigte mit Rückenschmerzen.",
+            "b": "kosten die Beschäftigten nichts.",
+            "c": "finden während der Arbeitszeit statt."
           },
           "answer": "b",
-          "explain": "Die Referentin sagt: „Die Kosten teilen sich Ihre Firma und die Krankenkasse, deshalb brauchen Sie kein Rezept.“ Die Termine liegen außerhalb der Arbeitszeit. Deshalb ist b richtig."
+          "explain": "Frau Pfaff sagt: Die Kosten übernimmt die Firma komplett, Sie zahlen also nichts. Die Termine sind für alle und liegen außerhalb der Arbeitszeit."
         }
       ]
     },
@@ -1038,30 +1048,30 @@ window.DTB_TESTS.push({
             {
               "s": "Herr Fiedler",
               "g": "m",
-              "t": "Guten Tag, hier ist Fiedler von der Baustoffhandlung Kranich. Eine Nachricht für Herrn Petersen. Es geht um Ihre Lieferung Gipskartonplatten für die Baustelle in der Mühlenstraße morgen."
+              "t": "Guten Tag, Fiedler hier, Neubau in der Ahornstraße 7. Ihre Maler sollen ja am Montag bei uns anfangen. Der Trockenbauer ist aber noch nicht fertig, er braucht noch ungefähr eine Woche."
             },
             {
               "s": "Herr Fiedler",
               "g": "m",
-              "t": "Leider ist einer unserer Lkw ausgefallen. Deshalb können wir nicht wie geplant um sieben Uhr liefern, sondern erst gegen elf. Unser Fahrer darf die Platten nur abladen, wenn jemand den Lieferschein unterschreibt."
+              "t": "Wäre es möglich, dass Ihre Leute erst eine Woche später kommen? Ich weiß, das ist sehr kurzfristig. Herrn Lange, Ihren Meister, habe ich leider nicht erreicht. Er weiß also noch nichts davon."
             },
             {
               "s": "Herr Fiedler",
               "g": "m",
-              "t": "Bitte sorgen Sie also dafür, dass um elf jemand von Ihnen vor Ort ist. Wenn das nicht geht, rufen Sie mich bitte zurück, unter 05141 38 27 60. Danke!"
+              "t": "Rufen Sie mich bitte zurück, damit ich weiß, woran ich bin. Danke!"
             }
           ],
           "task": {
             "nr": 36,
             "type": "mc",
-            "text": "Was soll Herr Petersen tun?",
+            "text": "Herr Fiedler ...",
             "options": {
-              "a": "Die Lieferung für morgen absagen.",
-              "b": "Dafür sorgen, dass um elf Uhr jemand die Lieferung annimmt.",
-              "c": "Die Platten selbst bei der Baustoffhandlung abholen."
+              "a": "bittet den Trockenbauer, eine Woche später zu kommen.",
+              "b": "möchte, dass die Maler später mit der Arbeit beginnen.",
+              "c": "hat den neuen Termin schon mit dem Meister abgesprochen."
             },
             "answer": "b",
-            "explain": "Herr Fiedler sagt: „Bitte sorgen Sie also dafür, dass um elf jemand von Ihnen vor Ort ist.“ Deshalb ist b richtig."
+            "explain": "Der Trockenbauer ist noch nicht fertig, deshalb sollen die Maler eine Woche später kommen. Den Meister hat Herr Fiedler nicht erreicht."
           }
         },
         {
@@ -1070,30 +1080,30 @@ window.DTB_TESTS.push({
             {
               "s": "Frau Schröder",
               "g": "f",
-              "t": "Guten Tag, hier spricht Annette Schröder von der Berufsbildenden Schule Celle. Ich bin die Klassenlehrerin von Ihrem Auszubildenden Kevin Maier."
+              "t": "Hallo, hier ist Schröder vom Baustoffhandel Nord. Es geht um Ihre Bestellung, die achtzig Quadratmeter Bodenfliesen in Grau."
             },
             {
               "s": "Frau Schröder",
               "g": "f",
-              "t": "Ich würde gern mit Ihnen als Ausbilder einen Gesprächstermin vereinbaren. Kevin hat in den letzten vier Wochen dreimal unentschuldigt im Unterricht gefehlt. Ich mache mir ein bisschen Sorgen, weil im Frühjahr ja schon die Zwischenprüfung ist."
+              "t": "Wir haben nur noch sechzig Quadratmeter aus derselben Produktion. Den Rest könnten wir Ihnen aus einer anderen Lieferung geben, aber da ist die Farbe ein ganz kleines bisschen heller. Oder Sie warten zwei Wochen, dann kommt neue Ware."
             },
             {
               "s": "Frau Schröder",
               "g": "f",
-              "t": "Hätten Sie vielleicht am Donnerstag um 14 Uhr Zeit? Das Gespräch kann gern auch telefonisch stattfinden. Sie erreichen mich unter 05141 92 04 33. Vielen Dank."
+              "t": "Ohne Ihre Antwort liefern wir erst mal nicht. Rufen Sie mich bitte an. Danke."
             }
           ],
           "task": {
             "nr": 37,
             "type": "mc",
-            "text": "Warum ruft Frau Schröder an?",
+            "text": "Frau Schröder ...",
             "options": {
-              "a": "Sie möchte den Termin der Zwischenprüfung mitteilen.",
-              "b": "Sie sucht einen Praktikumsplatz für einen Schüler.",
-              "c": "Sie möchte mit dem Ausbilder über Kevins Fehlzeiten sprechen."
+              "a": "möchte die Bodenfliesen zurückgeben.",
+              "b": "hat die Fliesen schon geliefert.",
+              "c": "fragt, ob der Betrieb Ware mit einem leichten Farbunterschied annimmt."
             },
             "answer": "c",
-            "explain": "Frau Schröder möchte einen Gesprächstermin, weil Kevin „dreimal unentschuldigt im Unterricht gefehlt“ hat. Die Zwischenprüfung erwähnt sie nur als Grund für ihre Sorge. Deshalb ist c richtig."
+            "explain": "Ein Teil der Fliesen ist etwas heller. Frau Schröder möchte wissen, ob der Betrieb diese nimmt oder zwei Wochen wartet. Ohne Antwort liefert sie nicht."
           }
         },
         {
@@ -1102,30 +1112,30 @@ window.DTB_TESTS.push({
             {
               "s": "Svenja",
               "g": "f",
-              "t": "Hallo Tim, hier ist Svenja. Du, ich liege mit Fieber im Bett und war gerade beim Arzt. Ich bin bis Ende der Woche krankgeschrieben. Die Krankmeldung hab ich dem Büro schon per Mail geschickt."
+              "t": "Hi Jannis, hier ist Svenja. Ich bin auf der Baustelle in der Kirchgasse und hab gerade gemerkt, dass die große Akku-Bohrmaschine noch im Lager liegt. Die mit dem roten Koffer."
             },
             {
               "s": "Svenja",
               "g": "f",
-              "t": "Aber ich hab ein Problem: Morgen um neun hab ich das Aufmaß für das neue Bad bei Familie Berger in der Schillerstraße 12. Könntest du das bitte für mich übernehmen?"
+              "t": "Kannst du sie bitte mitbringen, wenn du nach der Mittagspause rüberkommst? Ohne die komme ich hier mit den Dübeln nicht weiter."
             },
             {
               "s": "Svenja",
               "g": "f",
-              "t": "Die Bergers sind nicht da, den Schlüssel hat die Nachbarin im Erdgeschoss. Die Pläne liegen in meinem Fach im Büro. Danke dir, ich revanchiere mich!"
+              "t": "Der Chef weiß schon, dass du heute Nachmittag hier hilfst. Bis später!"
             }
           ],
           "task": {
             "nr": 38,
             "type": "mc",
-            "text": "Was soll Tim machen?",
+            "text": "Svenja ...",
             "options": {
-              "a": "Den Termin bei Familie Berger absagen.",
-              "b": "Svenjas Krankmeldung ins Büro bringen.",
-              "c": "Morgen früh das Aufmaß bei Familie Berger machen."
+              "a": "bringt Jannis nach der Pause eine Bohrmaschine.",
+              "b": "bittet Jannis, dem Chef Bescheid zu sagen.",
+              "c": "möchte, dass Jannis ihr ein Werkzeug vorbeibringt."
             },
             "answer": "c",
-            "explain": "Svenja fragt: „Könntest du das bitte für mich übernehmen?“ Gemeint ist das Aufmaß morgen um neun. Die Krankmeldung hat sie schon geschickt. Deshalb ist c richtig."
+            "explain": "Svenja bittet Jannis, die Bohrmaschine aus dem Lager mitzubringen. Der Chef weiß schon Bescheid."
           }
         },
         {
@@ -1134,30 +1144,30 @@ window.DTB_TESTS.push({
             {
               "s": "Herr Albers",
               "g": "m",
-              "t": "Guten Tag, Herr Kaya, hier ist Albers von der Handwerkskammer, Abteilung Meisterprüfung. Ihre Anmeldung für die Prüfung im Juni ist bei uns angekommen, und die Gebühr haben Sie auch schon überwiesen, vielen Dank."
+              "t": "Guten Tag, Albers von Gerüstbau Albers. Es geht um das Gerüst am Mehrfamilienhaus in der Gartenstraße. Den Abbau hatten wir für Ende des Monats geplant."
             },
             {
               "s": "Herr Albers",
               "g": "m",
-              "t": "Leider fehlt noch eine Kopie Ihres Gesellenbriefs. Ohne dieses Dokument können wir Sie nicht zur Prüfung zulassen. Bitte schicken Sie uns die Kopie bis zum 15. März, per Post oder per E-Mail."
+              "t": "Jetzt brauchen wir das Material aber dringend für eine andere Baustelle. Sind Ihre Dachdecker vielleicht früher fertig? Dann würden wir gern schon am 12. abbauen. Wenn nicht, ist das auch in Ordnung, dann bleibt es beim alten Termin."
             },
             {
               "s": "Herr Albers",
               "g": "m",
-              "t": "Die Adresse finden Sie auf dem Anmeldeformular. Wenn Sie Fragen haben, rufen Sie mich gern an. Auf Wiederhören."
+              "t": "Den Abbau machen natürlich wir, Sie müssen nichts tun. Rufen Sie mich einfach kurz an."
             }
           ],
           "task": {
             "nr": 39,
             "type": "mc",
-            "text": "Was muss Herr Kaya tun?",
+            "text": "Herr Albers ...",
             "options": {
-              "a": "Die Prüfungsgebühr überweisen.",
-              "b": "Eine Kopie seines Gesellenbriefs schicken.",
-              "c": "Sich für einen anderen Prüfungstermin anmelden."
+              "a": "bittet den Betrieb, das Gerüst selbst abzubauen.",
+              "b": "fragt, ob seine Firma schon vor Monatsende kommen darf.",
+              "c": "hat das Gerüst an der Gartenstraße schon abgebaut."
             },
             "answer": "b",
-            "explain": "Herr Albers sagt: „Leider fehlt noch eine Kopie Ihres Gesellenbriefs.“ Die Gebühr ist schon bezahlt. Deshalb ist b richtig."
+            "explain": "Herr Albers braucht das Material woanders und fragt, ob er schon am 12. abbauen kann. Den Abbau macht seine Firma selbst."
           }
         },
         {
@@ -1166,25 +1176,30 @@ window.DTB_TESTS.push({
             {
               "s": "Frau Ostendorf",
               "g": "f",
-              "t": "Hallo, hier ist Frauke Ostendorf, eine Nachricht für die Kolonne vom Lindenhof. Der Wetterdienst hat für morgen eine Sturmwarnung herausgegeben, mit Böen bis hundert Stundenkilometer. Dann darf der Kran nicht fahren, und auf den Gerüsten ist es zu gefährlich. Deshalb bleibt die Baustelle morgen geschlossen."
+              "t": "Guten Tag, hier ist Ostendorf vom Ordnungsamt der Stadt. Es geht um Ihren Antrag für die Baustelle in der Lindenallee. Sie möchten dort am 20. eine Halteverbotszone einrichten, für die Anlieferung der Dachziegel mit dem Lkw."
             },
             {
               "s": "Frau Ostendorf",
               "g": "f",
-              "t": "Bitte bleibt aber nicht zu Hause und baut auch keine Stunden ab, sondern kommt um sieben Uhr auf den Betriebshof. Dort gibt es genug zu tun, wir müssen die Schalungen für die nächste Baustelle vorbereiten. Gebt das bitte auch an die Kollegen weiter. Danke!"
+              "t": "Grundsätzlich ist das kein Problem. Aber in Ihrem Antrag fehlt der Plan, wo genau die Schilder stehen sollen. Ohne diesen Plan kann ich die Genehmigung leider nicht ausstellen."
+            },
+            {
+              "s": "Frau Ostendorf",
+              "g": "f",
+              "t": "Bitte schicken Sie mir den Plan bis Freitag per Mail. Die Schilder müssen dann mindestens drei Tage vorher stehen, darum kümmern Sie sich bitte selbst. Danke."
             }
           ],
           "task": {
             "nr": 40,
             "type": "mc",
-            "text": "Was sollen die Mitarbeitenden morgen machen?",
+            "text": "Frau Ostendorf ...",
             "options": {
-              "a": "Zu Hause bleiben und Überstunden abbauen.",
-              "b": "Um sieben Uhr auf den Betriebshof kommen.",
-              "c": "Wie immer zur Baustelle fahren."
+              "a": "hat die Halteverbotsschilder schon aufgestellt.",
+              "b": "braucht noch eine Unterlage, bevor sie etwas erlauben kann.",
+              "c": "beantragt selbst eine Sperrung vor ihrem Haus."
             },
             "answer": "b",
-            "explain": "Frau Ostendorf sagt: „... kommt um sieben Uhr auf den Betriebshof.“ Die Baustelle ist wegen des Sturms geschlossen. Deshalb ist b richtig."
+            "explain": "Frau Ostendorf kann die Halteverbotszone erst genehmigen, wenn sie den Plan für die Schilder hat. Den Antrag hat der Betrieb gestellt, und die Schilder stellt er erst später selbst auf."
           }
         }
       ]
@@ -1196,7 +1211,7 @@ window.DTB_TESTS.push({
       {
         "s": "Frau Bertram",
         "g": "f",
-        "t": "Guten Tag, hier ist Anja Bertram von der Zahnarztpraxis Doktor Seiler in Göttingen. Bertram, ich buchstabiere: B, E, R, T, R, A, M."
+        "t": "Guten Tag, hier ist Anja Bertram von der Tierarztpraxis Doktor Seiler in Göttingen. Bertram, ich buchstabiere: B, E, R, T, R, A, M."
       },
       {
         "s": "Frau Bertram",
@@ -1227,7 +1242,7 @@ window.DTB_TESTS.push({
     "note": {
       "anrede": "Frau",
       "name": "Bertram",
-      "firma": "Zahnarztpraxis Dr. Seiler, Göttingen",
+      "firma": "Tierarztpraxis Dr. Seiler, Göttingen",
       "telefon": "0551 490715",
       "infos": [
         "Behandlungsraum 2: Vinylboden löst sich an der Tür",
@@ -1273,18 +1288,18 @@ window.DTB_TESTS.push({
     "teil1": {
       "situation": "Lesen Sie den Text. Welche Wörter a-j passen in die Lücken 46-51? Jedes Wort nur einmal. Nicht alle Wörter passen.",
       "words": {
-        "a": "NACH",
-        "b": "SOBALD",
-        "c": "INZWISCHEN",
-        "d": "SEIT",
-        "e": "BEVOR",
-        "f": "DANACH",
-        "g": "NACHDEM",
-        "h": "BIS",
-        "i": "WÄHREND",
-        "j": "INNERHALB"
+        "a": "TROTZ",
+        "b": "MEINE",
+        "c": "DAVON",
+        "d": "OBWOHL",
+        "e": "WÄHREND",
+        "f": "UM",
+        "g": "DAFÜR",
+        "h": "AUF JEDEN FALL",
+        "i": "DAMIT",
+        "j": "WEIL"
       },
-      "text": "Betreff: Sanierung Ihres Hauses in der Ahornallee - aktueller Stand\n\nSehr geehrte Frau Kühnel,\n\nwie vereinbart möchte ich Sie über den Stand der Arbeiten informieren. {{46}} Anfang April arbeiten unsere Handwerker nun in Ihrem Haus, und wir liegen insgesamt gut im Zeitplan.\n\n{{47}} wir die alten Fenster ausgebaut hatten, haben wir allerdings festgestellt, dass das Mauerwerk unter zwei Fenstern feucht ist. {{48}} wir dort weiterarbeiten, muss ein Gutachter die Ursache prüfen. Er kommt am Montag. {{49}} sein Bericht vorliegt, melde ich mich bei Ihnen, und wir besprechen gemeinsam, wie es weitergeht.\n\nIm Badezimmer beginnen die Installateure am 6. Mai mit den neuen Leitungen. {{50}} sie dort arbeiten, müssen wir das Wasser im ganzen Haus für etwa zwei Tage abstellen. Bitte denken Sie daran, falls Sie in dieser Zeit im Haus sind.\n\nDie Malerarbeiten sollen {{51}} Ende Mai abgeschlossen sein, damit Sie wie geplant am 1. Juni einziehen können. Wenn Sie Fragen haben, erreichen Sie mich jederzeit unter der bekannten Nummer.\n\nMit freundlichen Grüßen\nFrauke Ostendorf\nBauleitung, Wiegand Hochbau GmbH",
+      "text": "Betreff: Kündigung meines Arbeitsvertrags zum 31. August\n\nSehr geehrter Herr Kowalczyk,\n\nhiermit kündige ich mein Arbeitsverhältnis als Anlagenmechaniker fristgerecht zum 31. August. {{46}} ich in den letzten sechs Jahren sehr gern in Ihrem Team gearbeitet habe, möchte ich mich jetzt beruflich weiterentwickeln. Ich habe mich {{47}} entschieden, ab September die Meisterschule in Vollzeit zu besuchen.\n\n{{48}} dieser zwölf Monate findet der Unterricht nur von Montag bis Freitag statt. Wenn Sie Bedarf haben, würde ich deshalb gern samstags als Aushilfe weiter bei Ihnen arbeiten.\n\nBis zu meinem letzten Arbeitstag möchte ich {{49}} laufenden Baustellen ordentlich übergeben. {{50}} die Übergabe gut klappt, schlage ich vor, dass Herr Yilmaz mich in den letzten zwei Wochen begleitet.\n\nVielen Dank für alles, was ich bei Ihnen gelernt habe. {{51}} möchte ich auch in Zukunft mit Ihnen in Kontakt bleiben.\n\nMit freundlichen Grüßen\nMarkus Wendler",
       "answers": {
         "46": "d",
         "47": "g",
@@ -1294,77 +1309,77 @@ window.DTB_TESTS.push({
         "51": "h"
       },
       "explain": {
-        "46": "„Seit Anfang April arbeiten ... nun“: Die Handlung hat in der Vergangenheit begonnen und dauert noch an. Dafür braucht man „seit“ mit Präsens.",
-        "47": "„Nachdem wir ... ausgebaut hatten, haben wir festgestellt“: Die erste Handlung ist abgeschlossen (Plusquamperfekt), dann folgt die zweite. „Nach“ ist eine Präposition und passt nicht vor einen Nebensatz.",
-        "48": "„Bevor wir dort weiterarbeiten, muss ein Gutachter ... prüfen“: Die Prüfung kommt zuerst, das Weiterarbeiten danach.",
-        "49": "„Sobald sein Bericht vorliegt, melde ich mich“: Direkt nach dem Bericht folgt die nächste Handlung, in der Zukunft.",
-        "50": "„Während sie dort arbeiten, müssen wir das Wasser ... abstellen“: Zwei Dinge passieren gleichzeitig.",
-        "51": "„bis Ende Mai abgeschlossen sein“: „bis“ nennt den spätesten Zeitpunkt, an dem die Arbeit fertig sein soll."
+        "46": "Gegensatz: Er hat gern dort gearbeitet und geht trotzdem. Das Verb steht am Ende: OBWOHL. „Trotz“ ist eine Präposition und braucht ein Nomen.",
+        "47": "Es heißt „sich für etwas entscheiden“: „Ich habe mich dafür entschieden, ... zu besuchen“.",
+        "48": "„während“ + Genitiv nennt einen Zeitraum: „während dieser zwölf Monate“.",
+        "49": "Possessivartikel im Akkusativ Plural: „meine laufenden Baustellen übergeben“. Es sind seine eigenen Baustellen.",
+        "50": "Hier steht ein Ziel mit eigenem Subjekt (die Übergabe) und Verb am Ende: DAMIT. „Um“ braucht „zu“ + Infinitiv.",
+        "51": "„auf jeden Fall“ = ganz sicher. Er will den Kontakt behalten."
       }
     },
     "teil2": {
       "situation": "Lesen Sie den Text. Welcher Ausdruck (a, b oder c) passt in die Lücken 52-57?",
-      "text": "Betreff: Urlaubsplanung für das kommende Jahr\n\nLiebe Kolleginnen und Kollegen,\n\ndie Urlaubsplanung für das kommende Jahr beginnt. Die Liste hängt ab sofort im Büro am Betriebshof aus. Bitte tragen Sie Ihre Wünsche {{52}} 15. Januar ein. Spätere Wünsche können wir nur berücksichtigen, wenn auf den Baustellen noch genug Personal vorhanden ist.\n\nWie in den letzten Jahren gilt: Kolleginnen und Kollegen, {{53}} Kinder noch zur Schule gehen, haben in den Sommerferien Vorrang. Alle anderen bitten wir um Verständnis, wenn der Wunschtermin nicht immer möglich ist. Bitte sprechen Sie sich außerdem {{54}} Ihrer Kolonne ab, damit nicht alle Fachleute einer Kolonne gleichzeitig fehlen.\n\nAus gesundheitlichen Gründen empfehlen wir, mindestens zwei Wochen des Jahresurlaubs {{55}} zu nehmen. Nur so ist eine echte Erholung möglich. Besonders freuen wir uns, wenn einige von Ihnen Urlaub im Januar oder Februar planen, denn in diesen Monaten wird wegen des Wetters oft weniger gebaut.\n\nDie Bauleitung prüft alle Anträge und gibt Ihnen bis Ende Februar Bescheid. {{56}} sich Ihre Pläne nach der Genehmigung noch ändern, sprechen Sie bitte so früh wie möglich mit Ihrer Bauleiterin oder Ihrem Bauleiter.\n\nNoch ein wichtiger Hinweis: Resturlaub aus diesem Jahr muss bis zum 31. März genommen werden, sonst {{57}} er.\n\nViele Grüße\nIhre Geschäftsleitung",
+      "text": "Betreff: Zahlungserinnerung - Rechnung Nr. R-318\n\nSehr geehrte Damen und Herren,\n\nam 2. September haben wir Ihnen die Dacharbeiten am Wohnhaus Birkenweg 14 {{52}} gestellt. Der Rechnungsbetrag in {{53}} von 8.460 Euro war bis zum 2. Oktober fällig.\n\nLeider konnten wir bis heute keinen {{54}} auf unserem Konto feststellen. Sicher handelt es sich nur um ein Versehen. Wir bitten Sie daher, den offenen Betrag bis zum 30. Oktober auf unser Konto bei der Sparkasse Weserbergland zu {{55}}. Eine Kopie der Rechnung finden Sie im Anhang.\n\n{{56}} sich Ihre Zahlung mit diesem Schreiben überschnitten haben, betrachten Sie diese Erinnerung bitte als gegenstandslos.\n\nBei Fragen zur Rechnung {{57}} Sie bitte direkt mit Frau Kaminski aus unserer Buchhaltung Rücksprache. Sie erreichen sie unter der Telefonnummer 05151 40 22 18.\n\nMit freundlichen Grüßen\nRainer Wollschläger\nGeschäftsführer, Dachdeckerei Wollschläger GmbH",
       "gaps": [
         {
           "nr": 52,
           "options": {
-            "a": "bis zum",
-            "b": "seit dem",
-            "c": "von dem"
+            "a": "in Rechnung",
+            "b": "zur Rechnung",
+            "c": "auf Rechnung"
           },
           "answer": "a",
-          "explain": "„bis zum 15. Januar“ nennt den letzten Tag für die Eintragung. Das passt zu „Spätere Wünsche ...“."
+          "explain": "Die feste Verbindung heißt „etwas in Rechnung stellen“, also eine Rechnung dafür schreiben. „Auf Rechnung“ benutzt man bei „auf Rechnung kaufen“, „zur Rechnung stellen“ gibt es nicht."
         },
         {
           "nr": 53,
           "options": {
-            "a": "denen",
-            "b": "die",
-            "c": "deren"
+            "a": "Summe",
+            "b": "Wert",
+            "c": "Höhe"
           },
           "answer": "c",
-          "explain": "Die Kinder gehören zu den Kolleginnen und Kollegen. Für den Besitz braucht man das Relativpronomen im Genitiv: „deren Kinder“."
+          "explain": "Bei Geldbeträgen sagt man „in Höhe von ... Euro“. „In Summe“ heißt „insgesamt“ und steht ohne „von“; „in Wert von“ gibt es nicht."
         },
         {
           "nr": 54,
           "options": {
-            "a": "innerhalb",
-            "b": "zwischen",
-            "c": "unter"
+            "a": "Zahlungseingang",
+            "b": "Zahlungsausgang",
+            "c": "Zahlungsaufschub"
           },
           "answer": "a",
-          "explain": "„innerhalb Ihrer Kolonne“ (mit Genitiv) bedeutet: mit den Kollegen in der eigenen Kolonne. „zwischen“ und „unter“ passen hier grammatisch nicht."
+          "explain": "Die Firma wartet auf das Geld des Kunden, also auf einen „Zahlungseingang“ auf ihrem Konto. Ein Zahlungsausgang wäre eigenes Geld, ein Zahlungsaufschub ist mehr Zeit zum Zahlen."
         },
         {
           "nr": 55,
           "options": {
-            "a": "am Stück",
-            "b": "zum Stück",
-            "c": "im Stück"
+            "a": "überweisen",
+            "b": "überprüfen",
+            "c": "überlassen"
           },
           "answer": "a",
-          "explain": "Die feste Wendung heißt „am Stück“, also ohne Unterbrechung."
+          "explain": "Geld schickt man auf ein Konto, man „überweist“ es. „Überprüfen“ heißt „kontrollieren“, „überlassen“ heißt „jemandem etwas geben oder erlauben“."
         },
         {
           "nr": 56,
           "options": {
-            "a": "Wann",
-            "b": "Obwohl",
-            "c": "Falls"
+            "a": "Würde",
+            "b": "Hätte",
+            "c": "Sollte"
           },
           "answer": "c",
-          "explain": "„Falls“ leitet eine Bedingung ein: wenn sich die Pläne ändern. „Obwohl“ wäre ein Gegensatz, „wann“ ist ein Fragewort."
+          "explain": "„Sollte sich Ihre Zahlung ... überschnitten haben“ bedeutet „Falls sich Ihre Zahlung ... überschnitten hat“. Mit „Würde“ oder „Hätte“ passt der Satz grammatisch nicht."
         },
         {
           "nr": 57,
           "options": {
-            "a": "zerfällt",
-            "b": "verfallen",
-            "c": "verfällt"
+            "a": "machen",
+            "b": "führen",
+            "c": "halten"
           },
           "answer": "c",
-          "explain": "Urlaub „verfällt“, wenn man ihn nicht rechtzeitig nimmt. Das Subjekt „er“ (der Resturlaub) ist Singular."
+          "explain": "Die feste Wendung heißt „Rücksprache halten“, also mit jemandem sprechen und etwas klären. Mit „machen“ oder „führen“ sagt man das nicht."
         }
       ]
     }

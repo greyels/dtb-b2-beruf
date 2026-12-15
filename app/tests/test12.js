@@ -3,72 +3,72 @@ window.DTB_TESTS.push({
   "id": "mt12",
   "title": "Modelltest 12",
   "sector": "Transport, Verkehr und Mobilität",
-  "summary": "Ein Modelltest rund um Verkehrsbetriebe und Fuhrparks: Dienstplanung, Betriebsordnung, Elektrobusse, Pendeln zur Arbeit, Weiterbildung und Bustransfers.",
+  "summary": "Ein Modelltest aus Transport, Verkehr und Mobilität: Sicherheit für das Fahrpersonal, Pendeln zur Arbeit, Dienstpläne und Ruhezeiten, Elektrobusse, Schienenersatzverkehr und Urlaubsplanung in den Sommerferien.",
   "lesen": {
     "teil1": {
-      "situation": "Sie lesen in einer Fachzeitschrift für Verkehrsberufe kurze Artikel und möchten einigen Kolleginnen und Kollegen passende Artikel empfehlen. Entscheiden Sie, welcher Text a-h zu welcher Person 1-5 passt.",
+      "situation": "Sie lesen in einer Fachzeitschrift für Verkehrsberufe kurze Texte und möchten einigen Kolleginnen und Kollegen passende Texte empfehlen. Entscheiden Sie, welcher Text a-h zu welcher Person 1-5 passt.",
       "persons": [
         {
           "nr": 1,
-          "text": "Dragan fährt seit zehn Jahren Linienbus. Er möchte sich zum Verkehrsmeister weiterbilden, aber seine Stelle dabei nicht aufgeben."
+          "text": "Dragan soll einen Aufhebungsvertrag unterschreiben und fürchtet Nachteile beim Arbeitslosengeld."
         },
         {
           "nr": 2,
-          "text": "Lena arbeitet im Kundencenter eines Verkehrsbetriebs. Sie sucht Tipps für Telefongespräche mit verärgerten Fahrgästen, die sich beschweren."
+          "text": "Lena fährt Straßenbahn und findet keine Betreuung, wenn ihre Schicht früh beginnt."
         },
         {
           "nr": 3,
-          "text": "Herr Okafor fährt Lkw im Fernverkehr. Nach langen Touren hat er oft Rückenschmerzen und sucht Übungen für seine Pausen."
+          "text": "Chinedu hat seinen Lkw-Führerschein in Nigeria gemacht und will hier fahren."
         },
         {
           "nr": 4,
-          "text": "Sabine leitet den Fuhrpark eines Lieferdienstes. Sie möchte wissen, ob es Geld vom Staat gibt, wenn sie Elektrotransporter kauft."
+          "text": "Sabine ist bald Rentnerin, möchte aber weiter ein paar Tage Bus fahren."
         },
         {
           "nr": 5,
-          "text": "Marta arbeitet in der Leitstelle oft nachts. Sie möchte wissen, welchen Ausgleich ihr Arbeitgeber ihr für die Nachtdienste schuldet."
+          "text": "Marta arbeitet nachts in der Leitstelle und kann tagsüber kaum schlafen."
         }
       ],
       "texts": [
         {
           "key": "a",
-          "title": "Strom statt Diesel: So hat der Betriebshof Weißental umgebaut",
-          "text": "Zwei Jahre hat es gedauert, bis auf dem Betriebshof Weißental die ersten 18 Ladesäulen in Betrieb gingen. Werkstattleiter Ruben Faltin berichtet, welche Leitungen neu verlegt werden mussten, wie man die Ladezeiten in die Dienstpläne einbaut und warum die Hallenbeleuchtung gleich mit erneuert wurde. Ein Erfahrungsbericht für alle, die selbst einen Umbau planen. → mehr"
+          "title": "Job weg? Sofort melden!",
+          "text": "Wer seine Stelle verliert, muss sich spätestens drei Monate vor dem Ende bei der Agentur arbeitsuchend melden, bei kürzerer Frist innerhalb von drei Tagen. Sonst drohen Nachteile beim Arbeitslosengeld. Das geht auch online. Welche Unterlagen braucht man, und darf man nebenher weiter ein paar Stunden fahren?"
         },
         {
           "key": "b",
-          "title": "Nachtarbeit: Diese Rechte haben Beschäftigte",
-          "text": "Wer regelmäßig nachts arbeitet, hat Anspruch auf einen angemessenen Ausgleich: entweder als Zuschlag zum Lohn oder als zusätzliche freie Tage. Außerdem dürfen sich Nachtarbeitnehmer regelmäßig auf Kosten des Arbeitgebers ärztlich untersuchen lassen. Ein Fachanwalt für Arbeitsrecht erklärt, was im Gesetz steht und was Tarifverträge im Verkehrsgewerbe zusätzlich regeln. → mehr"
+          "title": "Ruhe finden, wenn andere wach sind",
+          "text": "Wer gegen den inneren Rhythmus lebt, bekommt oft zu wenig Erholung. Ein abgedunkeltes Zimmer, Ohrstöpsel und feste Ruhezeiten helfen. Vermeiden Sie nach dem Dienst helles Licht und Kaffee. Ein Mediziner erklärt außerdem, welche Mahlzeiten vor dem Zubettgehen sinnvoll sind."
         },
         {
           "key": "c",
-          "title": "Wenn es im Bus laut wird",
-          "text": "Fahrgäste ohne Fahrschein, Streit um Sitzplätze, Ärger über Verspätungen: Fahrerinnen und Fahrer erleben im Bus immer wieder schwierige Situationen. In unserem eintägigen Training üben Sie direkt im Fahrzeug, wie Sie ruhig bleiben, klare Grenzen setzen und Konflikte beenden, bevor sie eskalieren. Das Training wurde speziell für das Fahrpersonal im Linienverkehr entwickelt. → mehr"
+          "title": "Neuer Tarifvertrag unterschrieben",
+          "text": "Gewerkschaft und kommunale Verkehrsbetriebe haben sich geeinigt. Ab Juli steigen die Löhne um fünf Prozent, die Arbeitszeit sinkt auf 38 Stunden. Wer im Schichtdienst früh beginnt, erhält eine höhere Zulage. Außerdem übernehmen die Betriebe künftig die Kosten für den Führerschein."
         },
         {
           "key": "d",
-          "title": "Ruhig bleiben, wenn der Kunde schimpft",
-          "text": "Wer am Servicetelefon arbeitet, bekommt oft den ganzen Ärger ab: über ausgefallene Züge, falsche Tickets oder unfreundliches Personal. Unser Ratgeber zeigt in zehn Schritten, wie Sie Anrufer ausreden lassen, ihre Gefühle ernst nehmen, ohne sich persönlich angegriffen zu fühlen, und das Gespräch zu einer Lösung führen. Mit vielen Beispielsätzen für den Alltag in Kundencentern. → mehr"
+          "title": "Kita um fünf Uhr morgens?",
+          "text": "Wer im Fahrdienst sehr zeitig anfängt, steht vor einem Problem: Die meisten Kindergärten öffnen erst um sieben. Einige Verkehrsunternehmen arbeiten deshalb mit Tagesmüttern zusammen oder zahlen einen Zuschuss für Babysitter. Welche Modelle gibt es, und wie spricht man den Arbeitgeber darauf an?"
         },
         {
           "key": "e",
-          "title": "Neue Förderrunde für E-Nutzfahrzeuge",
-          "text": "Ab dem 1. April können Unternehmen wieder Zuschüsse beantragen, wenn sie Diesel-Lieferwagen, Lkw oder Busse durch elektrische Fahrzeuge ersetzen. Gefördert werden bis zu 40 Prozent der Mehrkosten im Vergleich zum Dieselfahrzeug, außerdem die Ladetechnik auf dem eigenen Gelände. Wir erklären, wer antragsberechtigt ist, welche Fristen gelten und welche Unterlagen Fuhrparkverantwortliche brauchen. → mehr"
+          "title": "Mit 67 noch am Steuer?",
+          "text": "Immer mehr Ruheständler sitzen wieder im Linienverkehr, denn die Verkehrsbetriebe suchen dringend Personal. Neben der Altersrente dürfen Sie heute unbegrenzt hinzuverdienen. Allerdings muss die Fahrerlaubnis für Busse alle fünf Jahre mit einer ärztlichen Untersuchung verlängert werden. Was bedeutet der Nebenverdienst für die Steuer?"
         },
         {
           "key": "f",
-          "title": "Vom Fahrersitz ins Büro",
-          "text": "Wer im Fahrdienst Erfahrung gesammelt hat, kann sich zum Geprüften Verkehrsmeister weiterbilden. Der neue Lehrgang der Verkehrsakademie Rheinfeld läuft berufsbegleitend über 18 Monate: Unterricht ist zweimal pro Woche abends und an einem Samstag im Monat. Sie bleiben also in Ihrem Job. Am Ende steht die Prüfung vor der IHK. Infos zu Kosten und Förderung finden Sie hier. → mehr"
+          "title": "Erst nachdenken, dann zustimmen",
+          "text": "Bietet der Betrieb an, das Beschäftigungsverhältnis einvernehmlich zu beenden, klingt das oft fair. Doch wer freiwillig zustimmt, bekommt von der Agentur meist zwölf Wochen kein Geld. Eine Abfindung ändert daran wenig. Wann gilt die Sperrzeit nicht, und wer berät vorher?"
         },
         {
           "key": "g",
-          "title": "Gut essen in der Nachtschicht",
-          "text": "Um drei Uhr morgens ist der Körper nicht auf ein Schnitzel eingestellt. Wer nachts arbeitet, sollte lieber mehrere kleine, leichte Mahlzeiten essen und genug Wasser trinken. Eine Ernährungsberaterin erklärt, welche Snacks wach halten, warum Kaffee am Ende der Schicht keine gute Idee ist und was man vor dem Schlafen besser nicht mehr isst. → mehr"
+          "title": "Leitstelle: Neue Regeln für Nachtschichten",
+          "text": "Ab Januar wechseln sich in der Leitstelle sechs Teams bei den Nachtschichten ab. Niemand muss mehr als vier Nächte am Stück arbeiten. Den neuen Schichtplan findet jede Kollegin und jeder Kollege ab sofort in der App. Wer weitere Wünsche hat, meldet sich bei der Leitung."
         },
         {
           "key": "h",
-          "title": "Fit auf dem Rastplatz",
-          "text": "Stundenlanges Sitzen am Steuer belastet den Rücken. Die Physiotherapeutin Mareike Groß hat für Berufskraftfahrer ein Programm mit acht Übungen entwickelt, die man ohne Geräte direkt neben dem Lkw machen kann. Jede Übung dauert nur zwei bis drei Minuten und passt in jede gesetzliche Lenkpause. Im Video zeigt sie, worauf man achten sollte. → mehr"
+          "title": "Mit ausländischer Fahrerlaubnis auf deutsche Straßen",
+          "text": "Wer aus einem Land außerhalb der EU kommt, darf mit seiner Lizenz nur sechs Monate lang am Steuer sitzen. Für Lkw und Busse muss sie dann umgeschrieben werden, oft mit Theorie- und Praxisprüfung. Dazu kommt die Berufskraftfahrer-Qualifikation. Wo stellt man den Antrag?"
         }
       ],
       "answers": {
@@ -79,11 +79,11 @@ window.DTB_TESTS.push({
         "5": "b"
       },
       "explain": {
-        "1": "Text f: Der Lehrgang zum Verkehrsmeister läuft berufsbegleitend, „Sie bleiben also in Ihrem Job“.",
-        "2": "Text d richtet sich an Menschen „am Servicetelefon“ mit verärgerten Anrufern. Text c ist für Konflikte im Bus, nicht am Telefon.",
-        "3": "Text h bietet Übungen für Berufskraftfahrer, die „in jede gesetzliche Lenkpause“ passen.",
-        "4": "Text e informiert über „Zuschüsse“ für elektrische Fahrzeuge. Text a ist nur ein Erfahrungsbericht über den Bau von Ladesäulen.",
-        "5": "Text b erklärt den „Ausgleich“ für Nachtarbeit (Zuschlag oder freie Tage). Text g geht nur um Ernährung."
+        "1": "Dragan soll einer Trennung zustimmen. Text f warnt, dass man dann oft zwölf Wochen kein Geld von der Agentur bekommt (Sperrzeit). Text a ist über eine Kündigung.",
+        "2": "Lena braucht Kinderbetreuung am frühen Morgen. Text d beschreibt Modelle für Eltern im Fahrdienst, die sehr früh anfangen.",
+        "3": "Chinedu hat seine Fahrerlaubnis außerhalb der EU gemacht. Text h erklärt, wie man sie umschreiben lässt.",
+        "4": "Sabine will als Rentnerin weiter Bus fahren. Text e erklärt, was Ruheständler im Linienverkehr beachten müssen.",
+        "5": "Marta hat nach dem Nachtdienst Schlafprobleme. Text b gibt Tipps für Erholung, wenn man gegen den inneren Rhythmus lebt. Text g ist nur ein neuer Schichtplan."
       }
     },
     "teil2": {
@@ -178,60 +178,60 @@ window.DTB_TESTS.push({
       ]
     },
     "teil3": {
-      "situation": "Sie lesen in einem Forum für Beschäftigte im Verkehrsgewerbe. Welche Antwort a-f passt zu welcher Frage 10-13? Für eine Frage gibt es keine passende Antwort. Markieren Sie dann ein x.",
-      "forumTitle": "Forum: Schichtarbeit im Verkehr - Fragen und Erfahrungen",
+      "situation": "Sie lesen in einem Forum für Beschäftigte im Verkehr zum Thema Dienstplan Fragen und Antworten. Welche Antwort a-f passt zu welcher Frage 10-13? Für eine Frage gibt es keine passende Antwort. Markieren Sie dann x.",
+      "forumTitle": "Forum: Dienstplan, Ruhezeit und Feiertage",
       "questions": [
         {
           "nr": 10,
-          "author": "Bernd",
-          "text": "Ich wechsle im Sommer von einer Fünf-Tage-Woche auf eine Vier-Tage-Woche mit längeren Schichten. Jetzt frage ich mich: Wie viele Urlaubstage habe ich dann noch? Bleiben es 30 Tage, oder wird das umgerechnet? Hat jemand von euch damit schon Erfahrungen gemacht?"
+          "author": "Gerda",
+          "text": "Als Busfahrerin muss ich fast jeden Feiertag arbeiten, zum Beispiel am 1. Mai und am Tag der Deutschen Einheit. Mein Ausgleich ist bisher nur ein Zuschlag auf dem Lohn. Habe ich nicht auch Anspruch auf einen zusätzlichen freien Tag als Ersatz?"
         },
         {
           "nr": 11,
           "author": "Kemal",
-          "text": "Ich fahre seit einem Monat Straßenbahn im Wechseldienst. Mein Problem: Nach der Spätschicht komme ich gegen ein Uhr nach Hause und liege dann noch zwei Stunden wach. Am nächsten Morgen bin ich total müde. Wie schafft ihr es, nach einem späten Dienst schnell einzuschlafen?"
+          "text": "Ich bin Straßenbahnfahrer. Nächste Woche habe ich laut Dienstplan Spätschicht bis 23 Uhr und soll am nächsten Morgen um sechs schon wieder auf der Linie sein. Dazwischen liegen nur sieben Stunden. Ist so ein Plan überhaupt zulässig?"
         },
         {
           "nr": 12,
-          "author": "Ines",
-          "text": "Ich arbeite als Disponentin im Schichtdienst. Ab September geht meine Tochter in die Kita, und die schließt schon um 16:30 Uhr. Ich würde deshalb gern nur noch Frühdienste machen. Muss mein Arbeitgeber das erlauben? Und an wen wende ich mich am besten zuerst?"
+          "author": "Waltraud",
+          "text": "Ich bin 58 und fahre seit 25 Jahren Güterzüge, oft auch nachts. In letzter Zeit schlafe ich nach den Nachtschichten kaum noch und habe Probleme mit dem Blutdruck. Kann ich verlangen, dass ich nur noch tagsüber eingesetzt werde?"
         },
         {
           "nr": 13,
           "author": "Olga",
-          "text": "Ich bin Zugbegleiterin. Eine Kollegin fragt mich fast jede Woche, ob ich mit ihr Dienste tausche. Meistens bekomme ich dann die unbeliebten Wochenenddienste. Ich möchte eigentlich nicht mehr tauschen, aber ich will auch keinen Streit im Team. Wie würdet ihr das ansprechen?"
+          "text": "Ich bin Zugbegleiterin. Schon zweimal wurde mein Dienstplan erst zwei Tage vorher geändert, einmal sogar am Abend davor per SMS. Ich habe kleine Kinder und muss die Betreuung organisieren. Darf der Arbeitgeber so kurzfristig umplanen?"
         }
       ],
       "posts": [
         {
           "key": "a",
-          "author": "Heike",
-          "text": "Seit ich im Bus einen neuen Fahrersitz mit Lendenstütze habe, sind meine Rückenschmerzen fast weg. Lasst euch von der Werkstatt zeigen, wie man den Sitz richtig einstellt, das dauert nur fünf Minuten. Viele Kolleginnen und Kollegen fahren jahrelang mit einem falsch eingestellten Sitz und wundern sich über Verspannungen."
+          "author": "Malin",
+          "text": "Für Arbeit an Feiertagen bekommen wir bei uns 125 Prozent Zuschlag, nachts 25 Prozent. Ich arbeite deshalb gern an Weihnachten, das lohnt sich richtig. Schaut in eure Lohnabrechnung, ob der Zuschlag wirklich drin ist, da passieren oft Fehler."
         },
         {
           "key": "b",
-          "author": "Thomas",
-          "text": "Ich bin bei uns im Betriebsrat. Einen festen Anspruch auf bestimmte Schichten gibt es meistens nicht. Der Arbeitgeber muss bei der Planung aber auf familiäre Pflichten Rücksicht nehmen, soweit es betrieblich möglich ist. Sprich zuerst mit deiner Teamleitung und hol dir den Betriebsrat dazu, wenn ihr keine Lösung findet."
+          "author": "Malte",
+          "text": "Wenn eine Ärztin bescheinigt, dass dir die Nachtarbeit gesundheitlich schadet, muss der Betrieb dich auf einen Tagesarbeitsplatz umsetzen, sofern einer frei ist. Das steht so im Arbeitszeitgesetz. Lass dich vom Betriebsarzt untersuchen und stell dann einen Antrag."
         },
         {
           "key": "c",
-          "author": "Monika",
-          "text": "Bei uns im Betrieb müssen die Urlaubsanträge für den Sommer bis Ende Januar abgegeben werden. Wer zu spät kommt, hat schlechte Karten, weil die Ferienwochen dann meistens schon vergeben sind. Mein Rat an alle: Sprecht euch im Team früh ab, wer wann fahren möchte. Dann gibt es weniger Ärger."
+          "author": "Gesa",
+          "text": "Wer an einem Sonntag arbeitet, muss innerhalb von zwei Wochen einen freien Tag als Ersatz bekommen. So steht es im Arbeitszeitgesetz. Bei uns im Verkehrsbetrieb wird dieser Tag im Dienstplan automatisch eingetragen. Prüf also mal deinen Plan."
         },
         {
           "key": "d",
-          "author": "Jürgen",
-          "text": "Das Problem kenne ich gut. Mir hilft eine feste Routine: Nach dem Dienst kein Handy und kein Fernsehen mehr, sondern eine warme Dusche und etwas Leichtes zu essen. Das Schlafzimmer ist bei mir komplett dunkel. Und ich stehe auch nach Spätdiensten nicht später als neun Uhr auf, damit sich der Körper an einen Rhythmus gewöhnt."
+          "author": "Till",
+          "text": "Nach Feierabend brauchst du grundsätzlich elf Ruhestunden, bevor es wieder losgeht. In Verkehrsbetrieben darf man das auf zehn verkürzen, wenn es später ausgeglichen wird. Weniger geht aber nicht. Wende dich an die Disposition oder an den Betriebsrat, das ist ein klarer Fehler."
         },
         {
           "key": "e",
           "author": "Sanja",
-          "text": "Ehrlich gesagt: Du musst nicht jeden Tausch mitmachen. Sprich deine Kollegin am besten in einer ruhigen Minute direkt an, nicht vor allen anderen. Sag ihr freundlich, aber klar, dass du deine Wochenenden auch brauchst. Wenn sie das nicht akzeptiert, kannst du immer noch eure Teamleitung um Unterstützung bitten."
+          "text": "Wie viel Vorlauf nötig ist, regelt bei euch wahrscheinlich eine Betriebsvereinbarung oder der Tarifvertrag. Bei uns sind es vier Tage, Ausnahmen gibt es nur in Notfällen und mit Zustimmung. Frag bei deiner Interessenvertretung nach, die kennen die Regeln genau."
         },
         {
           "key": "f",
           "author": "Ralf",
-          "text": "Weiß jemand, ob es eine gute App gibt, mit der man seinen Dienstplan im Kalender auf dem Handy sehen kann? Unser Mitarbeiterportal funktioniert auf dem Smartphone leider sehr schlecht, und ich schreibe meine Dienste immer noch jeden Monat auf Papier ab. Für Tipps wäre ich wirklich dankbar!"
+          "text": "Ich nutze eine App, mit der ich meinen Dienstplan im Kalender auf dem Handy sehe. Bei jeder Änderung bekomme ich sofort eine Nachricht. Seitdem verpasse ich keine Spätschicht mehr, auch wenn kurzfristig umgeplant wird. Fragt doch mal in der Disposition, ob es so etwas bei euch gibt."
         }
       ],
       "answers": {
@@ -241,10 +241,10 @@ window.DTB_TESTS.push({
         "13": "e"
       },
       "explain": {
-        "10": "Keine Antwort erklärt, wie Urlaubstage bei einer Vier-Tage-Woche berechnet werden. Monika (c) schreibt nur über Fristen für Urlaubsanträge.",
-        "11": "Jürgen (d) beschreibt eine Routine nach dem Dienst: kein Handy, dunkles Zimmer, fester Rhythmus. Das hilft beim Einschlafen nach der Spätschicht.",
-        "12": "Thomas (b) erklärt, dass der Arbeitgeber auf familiäre Pflichten Rücksicht nehmen muss, und rät, zuerst mit der Teamleitung zu sprechen.",
-        "13": "Sanja (e) rät, die Kollegin in einer ruhigen Minute direkt anzusprechen und nicht jeden Tausch mitzumachen."
+        "10": "Keine Antwort passt. Gesa (c) schreibt auch über einen freien Tag als Ersatz, aber nur für die Arbeit an Sonntagen. Gerda fragt nach Feiertagen. Deshalb x.",
+        "11": "Till schreibt: Man braucht grundsätzlich elf Stunden Ruhe, in Verkehrsbetrieben mindestens zehn. Sieben Stunden sind zu wenig. Deshalb passt d.",
+        "12": "Malte schreibt: Wenn eine Ärztin bescheinigt, dass die Nachtarbeit schadet, muss der Betrieb einen Tagesarbeitsplatz geben, wenn einer frei ist. Deshalb passt b.",
+        "13": "Sanja schreibt: Wie viel Vorlauf nötig ist, steht meistens in einer Betriebsvereinbarung oder im Tarifvertrag, man soll bei der Interessenvertretung nachfragen. Deshalb passt e."
       }
     },
     "teil4": {
@@ -429,78 +429,93 @@ window.DTB_TESTS.push({
             {
               "s": "Frau Kowalski",
               "g": "f",
-              "t": "Ah, Mehmet, gut, dass Sie vorbeikommen. Sie wollten mich wegen Ihres Urlaubs sprechen, oder?"
+              "t": "Ah, Mehmet, gut, dass ich Sie sehe. Haben Sie kurz Zeit? Es geht um die Linie sieben."
             },
             {
               "s": "Mehmet",
               "g": "m",
-              "t": "Genau. Also, ich hab den Antrag schon im Portal gestellt, aber ich wollte lieber noch mal persönlich fragen. Es geht um die Zeit vom 4. bis zum 15. August."
+              "t": "Ja, klar. Ist was passiert?"
             },
             {
               "s": "Frau Kowalski",
               "g": "f",
-              "t": "Hm, August. Das ist natürlich die Hauptferienzeit. Darf ich fragen, was der Anlass ist?"
+              "t": "Nein, nichts Schlimmes. Aber ab dem ersten Juli wird die Brücke an der Hafenstraße saniert. Die ist dann sechs Wochen gesperrt. Die Sieben fährt in der Zeit eine Umleitung durch das Gewerbegebiet Nord."
             },
             {
               "s": "Mehmet",
               "g": "m",
-              "t": "Meine Schwester heiratet in Izmir. Die Hochzeit ist am 9. August, und die ganze Familie kommt. Da möchte ich auf keinen Fall fehlen."
+              "t": "Durchs Gewerbegebiet? Da sind die Straßen aber ziemlich eng. Und überall stehen Lkw."
             },
             {
               "s": "Frau Kowalski",
               "g": "f",
-              "t": "Das verstehe ich gut. Das Problem ist nur: Ab August wird die Brücke in der Hafenstraße saniert. Die Linie 12 fährt dann eine Umleitung, und dafür brauchen wir eigentlich jeden Fahrer."
+              "t": "Genau deshalb spreche ich Sie an. Da gibt es eine sehr enge Kurve an der Einfahrt zum Logistikzentrum, und zwei neue Haltestellen. Jeder, der auf der Sieben fährt, muss die Strecke vorher einmal mit einem Fahrlehrer abfahren. Ohne Fahrgäste."
             },
             {
               "s": "Mehmet",
               "g": "m",
-              "t": "Ich könnte im Juli zwei Samstage zusätzlich fahren, wenn das hilft. Oder soll ich mich selbst um eine Vertretung kümmern?"
+              "t": "Okay. Und wann soll das sein?"
             },
             {
               "s": "Frau Kowalski",
               "g": "f",
-              "t": "Nein, nein, die Vertretung organisieren wir hier in der Disposition, das ist nicht Ihre Aufgabe. Und die Samstage im Juli sind gut besetzt, das ist nicht nötig."
-            },
-            {
-              "s": "Frau Kowalski",
-              "g": "f",
-              "t": "Aber etwas anderes: Alle Fahrer, die auf der 12 eingesetzt werden, bekommen vorher eine Einweisung für die Umleitungsstrecke. Die ist am 28. Juli, nachmittags. Da müssen Sie unbedingt dabei sein, dann kann ich Sie nach dem Urlaub sofort wieder auf der 12 einplanen."
+              "t": "Für Sie habe ich Donnerstag eingeplant, um vierzehn Uhr, direkt nach Ihrem Frühdienst. Das dauert ungefähr eine Stunde und zählt natürlich als Arbeitszeit."
             },
             {
               "s": "Mehmet",
               "g": "m",
-              "t": "Am 28. Juli, das geht. Da hab ich Frühdienst, also passt der Nachmittag."
+              "t": "Donnerstag geht. Und ändert sich sonst noch was für mich? Muss ich andere Dienste fahren?"
             },
             {
               "s": "Frau Kowalski",
               "g": "f",
-              "t": "Wunderbar. Dann genehmige ich den Urlaub so, wie Sie ihn beantragt haben, also die ganzen zwei Wochen. Die Bestätigung bekommen Sie in den nächsten Tagen im Portal."
+              "t": "Nein, an Ihrem Dienstplan ändert sich nichts. Die Abfahrtszeiten verschieben sich nur um ein paar Minuten. Das steht dann im neuen Fahrplan."
             },
             {
               "s": "Mehmet",
               "g": "m",
-              "t": "Super, vielen Dank, Frau Kowalski! Da wird sich meine Familie freuen."
+              "t": "Gut. Ich hab nämlich gehört, dass einige im Juli samstags zusätzlich fahren sollen."
+            },
+            {
+              "s": "Frau Kowalski",
+              "g": "f",
+              "t": "Ja, aber das betrifft nur die Linie drei, wegen des Stadtfests. Das haben die Kollegen dort freiwillig übernommen."
+            },
+            {
+              "s": "Mehmet",
+              "g": "m",
+              "t": "Und wenn ich am Donnerstag krank bin?"
+            },
+            {
+              "s": "Frau Kowalski",
+              "g": "f",
+              "t": "Dann melden Sie sich einfach bei mir, und ich suche einen neuen Termin. Darum müssen Sie sich nicht kümmern."
+            },
+            {
+              "s": "Mehmet",
+              "g": "m",
+              "t": "Alles klar. Dann bis Donnerstag."
             }
           ],
           "tasks": [
             {
               "nr": 22,
               "type": "rf",
-              "text": "Mehmet bekommt nur einen Teil seines Urlaubs genehmigt.",
+              "text": "Frau Kowalski informiert Mehmet über seinen neuen Dienstplan.",
               "answer": false,
-              "explain": "Frau Kowalski sagt: „Dann genehmige ich den Urlaub so, wie Sie ihn beantragt haben, also die ganzen zwei Wochen.“ Die Aussage ist falsch."
+              "explain": "Frau Kowalski sagt: An Ihrem Dienstplan ändert sich nichts. Sie informiert Mehmet über eine Umleitung der Linie sieben und eine Fahrt zur Einweisung. Die Aussage ist falsch."
             },
             {
               "nr": 23,
               "type": "mc",
-              "text": "Was muss Mehmet vor seinem Urlaub noch tun?",
+              "text": "Mehmet ...",
               "options": {
-                "a": "Im Juli an zwei Samstagen zusätzlich fahren.",
-                "b": "Selbst eine Vertretung für seine Dienste suchen.",
-                "c": "An einer Einweisung für eine Umleitungsstrecke teilnehmen."
+                "a": "fährt im Juli an Samstagen zusätzlich.",
+                "b": "sucht selbst einen neuen Termin, wenn er krank ist.",
+                "c": "lernt die geänderte Strecke vor dem ersten Einsatz kennen."
               },
               "answer": "c",
-              "explain": "Frau Kowalski sagt, die Einweisung für die Umleitungsstrecke ist am 28. Juli: „Da müssen Sie unbedingt dabei sein.“ Samstage und Vertretung sind nicht nötig."
+              "explain": "Mehmet fährt am Donnerstag die Umleitung mit einem Fahrlehrer ab, bevor er dort mit Fahrgästen fährt. Die Samstage betreffen nur die Linie drei, und einen neuen Termin sucht Frau Kowalski. Deshalb ist c richtig."
             }
           ]
         },
@@ -508,80 +523,90 @@ window.DTB_TESTS.push({
           "title": "Gespräch 2",
           "script": [
             {
+              "s": "Herr Albers",
+              "g": "m",
+              "t": "Stadtverkehr Ellerbach, Kundencenter, Albers, guten Tag."
+            },
+            {
               "s": "Frau Ritter",
               "g": "f",
-              "t": "Herr Albers, haben Sie kurz Zeit? Es geht um die Hochvolt-Schulung, nach der Sie gefragt hatten."
+              "t": "Guten Tag, hier ist Monika Ritter. Ich bin heute Morgen in der Straßenbahn kontrolliert worden und musste sechzig Euro Strafe zahlen, weil ich kein Ticket dabeihatte. Dabei habe ich ein Abo! Die Karte lag nur zu Hause, ich hatte heute eine andere Tasche."
             },
             {
               "s": "Herr Albers",
               "g": "m",
-              "t": "Ja, klar. Gibt's schon Neuigkeiten?"
+              "t": "Ah, verstehe. Das passiert öfter, als Sie denken. Ist Ihr Abo persönlich, also auf Ihren Namen?"
             },
             {
               "s": "Frau Ritter",
               "g": "f",
-              "t": "Ja, die Geschäftsführung hat zugestimmt. Ab nächstem Jahr bekommen wir ja die ersten acht Elektrotransporter, und wir brauchen in der Werkstatt mindestens zwei Leute, die an Hochvoltsystemen arbeiten dürfen. Sie wären einer davon."
+              "t": "Ja, natürlich. Ich fahre seit zehn Jahren jeden Tag mit der Linie vier. Der Kontrolleur war auch sehr freundlich, er hat gesagt, ich soll bei Ihnen anrufen. Aber sechzig Euro für so einen kleinen Fehler, das finde ich schon ziemlich viel."
             },
             {
               "s": "Herr Albers",
               "g": "m",
-              "t": "Das freut mich wirklich. Und, äh, wie ist das mit den Kosten? Der Kurs ist ja nicht ganz billig, ich hab was von 1.800 Euro gelesen."
+              "t": "Keine Sorge, die sechzig Euro müssen Sie nicht bezahlen. Sie kommen innerhalb von vierzehn Tagen mit Ihrer Abokarte und dem Beleg von heute zu uns ins Kundencenter am Hauptbahnhof. Dann zahlen Sie nur eine Bearbeitungsgebühr von sieben Euro."
             },
             {
               "s": "Frau Ritter",
               "g": "f",
-              "t": "Keine Sorge, die Kursgebühr übernimmt komplett die Firma. Fahrt und Übernachtung auch. Der Kurs ist vom 13. bis zum 16. Oktober in Hannover, also vier Tage."
+              "t": "Sieben Euro? Auch das finde ich eigentlich unnötig."
             },
             {
               "s": "Herr Albers",
               "g": "m",
-              "t": "Okay. Muss ich mich ums Hotel selbst kümmern?"
+              "t": "Das verstehe ich. Aber die Gebühr ist bei uns für alle so geregelt, da kann ich leider nichts machen."
             },
             {
               "s": "Frau Ritter",
               "g": "f",
-              "t": "Nein, das bucht die Personalabteilung, die macht das für alle Dienstreisen. Sie bekommen die Buchung dann per Mail."
+              "t": "Na gut. Kann ich das nicht einfach per E-Mail schicken? Ein Foto von der Karte? Ich arbeite bis sechs."
             },
             {
               "s": "Herr Albers",
               "g": "m",
-              "t": "Gut. Und meine Inspektionen in der Woche? Mit Herrn Saß hab ich übrigens schon gesprochen, er würde die übernehmen."
+              "t": "Nein, leider nicht. Wir müssen die Karte im Original sehen. Aber donnerstags haben wir bis zwanzig Uhr geöffnet."
             },
             {
               "s": "Frau Ritter",
               "g": "f",
-              "t": "Prima, dann ist das ja schon geklärt. Was ich noch brauche, ist das Anmeldeformular für den Kurs. Das füllen Sie bitte aus, unterschreiben es und schicken es bis Freitag an die Personalabteilung. Sonst sind die Plätze weg, der Kurs ist sehr gefragt."
+              "t": "Dann komme ich am Donnerstag vorbei. Muss ich vorher einen Termin machen?"
             },
             {
               "s": "Herr Albers",
               "g": "m",
-              "t": "Bis Freitag, alles klar. Das mach ich gleich heute Nachmittag."
+              "t": "Nein, kommen Sie einfach. Bringen Sie bitte auch Ihren Ausweis mit."
             },
             {
               "s": "Frau Ritter",
               "g": "f",
-              "t": "Sehr gut. Und danke, dass Sie sich dafür interessieren. Das ist für uns wirklich wichtig."
+              "t": "Gut, mach ich. Vielen Dank, Herr Albers."
+            },
+            {
+              "s": "Herr Albers",
+              "g": "m",
+              "t": "Gern. Auf Wiederhören, Frau Ritter."
             }
           ],
           "tasks": [
             {
               "nr": 24,
               "type": "rf",
-              "text": "Die Firma bezahlt nur die Kursgebühr. Die Fahrt nach Hannover muss Herr Albers selbst bezahlen.",
+              "text": "Frau Ritter ruft an, weil sie sich über einen Kontrolleur beschweren möchte.",
               "answer": false,
-              "explain": "Frau Ritter sagt: „die Kursgebühr übernimmt komplett die Firma. Fahrt und Übernachtung auch.“ Deshalb ist die Aussage falsch."
+              "explain": "Frau Ritter sagt, der Kontrolleur war sehr freundlich. Sie ruft an, weil sie ihr Abo vergessen hat und die Strafe klären möchte. Die Aussage ist falsch."
             },
             {
               "nr": 25,
               "type": "mc",
-              "text": "Was soll Herr Albers bis Freitag tun?",
+              "text": "Frau Ritter ...",
               "options": {
-                "a": "Ein Hotel in Hannover buchen.",
-                "b": "Das Anmeldeformular ausfüllen und an die Personalabteilung schicken.",
-                "c": "Mit Herrn Saß seine Vertretung klären."
+                "a": "muss die sechzig Euro vollständig bezahlen.",
+                "b": "zahlt nur einen kleinen Betrag, wenn sie ihr Abo nachträglich vorzeigt.",
+                "c": "kann die Sache mit einem Foto per E-Mail erledigen."
               },
               "answer": "b",
-              "explain": "Frau Ritter sagt: Das Anmeldeformular „schicken Sie bis Freitag an die Personalabteilung“. Das Hotel bucht die Personalabteilung, und die Vertretung ist schon geklärt."
+              "explain": "Herr Albers sagt: Die sechzig Euro müssen Sie nicht bezahlen. Mit Abokarte und Beleg zahlt sie nur sieben Euro. Per E-Mail geht es nicht. Deshalb ist b richtig."
             }
           ]
         },
@@ -596,73 +621,83 @@ window.DTB_TESTS.push({
             {
               "s": "Frau Novak",
               "g": "f",
-              "t": "Guten Tag, Herr Brenner, hier ist Jana Novak aus dem Kundencenter am Hauptbahnhof. Ich bin zurzeit in Elternzeit und habe eine Frage zu meiner Rückkehr."
+              "t": "Guten Tag, Herr Brenner. Hier ist Jelena Novak, ich fahre Straßenbahn im Betriebshof West. Ich hätte eine Frage zu einem Nebenjob."
             },
             {
               "s": "Herr Brenner",
               "g": "m",
-              "t": "Gerne, Frau Novak. Wann möchten Sie denn zurückkommen?"
+              "t": "Ja, gern. Worum geht es denn?"
             },
             {
               "s": "Frau Novak",
               "g": "f",
-              "t": "Am 1. April. Aber nicht mehr in Vollzeit, sondern mit 25 Stunden pro Woche. Mein Sohn geht dann in die Kita, und mehr schaffe ich im Moment einfach nicht."
+              "t": "Ein Bekannter hat ein kleines Busunternehmen. Er macht Ausflugsfahrten, vor allem am Wochenende. Und er hat gefragt, ob ich ab und zu für ihn fahren kann. Ich hab ja den Busführerschein. Darf ich das überhaupt?"
             },
             {
               "s": "Herr Brenner",
               "g": "m",
-              "t": "Das ist kein Problem, Sie haben grundsätzlich einen Anspruch auf Teilzeit. Sie müssen auch nicht erst in Vollzeit zurückkommen. Wichtig ist nur: Der Antrag muss spätestens drei Monate vorher bei uns sein, also bis Ende Dezember."
+              "t": "Grundsätzlich dürfen Sie eine Nebentätigkeit haben. Sie müssen sie aber vorher bei uns beantragen, und zwar schriftlich. Das Formular finden Sie im Intranet. Das unterschreiben Sie und schicken es an uns."
             },
             {
               "s": "Frau Novak",
               "g": "f",
-              "t": "Reicht da eine E-Mail?"
+              "t": "Okay. Und dann ist das automatisch genehmigt?"
             },
             {
               "s": "Herr Brenner",
               "g": "m",
-              "t": "Leider nein. Wir brauchen den Antrag schriftlich, mit Ihrer Unterschrift. Im Intranet gibt es ein Formular. Das drucken Sie aus, unterschreiben es und schicken es per Post. Oder Sie bringen es einfach bei uns vorbei."
+              "t": "Nicht automatisch. Bei Ihnen gibt es nämlich einen wichtigen Punkt: Sie sind Fahrerin. Für Fahrer gelten strenge Regeln zu den Ruhezeiten, und die Stunden beim anderen Unternehmen zählen da mit. Wenn Sie samstags zehn Stunden einen Reisebus fahren und sonntags früh bei uns Dienst haben, dann geht das nicht."
             },
             {
               "s": "Frau Novak",
               "g": "f",
-              "t": "Okay. Und wie ist das mit den Diensten? Im Kundencenter haben wir ja Früh- und Spätdienste, und samstags ist auch offen. Spätdienste gehen bei mir nicht, die Kita schließt um fünf."
+              "t": "Ach so. Daran habe ich gar nicht gedacht. Ich habe ja auch manchmal Wochenenddienste."
             },
             {
               "s": "Herr Brenner",
               "g": "m",
-              "t": "Wie Sie die Stunden verteilen möchten, schreiben Sie bitte in den Antrag. Samstage sind übrigens für Teilzeitkräfte im Kundencenter freiwillig. Mein Tipp: Sprechen Sie vorher mit Ihrer Teamleiterin, Frau Yilmaz. Wenn sie mit der Verteilung einverstanden ist, geht der Antrag bei uns viel schneller durch."
+              "t": "Eben. Deshalb mein Tipp: Bevor Sie den Antrag stellen, sprechen Sie mit Ihrer Teamleiterin. Frau Graf macht die Dienstpläne. Vielleicht kann sie Ihnen sagen, an welchen Wochenenden Sie sicher frei haben. Dann wird der Antrag viel einfacher."
             },
             {
               "s": "Frau Novak",
               "g": "f",
-              "t": "Gut, dann rufe ich sie gleich morgen an. Vielen Dank, Herr Brenner."
+              "t": "Das ist eine gute Idee. Und wie lange dauert die Genehmigung?"
             },
             {
               "s": "Herr Brenner",
               "g": "m",
-              "t": "Gern. Und falls noch Fragen sind, melden Sie sich einfach."
+              "t": "Normalerweise etwa zwei Wochen. Und bitte fangen Sie nicht vorher an zu fahren."
+            },
+            {
+              "s": "Frau Novak",
+              "g": "f",
+              "t": "Nein, natürlich nicht. Dann rede ich morgen mit Frau Graf. Vielen Dank, Herr Brenner."
+            },
+            {
+              "s": "Herr Brenner",
+              "g": "m",
+              "t": "Gern. Auf Wiederhören."
             }
           ],
           "tasks": [
             {
               "nr": 26,
               "type": "rf",
-              "text": "Frau Novak muss ihren Antrag auf Teilzeit unterschrieben einreichen.",
+              "text": "Frau Novak möchte wissen, ob sie neben ihrer Stelle noch eine andere Arbeit annehmen darf.",
               "answer": true,
-              "explain": "Herr Brenner sagt: „Wir brauchen den Antrag schriftlich, mit Ihrer Unterschrift.“ Eine E-Mail reicht nicht. Die Aussage ist richtig."
+              "explain": "Frau Novak fragt, ob sie am Wochenende für das Busunternehmen eines Bekannten fahren darf. Herr Brenner erklärt die Regeln für eine Nebentätigkeit. Die Aussage ist richtig."
             },
             {
               "nr": 27,
               "type": "mc",
-              "text": "Was empfiehlt Herr Brenner Frau Novak?",
+              "text": "Herr Brenner ...",
               "options": {
-                "a": "Vor dem Antrag mit ihrer Teamleiterin zu sprechen.",
-                "b": "Auch Dienste am Samstag zu übernehmen.",
-                "c": "Zuerst einige Monate in Vollzeit zu arbeiten."
+                "a": "empfiehlt Frau Novak, die Sache zuerst mit ihrer Vorgesetzten zu klären.",
+                "b": "erlaubt Frau Novak, schon vor der Genehmigung zu fahren.",
+                "c": "schickt Frau Novak das Formular per Post."
               },
               "answer": "a",
-              "explain": "Herr Brenner sagt: „Mein Tipp: Sprechen Sie vorher mit Ihrer Teamleiterin, Frau Yilmaz.“ Vollzeit ist nicht nötig, Samstage sind freiwillig."
+              "explain": "Herr Brenner sagt: Bevor Sie den Antrag stellen, sprechen Sie mit Ihrer Teamleiterin. Vor der Genehmigung darf sie nicht fahren, und das Formular steht im Intranet. Deshalb ist a richtig."
             }
           ]
         }
@@ -673,27 +708,27 @@ window.DTB_TESTS.push({
       "statements": [
         {
           "key": "a",
-          "text": "Die Person plant, in die Nähe ihres Arbeitsplatzes zu ziehen."
+          "text": "Wer jeden Tag weit fahren muss, sollte näher an den Arbeitsplatz ziehen."
         },
         {
           "key": "b",
-          "text": "Die Person erledigt schon auf dem Weg zur Arbeit berufliche Aufgaben."
+          "text": "Die Zeit unterwegs kann man auch für berufliche Aufgaben verwenden."
         },
         {
           "key": "c",
-          "text": "Die Person fährt mit einem Fahrrad, das sie über den Arbeitgeber least."
+          "text": "Mit Hilfe des Betriebs steigen manche Beschäftigte auf ein anderes Verkehrsmittel um."
         },
         {
           "key": "d",
-          "text": "Die Person darf an einigen Tagen von zu Hause arbeiten."
+          "text": "Wer von zu Hause arbeiten kann, spart sich viel Ärger auf der Straße."
         },
         {
           "key": "e",
-          "text": "Die Person möchte früher mit der Arbeit beginnen, um nicht im Stau zu stehen."
+          "text": "Wer zu anderen Zeiten fährt, verliert weniger Zeit im Berufsverkehr."
         },
         {
           "key": "f",
-          "text": "Die Person fährt jetzt mit Kolleginnen oder Kollegen gemeinsam im Auto zur Arbeit."
+          "text": "Eine Fahrgemeinschaft lohnt sich, auch wenn man sich dafür abstimmen muss."
         }
       ],
       "dialogues": [
@@ -701,44 +736,39 @@ window.DTB_TESTS.push({
           "nr": 28,
           "script": [
             {
+              "s": "Svenja",
+              "g": "f",
+              "t": "Uwe, du sitzt doch jeden Tag über eine Stunde im Zug. Ist das nicht furchtbar?"
+            },
+            {
               "s": "Uwe",
               "g": "m",
-              "t": "Morgen, Svenja! Du siehst ja richtig fit aus. Und das, obwohl du schon über eine Stunde unterwegs warst."
+              "t": "Ehrlich gesagt nicht. Ich beantworte im Zug meine Mails und plane die Touren für den Tag. Wenn ich um acht im Depot ankomme, ist das Wichtigste schon erledigt."
             },
             {
               "s": "Svenja",
               "g": "f",
-              "t": "Morgen, Uwe. Ja, siebzig Minuten mit dem Regionalzug. Aber ehrlich gesagt, die Zeit ist nicht verloren."
-            },
-            {
-              "s": "Uwe",
-              "g": "m",
-              "t": "Wieso, schläfst du im Zug?"
-            },
-            {
-              "s": "Svenja",
-              "g": "f",
-              "t": "Nee, im Gegenteil. Ich hab mir angewöhnt, schon im Zug meine Mails zu lesen und die ersten Anfragen zu beantworten. Mit dem Laptop geht das gut, seit es im Zug WLAN gibt. Wenn ich hier ankomme, ist mein Postfach schon fast leer."
-            },
-            {
-              "s": "Uwe",
-              "g": "m",
               "t": "Und das zählt dann als Arbeitszeit?"
             },
             {
+              "s": "Uwe",
+              "g": "m",
+              "t": "Na ja, offiziell nicht. Aber dafür gehe ich oft eine halbe Stunde früher. Das hab ich mit meinem Chef so abgesprochen."
+            },
+            {
               "s": "Svenja",
               "g": "f",
-              "t": "Nein, das mach ich freiwillig. Aber ich hab dann im Büro mehr Ruhe für die Fahrplanentwürfe."
+              "t": "Also, ich könnte das nicht. Für mich ist der Weg nach Hause die einzige Zeit am Tag, in der ich mal abschalte. Musik hören, aus dem Fenster schauen. Wenn ich dann auch noch Mails lese, bin ich ja nie fertig."
             },
             {
               "s": "Uwe",
               "g": "m",
-              "t": "Hättest du nicht lieber ein, zwei Tage Homeoffice?"
+              "t": "Das verstehe ich. Aber für mich wären die siebzig Minuten sonst einfach verlorene Zeit. So hab ich das Gefühl, dass ich was davon habe. Und im Büro ist es oft so laut, da komme ich gar nicht zum Planen."
             },
             {
               "s": "Svenja",
               "g": "f",
-              "t": "Klar, aber das gibt's in unserer Abteilung nicht. Der Chef will, dass das Team zusammensitzt. Na ja, so ist es eben."
+              "t": "Hm. Ich bleibe trotzdem bei meiner Musik."
             }
           ]
         },
@@ -746,39 +776,39 @@ window.DTB_TESTS.push({
           "nr": 29,
           "script": [
             {
+              "s": "Herr Dietz",
+              "g": "m",
+              "t": "Morgen, Frau Hahn. Sie sind ja schon wieder vor mir da. Seit wann fangen Sie denn um halb sieben an?"
+            },
+            {
               "s": "Frau Hahn",
               "g": "f",
-              "t": "Na, Herr Dietz, schon wieder zehn Minuten zu spät? Was war denn heute los?"
+              "t": "Seit drei Wochen. Und ich kann Ihnen sagen, das war die beste Entscheidung des Jahres. Wenn ich um sechs losfahre, bin ich in zwanzig Minuten hier. Um halb acht habe ich für dieselbe Strecke fast eine Stunde gebraucht. Jeden Morgen dieselbe Baustelle an der Auffahrt."
             },
             {
               "s": "Herr Dietz",
               "g": "m",
-              "t": "Ach, die B 27. Jeden Morgen dasselbe: Ab halb acht geht da gar nichts mehr. Ich steh manchmal vierzig Minuten für zwölf Kilometer."
+              "t": "Halb sechs aufstehen? Nein danke. Ich brauche meinen Schlaf. Dann stehe ich eben eine halbe Stunde im Stau und höre Radio."
             },
             {
               "s": "Frau Hahn",
               "g": "f",
-              "t": "Haben Sie mal an eine Fahrgemeinschaft gedacht? Herr Ilić wohnt doch auch in Ihrer Ecke."
+              "t": "Und nachmittags? Ich fahre um Viertel nach drei, da ist auch noch alles frei. Ich bin vor vier zu Hause und habe den ganzen Nachmittag für mich."
             },
             {
               "s": "Herr Dietz",
               "g": "m",
-              "t": "Hab ich probiert, aber er arbeitet im Schichtdienst und ich nicht. Das passt einfach nicht zusammen. Nein, ich hab eine andere Idee: Ich würde gern um halb sieben anfangen statt um halb acht. Um sechs Uhr ist die Straße noch frei."
+              "t": "Das klingt schon gut, zugegeben. Aber ich bin morgens einfach nicht zu gebrauchen. Da mache ich nur Fehler."
             },
             {
               "s": "Frau Hahn",
               "g": "f",
-              "t": "Das klingt vernünftig. Dann hätten Sie ja auch früher Feierabend."
+              "t": "Daran gewöhnt man sich. Ich habe früher auch gern lange geschlafen. Und für die Nerven ist es viel besser."
             },
             {
               "s": "Herr Dietz",
               "g": "m",
-              "t": "Genau. Ich will nachher mit Frau Krüger sprechen, ob das mit meinen Aufgaben im Lager geht. Die Lieferungen kommen ja meistens erst ab acht."
-            },
-            {
-              "s": "Frau Hahn",
-              "g": "f",
-              "t": "Fragen Sie einfach. Schlimmer als jetzt kann es ja nicht werden."
+              "t": "Ich glaube Ihnen das. Aber für mich ist das nichts."
             }
           ]
         },
@@ -786,39 +816,39 @@ window.DTB_TESTS.push({
           "nr": 30,
           "script": [
             {
+              "s": "Carla",
+              "g": "f",
+              "t": "Henrik, stimmt es, dass du jetzt jeden Tag mit Olaf und Mia aus der Werkstatt fährst?"
+            },
+            {
               "s": "Henrik",
               "g": "m",
-              "t": "Carla, war das heute dein Auto auf dem Parkplatz? Ich dachte, du kommst immer mit dem Bus."
+              "t": "Ja, seit Oktober. Wir wohnen alle in Bergdorf, und es fährt immer abwechselnd einer. Ich muss nur noch jede dritte Woche mein Auto nehmen."
             },
             {
               "s": "Carla",
               "g": "f",
-              "t": "Bin ich auch lange, aber seit diesem Monat fahren wir zu dritt. Petra und Manuel aus der Buchhaltung wohnen auch in Oberried. Das hab ich erst beim Sommerfest erfahren."
+              "t": "Also, mir wäre das zu kompliziert. Ich will losfahren, wann ich will. Und wenn einer länger bleiben muss, dann wartest du."
             },
             {
               "s": "Henrik",
               "g": "m",
-              "t": "Ach, und ihr wechselt euch ab?"
+              "t": "Klar, ein bisschen absprechen muss man sich schon. Einmal musste ich zwanzig Minuten auf Olaf warten. Aber rechne mal: Ich spare fast hundertfünfzig Euro Benzin im Monat. Und die Fahrt geht viel schneller vorbei, wenn man sich unterhält."
             },
             {
               "s": "Carla",
               "g": "f",
-              "t": "Genau, jede Woche fährt jemand anders, und die Spritkosten teilen wir. Das spart richtig Geld. Und ich bin zwanzig Minuten schneller als mit dem Bus, weil ich nicht mehr umsteigen muss."
+              "t": "Ich höre morgens lieber in Ruhe Nachrichten. Und um sieben bin ich nicht sehr gesprächig."
             },
             {
               "s": "Henrik",
               "g": "m",
-              "t": "Hast du nicht mal über so ein Dienstrad nachgedacht? Das bietet die Firma doch an."
+              "t": "Das ist bei uns auch kein Problem, Mia schläft meistens. Ehrlich, die kleinen Nachteile sind nichts gegen das, was ich dafür bekomme."
             },
             {
               "s": "Carla",
               "g": "f",
-              "t": "Bei dreißig Kilometern? Nee, das ist mir zu weit, auch mit E-Bike. Und im Winter schon gar nicht."
-            },
-            {
-              "s": "Henrik",
-              "g": "m",
-              "t": "Verstehe. Na dann, gute Fahrt morgen!"
+              "t": "Na ja, ich fahre lieber allein."
             }
           ]
         },
@@ -826,44 +856,39 @@ window.DTB_TESTS.push({
           "nr": 31,
           "script": [
             {
-              "s": "Frau Teichmann",
-              "g": "f",
-              "t": "Herr Weber, Sie sehen ja sportlich aus, mit Helm und Rucksack! Seit wann kommen Sie denn mit dem Rad?"
-            },
-            {
               "s": "Herr Weber",
               "g": "m",
-              "t": "Seit drei Wochen. Ich hab mir über die Firma ein E-Bike geleast. Die Rate wird direkt vom Gehalt abgezogen. Das ist günstiger, als wenn ich es selbst kaufe."
+              "t": "Frau Teichmann, ist das Ihr neues E-Bike da vorne? Sieht ja richtig teuer aus."
             },
             {
               "s": "Frau Teichmann",
               "g": "f",
-              "t": "Und wie weit ist es zu Ihnen?"
+              "t": "Ist es auch. Aber ich habe es über unseren Arbeitgeber geleast. Die Rate wird direkt vom Bruttolohn abgezogen, und am Ende zahle ich etwa ein Drittel weniger als im Laden."
             },
             {
               "s": "Herr Weber",
               "g": "m",
-              "t": "Zwölf Kilometer. Mit dem E-Bike brauche ich etwa 35 Minuten. Mit dem Auto im Berufsverkehr bin ich oft auch nicht schneller."
+              "t": "Und dann fahren Sie jeden Tag damit? Achtzehn Kilometer? Auch im November, bei Regen?"
             },
             {
               "s": "Frau Teichmann",
               "g": "f",
-              "t": "Ich hab gehört, Sie wollten eigentlich in die Stadt ziehen?"
+              "t": "Fast jeden Tag. Mit dem Motor schwitze ich kaum, und gegen Regen gibt es gute Kleidung. Mein Auto steht seit dem Sommer meistens in der Garage."
             },
             {
               "s": "Herr Weber",
               "g": "m",
-              "t": "Das war mal eine Idee, ja. Aber wir haben letztes Jahr gebaut, da zieht man nicht so schnell wieder um. Und jetzt mit dem Rad ist der Weg ja kein Problem mehr."
+              "t": "Ich weiß nicht. Das ist doch ein Vertrag über drei Jahre. Und wenn es geklaut wird?"
             },
             {
               "s": "Frau Teichmann",
               "g": "f",
-              "t": "Und wenn es regnet?"
+              "t": "Dann zahlt die Versicherung, die ist im Leasing schon drin. Ehrlich, ohne dieses Angebot hätte ich mir so ein Rad nie gekauft."
             },
             {
               "s": "Herr Weber",
               "g": "m",
-              "t": "Dann gibt's Regenkleidung. Und zur Not den Bus."
+              "t": "Für mich wäre das trotzdem nichts. Ich bleibe beim Auto."
             }
           ]
         }
@@ -875,175 +900,140 @@ window.DTB_TESTS.push({
         "31": "c"
       },
       "explain": {
-        "28": "Svenja liest im Zug ihre Mails und beantwortet die ersten Anfragen. Homeoffice gibt es in ihrer Abteilung nicht (also nicht d).",
-        "29": "Herr Dietz möchte um halb sieben statt um halb acht anfangen, weil die Straße dann noch frei ist. Eine Fahrgemeinschaft passt nicht (also nicht f).",
-        "30": "Carla fährt seit diesem Monat mit zwei Kollegen aus der Buchhaltung im Auto. Ein Dienstrad ist ihr zu weit (also nicht c).",
-        "31": "Herr Weber hat über die Firma ein E-Bike geleast. Umziehen will er nicht mehr (also nicht a)."
+        "28": "Uwe beantwortet im Zug Mails und plant die Touren, so ist das Wichtigste schon erledigt, wenn er ankommt. Svenja will auf dem Weg lieber abschalten.",
+        "29": "Frau Hahn fängt um halb sieben an und braucht so nur zwanzig statt fast sechzig Minuten. Herr Dietz steht lieber im Stau, als früh aufzustehen.",
+        "30": "Henrik fährt abwechselnd mit zwei Kollegen. Man muss sich absprechen, aber er spart Geld, und die Nachteile sind für ihn klein. Carla fährt lieber allein.",
+        "31": "Frau Teichmann hat ein E-Bike über den Arbeitgeber geleast und fährt jetzt fast jeden Tag damit statt mit dem Auto. Herr Weber bleibt beim Auto."
       }
     },
     "teil3": {
-      "title": "Neue Elektrobusse im Betriebshof Süd - was sich für das Fahrpersonal ändert",
+      "title": "Mehr Sicherheit für das Fahrpersonal - das neue Schutzkonzept",
       "slides": [
-        "Zeitplan der Umstellung",
-        "Fahrtraining für die neuen Busse",
-        "Reichweite und Laden",
-        "Ihre Rückmeldungen"
+        "Zahlen und Ausgangslage",
+        "Training, Notruf und Schutzscheiben",
+        "Sicherheitsdienst und Fahrkarten in der Nacht",
+        "Melden und Hilfe nach einem Vorfall"
       ],
       "script": [
         {
-          "s": "Frau Hensel",
+          "s": "Frau Haupt",
           "g": "f",
-          "t": "Guten Morgen, liebe Kolleginnen und Kollegen. Schön, dass so viele gekommen sind. Mein Name ist Miriam Hensel, ich leite hier bei den Verkehrsbetrieben das Projekt Elektromobilität."
+          "t": "Guten Tag, liebe Fahrerinnen und Fahrer. Schön, dass Sie da sind, auch einige Kollegen aus dem Nachtdienst. Mein Name ist Jessica Haupt, ich bin Sicherheitsbeauftragte bei den Verkehrsbetrieben. Heute stelle ich Ihnen unser neues Schutzkonzept vor. Das Thema ist ernst, aber ich möchte vor allem zeigen, was wir konkret für Sie tun. Fragen können Sie gern zwischendurch stellen."
         },
         {
-          "s": "Frau Hensel",
+          "s": "Frau Haupt",
           "g": "f",
-          "t": "Heute möchte ich Ihnen erklären, was sich mit den neuen Elektrobussen für Sie im Fahrdienst ändert. Ich habe vier Punkte mitgebracht, und Sie können gern zwischendurch fragen."
+          "t": "Zuerst die Zahlen. Im letzten Jahr wurden sechsundvierzig Angriffe auf unser Fahrpersonal gemeldet, also Beleidigungen, Drohungen und leider auch Schläge. Vor drei Jahren waren es dreiundzwanzig. Und wir wissen aus Gesprächen mit Ihnen, dass viele Vorfälle gar nicht gemeldet werden. Die echte Zahl ist also höher. Besonders betroffen sind die Nachtlinien am Wochenende und die Linien zum Bahnhof."
         },
         {
-          "s": "Frau Hensel",
+          "s": "Frau Haupt",
           "g": "f",
-          "t": "Ich fange mit dem Zeitplan an. Viele von Ihnen haben gehört, dass wir ab März nur noch elektrisch fahren. Das stimmt so nicht. Im März kommen zunächst zwölf Elektrobusse. Die setzen wir auf den Linien 4 und 7 ein, weil die Strecken flach und nicht so lang sind."
+          "t": "Was tun wir dagegen? Erstens: das Deeskalationstraining. Dort lernen Sie, wie man in einer schwierigen Situation ruhig bleibt und einen Streit nicht größer macht. Ein Trainer von der Polizei zeigt Ihnen zum Beispiel, wie Sie mit Ihrer Stimme und Ihrer Körperhaltung eine Situation beruhigen. Das Training dauert einen Tag und ist für alle Pflicht. Es findet natürlich in der Arbeitszeit statt. Wir haben im Oktober angefangen, und bis jetzt haben fünfzig von hundertvierzig Kolleginnen und Kollegen teilgenommen. Fast alle sagen danach: Das hat mir wirklich etwas gebracht."
         },
         {
-          "s": "Frau Hensel",
+          "s": "Frau Haupt",
           "g": "f",
-          "t": "Bis 2028 sollen es dann insgesamt sechzig Busse werden. Unsere Dieselbusse fahren bis dahin ganz normal weiter. Also, niemand muss sich Sorgen machen, dass von heute auf morgen alles anders ist."
+          "t": "Zweitens: der Notrufknopf. Den kennen Sie ja. Neu ist, dass die Leitstelle jetzt mithören kann, was im Bus passiert, und sofort die Polizei schickt, wenn es nötig ist. Drittens: Alle neuen Busse haben eine Schutzscheibe am Fahrerplatz. Die älteren Busse bekommen sie bis zum Sommer nachgerüstet. Die Scheibe stört beim Fahren nicht, und man kann sie zur Seite schieben, wenn man mit Fahrgästen sprechen möchte."
         },
         {
-          "s": "Herr Kraus",
+          "s": "Herr Kaya (Nachtlinien)",
           "g": "m",
-          "t": "Entschuldigung, darf ich kurz was fragen? Was ist denn mit den Gelenkbussen auf der Linie 1?"
+          "t": "Kaya, ich fahre meistens die Nachtlinien. Was ist denn mit dem Sicherheitsdienst? Ich hab gehört, der fährt jetzt jede Nacht mit."
         },
         {
-          "s": "Frau Hensel",
+          "s": "Frau Haupt",
           "g": "f",
-          "t": "Gute Frage. Die Gelenkbusse kommen erst in der zweiten Phase, frühestens 2027. Die Linie 1 bleibt also erst mal, wie sie ist."
+          "t": "Leider nicht ganz, Herr Kaya. Im Moment fährt der Sicherheitsdienst nur am Freitag und am Samstag mit, von zehn Uhr abends bis vier Uhr morgens. Und auch nur auf den Linien N1 und N3, weil dort die meisten Vorfälle waren. Wir möchten das gern auf alle Nachtlinien ausweiten. Ob das klappt, hängt aber vom Geld ab. Die Stadt entscheidet darüber erst im Sommer."
         },
         {
-          "s": "Frau Hensel",
+          "s": "Frau Haupt",
           "g": "f",
-          "t": "Damit komme ich zum zweiten Punkt, dem Fahrtraining. Ein Elektrobus fährt sich anders als ein Diesel. Er beschleunigt viel schneller, und er ist fast lautlos. Fußgänger hören Sie also nicht kommen."
+          "t": "Und noch eine wichtige Änderung: In den Nachtbussen kontrollieren Sie ab sofort keine Fahrkarten mehr. Viele Streitigkeiten fangen genau damit an. Wenn jemand ohne Fahrkarte einsteigt, sagen Sie nichts und fahren einfach weiter. Die Kontrollen machen unsere Prüfteams, aber nur tagsüber. Der Sicherheitsdienst ist für die Sicherheit da, nicht für die Fahrkarten."
         },
         {
-          "s": "Frau Hensel",
-          "g": "f",
-          "t": "Außerdem bremst der Bus schon deutlich ab, wenn Sie den Fuß vom Gaspedal nehmen, weil er dabei Energie zurückgewinnt. Daran muss man sich erst gewöhnen."
-        },
-        {
-          "s": "Frau Hensel",
-          "g": "f",
-          "t": "Deshalb ist das Training für alle Pflicht, die auf den Linien 4 und 7 fahren. Es dauert vier Stunden, also einen halben Tag, und es zählt selbstverständlich als Arbeitszeit. Die Termine finden Sie ab nächster Woche im Dienstplan."
-        },
-        {
-          "s": "Frau Lehmann",
-          "g": "f",
-          "t": "Gibt es die Termine auch am Wochenende? Ich hab unter der Woche fast nur Spätdienste."
-        },
-        {
-          "s": "Frau Hensel",
-          "g": "f",
-          "t": "Nein, am Wochenende bieten wir keine Termine an, da sind die Trainer nicht da. Aber es gibt Termine vormittags und nachmittags. Und wenn es gar nicht passt, plant die Disposition Ihren Dienst um."
-        },
-        {
-          "s": "Frau Hensel",
-          "g": "f",
-          "t": "Mein dritter Punkt: Reichweite und Laden. Ein voll geladener Bus schafft bei uns im Sommer etwa 280 Kilometer. Das reicht locker für jeden Umlauf auf der 4 und der 7."
-        },
-        {
-          "s": "Herr Kraus",
+          "s": "Herr Kaya (Nachtlinien)",
           "g": "m",
-          "t": "Und im Winter? Bei meinem Elektroauto merke ich das im Winter ganz schön."
+          "t": "Gut, das ist eine echte Erleichterung."
         },
         {
-          "s": "Frau Hensel",
-          "g": "f",
-          "t": "Ja, das stimmt, im Winter sinkt die Reichweite, bei Frost um etwa dreißig Prozent. Deshalb heizen wir die Busse morgens vor, solange sie noch am Ladekabel hängen. Dann kommt die Energie fürs Heizen aus dem Netz und nicht aus der Batterie."
+          "s": "Herr Wolff (Betriebsrat)",
+          "g": "m",
+          "t": "Wolff vom Betriebsrat. In anderen Städten tragen Fahrer jetzt Kameras an der Jacke. Ist so etwas bei uns auch geplant?"
         },
         {
-          "s": "Frau Hensel",
+          "s": "Frau Haupt",
           "g": "f",
-          "t": "Wir haben das letzten Winter mit zwei Testbussen ausprobiert. Das Ergebnis: Mit dem Vorheizen sind die Busse durch jeden Dienst gekommen, ohne Zwischenladen. Und die Heizung lief ganz normal, die Fahrgäste sollen ja nicht frieren."
+          "t": "Nein, Herr Wolff, das ist nicht geplant. Wir haben darüber gesprochen, auch mit Ihnen im Betriebsrat. Die meisten Kolleginnen und Kollegen wollten das nicht. Die Kameras im Bus gibt es ja schon, und die Aufnahmen werden nach zweiundsiebzig Stunden gelöscht, wenn nichts passiert ist. Wir schauen uns die Erfahrungen der anderen Städte aber weiter an."
         },
         {
-          "s": "Frau Hensel",
-          "g": "f",
-          "t": "Zum Laden selbst: Abends stellen Sie den Bus auf einen freien Ladeplatz und stecken das Kabel ein. Wie das geht, lernen Sie auch im Training. Mehr müssen Sie nicht tun, die Ladesteuerung macht den Rest."
+          "s": "Herr Wolff (Betriebsrat)",
+          "g": "m",
+          "t": "Gut, das sehen wir im Betriebsrat genauso."
         },
         {
-          "s": "Frau Hensel",
+          "s": "Frau Haupt",
           "g": "f",
-          "t": "Und damit zu meinem letzten Punkt, Ihren Rückmeldungen. Sie sind die Profis auf der Straße, und wir möchten wissen, was gut funktioniert und was nicht."
+          "t": "Zum Schluss: Was passiert nach einem Vorfall? Bitte melden Sie jeden Vorfall, auch eine Beleidigung. Das machen Sie selbst, mit einem kurzen Formular in der Dienst-App. Das dauert nur zwei Minuten. Nur so bekommen wir ehrliche Zahlen und können zum Beispiel begründen, warum wir mehr Sicherheitsdienst brauchen."
         },
         {
-          "s": "Frau Hensel",
+          "s": "Frau Haupt",
           "g": "f",
-          "t": "Wir hatten zuerst überlegt, das in den Teamsitzungen zu sammeln. Aber da geht erfahrungsgemäß zu viel verloren. Deshalb gibt es in den ersten drei Monaten im Fahrer-Tablet ein eigenes Feedback-Formular."
+          "t": "Und wenn Sie angegriffen wurden, müssen Sie die Schicht nicht zu Ende fahren. Sie melden sich bei der Leitstelle, ein Kollege übernimmt den Bus, und Sie fahren nach Hause. Den Lohn für die ganze Schicht bekommen Sie trotzdem. Außerdem können Sie innerhalb von vierundzwanzig Stunden mit unserer Betriebspsychologin sprechen, kostenlos und vertraulich."
         },
         {
-          "s": "Frau Hensel",
+          "s": "Frau Haupt",
           "g": "f",
-          "t": "Tragen Sie da bitte alles ein, auch Kleinigkeiten: einen Spiegel, der schlecht einzustellen ist, oder eine Anzeige, die man nicht versteht. Die Werkstatt und ich lesen jeden Eintrag."
-        },
-        {
-          "s": "Frau Hensel",
-          "g": "f",
-          "t": "Ganz wichtig: Echte Störungen während der Fahrt melden Sie natürlich wie immer sofort der Leitstelle. Die Leitstelle ist aber nicht für Feedback zuständig. Bitte rufen Sie dort nicht wegen Kleinigkeiten an."
-        },
-        {
-          "s": "Frau Hensel",
-          "g": "f",
-          "t": "So, das war's von meiner Seite. Gibt es noch Fragen? Nein? Dann vielen Dank für Ihre Aufmerksamkeit. Ich freue mich auf Ihre Rückmeldungen."
+          "t": "Gut, das war's von mir. Die Termine für das Training finden Sie im Dienstplan. Und wenn Sie Ideen haben, was wir noch besser machen können, sprechen Sie mich gern an. Vielen Dank, und kommen Sie alle gut und sicher durch Ihre Schichten!"
         }
       ],
       "tasks": [
         {
           "nr": 32,
           "type": "mc",
-          "text": "Was sagt Frau Hensel über den Zeitplan?",
+          "text": "Die Zahl der gemeldeten Angriffe ...",
           "options": {
-            "a": "Zuerst werden zwölf Elektrobusse auf zwei Linien eingesetzt.",
-            "b": "Ab März fahren auf allen Linien nur noch Elektrobusse.",
-            "c": "Die Gelenkbusse der Linie 1 werden schon im März ersetzt."
+            "a": "ist in den letzten Jahren stark gestiegen.",
+            "b": "zeigt alle Vorfälle, die wirklich passiert sind.",
+            "c": "ist im letzten Jahr gesunken."
           },
           "answer": "a",
-          "explain": "Frau Hensel sagt: „Im März kommen zunächst zwölf Elektrobusse“ für die Linien 4 und 7. Die Gelenkbusse kommen erst frühestens 2027."
+          "explain": "Vor drei Jahren waren es dreiundzwanzig, im letzten Jahr sechsundvierzig gemeldete Angriffe. Viele Vorfälle werden außerdem gar nicht gemeldet."
         },
         {
           "nr": 33,
           "type": "mc",
-          "text": "Das Fahrtraining …",
+          "text": "Der Sicherheitsdienst ...",
           "options": {
-            "a": "ist freiwillig.",
-            "b": "findet auch am Wochenende statt.",
-            "c": "dauert einen halben Tag und zählt als Arbeitszeit."
+            "a": "fährt jede Nacht auf allen Nachtlinien mit.",
+            "b": "kontrolliert nachts die Fahrkarten.",
+            "c": "begleitet bisher nur einen Teil der Nachtlinien."
           },
           "answer": "c",
-          "explain": "Sie sagt: „Es dauert vier Stunden, also einen halben Tag, und es zählt selbstverständlich als Arbeitszeit.“ Es ist Pflicht, und am Wochenende gibt es keine Termine."
+          "explain": "Der Sicherheitsdienst fährt nur freitags und samstags und nur auf den Linien N1 und N3 mit. Für die Fahrkarten ist er nicht zuständig."
         },
         {
           "nr": 34,
           "type": "mc",
-          "text": "Was sagt Frau Hensel über den Betrieb im Winter?",
+          "text": "Die Kontrolle der Fahrkarten in Nachtbussen ...",
           "options": {
-            "a": "Die Busse müssen im Winter mittags nachgeladen werden.",
-            "b": "Durch das Vorheizen am Ladekabel reicht die Energie für den ganzen Dienst.",
-            "c": "Die Heizung darf im Winter nur eingeschränkt laufen."
+            "a": "übernimmt jetzt der Sicherheitsdienst.",
+            "b": "gehört nicht mehr zu den Aufgaben des Fahrpersonals.",
+            "c": "wird künftig mit Kameras an der Jacke unterstützt."
           },
           "answer": "b",
-          "explain": "Sie sagt: „Mit dem Vorheizen sind die Busse durch jeden Dienst gekommen, ohne Zwischenladen.“ Die Heizung lief ganz normal."
+          "explain": "Frau Haupt sagt: In den Nachtbussen kontrollieren Sie ab sofort keine Fahrkarten mehr. Kontrollen gibt es nur tagsüber durch die Prüfteams."
         },
         {
           "nr": 35,
           "type": "mc",
-          "text": "Wie sollen die Fahrerinnen und Fahrer ihre Erfahrungen mit den neuen Bussen mitteilen?",
+          "text": "Nach einem Angriff ...",
           "options": {
-            "a": "Telefonisch bei der Leitstelle.",
-            "b": "Über ein Formular im Fahrer-Tablet.",
-            "c": "In den Teamsitzungen."
+            "a": "müssen die Fahrer die Schicht zu Ende fahren.",
+            "b": "dürfen Betroffene den Dienst beenden und bekommen trotzdem ihr Geld.",
+            "c": "meldet die Leitstelle den Vorfall in der App."
           },
           "answer": "b",
-          "explain": "Sie sagt: „Deshalb gibt es … im Fahrer-Tablet ein eigenes Feedback-Formular.“ Die Teamsitzungen sind keine Lösung, und die Leitstelle ist nur für Störungen da."
+          "explain": "Ein Kollege übernimmt den Bus, und den Lohn für die ganze Schicht bekommt man trotzdem. Den Vorfall meldet der Fahrer selbst in der App."
         }
       ]
     },
@@ -1055,62 +1045,62 @@ window.DTB_TESTS.push({
             {
               "s": "Herr Lorenz",
               "g": "m",
-              "t": "Guten Tag, Frau Demir, hier ist Bernd Lorenz von der Mobil-Akademie. Es geht um Ihre Weiterbildung für Berufskraftfahrer am Samstag, dem 8. Februar."
+              "t": "Guten Tag, Lorenz vom Bildungszentrum Verkehr. Es geht um die Weiterbildung für Ihre Busfahrer am 8., Modul 3, Fahrgastsicherheit und Notfälle."
             },
             {
               "s": "Herr Lorenz",
               "g": "m",
-              "t": "Der Kurs findet wie geplant statt, und er beginnt auch wie immer um 8 Uhr. Aber unser Schulungsraum in der Bahnhofstraße wird gerade renoviert."
+              "t": "Der Kurs findet nicht wie geplant bei Ihnen im Betriebshof statt, sondern bei uns in der Hauptstraße 40. Bei Ihnen wird ja der Schulungsraum renoviert. Die Uhrzeit bleibt gleich, acht Uhr."
             },
             {
               "s": "Herr Lorenz",
               "g": "m",
-              "t": "Deshalb treffen wir uns diesmal im Betriebshof der Verkehrsbetriebe, Industriestraße 40, Raum 2.10. Parkplätze gibt es dort genug. Bitte bringen Sie Ihren Führerschein und Ihre Fahrerkarte mit. Bis Samstag!"
+              "t": "Könnten Sie das bitte Ihren sechs Teilnehmern sagen? Parkplätze gibt es hinter dem Haus. Danke!"
             }
           ],
           "task": {
             "nr": 36,
             "type": "mc",
-            "text": "Was ändert sich an dem Kurs von Frau Demir?",
+            "text": "Herr Lorenz ...",
             "options": {
-              "a": "Er beginnt später.",
-              "b": "Er fällt aus.",
-              "c": "Er findet an einem anderen Ort statt."
+              "a": "kann wegen einer Renovierung keinen Raum anbieten.",
+              "b": "hat die Teilnehmer schon über den neuen Ort informiert.",
+              "c": "teilt mit, dass ein Kurs woanders stattfindet."
             },
             "answer": "c",
-            "explain": "Herr Lorenz sagt: „Deshalb treffen wir uns diesmal im Betriebshof der Verkehrsbetriebe.“ Der Kurs findet statt und beginnt wie immer um 8 Uhr."
+            "explain": "Renoviert wird der Schulungsraum im Betriebshof. Deshalb findet der Kurs im Bildungszentrum in der Hauptstraße 40 statt. Die Teilnehmer soll die Firma noch informieren."
           }
         },
         {
           "nr": 37,
           "script": [
             {
-              "s": "Herr Bauer",
+              "s": "Herr Ostermann",
               "g": "m",
-              "t": "Ja, guten Tag, Frau Engel, Bauer hier von der Nutzfahrzeugwerkstatt Kremer. Es geht um Ihren Transporter, den Sie gestern zur Inspektion gebracht haben."
+              "t": "Guten Tag, Ostermann, ich bin der Schulleiter der Realschule am Mühlbach. Am letzten Schultag vor den Sommerferien gibt es die Zeugnisse, und der Unterricht endet schon um halb elf."
             },
             {
-              "s": "Herr Bauer",
+              "s": "Herr Ostermann",
               "g": "m",
-              "t": "Die Inspektion ist fertig, aber wir haben gesehen, dass die Bremsscheiben vorne stark abgefahren sind. Das würde noch mal etwa 380 Euro kosten."
+              "t": "Die Schulbusse der Linien 21 und 23 fahren aber erst um eins. Wäre es möglich, dass sie an diesem Tag schon um Viertel vor elf fahren? Sonst warten hundertachtzig Kinder zwei Stunden an der Haltestelle."
             },
             {
-              "s": "Herr Bauer",
+              "s": "Herr Ostermann",
               "g": "m",
-              "t": "Ohne Ihr Okay dürfen wir das nicht machen. Rufen Sie mich bitte bis 15 Uhr zurück und sagen Sie mir, ob wir die Bremsen machen sollen. Dann können Sie den Wagen morgen ab 10 Uhr abholen."
+              "t": "Die Eltern informiere ich, sobald ich Ihre Antwort habe. Vielen Dank."
             }
           ],
           "task": {
             "nr": 37,
             "type": "mc",
-            "text": "Was soll Frau Engel tun?",
+            "text": "Herr Ostermann ...",
             "options": {
-              "a": "Einen neuen Termin für die Inspektion vereinbaren.",
-              "b": "Den Transporter heute noch abholen.",
-              "c": "Bis 15 Uhr sagen, ob die Bremsen repariert werden sollen."
+              "a": "bietet an, die Kinder mit eigenen Bussen nach Hause zu bringen.",
+              "b": "hat die Eltern schon über die neuen Zeiten informiert.",
+              "c": "möchte, dass Schulbusse an einem Tag früher abfahren."
             },
             "answer": "c",
-            "explain": "Herr Bauer sagt: „Rufen Sie mich bitte bis 15 Uhr zurück und sagen Sie mir, ob wir die Bremsen machen sollen.“ Abholen kann sie erst morgen."
+            "explain": "Am letzten Schultag endet der Unterricht früher, deshalb bittet Herr Ostermann, die Busse früher fahren zu lassen. Die Eltern informiert er erst nach der Antwort."
           }
         },
         {
@@ -1119,30 +1109,30 @@ window.DTB_TESTS.push({
             {
               "s": "Paul",
               "g": "m",
-              "t": "Hi Nina, hier ist Paul. Du, ich bin heute krank, ich hab Fieber. Bei der Leitstelle hab ich mich schon abgemeldet, darum musst du dich nicht kümmern."
+              "t": "Hi Nina, hier ist Paul. Du, ich hab gestern meine Fahrerkarte im Bus 214 stecken lassen, im Gerät vorne. So ein Mist."
             },
             {
               "s": "Paul",
               "g": "m",
-              "t": "Aber ich hätte heute um 14 Uhr das Gespräch mit unserem neuen Azubi, Herrn Kaya, gehabt. Es geht um seinen Einsatzplan für die nächsten Wochen. Kannst du das Gespräch bitte für mich führen?"
+              "t": "Laut Dienstplan fährst du heute die 214, oder? Kannst du die Karte bitte rausnehmen und in der Disposition abgeben? Ich hol sie morgen früh dort ab. Ich hab heute frei. Ohne die Karte darf ich ja nicht fahren."
             },
             {
               "s": "Paul",
               "g": "m",
-              "t": "Die Unterlagen liegen in meinem Fach, im blauen Ordner. Wenn du keine Zeit hast, sag Herrn Kaya bitte ab, seine Nummer steht auch im Ordner. Danke dir!"
+              "t": "Danke dir, du rettest mir den Tag!"
             }
           ],
           "task": {
             "nr": 38,
             "type": "mc",
-            "text": "Worum bittet Paul Nina?",
+            "text": "Paul ...",
             "options": {
-              "a": "Das Gespräch mit dem Auszubildenden zu führen.",
-              "b": "Ihn bei der Leitstelle krankzumelden.",
-              "c": "Ihm den blauen Ordner nach Hause zu bringen."
+              "a": "bittet Nina, etwas aus einem Fahrzeug für ihn abzugeben.",
+              "b": "hat Ninas Fahrerkarte gefunden.",
+              "c": "möchte heute den Bus 214 fahren."
             },
             "answer": "a",
-            "explain": "Paul fragt: „Kannst du das Gespräch bitte für mich führen?“ Bei der Leitstelle hat er sich selbst abgemeldet."
+            "explain": "Paul hat seine Fahrerkarte im Bus vergessen. Nina soll sie herausnehmen und in der Disposition abgeben. Den Bus fährt heute Nina."
           }
         },
         {
@@ -1151,30 +1141,30 @@ window.DTB_TESTS.push({
             {
               "s": "Frau Klee",
               "g": "f",
-              "t": "Guten Tag, Herr Wolff, hier spricht Sandra Klee von der Reisestelle. Sie fahren ja nächste Woche zur Fachmesse für Nahverkehr nach Leipzig. Ihre Zugtickets sind gebucht, die bekommen Sie per Mail."
+              "t": "Guten Tag, Klee vom Straßenverkehrsamt der Stadt. Ab dem 3. wird die Lindenstraße wegen Kanalarbeiten für sechs Wochen halbseitig gesperrt."
             },
             {
               "s": "Frau Klee",
               "g": "f",
-              "t": "Beim Hotel gibt es leider ein kleines Problem. Das Messehotel ist in der Nacht von Dienstag auf Mittwoch ausgebucht. Ich habe Ihnen deshalb für diese eine Nacht ein Zimmer in der Innenstadt reserviert, etwa zwanzig Minuten mit der Straßenbahn."
+              "t": "Die Haltestelle Rathaus kann in dieser Zeit nicht angefahren werden. Wir richten zweihundert Meter weiter, vor der Sparkasse, eine Ersatzhaltestelle ein. Die Schilder stellen wir auf."
             },
             {
               "s": "Frau Klee",
               "g": "f",
-              "t": "Die anderen Nächte bleiben Sie im Messehotel. Wenn das für Sie nicht passt, melden Sie sich bitte bis morgen."
+              "t": "Bitte informieren Sie Ihre Fahrer und die Fahrgäste. Die Pläne schicke ich Ihnen heute noch per Mail. Danke."
             }
           ],
           "task": {
             "nr": 39,
             "type": "mc",
-            "text": "Was ist das Problem?",
+            "text": "Frau Klee ...",
             "options": {
-              "a": "Das Messehotel ist die ganze Woche ausgebucht.",
-              "b": "Die Zugtickets sind noch nicht gebucht.",
-              "c": "Herr Wolff muss eine Nacht in einem anderen Hotel schlafen."
+              "a": "bittet den Verkehrsbetrieb, die Bauarbeiten zu verschieben.",
+              "b": "hat die Haltestelle bereits verlegt.",
+              "c": "kündigt an, dass Busse eine Zeit lang woanders halten."
             },
             "answer": "c",
-            "explain": "Frau Klee sagt: Das Messehotel ist von Dienstag auf Mittwoch ausgebucht, „für diese eine Nacht“ hat sie ein Zimmer in der Innenstadt reserviert. Die Tickets sind schon gebucht."
+            "explain": "Wegen der Kanalarbeiten gibt es ab dem 3. für sechs Wochen eine Ersatzhaltestelle. Die Verlegung kommt also erst noch."
           }
         },
         {
@@ -1183,30 +1173,30 @@ window.DTB_TESTS.push({
             {
               "s": "Frau Reiter",
               "g": "f",
-              "t": "Hallo, Frau Petrović, hier ist Tanja Reiter aus der Personalabteilung der Verkehrsbetriebe Talheim. Vielen Dank für Ihre Bewerbung als Kfz-Mechatronikerin in unserer Buswerkstatt. Wir möchten Sie gern kennenlernen."
+              "t": "Hallo Herr Petrović, hier ist Reiter von der Dienstkleidung. Ihre neue Winterjacke und die zwei Hemden, die Sie bestellt haben, sind angekommen."
             },
             {
               "s": "Frau Reiter",
               "g": "f",
-              "t": "Das Gespräch wäre am Donnerstag um 14 Uhr. Danach möchten wir mit Ihnen noch einen kurzen praktischen Teil in der Werkstatt machen. Bringen Sie deshalb bitte Arbeitsschuhe mit."
+              "t": "Sie können die Sachen ab morgen bei mir im Betriebshof abholen, Raum 12, zwischen sieben und fünfzehn Uhr. Probieren Sie die Jacke am besten gleich an. Wenn sie nicht passt, tausche ich sie sofort um."
             },
             {
               "s": "Frau Reiter",
               "g": "f",
-              "t": "Ihre Zeugnisse und Ihren Lebenslauf haben wir schon, die brauchen Sie nicht mitzubringen. Bitte bestätigen Sie den Termin kurz per E-Mail. Bis Donnerstag!"
+              "t": "Bringen Sie bitte die alte Jacke mit, die geben wir zum Recycling. Danke!"
             }
           ],
           "task": {
             "nr": 40,
             "type": "mc",
-            "text": "Was soll Frau Petrović zum Gespräch mitbringen?",
+            "text": "Frau Reiter ...",
             "options": {
-              "a": "Ihren Lebenslauf.",
-              "b": "Ihre Zeugnisse.",
-              "c": "Arbeitsschuhe."
+              "a": "möchte ihre eigene Dienstkleidung umtauschen.",
+              "b": "hat die neue Kleidung schon an Herrn Petrović geschickt.",
+              "c": "teilt mit, dass Herr Petrović bestellte Sachen holen kann."
             },
             "answer": "c",
-            "explain": "Frau Reiter sagt: „Bringen Sie deshalb bitte Arbeitsschuhe mit.“ Zeugnisse und Lebenslauf hat die Firma schon."
+            "explain": "Die bestellte Kleidung ist da, und Herr Petrović kann sie ab morgen im Betriebshof abholen."
           }
         }
       ]
@@ -1294,18 +1284,18 @@ window.DTB_TESTS.push({
     "teil1": {
       "situation": "Lesen Sie den Text. Welche Wörter a-j passen in die Lücken 46-51? Jedes Wort nur einmal. Nicht alle Wörter passen.",
       "words": {
-        "a": "OBWOHL",
-        "b": "UM",
-        "c": "FALLS",
-        "d": "DESHALB",
-        "e": "OHNE",
-        "f": "DAMIT",
-        "g": "WÄHREND",
-        "h": "ZU",
-        "i": "STATT",
-        "j": "INDEM"
+        "a": "AUSSERDEM",
+        "b": "NACH",
+        "c": "DIE",
+        "d": "NACHDEM",
+        "e": "DARÜBER",
+        "f": "ZUSÄTZLICH",
+        "g": "DAMIT",
+        "h": "DA",
+        "i": "VOM",
+        "j": "DENEN"
       },
-      "text": "Betreff: Digitales Fahrtenbuch ab 1. Februar\n\nLiebe Kolleginnen und Kollegen,\n\nab dem 1. Februar ersetzen wir in allen Dienstfahrzeugen das Fahrtenbuch aus Papier durch eine App. Wir gehen diesen Schritt, {{46}} die Abrechnung Ihrer Dienstfahrten schneller geht und weniger Fehler passieren.\n\n{{47}} die App nutzen zu können, brauchen Sie lediglich Ihr Diensthandy. Bitte installieren Sie die App bis zum 31. Januar. Es ist nicht nötig, sich dafür vorher bei der IT-Abteilung {{48}} melden. Ihre Zugangsdaten erhalten Sie automatisch per SMS.\n\nVor jeder Fahrt verbinden Sie das Handy per Bluetooth mit dem Fahrzeug. Start, Ziel und Kilometerstand werden dann automatisch gespeichert. {{49}} wie bisher jede Fahrt von Hand einzutragen, wählen Sie am Ende nur noch den Zweck der Fahrt aus, zum Beispiel „Kundentermin“ oder „Werkstattfahrt“. Bitte fahren Sie aber nicht los, {{50}} die Verbindung zum Fahrzeug geprüft zu haben. Ein grünes Symbol in der App zeigt Ihnen, dass alles funktioniert.\n\n{{51}} die Verbindung einmal nicht klappt, tragen Sie die Fahrt bitte wie bisher in das Papierformular ein. Es liegt weiterhin im Handschuhfach.\n\nBei Fragen erreichen Sie uns unter der Durchwahl 214.\n\nViele Grüße\nSandra Merz\nFuhrparkleitung",
+      "text": "Betreff: Antrag auf unbezahlten Urlaub im Herbst\n\nSehr geehrter Herr Lindemann,\n\nich möchte Sie um vier Wochen unbezahlten Urlaub bitten, und zwar {{46}} zu meinem Jahresurlaub im Oktober.\n\nMein Vater lebt allein in Porto und wird Ende September an der Hüfte operiert. {{47}} der Operation darf er etwa sechs Wochen lang nicht Auto fahren und kaum etwas tragen. Ich möchte ihn in dieser Zeit im Alltag unterstützen, {{48}} meine Geschwister beide in Kanada leben.\n\nInsgesamt wäre ich {{49}} 28. September bis zum 8. November nicht im Dienst. Mir ist klar, dass das für die Dienstplanung nicht einfach ist. Ich habe {{50}} schon mit zwei Kollegen aus meinem Team gesprochen, {{51}} im Herbst gern einige meiner Schichten übernehmen würden.\n\nIch würde mich freuen, wenn wir bald einen Termin für ein Gespräch finden könnten.\n\nMit freundlichen Grüßen\nRui Carvalho",
       "answers": {
         "46": "f",
         "47": "b",
@@ -1315,77 +1305,77 @@ window.DTB_TESTS.push({
         "51": "c"
       },
       "explain": {
-        "46": "„damit“ leitet einen Finalsatz mit eigenem Subjekt ein (die Abrechnung). Das Verb steht am Ende: „damit die Abrechnung … schneller geht“.",
-        "47": "„um … zu“ + Infinitiv nennt ein Ziel, wenn das Subjekt gleich ist: „Um die App nutzen zu können, brauchen Sie …“.",
-        "48": "Nach „Es ist nicht nötig, …“ folgt ein Infinitiv mit „zu“: „sich … bei der IT-Abteilung zu melden“.",
-        "49": "„statt … zu“ bedeutet: das eine nicht mehr, sondern das andere. „Statt wie bisher jede Fahrt von Hand einzutragen …“.",
-        "50": "„ohne … zu“ sagt, dass etwas nicht passiert ist: Man soll nicht losfahren, „ohne die Verbindung … geprüft zu haben“.",
-        "51": "„falls“ leitet eine Bedingung ein: für den Fall, dass die Verbindung nicht klappt."
+        "46": "„zusätzlich zu“ = noch dazu, neben dem Jahresurlaub. „Außerdem“ steht nicht vor „zu“.",
+        "47": "„nach“ + Dativ nennt die Zeit danach: „nach der Operation“. „Nachdem“ ist eine Konjunktion und braucht einen Nebensatz.",
+        "48": "Grund, warum er selbst helfen will, das Verb steht am Ende (leben): DA.",
+        "49": "Zeitraum mit Anfang und Ende: „vom 28. September bis zum 8. November“.",
+        "50": "Es heißt „über etwas sprechen“: „Ich habe darüber gesprochen“.",
+        "51": "Relativpronomen im Nominativ Plural: „zwei Kollegen, die ... übernehmen würden“. Die Kollegen sind das Subjekt."
       }
     },
     "teil2": {
       "situation": "Lesen Sie den Text. Welcher Ausdruck (a, b oder c) passt in die Lücken 52-57?",
-      "text": "Betreff: Bewerbung als Disponentin im Linienverkehr\n\nSehr geehrte Frau Hartmann,\n\nmit großem Interesse habe ich Ihre Stellenanzeige {{52}} Ihrer Website gelesen. Hiermit bewerbe ich mich {{53}} die Stelle als Disponentin im Linienverkehr.\n\nSeit vier Jahren arbeite ich als Busfahrerin bei der Regiobus Kirchtal GmbH, {{54}} ich auch erste Erfahrungen in der Einsatzplanung sammeln konnte. Im vergangenen Jahr habe ich unsere Disposition während der Urlaubszeit sechs Wochen lang vertreten und {{55}} dabei um die Dienstpläne von 40 Kolleginnen und Kollegen gekümmert. So habe ich gelernt, mit kurzfristigen Ausfällen umzugehen und schnell Ersatz zu finden. Die üblichen Programme zur Dienstplanung kenne ich gut.\n\nAls Fahrerin weiß ich aus eigener Erfahrung, was ein guter Dienstplan für das Fahrpersonal bedeutet. Ich bin es gewohnt, auch in stressigen Situationen ruhig zu bleiben und schnell {{56}} zu treffen. Außerdem arbeite ich gern im Team und bin bereit, im Schichtdienst zu arbeiten.\n\nZurzeit besuche ich abends einen Lehrgang zur Verkehrsfachwirtin, den ich im Herbst abschließen werde. Meine Kündigungsfrist beträgt drei Monate.\n\nÜber eine Einladung zu einem persönlichen Gespräch {{57}} ich mich sehr freuen.\n\nMit freundlichen Grüßen\nDaria Kühn",
+      "text": "Betreff: Korrektur der Rechnung Nr. 31877 - Gutschrift\n\nSehr geehrter Herr Wendt,\n\nvielen Dank für Ihren Hinweis vom 3. April. Sie haben recht: In unserer Rechnung für die Wartung Ihrer Linienbusse ist uns ein Fehler {{52}}. Der Ölwechsel an Bus 14 wurde doppelt {{53}}. Außerdem wurde der vereinbarte {{54}} von 8 % für Flottenkunden auf die neuen Reifen für Bus 22 nicht abgezogen.\n\nWir haben Ihnen deshalb eine Gutschrift über 386,40 Euro {{55}}. Sie finden sie im Anhang. Den Betrag {{56}} wir mit Ihrer nächsten Rechnung. Wenn Sie lieber eine Überweisung möchten, genügt eine kurze Nachricht an unsere Buchhaltung.\n\nWir bitten Sie, das Versehen zu {{57}}. Damit so etwas nicht noch einmal passiert, prüft ab sofort eine zweite Person jede Rechnung vor dem Versand.\n\nMit freundlichen Grüßen\nHolger Kröger\nWerkstattleitung, Nutzfahrzeugservice Kröger & Sohn",
       "gaps": [
         {
           "nr": 52,
           "options": {
-            "a": "bei",
-            "b": "auf",
-            "c": "an"
+            "a": "untergegangen",
+            "b": "unterlaufen",
+            "c": "unterlegen"
           },
           "answer": "b",
-          "explain": "Man liest etwas „auf einer Website“: „auf Ihrer Website“."
+          "explain": "Die feste Wendung heißt „Uns ist ein Fehler unterlaufen“, also: Wir haben einen Fehler gemacht. „Untergegangen“ und „unterlegen“ haben eine andere Bedeutung."
         },
         {
           "nr": 53,
           "options": {
-            "a": "um",
-            "b": "über",
-            "c": "an"
+            "a": "berechnet",
+            "b": "berichtet",
+            "c": "beraten"
           },
           "answer": "a",
-          "explain": "Das Verb heißt „sich um eine Stelle bewerben“."
+          "explain": "„Etwas berechnen“ heißt hier: Geld dafür auf die Rechnung schreiben. Der Ölwechsel stand zweimal auf der Rechnung. „Berichtet“ und „beraten“ passen nicht."
         },
         {
           "nr": 54,
           "options": {
-            "a": "wo",
-            "b": "dort",
-            "c": "worüber"
+            "a": "Nachlass",
+            "b": "Nachweis",
+            "c": "Nachtrag"
           },
           "answer": "a",
-          "explain": "Hier steht ein Relativsatz mit Ortsbezug: „bei der Regiobus Kirchtal GmbH, wo ich … sammeln konnte“. „dort“ würde die Hauptsatz-Wortstellung brauchen."
+          "explain": "Ein Prozentsatz, den man vom Preis abzieht, ist ein „Nachlass“ (Rabatt). Ein Nachweis ist ein Beleg, ein Nachtrag ist eine Ergänzung zu einem Text oder Vertrag."
         },
         {
           "nr": 55,
           "options": {
-            "a": "mir",
-            "b": "mich",
-            "c": "sich"
+            "a": "ausgegeben",
+            "b": "ausgestellt",
+            "c": "ausgelegt"
           },
           "answer": "b",
-          "explain": "„sich um etwas kümmern“ hat ein Reflexivpronomen im Akkusativ. Für „ich“ heißt es: „habe … mich … gekümmert“."
+          "explain": "Die feste Verbindung heißt „eine Gutschrift (oder Rechnung) ausstellen“. „Ausgegeben“ passt zu Geld, „ausgelegt“ zu Geld, das man für jemanden bezahlt hat."
         },
         {
           "nr": 56,
           "options": {
-            "a": "Lösungen",
-            "b": "Entscheidungen",
-            "c": "Termine"
+            "a": "berechnen",
+            "b": "verrechnen",
+            "c": "errechnen"
           },
           "answer": "b",
-          "explain": "Die feste Verbindung heißt „Entscheidungen treffen“. Lösungen „findet“ man, Termine „vereinbart“ man."
+          "explain": "„Den Betrag mit der nächsten Rechnung verrechnen“ heißt: Er wird von der nächsten Rechnung abgezogen. „Berechnen“ und „errechnen“ bedeuten „ausrechnen“."
         },
         {
           "nr": 57,
           "options": {
-            "a": "würde",
-            "b": "möchte",
-            "c": "hätte"
+            "a": "entschuldigen",
+            "b": "entscheiden",
+            "c": "entlasten"
           },
           "answer": "a",
-          "explain": "Die höfliche Form ist der Konjunktiv II mit „würde“: „Über eine Einladung … würde ich mich sehr freuen.“"
+          "explain": "„Wir bitten Sie, das Versehen zu entschuldigen“ ist eine feste Formel im Geschäftsbrief. „Entscheiden“ und „entlasten“ passen nicht zu „Versehen“."
         }
       ]
     }
