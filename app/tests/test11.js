@@ -1384,77 +1384,138 @@ window.DTB_TESTS.push({
     "themes": [
       {
         "key": "A",
-        "title": "Nur noch eine App für die Kommunikation mit Eltern",
-        "text": "Die Geschäftsführung plant, dass alle Kitas mit den Eltern nur noch über eine App kommunizieren. Aushänge, Elternbriefe aus Papier und Mitteilungshefte sollen wegfallen."
+        "title": "Feste ohne Einwegbecher",
+        "text": "Bei Festen und Veranstaltungen sollen keine Pappbecher und kein Plastikgeschirr mehr benutzt werden. Dafür kauft der Träger für jede Einrichtung Mehrweggeschirr, das die Teams selbst spülen müssen."
       },
       {
         "key": "B",
-        "title": "Vier-Tage-Woche für pädagogische Fachkräfte",
-        "text": "Die Geschäftsführung überlegt, für Vollzeitkräfte eine Vier-Tage-Woche einzuführen. Die Wochenarbeitszeit bleibt gleich, die einzelnen Arbeitstage werden also länger."
+        "title": "Vier-Tage-Woche für Vollzeitkräfte",
+        "text": "Vollzeitkräfte sollen ihre Wochenstunden künftig an vier Tagen arbeiten können. Die Dienste werden dafür fast zehn Stunden lang, und der freie Tag muss mit dem Team abgestimmt werden."
       }
     ],
     "checklist": [
       "Einleitung mit Bezug zum Thema",
+      "Vorteile nennen",
+      "Nachteile nennen",
       "eigene Meinung mit Begründung",
-      "Vorteile und Nachteile nennen",
-      "Beispiele aus dem Arbeitsalltag",
-      "Vorschlag oder Kompromiss",
-      "Schluss"
+      "mindestens ein Beispiel aus dem Arbeitsalltag",
+      "Schluss (z. B. Vorschlag oder Frage an die Kolleginnen und Kollegen) und Gruß",
+      "eine Anredeform im ganzen Text (du/ihr oder Sie)"
     ],
     "modelAnswers": {
-      "A": "Liebe Kolleginnen und Kollegen,\n\nich möchte etwas zu dem Plan sagen, dass wir mit den Eltern nur noch über eine App kommunizieren sollen. Ich arbeite seit sechs Jahren in einer Kita und finde die Idee grundsätzlich gut, aber nicht in dieser Form.\n\nEine App hat klare Vorteile. Informationen erreichen alle Eltern sofort, zum Beispiel wenn die Kita wegen eines Notfalls früher schließt. Wir sparen viel Papier, und niemand kann mehr sagen, dass er den Aushang nicht gesehen hat. Auch Krankmeldungen der Kinder kämen schneller bei uns an.\n\nTrotzdem bin ich dagegen, alle anderen Wege abzuschaffen. In unserer Kita gibt es Familien, die kein Smartphone haben oder nur wenig Deutsch lesen. Für sie ist ein kurzes Gespräch an der Tür oft viel wichtiger als jede Nachricht. Außerdem habe ich Sorge, dass Eltern dann erwarten, dass wir auch abends antworten.\n\nMein Vorschlag ist deshalb ein Kompromiss: Wir führen die App ein, aber wichtige Informationen hängen weiterhin auch am Eingang. Außerdem sollte es feste Zeiten geben, in denen wir Nachrichten beantworten.\n\nViele Grüße\nLaura",
-      "B": "Hallo zusammen,\n\nzum Thema Vier-Tage-Woche habe ich eine klare Meinung: Ich finde den Plan interessant, aber ich glaube, dass er in unseren Kitas schwer umzusetzen ist.\n\nNatürlich klingt ein zusätzlicher freier Tag sehr attraktiv. Man hätte mehr Zeit für die Familie, für Arzttermine oder für die Erholung. Das könnte auch helfen, neue Kolleginnen und Kollegen zu gewinnen, denn viele Fachkräfte suchen heute mehr Flexibilität.\n\nAllerdings ist unsere Arbeit körperlich und geistig sehr anstrengend. Ein Arbeitstag von fast zehn Stunden mit Kindern ist aus meiner Sicht zu lang. Am Ende des Tages ist man müde, und die Qualität der Betreuung leidet. Außerdem brauchen die Kinder feste Bezugspersonen. Wenn jede Fachkraft an einem anderen Tag fehlt, sehen die Kinder ständig andere Gesichter, und die Dienstplanung wird noch schwieriger.\n\nIch schlage vor, das Modell zuerst in einer oder zwei Einrichtungen für ein halbes Jahr zu testen. Danach sollten wir die Erfahrungen gemeinsam auswerten und erst dann entscheiden.\n\nBeste Grüße\nTarek"
+      "A": "Hallo zusammen,\n\nab dem nächsten Sommerfest sollen wir nur noch Mehrweggeschirr benutzen. Ich arbeite in der Kita am Hafen und möchte meine Meinung dazu sagen.\n\nZuerst einmal finde ich das Ziel richtig. Nach unserem letzten Laternenfest hatten wir vier große Säcke voll Pappbecher und Plastikgabeln. Das passt nicht zu dem, was wir den Kindern jeden Tag über Umweltschutz beibringen. Mit eigenem Geschirr sind wir ein gutes Vorbild, und auf Dauer spart der Träger auch Geld.\n\nAllerdings bedeutet der Plan viel zusätzliche Arbeit. Bei einem Fest mit hundert Gästen muss hinterher jemand stundenlang spülen. Unsere Spülmaschine in der Kita ist klein, und nach einem langen Fest möchte niemand noch bis zehn Uhr abends bleiben. Außerdem geht Porzellan bei Kindern schnell kaputt.\n\nIch bin trotzdem dafür, aber mit Unterstützung. Wir könnten die Eltern bitten, eigene Becher mitzubringen. Und der Träger könnte für große Feste ein Spülmobil mieten.\n\nWas meint ihr? Habt ihr schon Erfahrungen damit?\n\nLiebe Grüße\nNina, Kita am Hafen",
+      "B": "Hallo zusammen,\n\ndie Geschäftsführung denkt über eine Vier-Tage-Woche für Vollzeitkräfte nach. Ich arbeite seit acht Jahren als Erzieherin und habe dazu eine gemischte Meinung.\n\nEin freier Tag mehr pro Woche wäre natürlich toll. Man hätte mehr Zeit für die Familie, für Arzttermine oder einfach zum Erholen. Viele von uns sind nach einer Woche mit den Kindern sehr erschöpft. Ich glaube auch, dass der Beruf so für Bewerberinnen und Bewerber attraktiver würde. Das ist wichtig, denn wir suchen seit Monaten Personal.\n\nAber fast zehn Stunden mit kleinen Kindern sind sehr lang. Am Nachmittag lässt die Konzentration nach, und gerade dann passieren Unfälle auf dem Spielplatz. Außerdem brauchen die Kinder feste Bezugspersonen. Wenn jede Erzieherin an einem anderen Tag frei hat, ist das Team einer Gruppe fast nie vollständig.\n\nIch finde, man sollte es ausprobieren, aber freiwillig. Wer möchte, arbeitet vier lange Tage, die anderen bleiben bei fünf. Nach einem halben Jahr könnten wir dann gemeinsam über die Erfahrungen sprechen.\n\nWie seht ihr das?\n\nViele Grüße\nMelanie, Kita Sonnenblume"
     }
   },
   "sprechen": {
     "teil1": {
       "topics": [
         {
-          "title": "Beschreiben Sie Ihren Arbeitsplatz oder einen Arbeitsplatz, den Sie gut kennen.",
-          "hints": "(z. B. Einrichtung, Aufgaben, Arbeitszeiten, Kolleginnen und Kollegen)"
+          "title": "Beschreiben Sie eine Einrichtung oder Firma, für die Sie arbeiten oder gearbeitet haben.",
+          "hints": "(z. B. Angebot und Zielgruppen, Organisation, Team, was Sie dort gut finden und was nicht)",
+          "questions": [
+            "Warum haben Sie sich gerade dort beworben?",
+            "Wie wird sich diese Einrichtung in den nächsten Jahren verändern müssen?",
+            "Gibt es ähnliche Einrichtungen in Ihrem Herkunftsland? Wie sind sie dort organisiert?"
+          ],
+          "modelMonologue": "Ich möchte über die Volkshochschule in meiner Stadt sprechen. Dort arbeite ich seit zwei Jahren in der Verwaltung, und vorher war ich dort selbst Teilnehmerin in einem Deutschkurs.\n\nZuerst zum Angebot. Die Volkshochschule bietet Kurse für Erwachsene an, und zwar für fast alles: Sprachen, Computer, Kochen, Yoga, aber auch Schulabschlüsse. Die größte Abteilung sind die Integrationskurse für Menschen, die neu in Deutschland sind. Unsere Teilnehmer sind zwischen achtzehn und achtzig Jahre alt.\n\nDann die Organisation. Die Volkshochschule gehört der Stadt. Es gibt nur ungefähr zwanzig feste Mitarbeitende, aber über 300 Kursleiterinnen und Kursleiter. Die meisten arbeiten auf Honorarbasis, das heißt, sie werden pro Unterrichtsstunde bezahlt und sind nicht fest angestellt.\n\nMein Team ist für die Anmeldungen zuständig. Wir beraten Leute am Telefon, machen Einstufungstests und verteilen die Teilnehmer auf die Kurse. Im Team sind wir fünf Frauen aus vier Ländern, und wir verstehen uns sehr gut.\n\nWas finde ich gut? Dass wirklich jeder etwas lernen kann, auch mit wenig Geld, denn es gibt Ermäßigungen. Was finde ich weniger gut? Die Kursleiter verdienen zu wenig, deshalb finden wir für manche Kurse keine neuen Lehrkräfte. Außerdem sind unsere Räume ziemlich alt, und die Technik funktioniert nicht immer.\n\nTrotzdem bin ich sehr gern dort. Die Arbeit ist sinnvoll, und ich weiß aus eigener Erfahrung, wie wichtig so ein Angebot ist."
         },
         {
-          "title": "Erzählen Sie von einer Fortbildung, die Sie besucht haben oder gern besuchen möchten.",
-          "hints": "(z. B. Thema, Dauer, Kosten, was Sie gelernt haben oder lernen möchten)"
+          "title": "Erzählen Sie, wie man in einem Land Ihrer Wahl eine Arbeit sucht und sich bewirbt.",
+          "hints": "(z. B. Informationsquellen, Lebenslauf und Anschreiben, Rolle von Beziehungen, Probezeit)",
+          "questions": [
+            "Welche Informationsquelle halten Sie dort für die beste? Warum?",
+            "Was müssen Menschen aus Deutschland beachten, wenn sie sich dort bewerben?",
+            "Finden Sie es gut, dass Beziehungen bei der Stellensuche eine große Rolle spielen? Begründen Sie Ihre Meinung."
+          ],
+          "modelMonologue": "Ich möchte über die Arbeitssuche in Brasilien sprechen. Ich komme aus Recife und habe dort als Grundschullehrerin gearbeitet.\n\nZuerst die Informationsquellen. Viele Stellen findet man natürlich im Internet. Sehr beliebt sind auch Gruppen in Messenger-Apps, in denen Leute Stellenangebote teilen. Für Stellen im öffentlichen Dienst, zum Beispiel an staatlichen Schulen, gibt es offizielle Wettbewerbe mit schriftlichen Prüfungen. Dafür lernen manche Leute ein ganzes Jahr.\n\nDann Lebenslauf und Anschreiben. Der Lebenslauf ist meistens kurz, ein bis zwei Seiten. Ein Foto ist nicht nötig. Ein Anschreiben schreiben viele gar nicht, stattdessen schreibt man ein paar Sätze in die E-Mail. Wichtig ist, dass man die Kurse und Zertifikate nennt, die man gemacht hat.\n\nBeziehungen spielen eine riesige Rolle. Man sagt in Brasilien: Wichtig ist nicht, was man weiß, sondern wen man kennt. Viele Stellen in privaten Firmen werden über Freunde oder Familie vergeben. Das finde ich nicht immer fair, aber so ist es eben.\n\nUnd die Probezeit? Normalerweise dauert sie bis zu neunzig Tage. In dieser Zeit können beide Seiten den Vertrag schnell beenden. Danach hat man mehr Schutz, ähnlich wie in Deutschland.\n\nAlso, kurz gesagt: In Brasilien ist die Bewerbung weniger formell als hier, aber man braucht ein gutes Netzwerk. In Deutschland zählen dagegen mehr die Unterlagen und Zeugnisse."
         },
         {
-          "title": "Berichten Sie, was man in Ihrem Beruf gegen Stress und Belastung tun kann.",
-          "hints": "(z. B. Pausen, Teamarbeit, Angebote des Arbeitgebers, eigene Strategien)"
+          "title": "Stellen Sie ein Produkt vor, das Sie besitzen und anderen empfehlen würden.",
+          "hints": "(z. B. Funktionen, warum Sie es gekauft haben, Erfahrungen im Alltag, Vor- und Nachteile)",
+          "questions": [
+            "Warum haben Sie sich für genau dieses Produkt entschieden und nicht für ein ähnliches?",
+            "Würden Sie das Produkt noch einmal kaufen? Warum (nicht)?",
+            "Ist so ein Produkt in Ihrem Herkunftsland verbreitet? Warum (nicht)?"
+          ],
+          "modelMonologue": "Ich möchte ein Produkt vorstellen, das ich vor einem Jahr gekauft habe: einen Saugroboter.\n\nZuerst zu den Funktionen. Ein Saugroboter ist ein flaches, rundes Gerät, das selbstständig durch die Wohnung fährt und den Boden saugt. Mein Modell kann auch wischen. Es macht mit einem Sensor eine Karte von der Wohnung, und in der App kann ich sagen, welche Zimmer es putzen soll und wann. Wenn der Akku leer ist, fährt es allein zurück zur Ladestation.\n\nWarum habe ich ihn gekauft? Ich arbeite Vollzeit und habe zwei Kinder und eine Katze. Am Wochenende hatte ich keine Lust mehr, stundenlang zu putzen. Eine Kollegin hatte so ein Gerät und war begeistert.\n\nMeine Erfahrungen im Alltag sind gut. Der Roboter läuft jeden Morgen, wenn wir alle aus dem Haus sind. Wenn ich nach Hause komme, ist der Boden sauber, vor allem die Katzenhaare sind weg. Ich spare bestimmt zwei Stunden pro Woche.\n\nNatürlich gibt es auch Nachteile. Vorher muss man aufräumen, sonst bleibt der Roboter an Kabeln oder Socken hängen. In Ecken putzt er nicht so gut. Und der Preis war hoch, ungefähr 450 Euro. Außerdem sammelt die App Daten über meine Wohnung, das gefällt mir nicht so gut.\n\nTrotzdem würde ich ihn empfehlen, besonders für Berufstätige mit Haustieren. Für mich war es eine der besten Anschaffungen der letzten Jahre."
         },
         {
-          "title": "Erzählen Sie, wie Sie sich beruflich in den nächsten Jahren entwickeln möchten.",
-          "hints": "(z. B. Weiterbildung, neue Aufgaben, Wechsel in einen anderen Bereich)"
+          "title": "Stellen Sie Ihre Idee für ein kleines Unternehmen vor.",
+          "hints": "(z. B. Produkte oder Leistungen, Kundengruppe, Vertrieb, Finanzierung)",
+          "questions": [
+            "Warum glauben Sie, dass Kunden gerade bei Ihnen kaufen würden?",
+            "Was würden Sie machen, wenn ein großer Konkurrent das Gleiche anbietet?",
+            "Wie wird in Ihrem Herkunftsland über Menschen gedacht, die eine eigene Firma gründen?"
+          ],
+          "modelMonologue": "Meine Idee für ein kleines Unternehmen ist ein Second-Hand-Laden für Kinderkleidung und Spielzeug, mit einem Geschäft und einem Onlineshop.\n\nZuerst zu den Produkten. Kinder wachsen sehr schnell, und viele Sachen werden nur ein paar Monate getragen. Ich würde gut erhaltene Kleidung, Schuhe, Spielzeug und Bücher von Eltern ankaufen oder in Kommission nehmen. Das heißt, die Eltern bekommen ihr Geld erst, wenn die Sachen verkauft sind. Außerdem möchte ich Kinderwagen und Fahrradsitze vermieten.\n\nMeine Kundengruppe sind junge Familien, aber auch Großeltern, die etwas schenken wollen. Viele Eltern möchten Geld sparen und gleichzeitig etwas für die Umwelt tun. Neue Kinderkleidung ist teuer, und gebrauchte Sachen sind oft noch fast neu.\n\nZum Vertrieb: Das Geschäft soll in der Nähe von Kitas und Grundschulen liegen, damit Eltern auf dem Weg vorbeikommen. Teurere Sachen wie Kinderwagen würde ich zusätzlich online anbieten. Werbung würde ich vor allem in Elterngruppen in sozialen Netzwerken machen.\n\nUnd die Finanzierung? Die Kosten am Anfang sind relativ gering, weil ich die Ware nicht neu kaufen muss. Ich rechne mit etwa 20.000 Euro für Möbel, Kasse, Miete und die Internetseite. Einen Teil habe ich gespart, und für den Rest möchte ich einen Gründerkredit bei der Förderbank beantragen.\n\nAlso, zusammengefasst: ein nachhaltiges Angebot, das Familien Geld spart. Ich glaube, das passt sehr gut in die heutige Zeit."
         }
       ],
-      "examinerQuestions": [
-        "Was gefällt Ihnen an Ihrer Arbeit am besten?",
-        "Wer bezahlt bei Ihnen Fortbildungen?",
-        "Wie sprechen Sie im Team über Probleme?",
-        "Haben Sie schon einmal überlegt, den Beruf zu wechseln? Warum (nicht)?",
-        "Was würden Sie an Ihrem Arbeitsplatz gern ändern?"
-      ],
       "usefulPhrases": [
-        "Ich arbeite seit ... als ... bei ...",
-        "Zu meinen Aufgaben gehört es, ...",
-        "Besonders wichtig ist für mich, dass ...",
-        "Vor zwei Jahren habe ich eine Fortbildung zum Thema ... gemacht.",
-        "Am meisten hat mir dabei geholfen, dass ...",
-        "In Zukunft möchte ich gern ...",
-        "Ein Problem ist allerdings, dass ..."
-      ]
+        "Ich habe ... als Thema gewählt.",
+        "Zunächst möchte ich ... beschreiben.",
+        "Ein typisches Beispiel ist ...",
+        "Ein anderer Aspekt ist ...",
+        "Bei uns in ... macht man das eher so: ...",
+        "Damit möchte ich meinen Beitrag beenden.",
+        "Das sehe ich ähnlich / etwas anders, denn ...",
+        "Können Sie mir bitte ein Beispiel geben, was Sie meinen?"
+      ],
+      "partner": {
+        "topic": "Ein gutes Arbeitsklima",
+        "script": [
+          {
+            "s": "Herr Kaminski",
+            "g": "m",
+            "t": "Ich spreche über ein gutes Arbeitsklima. Für mich fängt das schon am ersten Arbeitstag an, also mit der Frage, wie eine Firma neue Leute aufnimmt."
+          },
+          {
+            "s": "Herr Kaminski",
+            "g": "m",
+            "t": "In meiner alten Firma, einem großen Callcenter, hat man mir am ersten Tag einen Computer gegeben und gesagt: Fang an. Niemand hat mich vorgestellt. Ich habe drei Wochen lang in der Pause allein gegessen. Nach vier Monaten habe ich gekündigt."
+          },
+          {
+            "s": "Herr Kaminski",
+            "g": "m",
+            "t": "Bei meinem jetzigen Arbeitgeber, einem Jugendhilfeträger, gibt es ein Patensystem. Jede neue Person bekommt für die ersten drei Monate einen Paten oder eine Patin aus dem Team. Das ist kein Chef, sondern ein normaler Kollege."
+          },
+          {
+            "s": "Herr Kaminski",
+            "g": "m",
+            "t": "Mein Pate hat mir alles gezeigt, auch die kleinen Dinge, zum Beispiel wo der Schlüssel für den Kopierraum liegt oder wen man bei Fragen zur Abrechnung anruft. Wir haben uns jede Woche eine halbe Stunde zusammengesetzt."
+          },
+          {
+            "s": "Herr Kaminski",
+            "g": "m",
+            "t": "Das hat mir sehr geholfen, weil ich nicht ständig den Chef fragen musste. Und ich habe schnell die anderen Kollegen kennengelernt."
+          },
+          {
+            "s": "Herr Kaminski",
+            "g": "m",
+            "t": "Jetzt bin ich selbst Pate für eine neue Kollegin. Ich finde, so ein System kostet wenig, aber man fühlt sich vom ersten Tag an als Teil vom Team."
+          }
+        ],
+        "question": "Ihr Partner hat über ein gutes Arbeitsklima gesprochen. Erklären Sie bitte, wie das Patensystem bei seinem jetzigen Arbeitgeber funktioniert.",
+        "modelAnswer": "Er hat erklärt, dass jede neue Person für die ersten drei Monate einen Paten oder eine Patin aus dem Team bekommt. Das ist kein Vorgesetzter, sondern ein normaler Kollege. Der Pate zeigt auch kleine Dinge und trifft sich jede Woche eine halbe Stunde mit der neuen Person. So muss man nicht ständig den Chef fragen."
+      }
     },
     "teil2": {
       "prompts": [
-        "Du arbeitest doch schon länger hier. Wie hast du eigentlich deine erste Woche in der Kita erlebt?",
-        "Ich überlege, eine Weiterbildung zur Praxisanleiterin zu machen. Was meinst du, lohnt sich das?"
+        "Ich habe gehört, du spielst Schlagzeug in einer Band. Wie bekommst du das neben der Arbeit in der Kita hin?",
+        "Die Leitung will die Kita am Brückentag im Mai schließen, weil wir einen Betriebsausflug machen. Einige Eltern sind ziemlich sauer. Was hältst du davon?"
+      ],
+      "modelReplies": [
+        "Ja, stimmt, schon seit über zehn Jahren. Wir proben einmal pro Woche am Donnerstagabend, und das passt gut, weil ich in der Kita meistens Frühdienst habe. Für mich ist die Musik der perfekte Ausgleich. In der Kita muss ich den ganzen Tag ruhig und geduldig sein, und am Schlagzeug darf ich endlich mal laut sein. Letzten Monat hatten wir sogar einen Auftritt beim Stadtfest, das war toll. Am Freitag bin ich natürlich manchmal etwas müde. Hast du auch ein Hobby, bei dem du gut abschalten kannst?",
+        "Ich kann die Eltern schon verstehen, viele müssen an dem Tag ja arbeiten. Trotzdem finde ich den Ausflug wichtig. Im Alltag haben wir kaum Zeit, als Team einfach mal miteinander zu reden. In meiner früheren Kita gab es so einen Tag jedes Jahr, und danach war die Stimmung immer viel besser. Ich fände es aber gut, wenn wir den Eltern früh Bescheid sagen und eine Notbetreuung anbieten. Vielleicht kann eine andere Kita vom Träger helfen. Weißt du schon, wohin der Ausflug gehen soll?"
       ],
       "usefulPhrases": [
-        "Ehrlich gesagt war das am Anfang nicht so leicht.",
-        "Ich kann mich noch gut erinnern, dass ...",
-        "Das finde ich eine gute Idee, weil ...",
-        "An deiner Stelle würde ich zuerst mit der Leitung sprechen.",
-        "Hast du schon mal überlegt, ob ...?",
-        "Das kommt darauf an, was dir wichtig ist."
+        "Ja, stimmt, schon seit ...",
+        "Für mich ist ... der perfekte Ausgleich.",
+        "Ich kann ... schon verstehen. Trotzdem ...",
+        "Ich fände es aber gut, wenn ...",
+        "Vielleicht könnte man ...",
+        "Hast du auch ein Hobby?",
+        "Weißt du schon, ...?"
       ]
     },
     "teil3": {

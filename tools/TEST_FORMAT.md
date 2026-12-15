@@ -203,7 +203,12 @@ only for the *type* of task. All content stays original.
   choice, a professional role model, job search or applications in a country, a job interview
   in a country, a product or service (features, benefit, pros and cons), an own business idea.
   Use "Weiterbildung" in at most 3 tests. At least one examiner question per topic asks for a
-  reason or a comparison ("Warum gerade ...?", "Wie ist das in Ihrem Land?").
+  reason or a comparison ("Warum gerade ...?", "Wie ist das in Ihrem Land?"). The model
+  monologue follows the hints, has a short introduction, a clear order and a short end.
+- **Teil 1C:** in the exam the partner talks about another topic, and the learner then explains
+  one aspect of it (about 30 seconds, 2 points). `partner` is that talk: one speaker, about
+  90 seconds, with 3-4 concrete details (a reason, an example, a number). The question asks
+  about ONE aspect that needs a short explanation, not a single word.
 - **Teil 2:** include prompts about a company rule ("Findest du das fair?", "Was hältst du
   davon?") and about company events, not only "how was it" questions.
 - **Teil 3:** most situations are a customer complaint, a supplier or delivery failure, or
@@ -214,10 +219,6 @@ only for the *type* of task. All content stays original.
 
 ### Planned format changes (not yet supported by the app or the validator)
 
-- Sprechen Teil 1: examiner questions per topic (`topics[i].questions`) instead of one list.
-- Sprechen Teil 1C: a partner monologue (`teil1.partner`) with a 1C question and a model answer.
-- Sprechen: model monologues for Teil 1 and model replies for Teil 2.
-- Sprechen Teil 3: 3-5 points instead of exactly 4.
 - Hören: an own voice per speaker name, so that dialogues can have 3-5 speakers.
 
 ---
@@ -369,12 +370,24 @@ Below is the complete structure. `...` marks repeated items. Counts are fixed.
 
   "sprechen": {
     "teil1": {
-      "topics": [ { "title": "Beschreiben Sie ...", "hints": "(z. B. ..., ..., ...)" }, ... 4 items ],
-      "examinerQuestions": [ "Follow-up question 1", ... 4-6 items ],
-      "usefulPhrases": [ "...", ... 5-8 items ]
+      "topics": [
+        {
+          "title": "Beschreiben Sie ...", "hints": "(z. B. ..., ..., ...)",
+          "questions": [ "examiner question 1 (1B)", "question 2", "question 3" ],   // exactly 3, about THIS topic
+          "modelMonologue": "A model talk for 1A, first person, about 2 minutes (200-260 words)."
+        }, ... 4 items
+      ],
+      "usefulPhrases": [ "...", ... 5-8 items ],
+      "partner": {                                   // Teil 1C
+        "topic": "Short title of the topic the partner talks about",
+        "script": [ { "s": "Frau Okon", "g": "f", "t": "..." }, ... ],   // one speaker, 150-220 words
+        "question": "Ihre Partnerin hat über ... gesprochen. Erklären Sie bitte noch einmal, ...",
+        "modelAnswer": "A model answer of about 30 seconds (40-70 words)."
+      }
     },
     "teil2": {
       "prompts": [ "Informal question from a colleague (Du-form) ...", "second question ..." ],
+      "modelReplies": [ "Model reply to prompt 1 (60-100 words, Du-form, ends with a counter-question)", "..." ],
       "usefulPhrases": [ "...", ... 5-8 items ]
     },
     "teil3": {

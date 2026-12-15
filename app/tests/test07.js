@@ -1433,79 +1433,133 @@ window.DTB_TESTS.push({
     "themes": [
       {
         "key": "A",
-        "title": "Vier-Tage-Woche in der Produktion",
-        "text": "Die Geschäftsleitung plant, in der Produktion eine Vier-Tage-Woche mit Schichten von zehn Stunden einzuführen. Dafür hätten die meisten Beschäftigten freitags frei."
+        "title": "Jobrotation in der Montage",
+        "text": "In der Montage soll jede und jeder alle zwei Wochen an einen anderen Arbeitsplatz wechseln. Dafür müssen alle in den nächsten Monaten an jeder Station eingearbeitet werden."
       },
       {
         "key": "B",
-        "title": "Smartphone-Verbot in den Werkhallen",
-        "text": "Aus Sicherheitsgründen sollen private Smartphones in den Produktionshallen künftig verboten sein. Die Geräte müssen in Schließfächern am Halleneingang bleiben."
+        "title": "Kameras in den Hallen",
+        "text": "Nach mehreren Diebstählen von Werkzeug und Kupferkabeln sollen in allen Hallen und im Lager Videokameras installiert werden. Die Aufnahmen werden 72 Stunden gespeichert."
       }
     ],
     "checklist": [
       "Einleitung mit Bezug zum Thema",
+      "Vorteile nennen",
+      "Nachteile nennen",
       "eigene Meinung mit Begründung",
-      "Vorteile und Nachteile nennen",
       "mindestens ein Beispiel aus dem Arbeitsalltag",
-      "Vorschlag oder Wunsch an die Geschäftsleitung",
-      "Schluss"
+      "Schluss (z. B. Vorschlag oder Frage an die Kolleginnen und Kollegen) und Gruß",
+      "eine Anredeform im ganzen Text (du/ihr oder Sie)"
     ],
     "modelAnswers": {
-      "A": "Liebe Kolleginnen und Kollegen,\n\nich habe gelesen, dass die Geschäftsleitung in der Produktion eine Vier-Tage-Woche einführen möchte. Dazu möchte ich meine Meinung sagen.\n\nZuerst sehe ich viele Vorteile. Ein freier Freitag bedeutet ein langes Wochenende. Man hat mehr Zeit für die Familie, für Arztbesuche oder für Sport. Außerdem spart man einen Tag lang Fahrtkosten. Ich fahre zum Beispiel jeden Tag 40 Kilometer zum Werk, das wären im Monat mehr als 600 Kilometer weniger.\n\nAndererseits habe ich auch Bedenken. Zehn Stunden an der Maschine sind sehr anstrengend, besonders in der Nachtschicht. Wer müde ist, macht mehr Fehler, und in der Produktion kann das gefährlich werden. Für Eltern ist eine Schicht bis 18 Uhr außerdem schwierig, weil die Kita meistens früher schließt.\n\nDeshalb finde ich die Idee grundsätzlich gut, aber nicht für alle Bereiche. Mein Vorschlag ist, das Modell zuerst ein halbes Jahr in einer Abteilung zu testen. Danach sollten alle Beteiligten befragt werden. Außerdem sollte es weiterhin die Möglichkeit geben, fünf Tage mit kürzeren Schichten zu arbeiten.\n\nWie seht ihr das? Ich bin gespannt auf eure Meinungen.\n\nViele Grüße\nAndrzej aus der Montage",
-      "B": "Hallo zusammen,\n\nim Moment wird viel über das geplante Smartphone-Verbot in den Werkhallen gesprochen. Ich möchte hier auch meine Meinung dazu schreiben.\n\nIch kann gut verstehen, warum die Geschäftsleitung das Verbot plant. Wer an einer Maschine auf sein Handy schaut, ist nicht konzentriert. Letzten Monat ist bei uns in der Halle fast ein Unfall passiert, weil ein Kollege beim Gehen eine Nachricht gelesen hat und den Gabelstapler nicht gesehen hat. Sicherheit muss in der Produktion immer an erster Stelle stehen.\n\nTrotzdem finde ich ein komplettes Verbot zu streng. Viele Kolleginnen und Kollegen haben kleine Kinder oder pflegen Angehörige. Sie müssen im Notfall erreichbar sein. Außerdem nutzen manche das Smartphone für die Arbeit, zum Beispiel für Fotos von Schäden für die Instandhaltung.\n\nMein Vorschlag wäre deshalb ein Kompromiss: Die Handys dürfen an den Maschinen und auf den Fahrwegen nicht benutzt werden, in den Pausenräumen aber schon. Für Notfälle könnte jede Schicht eine feste Telefonnummer bekommen, über die man die Beschäftigten erreicht.\n\nSo hätten wir mehr Sicherheit, und trotzdem müsste sich niemand Sorgen um seine Familie machen.\n\nViele Grüße\nLeonie aus der Qualitätssicherung"
+      "A": "Hallo zusammen,\n\nab dem Frühjahr sollen wir in der Montage regelmäßig die Arbeitsplätze wechseln. Ich arbeite seit drei Jahren an derselben Station und habe dazu eine klare Meinung.\n\nZuerst die Vorteile: Wer immer dieselben Handgriffe macht, bekommt mit der Zeit Probleme mit den Schultern oder Handgelenken. Mit Rotation wird der Körper abwechselnd belastet. Außerdem wird die Arbeit weniger eintönig. Und wenn jemand krank ist, können andere seine Station sofort übernehmen. Letzten Winter stand bei uns eine Linie einen halben Tag still, weil nur ein Kollege die Prüfstation bedienen konnte.\n\nNatürlich gibt es auch Nachteile. Die Einarbeitung kostet Zeit, und in den ersten Wochen passieren bestimmt mehr Fehler. Manche Kollegen sind auch stolz auf ihren Platz und kennen ihre Maschine genau. Für sie ist ein Wechsel eher Stress.\n\nIch bin trotzdem für die Rotation, weil Gesundheit und Flexibilität langfristig wichtiger sind. Vielleicht könnte man mit einem Wechsel pro Monat beginnen.\n\nWas meint ihr dazu?\n\nViele Grüße\nAndrzej, Montage Linie 2",
+      "B": "Hallo zusammen,\n\nin letzter Zeit ist bei uns viel Werkzeug und Kabel verschwunden. Deshalb sollen jetzt Kameras in den Hallen hängen. Ich möchte dazu meine Meinung sagen.\n\nEs ist klar, dass etwas passieren muss. Die Diebstähle kosten die Firma viel Geld, und am Ende fehlt uns das Werkzeug bei der Arbeit. Letzte Woche musste ich eine Reparatur verschieben, weil der Drehmomentschlüssel weg war. Kameras können Diebe abschrecken. Und wenn doch etwas passiert, steht nicht mehr das ganze Team unter Verdacht.\n\nTrotzdem habe ich ein schlechtes Gefühl. Wer den ganzen Tag gefilmt wird, fühlt sich kontrolliert. Die Kameras zeigen ja nicht nur Diebe, sondern auch, wie lange jemand Pause macht oder mit wem er redet. Ich habe Angst, dass die Aufnahmen irgendwann für andere Zwecke benutzt werden.\n\nMeine Meinung: Kameras nur an den Eingängen und im Werkzeuglager, nicht an den Arbeitsplätzen. Außerdem muss der Betriebsrat genau regeln, wer die Aufnahmen ansehen darf.\n\nWie seht ihr das?\n\nGruß\nKatrin aus der Instandhaltung"
     }
   },
   "sprechen": {
     "teil1": {
       "topics": [
         {
-          "title": "Beschreiben Sie Ihren Arbeitsplatz oder Ihren Arbeitsalltag.",
-          "hints": "(z. B. Aufgaben, Arbeitszeiten, Schichten, Maschinen oder Programme, Kolleginnen und Kollegen)"
+          "title": "Stellen Sie ein Unternehmen vor, in dem Sie gearbeitet haben oder das Sie gut kennen.",
+          "hints": "(z. B. Produkte, Arbeitsabläufe, Mitarbeitende, Zukunftspläne des Unternehmens)",
+          "questions": [
+            "Was gefällt Ihnen an diesem Unternehmen besonders gut, was weniger? Warum?",
+            "Wie wird sich das Unternehmen Ihrer Meinung nach in den nächsten Jahren verändern?",
+            "Sind Industriebetriebe in Ihrem Herkunftsland ähnlich organisiert? Was ist anders?"
+          ],
+          "modelMonologue": "Ich möchte über das Unternehmen sprechen, in dem ich seit vier Jahren arbeite. Es heißt Steinhauer Antriebstechnik und liegt in einem Industriegebiet bei Heilbronn.\n\nZuerst zu den Produkten. Wir stellen Getriebe her, also Teile, die die Kraft von einem Motor übertragen. Unsere Getriebe sind zum Beispiel in Förderbändern, in Aufzügen oder in Landmaschinen. Das sind keine Produkte, die man im Alltag sieht, aber fast jeder benutzt sie indirekt.\n\nDann die Arbeitsabläufe. Wir arbeiten in drei Schichten. Zuerst werden die Metallteile auf großen CNC-Maschinen gefräst. Danach werden sie gehärtet, montiert und am Ende auf einem Prüfstand getestet. Ich bin in der Montage und baue die Getriebe zusammen. Jedes Getriebe bekommt eine Nummer, damit man später sieht, wer es montiert hat.\n\nZu den Mitarbeitenden: Wir sind ungefähr 700 Leute, davon etwa 60 Auszubildende. Die Firma bildet sehr viel selbst aus, weil es schwer ist, Fachkräfte zu finden. Viele Kollegen sind schon zwanzig oder dreißig Jahre dabei.\n\nUnd die Zukunftspläne? Die Firma will mehr Getriebe für Windkraftanlagen bauen. Dafür wird gerade eine neue Halle gebaut. Gleichzeitig kommen mehr Roboter in die Produktion, und manche Kollegen haben Angst um ihren Arbeitsplatz.\n\nAlso, insgesamt ist das ein solides Unternehmen mit Tradition. Ich bin gespannt, wie es sich in den nächsten Jahren entwickelt."
         },
         {
-          "title": "Berichten Sie von einer Weiterbildung, die Sie gemacht haben oder gern machen möchten.",
-          "hints": "(z. B. Thema, Dauer, Kosten, Nutzen für den Beruf)"
+          "title": "Beschreiben Sie, was ein gutes Betriebsklima für Sie bedeutet.",
+          "hints": "(z. B. Vertrauen, Kommunikation, Feste und gemeinsame Aktivitäten, was man selbst beitragen kann)",
+          "questions": [
+            "Warum ist ein gutes Betriebsklima auch für die Firma wichtig, nicht nur für die Mitarbeitenden?",
+            "Finden Sie Betriebsfeste und Teamausflüge sinnvoll? Warum (nicht)?",
+            "Spricht man sich in Ihrem Herkunftsland bei der Arbeit eher mit Vornamen oder mit Nachnamen an? Wie finden Sie das?"
+          ],
+          "modelMonologue": "Für mich bedeutet ein gutes Betriebsklima, dass ich morgens ohne Bauchschmerzen zur Arbeit fahre. Das klingt einfach, ist es aber nicht immer.\n\nDas Wichtigste ist Vertrauen. Ich muss wissen, dass ich einen Fehler zugeben kann, ohne dass sofort alle über mich reden. In meiner jetzigen Firma ist das so. Als mir letztes Jahr eine Bestellung durcheinandergeraten ist, hat meine Chefin gesagt: Okay, wie lösen wir das jetzt? Das fand ich sehr gut.\n\nZweitens die Kommunikation. Informationen sollten alle bekommen, nicht nur ein paar Leute. Bei uns gibt es dafür einen Bildschirm im Pausenraum. Da steht, welche Aufträge kommen, wer Geburtstag hat und welche Maschine gewartet wird.\n\nDrittens Feste und gemeinsame Aktivitäten. Ich bin kein großer Fan von Teamausflügen, ehrlich gesagt. Aber unser Sommerfest finde ich schön, weil die Familien mitkommen können. Da lernt man die Kollegen anders kennen, und danach spricht man auch bei der Arbeit leichter miteinander.\n\nUnd was kann man selbst beitragen? Eine ganze Menge, finde ich. Neue Kollegen begrüßen und ihnen in den ersten Tagen helfen. Nicht schlecht über Abwesende reden. Und auch mal Danke sagen, wenn jemand eine Schicht übernommen hat.\n\nAlso, kurz gesagt: Ein gutes Betriebsklima entsteht nicht nur durch die Firma. Jeder Einzelne ist dafür verantwortlich, auch ich."
         },
         {
-          "title": "Beschreiben Sie, wie Arbeitssicherheit in Ihrem Beruf geregelt ist.",
-          "hints": "(z. B. Schutzausrüstung, Unterweisungen, Regeln, Erste Hilfe)"
+          "title": "Erzählen Sie, wie ein Vorstellungsgespräch in einem Land Ihrer Wahl typischerweise abläuft.",
+          "hints": "(z. B. Einladung und Termin, Ort und Teilnehmende, typische Fragen, Gehaltsverhandlung)",
+          "questions": [
+            "Was ist für Bewerber in diesem Land besonders wichtig? Warum?",
+            "Wie wird in diesem Land über das Gehalt gesprochen, im Vergleich zu Deutschland?",
+            "Was würden Sie heute in einem Vorstellungsgespräch anders machen als früher?"
+          ],
+          "modelMonologue": "Ich möchte erzählen, wie ein Vorstellungsgespräch in der Ukraine typischerweise abläuft. Ich habe dort als Elektronikerin gearbeitet und mehrere Gespräche geführt, auch als Bewerberin.\n\nZuerst zur Einladung. Sehr oft ruft die Firma einfach an, statt eine E-Mail zu schreiben. Manchmal ist der Termin schon am nächsten Tag. Man muss also flexibel sein. Eine schriftliche Einladung mit allen Details, wie man sie in Deutschland bekommt, ist eher selten.\n\nDann der Ort und die Teilnehmenden. In größeren Betrieben spricht man zuerst mit der Personalabteilung. Danach gibt es oft ein zweites Gespräch direkt in der Werkhalle, mit dem Meister. Der zeigt einem die Maschinen und stellt fachliche Fragen.\n\nWelche Fragen sind typisch? Man fragt nach den letzten Stellen und warum man gewechselt hat. In technischen Berufen muss man oft eine kleine praktische Aufgabe lösen, zum Beispiel einen Schaltplan lesen. Persönliche Fragen gibt es auch, etwa ob man Kinder hat.\n\nUnd die Gehaltsverhandlung? Die ist ziemlich direkt. Oft sagt die Firma gleich eine Zahl, und man kann ein bisschen verhandeln. In Deutschland wird man dagegen manchmal gefragt, was man sich vorstellt, und das finde ich schwieriger.\n\nZusammengefasst: In der Ukraine ist vieles spontaner und praktischer. In Deutschland ist das Verfahren länger, aber auch besser planbar."
         },
         {
-          "title": "Erzählen Sie, wie sich Ihre Arbeit durch Technik oder Digitalisierung verändert hat.",
-          "hints": "(z. B. neue Maschinen, Software, Vorteile, Probleme)"
+          "title": "Stellen Sie eine Geschäftsidee vor, die Sie für erfolgversprechend halten.",
+          "hints": "(z. B. Grundidee, Bedarf auf dem Markt, Preise, erste Schritte)",
+          "questions": [
+            "Warum gibt es so ein Angebot Ihrer Meinung nach noch nicht oft?",
+            "Würden Sie diese Firma allein oder mit Partnern gründen? Warum?",
+            "Welche Unterstützung bekommen Gründer in Ihrem Herkunftsland? Ist das in Deutschland besser?"
+          ],
+          "modelMonologue": "Meine Geschäftsidee ist ein Pflanzenservice für Büros und Firmen. Das klingt vielleicht ein bisschen ungewöhnlich, aber ich glaube, dafür gibt es einen echten Markt.\n\nZuerst die Grundidee. Viele Firmen stellen Pflanzen in ihre Büros, weil sie gut für die Luft und für die Stimmung sind. Aber niemand fühlt sich verantwortlich. Nach ein paar Monaten sind die Pflanzen trocken oder krank. Mein Service würde die Pflanzen liefern, aufstellen und dann regelmäßig pflegen, also gießen, düngen und kranke Pflanzen austauschen.\n\nGibt es dafür Bedarf? Ich denke schon. In meiner Stadt gibt es viele neue Bürogebäude, und viele Firmen wollen ihre Räume schöner machen, damit die Leute lieber ins Büro kommen und nicht nur zu Hause arbeiten. Ich habe fünf Firmen gefragt, und drei fanden die Idee interessant.\n\nZu den Preisen: Ich würde ein Monatsabo anbieten. Für ein kleines Büro mit zehn Pflanzen wären das ungefähr 80 Euro im Monat, alles inklusive. Für größere Firmen gäbe es individuelle Angebote.\n\nUnd die ersten Schritte? Zuerst möchte ich einen Kurs bei einer Gärtnerei machen, weil ich noch nicht alles über Pflanzen weiß. Danach brauche ich einen kleinen Transporter und eine einfache Internetseite. Am Anfang würde ich nebenbei arbeiten, an zwei Tagen pro Woche.\n\nAlso, mein Fazit: wenig Startkapital, regelmäßige Einnahmen durch das Abo und ein Angebot, das Firmen wirklich Arbeit abnimmt."
         }
       ],
-      "examinerQuestions": [
-        "Was gefällt Ihnen an Ihrer Arbeit am besten?",
-        "Arbeiten Sie lieber allein oder im Team? Warum?",
-        "Wer bezahlt bei Ihnen die Weiterbildungen?",
-        "Was machen Sie, wenn an Ihrem Arbeitsplatz ein Unfall passiert?",
-        "Welche Vorteile und Nachteile hat die Digitalisierung für Sie?",
-        "Wie wird man in Ihrer Firma auf neue Technik vorbereitet?"
-      ],
       "usefulPhrases": [
-        "Ich arbeite seit ... als ... bei ...",
-        "Zu meinen Aufgaben gehört es, ...",
-        "Ein typischer Arbeitstag beginnt bei mir um ...",
-        "Besonders wichtig ist bei uns ...",
-        "Früher haben wir ..., heute ...",
-        "Ein Vorteil ist ..., ein Nachteil ist allerdings ...",
-        "Aus meiner Erfahrung kann ich sagen, dass ..."
-      ]
+        "Ich fange mit ... an.",
+        "Dann komme ich zu ...",
+        "Ich nenne Ihnen ein Beispiel aus meiner Firma: ...",
+        "Was ich damit meine, ist Folgendes: ...",
+        "Im Unterschied zu ... ist hier ...",
+        "Damit komme ich zum Schluss.",
+        "Darf ich kurz nachfragen: Meinen Sie ... oder ...?",
+        "Ich denke, das hat vor allem zwei Gründe: ..."
+      ],
+      "partner": {
+        "topic": "Ein berufliches Vorbild",
+        "script": [
+          {
+            "s": "Herr Ferreira",
+            "g": "m",
+            "t": "Mein berufliches Vorbild ist mein erster Schichtleiter. Ich habe bei ihm vor zwölf Jahren in einer Papierfabrik in Brasilien angefangen."
+          },
+          {
+            "s": "Herr Ferreira",
+            "g": "m",
+            "t": "Er war kein Ingenieur, er hatte nur eine einfache Ausbildung. Aber er kannte jede Maschine in der Halle. Wenn eine Maschine ein komisches Geräusch gemacht hat, wusste er sofort, welches Teil kaputt ist."
+          },
+          {
+            "s": "Herr Ferreira",
+            "g": "m",
+            "t": "Was ich besonders bewundert habe: Er hat nie allein repariert. Er hat immer einen von uns Jüngeren geholt und gesagt: Schau zu, nächstes Mal machst du das. So hat er sein Wissen weitergegeben."
+          },
+          {
+            "s": "Herr Ferreira",
+            "g": "m",
+            "t": "Ich erinnere mich an eine Nacht, da ist die große Rollenmaschine stehen geblieben. Normalerweise hätte man auf den Techniker gewartet, das kostet vier, fünf Stunden. Er hat das Problem mit mir zusammen in vierzig Minuten gelöst."
+          },
+          {
+            "s": "Herr Ferreira",
+            "g": "m",
+            "t": "Heute bin ich selbst Schichtleiter, hier in Deutschland, mit vierzehn Leuten im Team. Und ich mache es genau wie er: Ich erkläre beim Reparieren, was ich tue. Am Anfang dauert das länger, aber nach einem halben Jahr können die neuen Kollegen viele Probleme selbst lösen."
+          }
+        ],
+        "question": "Ihr Partner hat über sein berufliches Vorbild gesprochen. Erklären Sie bitte, was er von diesem Schichtleiter übernommen hat.",
+        "modelAnswer": "Er hat erzählt, dass sein früherer Schichtleiter nie allein repariert hat. Er hat immer einen jüngeren Kollegen geholt und ihm alles gezeigt. Heute ist der Partner selbst Schichtleiter und macht es genauso. Er erklärt beim Reparieren, was er tut. Das dauert zuerst länger, aber danach können die neuen Kollegen viele Probleme allein lösen."
+      }
     },
     "teil2": {
       "prompts": [
-        "Du warst doch letzte Woche auf der Fachmesse in Hannover, oder? Erzähl mal, wie war's?",
-        "Hast du eigentlich schon Pläne für die Betriebsruhe im August?"
+        "Die Geschäftsleitung hat heute eine Mail geschickt: Der Jahresbonus fällt dieses Jahr aus, weil wir weniger Aufträge hatten. Findest du das fair?",
+        "Im September gibt es einen Familientag im Werk, an dem die Familien die Produktion besichtigen dürfen. Bringst du jemanden mit?"
+      ],
+      "modelReplies": [
+        "Ja, ich habe die Mail in der Pause auch gelesen, und ich war ziemlich enttäuscht. Ich verstehe zwar, dass die Firma sparen muss, wenn weniger Aufträge kommen. Aber wir haben trotzdem viel gearbeitet, besonders im Sommer, als zwei Maschinen ausgefallen sind. Ich hatte mit dem Bonus schon fest gerechnet und wollte davon eigentlich eine neue Waschmaschine kaufen. Ich finde, man hätte es uns wenigstens früher sagen müssen. Oder man zahlt einen kleineren Bonus statt gar nichts. Was meint denn der Betriebsrat dazu?",
+        "Ja, ich bringe meine beiden Söhne mit, die sind schon ganz begeistert. Sie fragen mich immer, was ich eigentlich den ganzen Tag mache, und jetzt können sie es endlich sehen. Ich finde so einen Tag sehr gut, weil die Familie dann besser versteht, warum man nach der Nachtschicht so müde ist. Bei meinem früheren Arbeitgeber gab es das auch einmal, mit Hüpfburg und Grill. Die Kinder reden heute noch davon. Hoffentlich gibt es auch eine Führung durch die Lackiererei. Kommt deine Familie auch?"
       ],
       "usefulPhrases": [
-        "Ja, genau, das war wirklich interessant.",
-        "Am besten hat mir ... gefallen.",
-        "Ehrlich gesagt war es ziemlich anstrengend.",
-        "Ich habe noch nichts Genaues geplant, aber ...",
-        "Und du? Was machst du in der Zeit?",
-        "Das klingt gut! Da wäre ich auch gern dabei.",
-        "Erzähl doch mal, wie war das bei dir?"
+        "Ich war ziemlich enttäuscht.",
+        "Ich verstehe zwar, dass ..., aber ...",
+        "Man hätte uns wenigstens ... müssen.",
+        "Die sind schon ganz begeistert.",
+        "Ich finde so einen Tag sehr gut, weil ...",
+        "Was meint denn ... dazu?",
+        "Kommt deine Familie auch?"
       ]
     },
     "teil3": {

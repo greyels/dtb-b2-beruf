@@ -1393,79 +1393,139 @@ window.DTB_TESTS.push({
     "themes": [
       {
         "key": "A",
-        "title": "Dienste tauschen per App",
-        "text": "Die Klinikleitung plant, dass Pflegekräfte ihre Dienste künftig selbst über eine App untereinander tauschen. Die Stationsleitung muss den Tausch nur noch bestätigen."
+        "title": "Du für alle im Haus",
+        "text": "Die Klinikleitung möchte, dass sich alle Beschäftigten duzen, von der Auszubildenden bis zur Chefärztin. Gegenüber Patientinnen, Patienten und Angehörigen bleibt es aber beim Sie."
       },
       {
         "key": "B",
-        "title": "Vier-Tage-Woche mit langen Diensten",
-        "text": "Der Pflegedienst überlegt, eine Vier-Tage-Woche einzuführen. Die Mitarbeitenden würden dann an vier Tagen je zehn Stunden arbeiten und hätten jede Woche drei Tage frei."
+        "title": "Parkplatz nur noch gegen Gebühr",
+        "text": "Der Parkplatz für Beschäftigte soll ab dem nächsten Jahr 30 Euro im Monat kosten. Dafür zahlt die Klinik allen, die mit Bus oder Bahn kommen, die Hälfte des Jobtickets."
       }
     ],
     "checklist": [
       "Einleitung mit Bezug zum Thema",
+      "Vorteile nennen",
+      "Nachteile nennen",
       "eigene Meinung mit Begründung",
-      "Vorteile und Nachteile",
-      "Beispiele aus dem Arbeitsalltag",
-      "Vorschlag oder Wunsch an die Leitung",
-      "Schluss"
+      "mindestens ein Beispiel aus dem Arbeitsalltag",
+      "Schluss (z. B. Vorschlag oder Frage an die Kolleginnen und Kollegen) und Gruß",
+      "eine Anredeform im ganzen Text (du/ihr oder Sie)"
     ],
     "modelAnswers": {
-      "A": "Liebe Kolleginnen und Kollegen,\n\ndie Idee, Dienste künftig über eine App zu tauschen, finde ich grundsätzlich sehr gut. Ich möchte kurz erklären, warum.\n\nBisher läuft ein Diensttausch bei uns meistens so: Man fragt im Pausenraum herum, schreibt Nachrichten an einzelne Kolleginnen und muss dann noch die Stationsleitung finden, die den Tausch im Plan ändert. Das kostet viel Zeit, und manchmal geht dabei auch etwas verloren. Mit einer App könnten alle sofort sehen, wer an welchem Tag Dienst hat und wer einen Tausch sucht. Das wäre schneller und auch fairer, weil alle dieselben Informationen haben.\n\nAllerdings sehe ich auch Risiken. Nicht alle Kolleginnen und Kollegen arbeiten gern mit dem Smartphone. Außerdem darf die App nicht dazu führen, dass wir auch in der Freizeit ständig Anfragen bekommen. Deshalb wünsche ich mir, dass man die Benachrichtigungen ausschalten kann. Wichtig ist auch, dass die Stationsleitung weiter darauf achtet, dass in jeder Schicht genug Fachkräfte arbeiten und niemand zu viele Dienste hintereinander macht.\n\nMein Vorschlag: Wir testen die App zuerst drei Monate auf einer Station und sammeln Erfahrungen. Für alle, die Hilfe brauchen, sollte es eine kurze Schulung geben.\n\nViele Grüße\nIhre Kollegin aus der Inneren Medizin",
-      "B": "Liebe Kolleginnen und Kollegen,\n\ndie Pläne für eine Vier-Tage-Woche werden bei uns im Team schon viel diskutiert. Ich möchte hier meine Meinung dazu sagen.\n\nAuf den ersten Blick klingt das Angebot sehr attraktiv. Drei freie Tage pro Woche bedeuten mehr Zeit für die Familie, für Hobbys und für Erholung. Gerade in der ambulanten Pflege, wo wir körperlich schwer arbeiten, wäre das ein großer Vorteil. Außerdem müssten wir seltener zur Zentrale fahren und würden so Zeit und Benzin sparen.\n\nTrotzdem habe ich Zweifel. Zehn Stunden am Tag sind in unserem Beruf sehr lang. Am Ende einer solchen Tour ist man müde und macht leichter Fehler, zum Beispiel bei den Medikamenten. Und was ist mit Kolleginnen und Kollegen, die kleine Kinder haben? Sie können ihre Kinder oft nicht bis zum Abend in der Kita lassen. Auch für unsere Klientinnen und Klienten ist es wichtig, dass sie nicht jeden Tag ein neues Gesicht sehen.\n\nDeshalb schlage ich vor, die Vier-Tage-Woche freiwillig anzubieten. Wer sie möchte, kann sie ausprobieren, alle anderen bleiben beim bisherigen Modell. Nach einem halben Jahr sollten wir gemeinsam besprechen, wie es gelaufen ist.\n\nViele Grüße\nIhr Kollege aus dem Team Nord"
+      "A": "Liebe Kolleginnen und Kollegen,\n\ndie Klinikleitung schlägt vor, dass wir uns im ganzen Haus duzen. Ich arbeite seit sechs Jahren in der Inneren Medizin und möchte dazu meine Meinung sagen.\n\nEin Vorteil ist sicher, dass die Hierarchien flacher wirken. Gerade neue Pflegekräfte trauen sich dann vielleicht eher, eine Ärztin anzusprechen, wenn ihnen bei einem Patienten etwas auffällt. Auf unserer Station duzen wir uns im Pflegeteam schon lange, und die Zusammenarbeit ist dadurch sehr entspannt.\n\nAndererseits kann man ein Du nicht anordnen. Manche Kolleginnen und Kollegen möchten bewusst Abstand halten, zum Beispiel weil in ihrem Heimatland das Du am Arbeitsplatz unhöflich wirkt. Außerdem fällt es manchen schwerer, deutlich Kritik zu äußern, wenn man sich duzt.\n\nIch bin deshalb für ein Angebot, aber gegen eine Pflicht. Wer das Du möchte, kann es anbieten. Wer lieber beim Sie bleibt, sollte das ohne Nachteile tun dürfen. So fühlt sich niemand unter Druck gesetzt.\n\nWie sehen Sie das? Ich freue mich auf Ihre Antworten.\n\nMit freundlichen Grüßen\nMarina Kovač, Station 3A",
+      "B": "Liebe Kolleginnen und Kollegen,\n\nich habe gelesen, dass unser Parkplatz bald Geld kosten soll. Dazu möchte ich gern etwas schreiben.\n\nZunächst verstehe ich die Idee der Klinikleitung. Der Parkplatz ist jeden Morgen voll, und wer um halb sieben kommt, sucht oft lange einen Platz. Wenn mehr Beschäftigte mit Bus oder Bahn fahren, wird es dort ruhiger. Der Zuschuss zum Jobticket ist außerdem ein echtes Angebot und gut für die Umwelt.\n\nAllerdings passt das Angebot nicht zu unseren Arbeitszeiten. Der Spätdienst endet um 21.30 Uhr, und danach fährt in meinen Ort nur noch ein Bus pro Stunde. Am Wochenende beginnt der Frühdienst, bevor der erste Bus fährt. Für viele von uns ist das Auto also keine freie Wahl. Dreißig Euro im Monat sind bei einem Pflegegehalt außerdem viel Geld.\n\nIch schlage deshalb vor, dass Beschäftigte im Schichtdienst weiter kostenlos parken dürfen. Für die Verwaltung finde ich die Gebühr in Ordnung.\n\nIch hoffe, die Klinikleitung denkt noch einmal darüber nach. Wie ist Ihre Meinung?\n\nFreundliche Grüße\nFlorian Mertens, Intensivstation"
     }
   },
   "sprechen": {
     "teil1": {
       "topics": [
         {
-          "title": "Beschreiben Sie Ihren beruflichen Werdegang.",
-          "hints": "(z. B. Ausbildung, bisherige Stellen, wichtige Erfahrungen)"
+          "title": "Erzählen Sie von einer Person, die für Sie beruflich ein Vorbild ist.",
+          "hints": "(z. B. wer die Person ist, ihre Eigenschaften, was Sie von ihr gelernt haben, Einfluss auf Ihren Weg)",
+          "questions": [
+            "Warum ist gerade diese Person ein Vorbild für Sie und nicht jemand anderes?",
+            "Gibt es auch etwas, das Sie anders machen würden als diese Person?",
+            "Haben junge Leute heute noch berufliche Vorbilder? Wie ist das in Ihrem Herkunftsland?"
+          ],
+          "modelMonologue": "Ich möchte über meine Tante sprechen. Sie ist Hebamme auf den Philippinen, und sie ist der Grund, warum ich heute in der Pflege arbeite.\n\nZuerst: Wer ist sie? Meine Tante hat fast dreißig Jahre in einem Krankenhaus in der Provinz gearbeitet. Dort gab es oft zu wenig Personal und zu wenig Material. Trotzdem hat sie nie aufgegeben. Als Kind habe ich sie manchmal am Wochenende begleitet und gesehen, wie sie mit den Frauen spricht.\n\nWelche Eigenschaften hat sie? Vor allem Ruhe. Auch in einer Notsituation ist sie nie laut geworden. Außerdem ist sie sehr ehrlich. Wenn etwas nicht gut aussah, hat sie das den Familien offen gesagt, aber immer freundlich.\n\nWas habe ich von ihr gelernt? Am wichtigsten: Man muss den Menschen zuhören, nicht nur die Werte messen. Ein Patient, der Angst hat, braucht manchmal zuerst zwei Minuten Gespräch und erst dann das Medikament. Das versuche ich jeden Tag auf meiner Station.\n\nUnd ihr Einfluss auf meinen Weg? Ohne sie hätte ich wahrscheinlich Betriebswirtschaft studiert, so wie mein Vater es wollte. Sie hat mir aber gesagt: Du kannst gut mit Menschen umgehen, mach etwas daraus. Später hat sie mich auch ermutigt, nach Deutschland zu gehen.\n\nAlso, kurz gesagt: Meine Tante hat mir gezeigt, dass Pflege viel mehr ist als eine Arbeit. Dafür bin ich ihr sehr dankbar."
         },
         {
-          "title": "Beschreiben Sie einen typischen Arbeitstag.",
-          "hints": "(z. B. Arbeitszeiten, Aufgaben, Kontakt mit Patienten oder Kunden)"
+          "title": "Beschreiben Sie, wie ein Vorstellungsgespräch in einem Land Ihrer Wahl abläuft.",
+          "hints": "(z. B. Vorbereitung, passende Kleidung, typische Fragen, Ablauf und Dauer)",
+          "questions": [
+            "Welche Frage finden Sie in einem Vorstellungsgespräch am schwierigsten? Warum?",
+            "Was ist in Deutschland anders als in diesem Land?",
+            "Was würden Sie einem Bewerber raten, der sehr nervös ist?"
+          ],
+          "modelMonologue": "Ich erzähle etwas über Vorstellungsgespräche in der Türkei, weil ich dort mehrere erlebt habe, zuletzt bei einer großen Privatklinik in Izmir.\n\nZuerst die Vorbereitung. Man informiert sich natürlich über die Firma, vor allem auf der Internetseite. Sehr wichtig ist aber auch, Leute zu fragen, die dort arbeiten. In der Türkei haben persönliche Kontakte einen großen Einfluss, und oft weiß man schon vorher, wer im Gespräch sitzt.\n\nDann die Kleidung. Man zieht sich eher formell an, auch für eine Stelle in der Pflege. Ein Anzug oder ein Blazer ist normal, Jeans eher nicht. Ich finde, in Deutschland ist das ein bisschen lockerer.\n\nWas fragt man typischerweise? Natürlich nach der Ausbildung und nach der Berufserfahrung. Manchmal kommen aber auch persönliche Fragen, zum Beispiel nach der Familie oder ob man heiraten möchte. In Deutschland sind solche Fragen eigentlich nicht erlaubt, in der Türkei passiert das noch ab und zu.\n\nZum Ablauf: Am Anfang gibt es meistens Tee und ein bisschen Small Talk. Danach stellt man sich vor, und dann kommen die Fragen. Ein Gespräch dauert ungefähr eine halbe Stunde. Über das Gehalt spricht man oft erst im zweiten Gespräch.\n\nMein Fazit also: gut vorbereiten, formell anziehen und mit persönlichen Fragen rechnen. Dann ist man auf der sicheren Seite."
         },
         {
-          "title": "Wie achten Sie bei der Arbeit auf Ihre Gesundheit?",
-          "hints": "(z. B. Pausen, Bewegung, Umgang mit Stress)"
+          "title": "Stellen Sie ein Produkt vor, mit dem Sie bei der Arbeit gute Erfahrungen gemacht haben.",
+          "hints": "(z. B. was es ist, wie es funktioniert, Nutzen im Alltag, Vor- und Nachteile)",
+          "questions": [
+            "Würden Sie dieses Produkt auch anderen Einrichtungen empfehlen? Warum (nicht)?",
+            "Wie hat man diese Arbeit gemacht, bevor es das Produkt gab?",
+            "Gibt es solche Hilfsmittel auch in Ihrem Herkunftsland? Was ist dort anders?"
+          ],
+          "modelMonologue": "Ich möchte ein Hilfsmittel vorstellen, das wir in unserem Pflegeheim seit zwei Jahren benutzen, nämlich einen mobilen Patientenlifter.\n\nWas ist das? Ein Lifter ist ein Gerät auf Rollen mit einem Arm und einem großen Tuch. Damit kann man Menschen, die nicht mehr selbst stehen können, aus dem Bett heben und zum Beispiel in den Rollstuhl setzen.\n\nWie funktioniert er? Man legt das Tuch unter die Person, hängt es an den Arm, und dann hebt ein Elektromotor sie langsam hoch. Man bedient alles mit einer kleinen Fernbedienung. Der Akku hält ungefähr eine Woche, dann muss er an die Ladestation.\n\nDer Nutzen ist für uns sehr groß. Früher haben wir die Bewohner zu zweit gehoben, und viele Kolleginnen hatten Rückenschmerzen. Heute kann man es oft allein machen, und es ist viel sicherer. Die Bewohner fühlen sich auch wohler, weil die Bewegung ruhiger ist.\n\nNatürlich gibt es auch Nachteile. Das Gerät ist ziemlich groß und passt nicht gut in kleine Badezimmer. Außerdem dauert es am Anfang länger, weil man das Tuch richtig anlegen muss. Und es ist teuer, ein Lifter kostet mehrere tausend Euro.\n\nTrotzdem würde ich sagen: Für unseren Rücken ist das die beste Anschaffung der letzten Jahre. Ich möchte nicht mehr ohne arbeiten."
         },
         {
-          "title": "Erzählen Sie von einer Fortbildung, die Sie gemacht haben oder gern machen möchten.",
-          "hints": "(z. B. Thema, Dauer, Nutzen für den Beruf)"
+          "title": "Stellen Sie eine eigene Geschäftsidee vor.",
+          "hints": "(z. B. Angebot, Zielgruppe, Kosten und Finanzierung, mögliche Risiken)",
+          "questions": [
+            "Warum glauben Sie, dass diese Idee Erfolg haben könnte?",
+            "Würde diese Idee auch in Ihrem Herkunftsland funktionieren? Warum (nicht)?",
+            "Was würden Sie tun, wenn die Firma im ersten Jahr kaum Geld verdient?"
+          ],
+          "modelMonologue": "Ich habe eine Geschäftsidee, über die ich schon lange nachdenke: eine mobile Fahrradwerkstatt.\n\nWas wäre das Angebot? Ich würde mit einem kleinen Transporter zu den Kunden fahren, also nach Hause oder zur Arbeit, und das Fahrrad direkt vor Ort reparieren. Platten, Bremsen, Licht, kleine Inspektionen, das alles kann man gut in einem Auto machen. Größere Reparaturen würde ich mitnehmen und das Rad am nächsten Tag zurückbringen.\n\nZur Zielgruppe: Ich denke vor allem an Berufstätige, die keine Zeit haben, in eine Werkstatt zu gehen. Viele Firmen bieten ja heute Diensträder an. Mit diesen Firmen könnte man Verträge machen, und ich komme dann zum Beispiel einmal im Monat auf den Firmenparkplatz.\n\nDann die Kosten. Der Transporter mit Werkzeug kostet gebraucht ungefähr 25.000 Euro. Einen Teil habe ich gespart, für den Rest würde ich einen Kredit aufnehmen. Es gibt auch Förderprogramme für Gründer, darüber möchte ich mich noch informieren.\n\nWelche Risiken gibt es? Im Winter fahren weniger Leute Rad, dann gibt es weniger Aufträge. Außerdem bin ich am Anfang allein. Wenn ich krank werde, verdiene ich nichts.\n\nAlso, insgesamt finde ich die Idee realistisch. Ich möchte sie zuerst nebenbei ausprobieren, an den Wochenenden, und dann sehen, wie es läuft. Wenn es nach einem Jahr genug Kunden gibt, mache ich mich ganz selbstständig."
         }
       ],
-      "examinerQuestions": [
-        "Was gefällt Ihnen an Ihrem Beruf besonders gut?",
-        "Was ist für Sie die größte Belastung bei der Arbeit?",
-        "Wie haben Sie Ihre jetzige Stelle gefunden?",
-        "Arbeiten Sie lieber allein oder im Team? Warum?",
-        "Welche Weiterbildung wäre für Ihre Zukunft wichtig?",
-        "Wie ist die Arbeit in Ihrem Beruf in Ihrem Heimatland organisiert?"
-      ],
       "usefulPhrases": [
-        "Ich arbeite seit ... als ...",
-        "Meine Ausbildung habe ich in ... gemacht.",
-        "Zu meinen Aufgaben gehört es, ...",
-        "Ein normaler Arbeitstag beginnt bei mir um ...",
-        "Besonders wichtig ist mir, dass ...",
-        "Damit ich nicht zu viel Stress habe, ...",
-        "Die Fortbildung hat mir sehr geholfen, weil ..."
-      ]
+        "Ich habe mich für dieses Thema entschieden, weil ...",
+        "Als Erstes möchte ich erklären, ...",
+        "Dazu ein Beispiel aus meinem Alltag: ...",
+        "Ein Vorteil ist ..., ein Nachteil dagegen ...",
+        "In meinem Herkunftsland ist das ganz ähnlich / ganz anders.",
+        "Kurz gesagt: ...",
+        "Darüber habe ich noch nie nachgedacht, aber ich würde sagen, ...",
+        "Meinen Sie mit Ihrer Frage ...?"
+      ],
+      "partner": {
+        "topic": "Die eigene Berufswahl und was sie beeinflusst hat",
+        "script": [
+          {
+            "s": "Frau Abara",
+            "g": "f",
+            "t": "Ich erzähle, wie ich zu meinem Beruf gekommen bin. Ich bin Physiotherapeutin, aber eigentlich wollte ich nach der Schule Medizin studieren."
+          },
+          {
+            "s": "Frau Abara",
+            "g": "f",
+            "t": "In Nigeria hatte ich gute Noten, aber das Studium dauert sechs Jahre und kostet viel Geld. Meine Eltern hätten das nicht bezahlen können, ich habe ja noch vier jüngere Geschwister."
+          },
+          {
+            "s": "Frau Abara",
+            "g": "f",
+            "t": "Dann hatte mein Onkel einen Unfall mit dem Motorrad. Er konnte monatelang nicht richtig laufen. Ich habe ihn oft zur Therapie begleitet und gesehen, wie die Physiotherapeutin mit ihm gearbeitet hat. Nach einem halben Jahr konnte er wieder ohne Stock gehen. Das hat mich sehr beeindruckt."
+          },
+          {
+            "s": "Frau Abara",
+            "g": "f",
+            "t": "Da habe ich gedacht: Das ist auch ein medizinischer Beruf, man hilft Menschen direkt, und die Ausbildung ist kürzer. Also habe ich mich beworben."
+          },
+          {
+            "s": "Frau Abara",
+            "g": "f",
+            "t": "Heute arbeite ich in einer Praxis in Deutschland. Natürlich denke ich manchmal noch an das Medizinstudium. Aber ehrlich gesagt gefällt mir an meinem Beruf, dass ich mit den Patienten viel Zeit habe, oft eine Stunde pro Woche über mehrere Monate. Eine Ärztin hat oft nur zehn Minuten."
+          },
+          {
+            "s": "Frau Abara",
+            "g": "f",
+            "t": "Deshalb bereue ich meine Entscheidung nicht."
+          }
+        ],
+        "question": "Ihre Partnerin hat über ihre Berufswahl gesprochen. Erklären Sie bitte, warum sie am Ende Physiotherapeutin geworden ist und nicht Ärztin.",
+        "modelAnswer": "Sie hat erzählt, dass sie eigentlich Medizin studieren wollte. Das Studium war aber zu lang und zu teuer, und ihre Eltern hatten noch vier andere Kinder. Dann hat sie bei ihrem Onkel nach einem Unfall gesehen, wie viel eine Physiotherapeutin erreichen kann. Das ist auch ein medizinischer Beruf, aber die Ausbildung ist kürzer."
+      }
     },
     "teil2": {
       "prompts": [
-        "Du arbeitest ja schon länger im Schichtdienst. Wie schaffst du es, nach einer Nachtschicht gut abzuschalten?",
-        "Ich überlege, nächstes Jahr in Teilzeit zu gehen. Was meinst du, ist das eine gute Idee?"
+        "Neu am Schwarzen Brett: Wer eine Pflegekraft für unsere Klinik wirbt, bekommt 1.500 Euro Prämie, wenn die neue Kollegin die Probezeit schafft. Was hältst du davon?",
+        "Am Samstag ist das Sommerfest im Klinikpark, mit Grill und Live-Musik. Ich habe leider Spätdienst. Gehst du hin?"
+      ],
+      "modelReplies": [
+        "Das finde ich eigentlich eine gute Idee. Wir sind auf der Station seit Monaten knapp besetzt, und jede neue Kollegin entlastet uns alle. Ich kenne zum Beispiel eine Freundin aus meiner Ausbildung, die in ihrem Pflegeheim gerade unzufrieden ist. Ich frage mich nur, ob das fair gegenüber den Leuten ist, die schon lange hier arbeiten. Die bekommen für ihre Treue nichts extra. Kennst du jemanden, den du fragen könntest?",
+        "Ja, ich habe zum Glück frei und gehe mit meinem Mann und den Kindern hin. Schade, dass du Dienst hast! Ich finde solche Feste wichtig, weil man die Kolleginnen und Kollegen mal ganz entspannt erlebt, ohne Stress und ohne Patientenklingel. Letztes Jahr habe ich dort zum Beispiel die Leute aus der Röntgenabteilung kennengelernt. Seitdem klappt die Zusammenarbeit viel besser, weil ich einfach anrufen kann. Vielleicht kannst du ja nach dem Dienst noch kurz vorbeikommen. Bis wann musst du denn arbeiten?"
       ],
       "usefulPhrases": [
-        "Also, bei mir ist das so: ...",
-        "Mir hilft es sehr, wenn ...",
-        "Das kann ich gut verstehen.",
-        "An deiner Stelle würde ich ...",
-        "Hast du schon mal daran gedacht, ...?",
-        "Einerseits ..., andererseits ...",
-        "Das kommt darauf an, ob ..."
+        "Das finde ich eigentlich eine gute Idee.",
+        "Ich frage mich nur, ob ...",
+        "Ich kann verstehen, dass ..., aber ...",
+        "Kennst du jemanden, der ...?",
+        "Schade, dass du ...!",
+        "Ich finde solche Feste wichtig, weil ...",
+        "Was meinst du?",
+        "Bis wann musst du denn ...?"
       ]
     },
     "teil3": {

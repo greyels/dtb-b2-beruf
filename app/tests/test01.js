@@ -1395,78 +1395,138 @@ window.DTB_TESTS.push({
     "themes": [
       {
         "key": "A",
-        "title": "Vier-Tage-Woche im Lager",
-        "text": "Die Geschäftsleitung überlegt, im Lager eine Vier-Tage-Woche einzuführen. Alle würden dann an vier Tagen je 9,5 Stunden arbeiten und hätten einen zusätzlichen freien Tag."
+        "title": "Aushänge in mehreren Sprachen",
+        "text": "Alle Aushänge und Sicherheitsregeln im Lager sollen künftig in fünf Sprachen erscheinen. Dafür bezahlt die Firma den Deutschkurs nach der Schicht nicht mehr."
       },
       {
         "key": "B",
-        "title": "Handyverbot in den Hallen",
-        "text": "Aus Sicherheitsgründen sollen private Smartphones in den Hallen verboten werden. Die Geräte müssen während der Schicht im Spind bleiben, nur in den Pausen darf man sie benutzen."
+        "title": "Dienstfahrrad über das Gehalt",
+        "text": "Alle Beschäftigten sollen ein Fahrrad oder E-Bike über die Firma leasen können. Die Rate wird drei Jahre lang direkt vom Bruttogehalt abgezogen, die Firma zahlt nur die Versicherung."
       }
     ],
     "checklist": [
       "Einleitung mit Bezug zum Thema",
+      "Vorteile nennen",
+      "Nachteile nennen",
       "eigene Meinung mit Begründung",
-      "Vorteile und Nachteile",
-      "Beispiele aus dem Arbeitsalltag",
-      "Vorschlag oder Kompromiss",
-      "Schluss"
+      "mindestens ein Beispiel aus dem Arbeitsalltag",
+      "Schluss (z. B. Vorschlag oder Frage an die Kolleginnen und Kollegen) und Gruß",
+      "eine Anredeform im ganzen Text (du/ihr oder Sie)"
     ],
     "modelAnswers": {
-      "A": "Liebe Kolleginnen und Kollegen,\n\nich habe gelesen, dass die Geschäftsleitung eine Vier-Tage-Woche im Lager plant. Dazu möchte ich gern meine Meinung sagen.\n\nGrundsätzlich finde ich die Idee gut. Ein zusätzlicher freier Tag pro Woche bedeutet mehr Zeit für die Familie, für Hobbys oder für Arzttermine. Außerdem spart man Fahrtkosten, weil man nur viermal pro Woche zur Arbeit fährt. Bei mir sind das jeden Tag 40 Kilometer.\n\nAllerdings sehe ich auch Probleme. Neuneinhalb Stunden körperliche Arbeit im Lager sind sehr anstrengend. Gerade am Nachmittag lässt die Konzentration nach, und dann passieren mehr Fehler oder sogar Unfälle mit dem Stapler. Für Kolleginnen und Kollegen mit kleinen Kindern kann ein so langer Arbeitstag außerdem schwierig sein, weil die Kita meistens um 16 Uhr schließt.\n\nDeshalb schlage ich vor, die Vier-Tage-Woche zuerst drei Monate lang in einer Abteilung zu testen. Wichtig wäre auch, dass genug Pausen eingeplant werden. Wer lieber bei fünf Tagen bleiben möchte, sollte das weiterhin dürfen.\n\nWas meint ihr? Ich bin gespannt auf eure Erfahrungen.\n\nViele Grüße\nJana aus dem Versand",
-      "B": "Hallo zusammen,\n\ndie Geschäftsleitung plant, private Smartphones in den Hallen zu verbieten. Ich möchte dazu kurz meine Meinung schreiben.\n\nIch kann gut verstehen, warum diese Regel eingeführt werden soll. Wer beim Gehen oder sogar beim Staplerfahren auf das Handy schaut, ist abgelenkt. In unserer Halle wäre letzten Monat fast ein Kollege angefahren worden, weil er gerade eine Nachricht gelesen hat. Sicherheit muss deshalb an erster Stelle stehen.\n\nTrotzdem finde ich ein komplettes Verbot zu streng. Viele von uns haben Kinder oder pflegen Angehörige. Wenn die Schule oder der Pflegedienst anruft, muss man erreichbar sein. Außerdem kann das Handy im Notfall wichtig sein, zum Beispiel wenn man allein in einem Gang einen Unfall hat.\n\nMein Vorschlag wäre ein Kompromiss: Das Handy bleibt in der Tasche und ist auf Vibration gestellt. Telefonieren darf man nur in markierten Bereichen am Rand der Halle. Wer gegen die Regel verstößt, bekommt zuerst eine Ermahnung.\n\nIch hoffe, dass die Geschäftsleitung noch einmal mit dem Betriebsrat über eine solche Lösung spricht.\n\nViele Grüße\nMurat aus dem Wareneingang"
+      "A": "Hallo zusammen,\n\ndie Aushänge und Sicherheitsregeln im Lager sollen bald in fünf Sprachen erscheinen. Gleichzeitig will die Firma den Deutschkurs nach der Schicht nicht mehr bezahlen. Dazu möchte ich meine Meinung sagen.\n\nDie Aushänge in mehreren Sprachen finde ich gut. Bei uns arbeiten Menschen aus vielen Ländern, und nicht alle verstehen die Regeln für den Stapler oder für Gefahrgut sofort. Wenn eine neue Kollegin die Regeln in ihrer Sprache lesen kann, passieren weniger Unfälle.\n\nDen Deutschkurs zu streichen halte ich aber für einen Fehler. Ich habe selbst vor drei Jahren mit diesem Kurs angefangen. Ohne ihn könnte ich heute nicht mit den Fahrern sprechen oder am Telefon eine Lieferung klären. Übersetzte Aushänge helfen beim Lesen, aber im Alltag müssen wir miteinander reden.\n\nMeiner Meinung nach brauchen wir beides. Vielleicht kann die Firma bei den Aushängen sparen, zum Beispiel mit mehr Bildern und Symbolen, und dafür den Kurs behalten.\n\nWas meint ihr? Wer von euch besucht den Kurs gerade?\n\nViele Grüße\nEmre aus der Kommissionierung",
+      "B": "Hallo zusammen,\n\ndie Geschäftsleitung will uns bald Dienstfahrräder anbieten. Ich habe mich schon ein bisschen informiert und möchte meine Gedanken mit euch teilen.\n\nEin großer Vorteil ist der Preis. Weil die Rate vom Bruttogehalt abgezogen wird, zahlt man insgesamt weniger als beim normalen Kauf. Ein gutes E-Bike wird so für viele bezahlbar. Außerdem ist Radfahren gesund. Nach einer Schicht im Lager tut mir Bewegung an der frischen Luft gut.\n\nEs gibt aber auch Nachteile. Man bindet sich drei Jahre an den Vertrag. Wenn man in dieser Zeit die Firma verlässt, muss man den Rest vielleicht selbst bezahlen. Und die Frühschicht fängt um fünf Uhr an. Im Winter ist es dann dunkel und glatt, da fährt kaum jemand mit dem Rad.\n\nIch wohne nur sieben Kilometer entfernt und werde das Angebot wahrscheinlich nutzen. Ich wünsche mir aber, dass die Firma auch sichere Fahrradständer mit Lademöglichkeit baut. Sonst steht das teure E-Bike ungeschützt im Regen.\n\nWer macht noch mit?\n\nGrüße\nSibel aus dem Versand"
     }
   },
   "sprechen": {
     "teil1": {
       "topics": [
         {
-          "title": "Beschreiben Sie Ihren Arbeitsplatz oder einen Arbeitsplatz, den Sie gut kennen.",
-          "hints": "(z. B. Aufgaben, Kolleginnen und Kollegen, Arbeitszeiten, Arbeitsmittel)"
+          "title": "Stellen Sie ein Unternehmen vor, das Sie gut kennen.",
+          "hints": "(z. B. Branche und Größe, Produkte oder Dienstleistungen, Kunden, was Ihnen dort gefällt)",
+          "questions": [
+            "Würden Sie anderen Menschen empfehlen, in diesem Unternehmen zu arbeiten? Warum (nicht)?",
+            "Was unterscheidet diese Firma von anderen Firmen in derselben Branche?",
+            "Gibt es in Ihrem Herkunftsland ähnliche Unternehmen? Was ist dort anders?"
+          ],
+          "modelMonologue": "Ich möchte Ihnen ein Unternehmen vorstellen, das ich sehr gut kenne, weil ich dort seit drei Jahren arbeite. Die Firma heißt Brandtner Kontraktlogistik und liegt in der Nähe von Kassel.\n\nZuerst zur Branche und zur Größe: Wir sind ein Logistikdienstleister mit ungefähr 450 Mitarbeitenden an zwei Standorten. Das ist nicht riesig, aber auch kein kleiner Familienbetrieb mehr.\n\nWas machen wir genau? Also, wir lagern Waren für andere Firmen, zum Beispiel für einen Hersteller von Gartenmöbeln und für zwei Onlineshops. Wir nehmen die Ware an, lagern sie ein, und wenn jemand bestellt, packen wir das Paket und geben es an den Paketdienst weiter. Unsere Kunden sind also vor allem andere Unternehmen. Für sie ist Tempo am wichtigsten: Eine Bestellung, die bis 14 Uhr kommt, verlässt noch am selben Tag das Lager.\n\nWas gefällt mir dort? Erstens die Technik. Wir haben vor einem Jahr ein neues Lagerverwaltungssystem bekommen, und seitdem gibt es viel weniger Fehler beim Kommissionieren. Zweitens die Kolleginnen und Kollegen. Wir kommen aus fast zwanzig Ländern, und trotzdem funktioniert das Team sehr gut.\n\nNatürlich gibt es auch Nachteile. Im November und Dezember ist der Druck sehr hoch, dann machen wir oft Überstunden, und am Samstag wird auch gearbeitet.\n\nAber insgesamt bin ich zufrieden. Ich kann diese Firma vor allem Leuten empfehlen, die gern im Team arbeiten und keine Angst vor Stress haben. Ja, das war's eigentlich."
         },
         {
-          "title": "Berichten Sie über Ihre Erfahrungen mit Schichtarbeit oder flexiblen Arbeitszeiten.",
-          "hints": "(z. B. Vorteile, Nachteile, Familie, Gesundheit)"
+          "title": "Beschreiben Sie, was für Sie ein gutes Arbeitsklima ausmacht.",
+          "hints": "(z. B. Umgang im Team, Rolle der Vorgesetzten, Räume und Ausstattung, Umgang mit Konflikten)",
+          "questions": [
+            "Was ist Ihnen wichtiger: ein gutes Team oder ein hohes Gehalt? Warum?",
+            "Was kann eine neue Mitarbeiterin oder ein neuer Mitarbeiter selbst für ein gutes Klima tun?",
+            "Ist der Umgang am Arbeitsplatz in Ihrem Herkunftsland anders als in Deutschland? Inwiefern?"
+          ],
+          "modelMonologue": "Für mich ist das Arbeitsklima fast so wichtig wie das Gehalt. Ich verbringe ja acht Stunden am Tag bei der Arbeit, und wenn die Stimmung schlecht ist, bin ich abends total müde.\n\nDer erste Punkt ist der Umgang im Team. Ich finde, man muss nicht mit allen befreundet sein. Aber man sollte sich gegenseitig helfen. Wenn ich mit meiner Arbeit fertig bin und eine Kollegin noch viel zu tun hat, dann frage ich, ob ich etwas übernehmen kann. Das kommt dann später auch zurück.\n\nZweitens spielen die Vorgesetzten eine große Rolle. Eine gute Chefin erklärt, warum etwas gemacht wird, und sie hört zu, wenn man eine Idee hat. In meiner ersten Stelle in Rumänien war das leider anders. Der Chef hat nur Anweisungen gegeben, und Fragen waren nicht erwünscht.\n\nDann die Räume. Das klingt vielleicht nicht so wichtig, aber ein heller Pausenraum, eine funktionierende Kaffeemaschine und gutes Werkzeug machen viel aus. Wenn man immer improvisieren muss, ärgert man sich jeden Tag.\n\nUnd zum Schluss die Konflikte. Streit gibt es überall, das ist normal. Wichtig ist, dass man offen darüber spricht und nicht hinter dem Rücken über andere redet. Bei uns gibt es dafür einmal im Monat eine kurze Teambesprechung.\n\nAlso, zusammengefasst: Hilfsbereitschaft, faire Vorgesetzte, ordentliche Räume und offene Gespräche. Dann gehe ich gern zur Arbeit."
         },
         {
-          "title": "Erzählen Sie von einer Weiterbildung, die Sie gemacht haben oder machen möchten.",
-          "hints": "(z. B. Inhalt, Dauer, Kosten, Nutzen für den Beruf)"
+          "title": "Erzählen Sie, wie Sie zu Ihrem Beruf gekommen sind.",
+          "hints": "(z. B. Wünsche in der Kindheit, Einfluss der Familie, Schule und Praktika, die Entscheidung)",
+          "questions": [
+            "Warum haben Sie sich gerade für diesen Beruf entschieden und nicht für einen anderen?",
+            "Würden Sie heute noch einmal genauso entscheiden?",
+            "Wer entscheidet in Ihrem Herkunftsland meistens über den Beruf: die jungen Leute selbst oder die Eltern?"
+          ],
+          "modelMonologue": "Mein Weg in den Beruf war nicht ganz gerade, deshalb erzähle ich das gern.\n\nAls Kind wollte ich Pilot werden. Ich bin in einem kleinen Ort in Georgien aufgewachsen, und jedes Flugzeug am Himmel war für mich ein Abenteuer. Später habe ich gemerkt, dass meine Noten in Mathe und Physik dafür nicht reichen. Das war am Anfang eine Enttäuschung.\n\nMeine Familie hatte natürlich auch eine Meinung. Mein Vater hat einen kleinen Getränkehandel, und er wollte, dass ich ihm helfe. Also habe ich schon mit fünfzehn Kisten geschleppt, Lieferungen kontrolliert und Bestellungen geschrieben. Damals fand ich das langweilig, aber heute weiß ich: Da habe ich viel über Lager und Organisation gelernt.\n\nIn der Schule hatten wir ein Praktikum, und ich war zwei Wochen bei einer Spedition. Dort habe ich zum ersten Mal gesehen, wie ein großes Lager funktioniert, mit Scannern, Gabelstaplern und genauen Zeitplänen. Das hat mich richtig fasziniert.\n\nDie Entscheidung kam dann in Deutschland. Ich habe zuerst als Aushilfe in einem Lager gearbeitet, und mein Teamleiter hat gesagt: Mach doch eine Ausbildung zur Fachkraft für Lagerlogistik. Ich habe es gemacht und letztes Jahr die Prüfung bestanden.\n\nAlso, kurz gesagt: Kein Pilot, aber ich arbeite trotzdem mit Bewegung und Transport. Und ehrlich gesagt bin ich damit sehr zufrieden."
         },
         {
-          "title": "Sprechen Sie über Arbeitssicherheit an Ihrem Arbeitsplatz.",
-          "hints": "(z. B. Schutzkleidung, Regeln, Unterweisungen, Unfälle vermeiden)"
+          "title": "Beschreiben Sie, wie man in einem Land Ihrer Wahl eine Stelle sucht.",
+          "hints": "(z. B. wichtige Wege der Stellensuche, Bewerbungsunterlagen, Rolle von Kontakten, Dauer)",
+          "questions": [
+            "Welcher Weg der Stellensuche ist in diesem Land am erfolgreichsten? Warum?",
+            "Was ist bei der Bewerbung in Deutschland anders?",
+            "Welchen Tipp würden Sie einem Freund geben, der dort eine Stelle sucht?"
+          ],
+          "modelMonologue": "Ich spreche über die Stellensuche in Polen, weil ich dort studiert und meine erste Arbeit gefunden habe.\n\nZuerst zu den Wegen. Die meisten Leute suchen heute im Internet. Es gibt zwei, drei große Jobportale, auf denen fast alle Firmen ihre Anzeigen veröffentlichen. Daneben gibt es Messen an den Universitäten, wo Studierende direkt mit Personalabteilungen sprechen können. Zeitungsanzeigen spielen kaum noch eine Rolle, höchstens auf dem Land.\n\nDann die Unterlagen. In Polen schickt man meistens nur einen Lebenslauf, oft ohne Anschreiben. Der Lebenslauf ist kurz, eine oder zwei Seiten, und am Ende schreibt man meistens einen Satz zum Datenschutz. Viele Firmen erwarten das. Das vergessen ausländische Bewerber oft. Zeugnisse braucht man normalerweise erst später.\n\nSehr wichtig sind Kontakte. Viele Stellen werden gar nicht ausgeschrieben, sondern über Bekannte vergeben. Ein Freund sagt: Bei uns sucht man jemanden, schick mir mal deinen Lebenslauf. Ich habe meine erste Stelle genau so bekommen.\n\nUnd wie lange dauert das? Das hängt von der Branche ab. In der IT oder in der Logistik geht es manchmal sehr schnell, in zwei, drei Wochen. In der Verwaltung kann es mehrere Monate dauern.\n\nAlso, mein Fazit: Online suchen, einen kurzen Lebenslauf schicken und vor allem mit möglichst vielen Leuten über die Suche sprechen."
         }
       ],
-      "examinerQuestions": [
-        "Was gefällt Ihnen an Ihrer Arbeit am besten?",
-        "Wie sieht ein typischer Arbeitstag bei Ihnen aus?",
-        "Würden Sie lieber in Schichten oder zu festen Zeiten arbeiten? Warum?",
-        "Wer bezahlt bei Ihnen Weiterbildungen, die Firma oder Sie selbst?",
-        "Was sollte eine Firma tun, damit weniger Unfälle passieren?"
-      ],
       "usefulPhrases": [
-        "Ich möchte über ... sprechen.",
-        "In meiner Firma ist es so, dass ...",
-        "Meiner Erfahrung nach ...",
-        "Ein Vorteil ist, dass ... Ein Nachteil ist allerdings, dass ...",
-        "Ein Beispiel dafür ist ...",
-        "Für mich persönlich ist besonders wichtig, dass ...",
-        "Zusammenfassend kann ich sagen, dass ..."
-      ]
+        "Ich möchte über ... sprechen, weil ich das gut kenne.",
+        "Zuerst erzähle ich etwas über ..., danach über ...",
+        "Ein gutes Beispiel dafür ist ...",
+        "Ein weiterer wichtiger Punkt ist ...",
+        "Im Vergleich zu meinem Herkunftsland ist das ...",
+        "Zum Schluss möchte ich noch sagen, dass ...",
+        "Das ist eine gute Frage. Ich glaube, ...",
+        "Da bin ich mir nicht ganz sicher, aber ich vermute, ..."
+      ],
+      "partner": {
+        "topic": "Ein Angebot, das Sie kennen: das Jobticket",
+        "script": [
+          {
+            "s": "Herr Danjuma",
+            "g": "m",
+            "t": "Ich möchte über ein Angebot sprechen, das ich seit einem halben Jahr nutze, nämlich das Jobticket. Bei uns ist das ein Deutschlandticket. Damit kann ich in ganz Deutschland Busse, Straßenbahnen und Regionalzüge benutzen."
+          },
+          {
+            "s": "Herr Danjuma",
+            "g": "m",
+            "t": "Wie funktioniert das? Ich habe mich einfach in der Personalabteilung angemeldet, und jetzt habe ich das Ticket in einer App auf dem Handy. Die Firma zahlt jeden Monat 30 Euro dazu. Den Rest zahle ich selbst, er wird direkt von meinem Nettogehalt abgezogen."
+          },
+          {
+            "s": "Herr Danjuma",
+            "g": "m",
+            "t": "Warum ist das so günstig für mich? Erstens ist der Zuschuss steuerfrei, weil die Firma ihn zusätzlich zum Gehalt zahlt. Zweitens bekomme ich vom Verkehrsunternehmen noch fünf Prozent Rabatt, weil mein Arbeitgeber mindestens ein Viertel des Preises übernimmt."
+          },
+          {
+            "s": "Herr Danjuma",
+            "g": "m",
+            "t": "Ich wohne fünfzehn Kilometer von der Firma entfernt. Früher bin ich mit dem Auto gefahren und habe für Benzin und Parken über hundert Euro im Monat bezahlt. Jetzt fahre ich mit dem Bus und der Regionalbahn und kann unterwegs lesen."
+          },
+          {
+            "s": "Herr Danjuma",
+            "g": "m",
+            "t": "Einen Nachteil gibt es aber: Schnelle Fernzüge wie der ICE sind nicht dabei. Und wenn morgens ein Zug ausfällt, komme ich manchmal zu spät."
+          },
+          {
+            "s": "Herr Danjuma",
+            "g": "m",
+            "t": "Trotzdem finde ich das Angebot sehr gut. Inzwischen fahren in meiner Abteilung schon neun Leute mit dem Jobticket."
+          }
+        ],
+        "question": "Ihr Partner hat über das Jobticket gesprochen. Erklären Sie bitte, warum dieses Ticket für ihn so günstig ist.",
+        "modelAnswer": "Er hat erklärt, dass seine Firma jeden Monat 30 Euro zum Ticket dazuzahlt. Dieser Zuschuss ist steuerfrei, weil er zusätzlich zum Gehalt gezahlt wird. Außerdem bekommt er vom Verkehrsunternehmen fünf Prozent Rabatt, weil sein Arbeitgeber mindestens ein Viertel des Preises übernimmt. Und weil er nicht mehr mit dem Auto fährt, spart er das Geld für Benzin und Parken."
+      }
     },
     "teil2": {
       "prompts": [
-        "Du bist ja neu bei uns im Lager. Wie gefällt es dir bisher, und was hast du vorher gemacht?",
-        "Ich überlege, nächstes Jahr den Staplerschein zu machen. Hast du so etwas schon mal gemacht? Lohnt sich das deiner Meinung nach?"
+        "Am Schwarzen Brett hängt ein neuer Aushang: Wer ein ganzes Jahr lang keinen Tag krank ist, bekommt ab jetzt eine Prämie von 300 Euro. Findest du das fair?",
+        "Die Weihnachtsfeier ist dieses Jahr nicht im Restaurant, sondern hier bei uns in der Lagerhalle, und jedes Team soll etwas fürs Buffet mitbringen. Was hältst du davon?"
+      ],
+      "modelReplies": [
+        "Ja, den Aushang habe ich heute Morgen auch gelesen. Ehrlich gesagt finde ich die Idee nicht so gut. Krank wird man ja nicht absichtlich. Ich habe Angst, dass dann manche mit Fieber zur Arbeit kommen und alle anderen anstecken. Letzten Winter hatte ich zum Beispiel eine starke Grippe. Mit so einer Prämie wäre ich vielleicht trotzdem ins Lager gekommen, nur wegen des Geldes. Ich fände es besser, wenn die Firma das Geld für Rückenkurse oder gesundes Essen ausgibt. Wie siehst du das? Würdest du dich über die Prämie freuen?",
+        "Ach, wirklich? Das wusste ich noch gar nicht. Ich finde die Idee eigentlich ganz sympathisch. In der Halle ist viel Platz, und wenn jeder etwas mitbringt, gibt es bestimmt Essen aus vielen verschiedenen Ländern. In meiner alten Firma haben wir das auch einmal so gemacht, und es war viel lockerer als im Restaurant. Nur die Kälte macht mir ein bisschen Sorgen, im Dezember ist es hier ja nicht gerade warm. Ich würde wahrscheinlich Börek mitbringen, das kann ich gut. Und du, hast du schon eine Idee?"
       ],
       "usefulPhrases": [
-        "Danke, dass du fragst! Also, bisher gefällt es mir ...",
-        "Vorher habe ich bei ... gearbeitet.",
-        "Am Anfang war es für mich ein bisschen schwierig, weil ...",
-        "Ich habe gute Erfahrungen damit gemacht.",
-        "An deiner Stelle würde ich ...",
-        "Frag doch mal bei der Personalabteilung nach, ob ...",
-        "Und wie ist das bei dir?"
+        "Ach, wirklich? Das wusste ich noch gar nicht.",
+        "Ehrlich gesagt finde ich die Idee nicht so gut, weil ...",
+        "Ich finde das eigentlich ganz sympathisch.",
+        "Bei mir war das so: ...",
+        "Nur ... macht mir ein bisschen Sorgen.",
+        "Wie siehst du das?",
+        "Und du, hast du schon eine Idee?"
       ]
     },
     "teil3": {

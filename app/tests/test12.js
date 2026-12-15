@@ -1386,78 +1386,139 @@ window.DTB_TESTS.push({
     "themes": [
       {
         "key": "A",
-        "title": "Carsharing statt Dienstwagen",
-        "text": "Die Geschäftsleitung plant, die festen Dienstwagen für den Außendienst abzuschaffen. Stattdessen sollen alle Beschäftigten Fahrzeuge aus einem firmeneigenen Carsharing-Pool per App buchen."
+        "title": "Zuschuss zum Fitnessstudio",
+        "text": "Die Firma will allen Beschäftigten 25 Euro im Monat für ein Fitnessstudio zahlen. Dafür muss man einen Vertrag mit einem Partnerstudio für mindestens zwölf Monate abschließen und mindestens viermal im Monat trainieren."
       },
       {
         "key": "B",
-        "title": "Vier-Tage-Woche im Fahrdienst",
-        "text": "Im Fahrdienst soll eine Vier-Tage-Woche eingeführt werden. Die Wochenarbeitszeit bleibt gleich, dafür werden die einzelnen Dienste länger."
+        "title": "Alle Infos nur noch per App",
+        "text": "Dienstanweisungen, Umleitungen und Neuigkeiten sollen künftig nur noch über eine Mitarbeiter-App kommen. Die Aushänge im Betriebshof fallen weg, und die App muss auf dem privaten Smartphone installiert werden."
       }
     ],
     "checklist": [
       "Einleitung mit Bezug zum Thema",
+      "Vorteile nennen",
+      "Nachteile nennen",
       "eigene Meinung mit Begründung",
-      "Vorteile und Nachteile nennen",
-      "Beispiele aus dem eigenen Arbeitsalltag",
-      "Vorschlag oder Wunsch an die Geschäftsleitung",
-      "Schluss"
+      "mindestens ein Beispiel aus dem Arbeitsalltag",
+      "Schluss (z. B. Vorschlag oder Frage an die Kolleginnen und Kollegen) und Gruß",
+      "eine Anredeform im ganzen Text (du/ihr oder Sie)"
     ],
     "modelAnswers": {
-      "A": "Liebe Kolleginnen und Kollegen,\n\nich habe gelesen, dass die festen Dienstwagen im Außendienst abgeschafft werden sollen. Stattdessen sollen wir Autos aus einem Carsharing-Pool buchen. Dazu möchte ich meine Meinung sagen.\n\nIch verstehe die Idee. Viele Dienstwagen stehen tagelang auf dem Parkplatz, und das kostet die Firma viel Geld. Mit einem Pool braucht man weniger Fahrzeuge. Außerdem könnte man dann mehr Elektroautos anschaffen. Das wäre auch gut für die Umwelt.\n\nTrotzdem sehe ich auch Probleme. Ich bin selbst im Außendienst und habe oft sehr kurzfristige Termine. Wenn ein Kunde morgens anruft, muss ich sofort losfahren können. Was passiert, wenn dann kein Auto frei ist? Außerdem habe ich im Kofferraum immer Werkzeug und Ersatzteile. Diese Sachen jeden Tag aus- und einzuladen, kostet viel Zeit.\n\nMein Vorschlag ist deshalb ein Kompromiss: Wer jeden Tag zu Kunden fährt, sollte seinen festen Wagen behalten. Für alle anderen, die nur ab und zu unterwegs sind, ist Carsharing eine gute Lösung. Man könnte das zunächst ein halbes Jahr testen und dann gemeinsam auswerten.\n\nWie seht ihr das? Ich freue mich auf eure Meinungen.\n\nViele Grüße\nAlex",
-      "B": "Liebe Kolleginnen und Kollegen,\n\nim Fahrdienst soll eine Vier-Tage-Woche kommen. Wir arbeiten gleich viele Stunden, aber die Dienste werden länger. Ich möchte hier meine Meinung dazu schreiben.\n\nAuf den ersten Blick klingt das sehr gut. Ein zusätzlicher freier Tag pro Woche bedeutet mehr Zeit für die Familie, für Sport oder für Termine beim Arzt. Viele von uns pendeln außerdem weit. Wer nur viermal pro Woche zum Betriebshof fährt, spart Zeit und Benzin.\n\nIch habe aber auch Bedenken. Busfahren ist anstrengend. Schon nach acht Stunden im dichten Stadtverkehr bin ich oft sehr müde. Bei zehn Stunden lässt die Konzentration noch mehr nach, und das ist gefährlich für uns und für die Fahrgäste. Außerdem müssen wir die gesetzlichen Ruhezeiten einhalten. Wer spät aufhört, kann am nächsten Morgen nicht früh anfangen.\n\nDeshalb finde ich: Die Vier-Tage-Woche sollte freiwillig sein. Wer längere Dienste gut schafft, kann sie wählen. Die anderen bleiben bei fünf Tagen. Wichtig sind auch genug Pausen in den langen Diensten.\n\nIch bin gespannt, was ihr denkt.\n\nViele Grüße\nAlex"
+      "A": "Liebe Kolleginnen und Kollegen,\n\ndie Geschäftsleitung möchte uns beim Fitnessstudio unterstützen. Als Busfahrer sitze ich acht Stunden am Tag und finde das Thema deshalb wichtig.\n\nBewegung ist für uns besonders nötig. Viele im Fahrdienst haben Rückenschmerzen, und ich gehöre auch dazu. Mit 25 Euro Zuschuss wird ein Studio für viele bezahlbar. Ein gemeinsames Training kann außerdem Spaß machen und das Team zusammenbringen.\n\nTrotzdem habe ich Bedenken wegen der Bedingungen. Wir arbeiten im Schichtdienst, oft auch am Wochenende. Wer um vier Uhr morgens anfängt oder erst um Mitternacht nach Hause kommt, schafft es nicht immer, viermal im Monat zu trainieren. Was passiert dann? Muss man den Zuschuss zurückzahlen? Außerdem liegen alle Partnerstudios in der Innenstadt, aber viele von uns wohnen auf dem Land.\n\nIch finde das Angebot also gut, aber es sollte flexibler sein. Zum Beispiel könnte die Firma auch den Beitrag für einen Sportverein oder einen Rückenkurs übernehmen.\n\nWie sehen Sie das?\n\nMit freundlichen Grüßen\nBernd Schulze, Fahrdienst",
+      "B": "Liebe Kolleginnen und Kollegen,\n\nbald sollen wir alle Informationen nur noch über eine App bekommen. Ich möchte dazu meine Meinung schreiben.\n\nDie App hat sicher Vorteile. Im Moment hängen die Aushänge im Betriebshof, und wer eine Woche Urlaub hatte, muss erst alles nachlesen. Mit der App bekommt man eine Umleitung sofort aufs Handy, auch wenn man den Dienst direkt an einer Haltestelle übernimmt. Außerdem spart die Firma viel Papier.\n\nMich stört aber, dass die App auf das private Smartphone muss. Mein Handy ist meine Privatsache, und ich möchte in meiner Freizeit keine Nachrichten von der Arbeit bekommen. Außerdem haben nicht alle Kolleginnen und Kollegen ein modernes Smartphone. Ein älterer Kollege von mir hat nur ein einfaches Handy, mit dem er telefoniert.\n\nIch schlage deshalb vor, dass die Firma Diensthandys stellt oder die Aushänge zusätzlich behält. Und Nachrichten sollten nur während der Dienstzeit kommen, nicht nachts.\n\nWas meinen Sie dazu?\n\nFreundliche Grüße\nClaudia Wagner, Straßenbahn"
     }
   },
   "sprechen": {
     "teil1": {
       "topics": [
         {
-          "title": "Beschreiben Sie Ihren Arbeitsweg.",
-          "hints": "(z. B. Verkehrsmittel, Dauer, Vor- und Nachteile, was Sie gern ändern würden)"
+          "title": "Beschreiben Sie, welche Bedingungen in einem Team für Sie wichtig sind.",
+          "hints": "(z. B. Zusammenhalt, klare Regeln, Informationen, Lob und Kritik)",
+          "questions": [
+            "Warum ist Ihnen gerade dieser Punkt so wichtig?",
+            "Wie sollte ein Team mit einer Kollegin oder einem Kollegen umgehen, der immer zu spät kommt?",
+            "Wird in Ihrem Herkunftsland Kritik am Arbeitsplatz direkter oder vorsichtiger geäußert als in Deutschland?"
+          ],
+          "modelMonologue": "Ich arbeite seit vielen Jahren in Teams, und ich habe gemerkt, dass ein paar Bedingungen für mich besonders wichtig sind.\n\nAls Erstes der Zusammenhalt. Ein Team ist für mich mehr als eine Gruppe von Leuten, die zufällig im selben Raum arbeiten. Wenn jemand ein Problem hat, sollten die anderen helfen, auch wenn es nicht ihre Aufgabe ist. Bei uns ist zum Beispiel ein Kollege letztes Jahr lange krank gewesen, und wir haben seine Schichten so verteilt, dass niemand zu viel arbeiten musste.\n\nZweitens klare Regeln. Wer macht was? Wer räumt den Pausenraum auf? Wer übernimmt kurzfristig eine Schicht? Wenn das nicht klar ist, gibt es ständig Ärger. Ich finde es gut, wenn solche Regeln schriftlich festgehalten werden, damit sich alle darauf berufen können.\n\nDrittens die Informationen. Alle im Team sollten die gleichen Informationen bekommen, und zwar rechtzeitig. Nichts ärgert mich mehr, als wenn ich als Letzte von einer Änderung erfahre, die meinen Dienstplan betrifft.\n\nUnd zuletzt Lob und Kritik. Ich finde, beides gehört dazu. Kritik ist in Ordnung, wenn sie sachlich ist und unter vier Augen kommt. Aber Lob ist genauso wichtig. Ein kurzes „Gut gemacht“ motiviert oft mehr als eine Prämie.\n\nAlso, zusammengefasst: Zusammenhalt, klare Regeln, offene Information und ein fairer Umgang mit Lob und Kritik. Wenn das stimmt, kann ein Team fast jedes Problem lösen."
         },
         {
-          "title": "Beschreiben Sie eine Weiterbildung, die Sie gemacht haben oder machen möchten.",
-          "hints": "(z. B. Inhalt, Dauer, Kosten, Nutzen für den Beruf)"
+          "title": "Erzählen Sie, warum Sie Ihren Beruf gewählt haben.",
+          "hints": "(z. B. erste Kontakte mit dem Beruf, Vorstellungen und Wirklichkeit, Hindernisse, Zufriedenheit heute)",
+          "questions": [
+            "Warum haben Sie sich gerade für diesen Beruf entschieden und nicht für einen ähnlichen?",
+            "Was war ganz anders, als Sie es sich vorgestellt hatten?",
+            "Hat dieser Beruf in Ihrem Herkunftsland ein anderes Ansehen als in Deutschland?"
+          ],
+          "modelMonologue": "Ich bin Lokführer, und ich erzähle gern, warum ich diesen Beruf gewählt habe.\n\nMein erster Kontakt mit dem Beruf war schon als Kind. Ich bin in Rumänien in einer Stadt mit einem großen Bahnhof aufgewachsen. Mein Onkel hat dort in der Werkstatt gearbeitet, und manchmal durfte ich in eine alte Diesellok steigen. Das habe ich nie vergessen.\n\nTrotzdem habe ich zuerst etwas anderes gemacht. Ich war acht Jahre Lkw-Fahrer, auch in Deutschland. Irgendwann war ich müde vom Stau und von den Nächten auf Parkplätzen. Dann habe ich gesehen, dass die Bahn Quereinsteiger sucht und die Ausbildung bezahlt.\n\nWas waren meine Vorstellungen, und was ist die Wirklichkeit? Ich dachte, ich fahre einfach den Zug. Aber man muss sehr viel Theorie lernen, über Signale, Bremsen und Vorschriften. Die Ausbildung hat ungefähr ein Jahr gedauert, und die Prüfungen waren schwer.\n\nEs gab auch Hindernisse. Die Fachsprache auf Deutsch war am Anfang eine echte Herausforderung. Außerdem musste ich eine medizinische Untersuchung bestehen, und ich hatte Angst wegen meiner Augen. Zum Glück war alles in Ordnung.\n\nUnd heute? Ich bin sehr zufrieden. Die Schichten sind nicht immer leicht, aber ich bin abends meistens zu Hause, und ich trage Verantwortung für Hunderte Fahrgäste. Kurz gesagt: Ein Kindheitstraum ist am Ende doch noch wahr geworden, nur über einen Umweg."
         },
         {
-          "title": "Beschreiben Sie, wie in Ihrer Firma die Arbeitszeit geregelt ist.",
-          "hints": "(z. B. Schichten, Gleitzeit, Pausen, Überstunden)"
+          "title": "Sprechen Sie über eine Person, die Sie in Ihrem Beruf inspiriert.",
+          "hints": "(z. B. Beziehung zu Ihnen, Arbeitsweise, Werte, ein Rat, den Sie bekommen haben)",
+          "questions": [
+            "Warum ist dieser Rat für Sie bis heute so wichtig?",
+            "Kann auch eine jüngere Person ein Vorbild sein? Begründen Sie Ihre Meinung.",
+            "Welche Eigenschaften gelten in Ihrem Herkunftsland als besonders vorbildlich im Beruf?"
+          ],
+          "modelMonologue": "Die Person, die mich in meinem Beruf am meisten inspiriert, ist mein Vater. Er hat über dreißig Jahre eine kleine Apotheke in Sri Lanka geführt.\n\nZuerst zu unserer Beziehung. Als Jugendlicher habe ich nach der Schule oft in der Apotheke geholfen, zum Beispiel beim Auspacken von Lieferungen. So habe ich ihn nicht nur als Vater, sondern auch als Chef kennengelernt. Das war manchmal anstrengend, weil er sehr genau war.\n\nDann seine Arbeitsweise. Er hat sich für jeden Kunden Zeit genommen, auch wenn draußen eine lange Schlange war. Er hat immer nachgefragt, welche anderen Medikamente jemand nimmt. Damals fand ich das zu langsam. Heute weiß ich, dass er damit oft gefährliche Kombinationen verhindert hat.\n\nSeine Werte waren Ehrlichkeit und Verantwortung. Wenn ein Kunde ein teures Mittel wollte, das er nicht brauchte, hat mein Vater ihm das offen gesagt. Er hat dadurch weniger verdient, aber die Leute haben ihm vertraut und sind immer wiedergekommen.\n\nEinen Rat von ihm habe ich nie vergessen: Wenn du unsicher bist, frag lieber einmal zu viel als einmal zu wenig. Das mache ich heute als Pharmazeutisch-technischer Assistent in einer Apotheke in Deutschland jeden Tag.\n\nAlso, kurz gesagt: Mein Vater hat mir gezeigt, dass gute Arbeit vor allem Sorgfalt und Ehrlichkeit braucht. Darauf bin ich stolz."
         },
         {
-          "title": "Beschreiben Sie eine Situation mit einem unzufriedenen Kunden.",
-          "hints": "(z. B. Problem, Ihre Reaktion, Ergebnis, was Sie daraus gelernt haben)"
+          "title": "Berichten Sie, was man bei einem Vorstellungsgespräch in einem Land Ihrer Wahl beachten sollte.",
+          "hints": "(z. B. Unterlagen und Termin, Auftreten, Gesprächsthemen, typische Fehler)",
+          "questions": [
+            "Welcher Fehler kommt dort Ihrer Meinung nach am häufigsten vor? Warum?",
+            "Was ist für Bewerber in Deutschland wichtiger als in diesem Land?",
+            "Wie würden Sie sich auf ein Vorstellungsgespräch in einem Land vorbereiten, das Sie nicht kennen?"
+          ],
+          "modelMonologue": "Ich möchte über Vorstellungsgespräche in Kolumbien sprechen. Ich habe dort in Medellín sechs Jahre bei einem Busunternehmen in der Personalabteilung gearbeitet.\n\nZuerst die Unterlagen und der Termin. Man bringt den Lebenslauf noch einmal ausgedruckt mit, auch wenn man ihn schon geschickt hat. Oft wird man auch nach Kopien von Zeugnissen und vom Ausweis gefragt. Der Termin wird meistens kurzfristig vereinbart, oft telefonisch.\n\nDann das Auftreten. In Kolumbien ist die Atmosphäre im Gespräch meistens herzlich. Man begrüßt sich freundlich, manchmal fragt man, wie die Anreise war. Trotzdem sollte man gepflegt aussehen, in Büros eher mit Hemd oder Bluse. Selbstbewusst sein ist gut, aber man sollte nicht arrogant wirken.\n\nWelche Themen kommen im Gespräch vor? Neben der Erfahrung sind persönliche Fragen ziemlich normal, zum Beispiel nach der Familie oder dem Wohnort. Für ein Busunternehmen ist es auch wichtig, ob jemand flexibel bei den Arbeitszeiten ist.\n\nTypische Fehler, die ich oft gesehen habe: Bewerber reden zu lange und beantworten die Frage nicht. Oder sie sprechen schlecht über den alten Chef. Ein anderer Fehler ist, dass man am Ende keine eigene Frage stellt. Das wirkt, als hätte man kein Interesse.\n\nAlso, mein Fazit: freundlich und offen sein, aber gut vorbereitet. Ich glaube, dieser Rat gilt nicht nur in Kolumbien, sondern eigentlich überall."
         }
       ],
-      "examinerQuestions": [
-        "Wie lange brauchen Sie jeden Tag zur Arbeit, und was machen Sie unterwegs?",
-        "Würden Sie lieber näher an Ihrem Arbeitsplatz wohnen? Warum oder warum nicht?",
-        "Wer hat die Weiterbildung bezahlt, und hat sie Ihnen im Beruf geholfen?",
-        "Was halten Sie von Schichtarbeit?",
-        "Wie bleiben Sie ruhig, wenn ein Kunde laut wird?"
-      ],
       "usefulPhrases": [
-        "Ich möchte über … sprechen.",
-        "Normalerweise fahre ich mit … zur Arbeit.",
-        "Ein großer Vorteil ist, dass …",
-        "Ein Nachteil ist allerdings, dass …",
-        "In meiner Firma ist es so geregelt, dass …",
-        "Ich habe die Erfahrung gemacht, dass …",
-        "Zusammenfassend kann ich sagen, dass …"
-      ]
+        "In meinem kurzen Vortrag geht es um ...",
+        "Ich möchte drei Aspekte ansprechen.",
+        "Ich kann das mit einem Erlebnis erklären: ...",
+        "Darüber hinaus ...",
+        "Verglichen mit Deutschland ist das ...",
+        "Das war's von meiner Seite. Vielen Dank.",
+        "Das ist eine interessante Frage. Meiner Erfahrung nach ...",
+        "Ich bin nicht ganz sicher, aber ich glaube, ..."
+      ],
+      "partner": {
+        "topic": "Eine eigene Geschäftsidee: ein Umzugsservice für Studierende",
+        "script": [
+          {
+            "s": "Frau Oyelaran",
+            "g": "f",
+            "t": "Ich möchte meine Geschäftsidee vorstellen: einen Umzugsservice speziell für Studierende und Auszubildende."
+          },
+          {
+            "s": "Frau Oyelaran",
+            "g": "f",
+            "t": "Die Idee kam mir bei meinem eigenen Umzug. Ich hatte nur ein Zimmer mit einem Bett, einem Schreibtisch und ein paar Kisten. Eine normale Umzugsfirma wollte dafür über 600 Euro, weil sie immer einen großen Lkw und drei Leute schickt."
+          },
+          {
+            "s": "Frau Oyelaran",
+            "g": "f",
+            "t": "Mein Angebot ist anders. Ich arbeite mit einem kleinen Transporter und mit Studierenden, die stundenweise mithelfen. Ein Umzug innerhalb der Stadt kostet bei mir ab 150 Euro."
+          },
+          {
+            "s": "Frau Oyelaran",
+            "g": "f",
+            "t": "Die beste Zeit für das Geschäft sind der März, der September und der Oktober, also vor dem Semester und vor dem Ausbildungsbeginn. Dann ziehen in einer Universitätsstadt wie unserer tausende junge Leute um."
+          },
+          {
+            "s": "Frau Oyelaran",
+            "g": "f",
+            "t": "Gebucht wird über eine Internetseite. Die Kunden geben an, wie viele Möbel und Kisten sie haben, und sehen sofort den Preis."
+          },
+          {
+            "s": "Frau Oyelaran",
+            "g": "f",
+            "t": "Ein Risiko sind die ruhigen Monate. Deshalb möchte ich im Sommer und im Winter auch kleine Transporte für Möbelgeschäfte übernehmen, zum Beispiel die Lieferung von einzelnen Sofas oder Schränken."
+          }
+        ],
+        "question": "Ihre Partnerin hat über ihre Geschäftsidee gesprochen. Erklären Sie bitte, warum ihr Angebot günstiger ist als eine normale Umzugsfirma.",
+        "modelAnswer": "Sie hat gesagt, dass eine normale Umzugsfirma immer einen großen Lkw und drei Mitarbeiter schickt. Deshalb kostet schon ein kleiner Umzug über 600 Euro. Sie arbeitet dagegen mit einem kleinen Transporter und mit Studierenden, die nur stundenweise helfen. So kostet ein Umzug in der Stadt bei ihr schon ab 150 Euro."
+      }
     },
     "teil2": {
       "prompts": [
-        "Du fährst doch jeden Tag mit dem Zug zur Arbeit, oder? Wie lange brauchst du eigentlich, und nervt dich das nicht?",
-        "Hast du schon Pläne für deinen Urlaub? Fährst du weg, oder bleibst du lieber zu Hause?"
+        "Ich habe gerade gelesen, dass das Essen in der Kantine am Betriebshof ab Januar teurer wird, weil die Firma keinen Zuschuss mehr zahlt. Findest du das fair?",
+        "Du hast dir doch einen Hund aus dem Tierheim geholt. Wie klappt das bei deinen langen Diensten?"
+      ],
+      "modelReplies": [
+        "Nein, das finde ich wirklich nicht fair. Wir haben im Fahrdienst oft nur kurze Pausen, und die Kantine ist die einzige Möglichkeit, schnell etwas Warmes zu essen. Gerade für die Kolleginnen und Kollegen mit kleinem Gehalt ist das ein Problem. Ich esse zum Beispiel fast jeden Tag dort, das sind im Monat bestimmt dreißig Euro mehr. Wahrscheinlich bringe ich mir in Zukunft öfter etwas von zu Hause mit. Vielleicht sollte der Betriebsrat mit der Geschäftsleitung reden. Was isst du denn normalerweise in der Pause?",
+        "Gut, aber nur, weil ich Hilfe habe. Meine Nachbarin ist Rentnerin und geht mittags mit Bruno spazieren, wenn ich Frühdienst habe. Vor einem Spätdienst gehe ich selbst lange mit ihm raus. Ich finde, man sollte sich nur einen Hund holen, wenn man das wirklich organisieren kann. Am Anfang war es schwer, weil Bruno nicht allein bleiben wollte und die ganze Zeit gebellt hat. Jetzt hat er sich daran gewöhnt, und ich freue mich jeden Abend auf ihn. Hast du auch Haustiere?"
       ],
       "usefulPhrases": [
-        "Ach, das geht eigentlich. Ich brauche ungefähr …",
-        "Ehrlich gesagt nervt es mich manchmal, wenn …",
-        "Und wie ist das bei dir?",
-        "Das kann ich gut verstehen.",
-        "Wir wollen dieses Jahr nach …",
-        "Hast du vielleicht einen Tipp für …?",
-        "Klingt super, viel Spaß dabei!"
+        "Hast du schon gesehen, dass ...?",
+        "Nein, das finde ich wirklich nicht fair.",
+        "Gerade für ... ist das ein Problem.",
+        "Vielleicht sollte ...",
+        "Am Anfang war es schwer, aber jetzt ...",
+        "Ich finde, man sollte nur ..., wenn ...",
+        "Was ... du denn normalerweise?",
+        "Hast du auch ...?"
       ]
     },
     "teil3": {

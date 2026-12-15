@@ -1387,78 +1387,138 @@ window.DTB_TESTS.push({
     "themes": [
       {
         "key": "A",
-        "title": "Selbstbedienungskassen in allen Filialen",
-        "text": "Die Geschäftsleitung plant, in allen Filialen die Hälfte der Kassen durch Selbstbedienungskassen zu ersetzen. Die Kassiererinnen und Kassierer sollen dafür mehr in der Kundenberatung arbeiten."
+        "title": "Kein Handy auf der Verkaufsfläche",
+        "text": "Private Smartphones sollen auf der Verkaufsfläche und an der Kasse nicht mehr erlaubt sein. Die Geräte bleiben im Spind, in dringenden Fällen ist man über das Telefon der Filiale erreichbar."
       },
       {
         "key": "B",
-        "title": "Kundenbewertung per QR-Code",
-        "text": "Kundinnen und Kunden sollen nach dem Einkauf per QR-Code bewerten, wie freundlich und kompetent sie beraten wurden. Die Teams mit den besten Bewertungen bekommen eine Prämie."
+        "title": "Namensschilder mit Vornamen",
+        "text": "Alle Mitarbeitenden im Verkauf sollen ein Namensschild mit ihrem Vornamen tragen, damit die Kundschaft sie persönlich ansprechen kann. Wer das nicht möchte, muss es bei der Filialleitung begründen."
       }
     ],
     "checklist": [
       "Einleitung mit Bezug zum Thema",
+      "Vorteile nennen",
+      "Nachteile nennen",
       "eigene Meinung mit Begründung",
-      "Vorteile und Nachteile nennen",
-      "Beispiele aus der eigenen Erfahrung",
-      "Vorschlag oder Kompromiss",
-      "Schluss"
+      "mindestens ein Beispiel aus dem Arbeitsalltag",
+      "Schluss (z. B. Vorschlag oder Frage an die Kolleginnen und Kollegen) und Gruß",
+      "eine Anredeform im ganzen Text (du/ihr oder Sie)"
     ],
     "modelAnswers": {
-      "A": "Liebe Kolleginnen und Kollegen,\n\ndie Geschäftsleitung möchte in allen Filialen die Hälfte der Kassen durch Selbstbedienungskassen ersetzen. Dazu möchte ich meine Meinung sagen, denn ich arbeite seit sechs Jahren an der Kasse.\n\nGrundsätzlich finde ich die Idee nicht schlecht. Viele Kundinnen und Kunden haben nur wenige Artikel und möchten schnell bezahlen. Für sie sind SB-Kassen praktisch, und die Schlangen werden kürzer. Außerdem hätten wir mehr Zeit für die Beratung im Laden. Das ist eine Aufgabe, die mir viel Spaß macht.\n\nAllerdings sehe ich auch Probleme. Ältere Kundinnen und Kunden kommen mit der Technik oft nicht gut zurecht. In unserer Filiale kaufen viele Seniorinnen und Senioren ein, und für sie ist das kurze Gespräch an der Kasse wichtig. Außerdem muss immer jemand bei den SB-Kassen stehen, um zu helfen und Ausweise zu kontrollieren. Man spart also weniger Personal, als man denkt.\n\nMein Vorschlag ist deshalb: Wir sollten zuerst nur zwei SB-Kassen in einer Filiale testen und nach drei Monaten Kunden und Team befragen. Und alle Kolleginnen und Kollegen brauchen vorher eine gute Schulung.\n\nViele Grüße\nMarina aus der Filiale Mitte",
-      "B": "Hallo zusammen,\n\nich habe gelesen, dass Kundinnen und Kunden uns bald per QR-Code bewerten sollen und dass die besten Teams eine Prämie bekommen. Ich halte diesen Plan in dieser Form für keine gute Idee.\n\nNatürlich ist es wichtig zu wissen, was die Kundschaft über unsere Beratung denkt. Positive Rückmeldungen können motivieren, und aus Kritik kann man lernen. Das sehe ich auch so.\n\nMein Problem ist aber, dass solche Bewertungen oft nicht fair sind. Wer sich ärgert, bewertet eher als jemand, der zufrieden ist. Außerdem bewerten Kunden manchmal Dinge, für die wir nichts können, zum Beispiel einen hohen Preis oder einen vollen Parkplatz. In meiner letzten Firma gab es so ein System. Das hat dort zu großem Druck geführt, und am Ende haben sich einige Kollegen wegen schlechter Noten gestritten.\n\nDeshalb schlage ich vor, die Bewertungen nur für die ganze Filiale auszuwerten und sie nicht mit einer Prämie zu verbinden. Stattdessen könnten wir einmal im Monat im Team besprechen, was gut läuft und was wir besser machen können.\n\nWas meint ihr dazu?\n\nViele Grüße\nJonas"
+      "A": "Liebe Kolleginnen und Kollegen,\n\nin unserer Filiale wird gerade viel über das geplante Handyverbot gesprochen. Ich möchte hier meine Meinung dazu sagen.\n\nIch kann die Geschäftsleitung gut verstehen. Kundinnen und Kunden haben sich beschwert, dass Mitarbeitende an der Kasse auf ihr Handy schauen, statt sie zu begrüßen. So etwas wirkt unhöflich und schadet dem Bild unseres Geschäfts. Ohne Handy sind wir außerdem aufmerksamer und sehen schneller, wenn jemand Hilfe braucht.\n\nEin völliges Verbot finde ich trotzdem schwierig. Ich habe zwei Kinder in der Grundschule. Wenn die Schule anruft, weil eines krank ist, muss ich das sofort erfahren. Das Telefon der Filiale ist aber oft besetzt, und manchmal hört es niemand. Außerdem nutzen einige das Handy auch für die Arbeit, zum Beispiel um einem Kunden ein Produkt im Onlineshop zu zeigen.\n\nMeiner Meinung nach wäre eine klare Regel besser als ein Verbot: Das Handy bleibt stumm in der Tasche, und private Nachrichten liest man nur in der Pause.\n\nWie sehen Sie das?\n\nFreundliche Grüße\nAndrea Krüger, Filiale Marktplatz",
+      "B": "Liebe Kolleginnen und Kollegen,\n\nbald sollen wir alle ein Namensschild mit unserem Vornamen tragen. Ich möchte kurz erklären, was ich davon halte.\n\nDie Idee hat sicher Vorteile. Ein Name macht das Gespräch persönlicher. Kunden können sich leichter merken, wer sie gut beraten hat, und beim nächsten Besuch gezielt nach dieser Person fragen. Bei Rückfragen ist es außerdem einfacher, wenn man weiß, mit wem man gesprochen hat.\n\nIch habe aber auch Bedenken. Ein Vorname ist etwas Privates. Eine Kollegin von mir hat erlebt, dass ein Kunde sie nach Feierabend im Internet gesucht und ihr Nachrichten geschrieben hat. Seitdem fühlt sie sich bei der Arbeit nicht mehr sicher. Außerdem finde ich es unangenehm, dass man eine Ausnahme bei der Filialleitung begründen muss.\n\nIch bin deshalb für Namensschilder, aber jede Person sollte selbst wählen dürfen: Vorname, Nachname oder nur die Abteilung. Das sollte ohne Begründung möglich sein.\n\nIch bin gespannt, wie Sie darüber denken.\n\nMit freundlichen Grüßen\nJonas Weber, Haushaltswaren"
     }
   },
   "sprechen": {
     "teil1": {
       "topics": [
         {
-          "title": "Beschreiben Sie Ihren Arbeitsplatz.",
-          "hints": "(z. B. Firma, Aufgaben, Arbeitszeiten, Kontakt mit Kundinnen und Kunden)"
+          "title": "Beschreiben Sie, unter welchen Bedingungen Sie gern und gut arbeiten.",
+          "hints": "(z. B. Atmosphäre im Team, Verhalten der Vorgesetzten, Pausen und Arbeitsplatz, Weiterkommen im Betrieb)",
+          "questions": [
+            "Welcher dieser Punkte ist für Sie am wichtigsten? Warum?",
+            "Haben Sie schon einmal einen Arbeitsplatz gewechselt, weil die Bedingungen schlecht waren?",
+            "Was erwarten Arbeitnehmer in Ihrem Herkunftsland von einem guten Arbeitsplatz? Ist das anders als hier?"
+          ],
+          "modelMonologue": "Ich arbeite gern und gut, wenn ein paar Bedingungen stimmen. Darüber möchte ich kurz sprechen.\n\nAls Erstes die Atmosphäre im Team. Mir ist wichtig, dass man freundlich miteinander umgeht, auch wenn es stressig ist. Ich arbeite gerade in einem Team von acht Leuten, und wir haben eine Gruppe im Messenger. Wenn jemand krank ist, findet man da meistens in fünf Minuten eine Vertretung. So etwas funktioniert nur, wenn die Stimmung gut ist.\n\nZweitens das Verhalten der Vorgesetzten. Ich brauche keinen Chef, der jeden Tag lobt. Aber ich möchte fair behandelt werden. Das heißt zum Beispiel, dass die beliebten Urlaubszeiten nicht immer die gleichen Leute bekommen. Und wenn es Kritik gibt, dann bitte unter vier Augen und nicht vor allen Kollegen.\n\nDrittens die Pausen und der Arbeitsplatz. Bei meiner Arbeit stehe ich fast den ganzen Tag. Deshalb sind ein ruhiger Pausenraum und bequeme Schuhe für mich wirklich wichtig. Ich finde auch, dass Pausen nicht immer wegen Kunden verschoben werden sollten.\n\nUnd zuletzt das Weiterkommen. Ich möchte nicht in zehn Jahren noch genau dasselbe machen. Ein guter Betrieb zeigt einem, welche Möglichkeiten es gibt, zum Beispiel mehr Verantwortung oder eine eigene Abteilung.\n\nWenn diese vier Dinge stimmen, bin ich motiviert und bleibe auch gern länger in einer Firma. Wenn nicht, suche ich mir ehrlich gesagt lieber etwas Neues."
         },
         {
-          "title": "Erzählen Sie von einer schwierigen Situation mit einem Kunden.",
-          "hints": "(z. B. Was ist passiert? Wie haben Sie reagiert? Was haben Sie daraus gelernt?)"
+          "title": "Erzählen Sie, wie es zu Ihrer Berufswahl gekommen ist.",
+          "hints": "(z. B. erste Berufswünsche, Rolle von Eltern und Freunden, Informationen über Berufe, heutige Sicht)",
+          "questions": [
+            "Warum haben Sie Ihren ersten Berufswunsch nicht verwirklicht?",
+            "Wie haben Sie sich damals über Berufe informiert? Wie macht man das heute?",
+            "Was raten Sie jungen Menschen, die noch nicht wissen, welchen Beruf sie lernen sollen?"
+          ],
+          "modelMonologue": "Ich bin heute Kfz-Mechatroniker, aber das war nicht mein erster Berufswunsch.\n\nAls Junge in Albanien wollte ich Fußballprofi werden, wie wahrscheinlich viele Jungen. Mit sechzehn habe ich dann gemerkt, dass ich zwar gut spiele, aber nicht gut genug. Danach wollte ich eine Zeit lang Polizist werden, weil mein Onkel bei der Polizei war.\n\nMeine Eltern hatten eine klare Meinung. Sie wollten, dass ich studiere, am liebsten Jura. Für sie war ein Studium der einzige Weg zu einem guten Leben. Meine Freunde haben das anders gesehen. Zwei von ihnen haben in einer Autowerkstatt gejobbt, und ich bin manchmal mitgegangen. Da habe ich gemerkt, dass mir die Arbeit mit den Händen viel mehr Spaß macht als Bücher.\n\nInformationen über Berufe gab es damals bei uns kaum. Es gab keine Berufsberatung in der Schule wie hier in Deutschland. Ich habe vieles im Internet gelesen und Videos angeschaut. Erst in Deutschland war ich dann bei der Berufsberatung der Arbeitsagentur, und dort habe ich von der dualen Ausbildung erfahren.\n\nWie sehe ich das heute? Ich bin sehr zufrieden. Die Autos werden immer mehr zu Computern, und das macht die Arbeit spannend. Meine Eltern sind inzwischen auch stolz, vor allem seit ich ihnen erzählt habe, wie gesucht Mechatroniker in Deutschland sind.\n\nKurz gesagt: Kein Fußball und kein Jura, aber ein Beruf mit Zukunft."
         },
         {
-          "title": "Berichten Sie über eine Weiterbildung, die Sie gemacht haben oder machen möchten.",
-          "hints": "(z. B. Thema, Dauer, Kosten, Nutzen für den Beruf)"
+          "title": "Berichten Sie über Vorstellungsgespräche in einem Land Ihrer Wahl.",
+          "hints": "(z. B. wer am Gespräch teilnimmt, Begrüßung und Umgangsformen, Fragen an Bewerber, Entscheidung)",
+          "questions": [
+            "Was hat Sie bei einem Vorstellungsgespräch in diesem Land am meisten überrascht? Warum?",
+            "Welche Umgangsformen sind in Deutschland anders?",
+            "Wie würden Sie eine Frage beantworten, die Sie zu persönlich finden?"
+          ],
+          "modelMonologue": "Ich erzähle etwas über Vorstellungsgespräche in Vietnam, weil ich dort vor meinem Umzug nach Deutschland mehrere Gespräche bei Handelsfirmen hatte.\n\nZuerst: Wer nimmt teil? In großen Firmen sitzen oft drei oder vier Personen am Tisch, zum Beispiel jemand aus der Personalabteilung, der zukünftige Chef und manchmal sogar der Direktor. Bei kleinen Firmen spricht man meistens nur mit dem Inhaber.\n\nDie Begrüßung und die Umgangsformen sind sehr wichtig. Man begrüßt zuerst die älteste oder wichtigste Person. Man gibt die Visitenkarte, wenn man eine hat, mit beiden Händen. Und man widerspricht nicht direkt, auch wenn man eine andere Meinung hat. Höflichkeit ist wichtiger als Selbstbewusstsein.\n\nWelche Fragen stellt man? Natürlich zur Ausbildung und zur Erfahrung. Oft fragt man aber auch nach der Familie, zum Beispiel, ob die Eltern in der Nähe wohnen. Für Vietnamesen ist das ganz normal, in Deutschland wäre das sehr ungewöhnlich.\n\nUnd die Entscheidung? Die dauert manchmal lange, weil mehrere Chefs zustimmen müssen. Ich habe einmal fast einen Monat auf eine Antwort gewartet. Wenn man nachfragt, muss man das sehr höflich tun, sonst wirkt man ungeduldig.\n\nAlso, zusammenfassend kann ich sagen: In Vietnam zählen Respekt und Höflichkeit besonders viel. In Deutschland ist man direkter, und man soll mehr über die eigenen Stärken sprechen. Daran musste ich mich erst gewöhnen."
         },
         {
-          "title": "Sprechen Sie über Arbeitszeiten im Einzelhandel.",
-          "hints": "(z. B. Schichtdienst, Arbeit am Samstag, Vorteile und Nachteile, eigene Erfahrungen)"
+          "title": "Stellen Sie eine Dienstleistung vor, die Kundinnen und Kunden in einem Geschäft angeboten wird.",
+          "hints": "(z. B. Angebot, wie es funktioniert, Nutzen für Kunden und Geschäft, Kritik)",
+          "questions": [
+            "Warum bieten viele Geschäfte so eine Dienstleistung an?",
+            "Nutzen Sie solche Angebote auch privat? Warum (nicht)?",
+            "Gibt es diese Dienstleistung auch in Ihrem Herkunftsland? Wie beliebt ist sie dort?"
+          ],
+          "modelMonologue": "Ich möchte über eine Dienstleistung sprechen, die es in vielen Geschäften gibt, nämlich die Kundenkarte mit Bonuspunkten. In der Drogerie, in der ich arbeite, haben wir so eine Karte seit drei Jahren.\n\nWas wird angeboten? Kunden können sich kostenlos anmelden, im Geschäft oder in der App. Bei jedem Einkauf sammeln sie Punkte, ungefähr einen Punkt pro Euro. Mit den Punkten bekommen sie später Rabatt. Außerdem gibt es extra Coupons, zum Beispiel zum Geburtstag.\n\nWie funktioniert das? An der Kasse scannen wir die Karte oder den Code in der App. Das dauert nur zwei Sekunden. Die Punkte sieht der Kunde dann sofort in der App.\n\nDer Nutzen für die Kunden ist klar: Sie sparen Geld, besonders wenn sie oft bei uns einkaufen. Für das Geschäft ist der Nutzen aber noch größer. Die Kunden kommen wieder, und die Firma weiß genau, welche Produkte sie kaufen. So kann sie passende Angebote schicken.\n\nEs gibt aber auch Kritik. Manche Kunden sagen, dass die Firma zu viele Daten sammelt. Und ehrlich gesagt ist der Rabatt nicht sehr hoch. Wer im Monat fünfzig Euro ausgibt, spart vielleicht fünfzig Cent. An der Kasse erklären wir das oft, und manche Leute sind dann enttäuscht.\n\nMein Fazit: Für Stammkunden ist die Karte eine gute Sache. Aber man sollte wissen, dass man mit seinen Daten bezahlt."
         }
       ],
-      "examinerQuestions": [
-        "Was gefällt Ihnen an Ihrer Arbeit am besten?",
-        "Wie reagieren Sie, wenn ein Kunde laut wird?",
-        "Wer hat die Kosten für Ihre Weiterbildung bezahlt?",
-        "Würden Sie lieber in Teilzeit oder in Vollzeit arbeiten? Warum?",
-        "Wie wird bei Ihnen der Schichtplan gemacht?"
-      ],
       "usefulPhrases": [
-        "Ich arbeite seit ... als ... bei ...",
-        "Zu meinen Aufgaben gehört es, ...",
-        "Einmal ist mir Folgendes passiert: ...",
-        "Ich habe zuerst ... und danach ...",
-        "Daraus habe ich gelernt, dass ...",
-        "Der größte Vorteil ist meiner Meinung nach ...",
-        "Ein Nachteil ist allerdings, dass ..."
-      ]
+        "Ich möchte heute über ... berichten.",
+        "Mein erster Punkt ist ...",
+        "Damit Sie sich das besser vorstellen können: ...",
+        "Außerdem möchte ich erwähnen, dass ...",
+        "Ein Unterschied zu Deutschland ist, dass ...",
+        "Insgesamt würde ich sagen, ...",
+        "Gute Frage. Darauf gibt es keine einfache Antwort.",
+        "Wie ich schon gesagt habe, ..."
+      ],
+      "partner": {
+        "topic": "Die Stellensuche in einem Land Ihrer Wahl: Irland",
+        "script": [
+          {
+            "s": "Frau Nwosu",
+            "g": "f",
+            "t": "Ich möchte über die Stellensuche in Irland sprechen. Ich habe dort drei Jahre in Dublin gelebt und in einem Callcenter für einen Onlineshop gearbeitet."
+          },
+          {
+            "s": "Frau Nwosu",
+            "g": "f",
+            "t": "In Irland sucht man fast nur online. Es gibt große Jobportale, und viele Firmen schreiben ihre Stellen auch in Business-Netzwerken aus. Ein Profil dort ist eigentlich Pflicht."
+          },
+          {
+            "s": "Frau Nwosu",
+            "g": "f",
+            "t": "Sehr wichtig sind Personalagenturen. Die Agentur sucht für die Firma passende Leute aus. Man schickt seinen Lebenslauf also oft gar nicht an die Firma, sondern an die Agentur. Für Bewerber ist das kostenlos, die Firma bezahlt die Agentur."
+          },
+          {
+            "s": "Frau Nwosu",
+            "g": "f",
+            "t": "Bei mir ging das sehr schnell. Ich habe an einem Vormittag mit der Agentur telefoniert, zwei Tage später hatte ich ein Gespräch, und nach einer Woche habe ich angefangen. In Deutschland hat meine Stellensuche fast drei Monate gedauert."
+          },
+          {
+            "s": "Frau Nwosu",
+            "g": "f",
+            "t": "Ein Grund dafür ist, dass in Dublin viele internationale Firmen sitzen, die dringend Leute mit Sprachkenntnissen suchen. Wer neben Englisch noch Deutsch oder Französisch spricht, hat sehr gute Chancen."
+          },
+          {
+            "s": "Frau Nwosu",
+            "g": "f",
+            "t": "Ein Nachteil sind die Mieten. Ein Zimmer in Dublin kostet schnell 900 Euro im Monat. Das muss man bei der Stellensuche unbedingt mitrechnen."
+          }
+        ],
+        "question": "Ihre Partnerin hat über die Stellensuche in Irland gesprochen. Erklären Sie bitte, warum sie dort so schnell eine Stelle gefunden hat.",
+        "modelAnswer": "Sie hat gesagt, dass sie über eine Personalagentur gesucht hat. Die Agentur sucht für die Firmen passende Leute, und für Bewerber ist das kostenlos. Außerdem gibt es in Dublin viele internationale Firmen, die dringend Mitarbeitende mit Sprachkenntnissen brauchen. Deshalb hatte sie nach zwei Tagen ein Gespräch und hat nach einer Woche angefangen."
+      }
     },
     "teil2": {
       "prompts": [
-        "Du arbeitest jetzt schon ein paar Monate an der Information. Wie gefällt es dir dort? Ist es nicht anstrengend, den ganzen Tag Fragen zu beantworten?",
-        "Ich habe gehört, du hast am Samstag frei. Hast du schon etwas vor? Ich suche noch Ideen für das Wochenende."
+        "Die Filialleitung will, dass wir an der Kasse ab nächstem Monat stehen statt sitzen. Das soll freundlicher wirken. Was hältst du davon?",
+        "Du kommst jetzt jeden Tag mit dem Fahrrad zur Arbeit, sogar bei Regen. Wie lange brauchst du denn?"
+      ],
+      "modelReplies": [
+        "Ehrlich gesagt finde ich das keine gute Idee. Ich verstehe, dass die Kunden einen freundlichen Eindruck haben sollen. Aber acht Stunden an der Kasse zu stehen ist sehr anstrengend. In meiner alten Firma war das so, und abends taten mir immer die Füße weh. Freundlich ist man durch einen Gruß und ein Lächeln, nicht durch das Stehen. Besser wäre, wenn jede und jeder selbst wählen darf. Würdest du lieber stehen oder sitzen?",
+        "Ungefähr zwanzig Minuten, also kaum länger als mit dem Bus. Ich habe im Frühling damit angefangen, weil der Bus morgens immer so voll war und oft zu spät kam. Jetzt bin ich viel fitter, und nach Feierabend kann ich auf dem Rad richtig abschalten. Bei Regen ist es natürlich nicht so schön, aber mit einer guten Regenjacke geht das. Letzte Woche bin ich sogar bei Sturm gefahren, das war ein kleines Abenteuer! Wie kommst du eigentlich zur Arbeit?"
       ],
       "usefulPhrases": [
-        "Ach, eigentlich gefällt es mir ganz gut.",
-        "Manchmal ist es schon stressig, zum Beispiel wenn ...",
-        "Und wie ist das bei dir?",
-        "Ich habe vor, ... Hast du Lust mitzukommen?",
-        "Das klingt gut!",
-        "Erzähl mal, wie war denn ...?",
-        "Na ja, mal sehen."
+        "Ehrlich gesagt finde ich das keine gute Idee.",
+        "Ich verstehe, dass ..., aber ...",
+        "Besser wäre, wenn ...",
+        "Das habe ich auch schon erlebt.",
+        "Bei mir ist das so: ...",
+        "Würdest du lieber ... oder ...?",
+        "Wie ist das bei dir?"
       ]
     },
     "teil3": {

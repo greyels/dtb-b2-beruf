@@ -1431,79 +1431,138 @@ window.DTB_TESTS.push({
     "themes": [
       {
         "key": "A",
-        "title": "Filialen auch am Samstag geöffnet",
-        "text": "Die Geschäftsleitung plant, die größeren Filialen ab dem nächsten Jahr auch samstags von 9 bis 13 Uhr zu öffnen. Die Beraterinnen und Berater sollen abwechselnd samstags arbeiten und dafür einen Tag in der Woche frei bekommen."
+        "title": "Lockerer Dresscode",
+        "text": "Die Pflicht zu Anzug, Kostüm und Krawatte soll wegfallen, und alle dürfen sich bequemer kleiden. Im Kundengespräch muss die Kleidung aber weiterhin „gepflegt und seriös“ sein."
       },
       {
         "key": "B",
-        "title": "Keine festen Arbeitsplätze mehr in der Zentrale",
-        "text": "In der Zentrale sollen die festen Arbeitsplätze abgeschafft werden. Weil viele Beschäftigte mobil arbeiten, soll es nur noch Schreibtische für 70 Prozent der Mitarbeitenden geben, die man täglich online bucht."
+        "title": "Weniger Papier im Büro",
+        "text": "Die Drucker an den Arbeitsplätzen sollen abgeschafft werden, es gibt nur noch einen zentralen Drucker pro Etage. Ausdrucke für die Kundschaft bleiben erlaubt, interne Unterlagen werden nur noch digital bearbeitet."
       }
     ],
     "checklist": [
       "Einleitung mit Bezug zum Thema",
+      "Vorteile nennen",
+      "Nachteile nennen",
       "eigene Meinung mit Begründung",
-      "Vorteile und Nachteile nennen",
       "mindestens ein Beispiel aus dem Arbeitsalltag",
-      "Vorschlag oder Wunsch an die Geschäftsleitung",
-      "Schluss mit Zusammenfassung"
+      "Schluss (z. B. Vorschlag oder Frage an die Kolleginnen und Kollegen) und Gruß",
+      "eine Anredeform im ganzen Text (du/ihr oder Sie)"
     ],
     "modelAnswers": {
-      "A": "Liebe Kolleginnen und Kollegen,\n\nich möchte etwas zur geplanten Samstagsöffnung unserer Filialen sagen. Grundsätzlich finde ich die Idee gut, ich sehe aber auch einige Probleme.\n\nFür viele Kundinnen und Kunden ist der Samstag der einzige Tag, an dem sie in Ruhe zu uns kommen können. In meiner Filiale höre ich oft, dass Berufstätige für ein Beratungsgespräch extra Urlaub nehmen müssen. Mit einer Öffnung am Samstagvormittag könnten wir diesen Kunden entgegenkommen und vielleicht auch neue Kunden gewinnen.\n\nAndererseits ist der Samstag für viele von uns ein wichtiger Familientag. Wer kleine Kinder hat, findet am Wochenende oft keine Betreuung. Außerdem frage ich mich, ob am Samstag genug Kolleginnen und Kollegen aus dem Service da sind, zum Beispiel für Fragen zu Karten oder Überweisungen.\n\nDeshalb schlage ich vor, die Samstagsöffnung zuerst ein halbes Jahr lang in zwei Filialen zu testen. Die Dienste sollten freiwillig sein, solange es genug Freiwillige gibt. Wer am Samstag arbeitet, sollte sich den freien Tag in der Woche selbst aussuchen dürfen.\n\nInsgesamt bin ich also für die Samstagsöffnung, aber nur mit fairen Regeln für das Team.\n\nViele Grüße\nNatalia",
-      "B": "Hallo zusammen,\n\nin der Zentrale soll es bald keine festen Arbeitsplätze mehr geben. Ich sehe diesen Plan ziemlich kritisch und möchte meine Gründe erklären.\n\nNatürlich verstehe ich die Idee. An vielen Tagen sind bei uns in der Abteilung die Hälfte der Schreibtische leer, weil Kolleginnen und Kollegen mobil arbeiten. Wenn man Fläche spart, spart die Bank auch Miete und Energie. Das ist ein gutes Argument.\n\nTrotzdem habe ich Zweifel. Ich arbeite im Kreditbereich und brauche viele Unterlagen, die ich nicht jeden Abend in einen Schrank räumen möchte. Außerdem ist es für die Zusammenarbeit wichtig, dass das Team nahe beieinander sitzt. Wenn jeder jeden Tag woanders sitzt, muss man Kollegen erst suchen. Ich befürchte auch, dass es an Tagen mit vielen Besprechungen nicht genug Plätze gibt, zum Beispiel montags und dienstags.\n\nMein Vorschlag wäre deshalb: Jede Abteilung bekommt einen festen Bereich, in dem die Plätze geteilt werden. Außerdem sollte es genug abschließbare Schränke geben. Und nach drei Monaten sollte man die Buchungszahlen prüfen.\n\nWenn diese Punkte beachtet werden, kann ich mit dem Desk Sharing leben. Ohne klare Regeln halte ich es aber für keine gute Lösung.\n\nViele Grüße\nMarkus"
+      "A": "Liebe Kolleginnen und Kollegen,\n\ndie Bank möchte den Dresscode lockern. Ich arbeite seit zwölf Jahren in der Kundenberatung und möchte dazu meine Meinung äußern.\n\nIch finde die Idee zum großen Teil richtig. Im Sommer ist ein Anzug in unseren Räumen einfach unangenehm, besonders wenn die Klimaanlage nicht richtig funktioniert. Außerdem wirkt eine Bank mit Krawattenpflicht heute etwas altmodisch. Jüngere Bewerberinnen und Bewerber achten auf solche Dinge, wenn sie einen Arbeitgeber wählen.\n\nEs gibt aber ein Problem: Was bedeutet „gepflegt und seriös“ genau? Für die eine Person sind saubere Jeans in Ordnung, für die andere nicht. Ich fürchte, dass es deshalb Diskussionen im Team gibt. Und viele Kundinnen und Kunden, gerade ältere, erwarten bei einem Gespräch über ihr Geld klassische Kleidung. Ein Kunde hat mich einmal gefragt, ob ich wirklich der Berater sei, weil ich an einem heißen Tag ausnahmsweise keine Krawatte trug.\n\nDeshalb wünsche ich mir klare Beispiele, was erlaubt ist und was nicht. Dann kann die neue Regel gut funktionieren.\n\nWie sehen Sie das?\n\nFreundliche Grüße\nThomas Kessler, Privatkunden",
+      "B": "Liebe Kolleginnen und Kollegen,\n\nab dem nächsten Quartal sollen die Drucker an unseren Arbeitsplätzen verschwinden. Ich möchte hier meine Gedanken dazu teilen.\n\nDer Plan hat klare Vorteile. Wir drucken viel zu viel. In meinem Team landen täglich Stapel von Listen im Papierkorb, die man nur einmal angesehen hat. Weniger Papier ist gut für die Umwelt und spart Kosten für Toner und Wartung. Außerdem liegen dann keine vertraulichen Unterlagen mehr offen auf den Schreibtischen.\n\nTrotzdem habe ich Zweifel. Bei einer Baufinanzierung prüfe ich oft Verträge mit über dreißig Seiten. Auf Papier finde ich Fehler leichter als am Bildschirm. Außerdem muss ich für jeden Ausdruck für eine Kundin auf den Flur laufen. Wenn sie gerade bei mir am Tisch sitzt, ist das unpraktisch.\n\nInsgesamt unterstütze ich das Ziel. Ich würde mir aber einen zweiten Bildschirm für alle wünschen, damit man lange Dokumente gut lesen kann. Und jeder Beratungsraum sollte einen eigenen Drucker behalten.\n\nWas meinen Sie dazu?\n\nMit freundlichen Grüßen\nElena Schmitt, Baufinanzierung"
     }
   },
   "sprechen": {
     "teil1": {
       "topics": [
         {
-          "title": "Beschreiben Sie Ihren Arbeitsplatz oder einen Arbeitsplatz, den Sie gut kennen.",
-          "hints": "(z. B. Firma und Branche, Aufgaben, Arbeitszeiten, Kolleginnen und Kollegen)"
+          "title": "Erzählen Sie, was eine gute Arbeitsatmosphäre ausmacht.",
+          "hints": "(z. B. Verhältnis zu Kolleginnen und Kollegen, Kommunikation mit der Leitung, Arbeitsplatzgestaltung, Umgang mit Stress)",
+          "questions": [
+            "Was kann eine Führungskraft tun, um die Atmosphäre zu verbessern? Nennen Sie ein Beispiel.",
+            "Ist eine gute Arbeitsatmosphäre im Großraumbüro schwieriger als in Einzelbüros? Warum?",
+            "Wie ist das Verhältnis zwischen Chefs und Mitarbeitenden in Ihrem Herkunftsland? Gibt es Unterschiede zu Deutschland?"
+          ],
+          "modelMonologue": "Ich möchte darüber sprechen, was für mich eine gute Arbeitsatmosphäre ausmacht. Ich habe schon in drei Firmen gearbeitet, und die Unterschiede waren wirklich groß.\n\nZuerst das Verhältnis zu den Kollegen. Am wichtigsten ist mir Respekt. Man muss nicht jeden mögen, aber man sollte höflich bleiben und sich nicht gegenseitig die Arbeit schwer machen. In meiner jetzigen Firma fragen wir uns zum Beispiel morgens kurz, wer gerade viel zu tun hat. Dann verteilen wir die Aufgaben neu.\n\nZweitens die Kommunikation mit der Leitung. Ich finde es gut, wenn die Leitung offen sagt, was in der Firma passiert. Bei meinem letzten Arbeitgeber haben wir wichtige Neuigkeiten oft zuerst aus der Zeitung erfahren. Das hat viel Misstrauen erzeugt.\n\nDrittens die Arbeitsplatzgestaltung. Wir arbeiten in einem Großraumbüro mit vierzig Leuten. Das kann sehr laut sein. Deshalb gibt es bei uns kleine Räume für Telefonate und eine ruhige Zone ohne Gespräche. Seitdem ist die Stimmung viel besser.\n\nUnd zum Schluss der Umgang mit Stress. Stress gibt es überall, besonders am Monatsende. Wichtig ist, dass man ihn nicht an anderen auslässt. Eine Kollegin von mir bringt in stressigen Wochen immer Obst für alle mit. Das ist eine Kleinigkeit, aber alle freuen sich.\n\nKurz zusammengefasst: Respekt, Offenheit, ein ruhiger Arbeitsplatz und ein fairer Umgang mit Stress. Dann arbeiten die Leute gern und auch besser."
         },
         {
-          "title": "Berichten Sie über eine Weiterbildung, die Sie gemacht haben oder machen möchten.",
-          "hints": "(z. B. Thema, Dauer, Kosten, Nutzen für den Beruf)"
+          "title": "Beschreiben Sie, wie die Jobsuche in einem Land Ihrer Wahl abläuft.",
+          "hints": "(z. B. beliebte Branchen, Suchwege, Auswahlverfahren, Chancen für Berufseinsteiger)",
+          "questions": [
+            "Warum sind gerade diese Branchen dort so beliebt?",
+            "Welche Unterschiede zur Jobsuche in Deutschland sind Ihnen aufgefallen?",
+            "Würden Sie jungen Leuten raten, in diesem Land eine Stelle zu suchen? Warum (nicht)?"
+          ],
+          "modelMonologue": "Ich möchte über die Jobsuche in Indien sprechen, genauer gesagt in Bangalore. Dort habe ich nach dem Studium meine erste Stelle bei einer Bank gefunden.\n\nZuerst zu den beliebten Branchen. Bangalore ist das Zentrum der IT-Branche in Indien. Sehr viele junge Leute wollen in der Softwareentwicklung arbeiten. Aber auch Banken und Versicherungen sind beliebt, weil die Stellen sicher sind und viele internationale Firmen dort Büros haben.\n\nDann die Suchwege. Viele Studierende bekommen ihre erste Stelle direkt über die Universität. Firmen kommen an die Hochschule, stellen sich vor und führen an einem Tag Tests und Gespräche durch. Das nennt man Campus-Recruiting. Wer so keine Stelle findet, sucht über Jobportale oder über Kontakte in der Familie.\n\nDas Auswahlverfahren ist oft lang. Zuerst gibt es einen schriftlichen Test, meistens Mathematik, Logik und Englisch. Danach kommt eine Gruppendiskussion, und erst dann ein persönliches Gespräch. Bei meiner Bank waren das vier Runden an zwei Tagen.\n\nWie sind die Chancen für Berufseinsteiger? Einerseits gut, weil die Wirtschaft wächst. Andererseits gibt es sehr viele Bewerber. Für eine Stelle bewerben sich manchmal hunderte Leute. Deshalb sind gute Noten und gutes Englisch sehr wichtig.\n\nAlso, mein Fazit: Die Jobsuche in Indien ist sehr wettbewerbsorientiert. Wer gut vorbereitet ist, findet aber schnell eine Stelle, oft schon vor dem Ende des Studiums."
         },
         {
-          "title": "Erzählen Sie, wie Sie mit schwierigen Situationen im Kundenkontakt umgehen.",
-          "hints": "(z. B. unzufriedene Kunden, Beschwerden, Hilfe durch Kollegen)"
+          "title": "Stellen Sie ein digitales Angebot vor, das Sie gut kennen.",
+          "hints": "(z. B. Funktionen, Zielgruppe, Sicherheit, Vor- und Nachteile)",
+          "questions": [
+            "Warum nutzen manche Menschen dieses Angebot trotzdem nicht?",
+            "Was ist sicherer: dieses Angebot oder der klassische Weg? Begründen Sie Ihre Meinung.",
+            "Wie verbreitet ist dieses Angebot in Ihrem Herkunftsland im Vergleich zu Deutschland?"
+          ],
+          "modelMonologue": "Ich möchte ein digitales Angebot vorstellen, das ich jeden Tag benutze, nämlich das Bezahlen mit dem Smartphone.\n\nZuerst zu den Funktionen. Man speichert seine Bankkarte in einer App auf dem Handy. An der Kasse hält man das Handy einfach an das Kartenlesegerät, und schon ist bezahlt. Man kann damit auch Geld an Freunde schicken, zum Beispiel, wenn man zusammen essen war. In der App sieht man sofort, wofür man wie viel ausgegeben hat.\n\nFür wen ist das Angebot? Eigentlich für alle, die ein Smartphone haben. Besonders junge Leute nutzen es, weil sie ihr Handy sowieso immer dabeihaben. Ältere Kunden sind oft skeptischer, das merke ich auch bei meiner Arbeit in der Bankfiliale.\n\nEin wichtiges Thema ist die Sicherheit. Viele denken, dass das Bezahlen mit dem Handy gefährlich ist. Aber eigentlich ist es ziemlich sicher. Man muss jede Zahlung mit dem Fingerabdruck oder dem Gesicht bestätigen, und die echte Kartennummer wird nicht übertragen.\n\nDie Vorteile sind klar: Es ist schnell, man braucht kein Portemonnaie, und man hat einen guten Überblick über seine Ausgaben. Nachteile gibt es aber auch. Wenn der Akku leer ist, kann man nicht bezahlen. Und in manchen kleinen Geschäften geht immer noch nur Bargeld.\n\nAlso, insgesamt finde ich das Angebot sehr praktisch. Ich nehme aber trotzdem immer noch zwanzig Euro in bar mit, nur für alle Fälle."
         },
         {
-          "title": "Berichten Sie, wie Menschen in Ihrem Herkunftsland ihre Bankgeschäfte erledigen.",
-          "hints": "(z. B. Bargeld oder Karte, Online-Banking, Filialen, Beratung)"
+          "title": "Stellen Sie eine Geschäftsidee vor, mit der Sie sich gern selbstständig machen würden.",
+          "hints": "(z. B. Was bieten Sie an? Wer braucht das? Was kostet der Start? Was kann schiefgehen?)",
+          "questions": [
+            "Warum glauben Sie, dass Sie für diese Selbstständigkeit geeignet sind?",
+            "Wie würden Sie Werbung für Ihr Angebot machen?",
+            "Machen sich in Ihrem Herkunftsland mehr Menschen selbstständig als in Deutschland? Woran liegt das?"
+          ],
+          "modelMonologue": "Ich möchte meine Geschäftsidee vorstellen: eine Hundetagesstätte, also eine Art Kita für Hunde.\n\nWas biete ich an? Berufstätige Hundebesitzer können ihren Hund morgens vor der Arbeit bei mir abgeben und abends wieder abholen. Tagsüber spielen die Hunde in kleinen Gruppen auf einer großen Wiese, sie gehen mit mir spazieren, und sie bekommen ihr Futter. So ist der Hund nicht acht oder neun Stunden allein zu Hause.\n\nWer braucht das? Vor allem Menschen, die Vollzeit arbeiten und nicht von zu Hause arbeiten können. Seit ein paar Jahren haben viel mehr Menschen einen Hund. Jetzt müssen viele wieder ins Büro, und sie wissen nicht, wohin mit dem Tier. In meinem Bekanntenkreis kenne ich allein fünf Leute mit genau diesem Problem.\n\nWas kostet der Start? Ich brauche ein Grundstück mit Zaun und einen kleinen Raum für schlechtes Wetter. Die Miete schätze ich auf etwa 1.200 Euro im Monat. Dazu kommen ein Transporter, Versicherungen und eine Erlaubnis vom Veterinäramt. Insgesamt brauche ich ungefähr 30.000 Euro für den Anfang.\n\nWas kann schiefgehen? Hunde können krank werden oder sich streiten. Deshalb würde ich jeden Hund vorher einen Probetag machen lassen. Außerdem könnte es Ärger mit Nachbarn wegen des Lärms geben.\n\nZusammengefasst: Die Nachfrage ist da, und ich liebe Hunde. Ich glaube, das ist eine gute Kombination für eine eigene Firma."
         }
       ],
-      "examinerQuestions": [
-        "Was gefällt Ihnen an Ihrer Arbeit besonders gut?",
-        "Wer hat die Kosten für die Weiterbildung bezahlt?",
-        "Können Sie ein konkretes Beispiel für eine schwierige Situation nennen?",
-        "Würden Sie gern in Teilzeit arbeiten? Warum oder warum nicht?",
-        "Was ist in Deutschland anders als in Ihrem Herkunftsland?",
-        "Welche Pläne haben Sie für die nächsten Jahre im Beruf?"
-      ],
       "usefulPhrases": [
-        "Ich möchte über ... sprechen.",
-        "Zu meinen Aufgaben gehört es, ...",
-        "Ein typischer Arbeitstag sieht so aus: ...",
-        "Besonders wichtig finde ich, dass ...",
-        "Im Vergleich zu meinem Herkunftsland ...",
-        "Ein Beispiel dafür ist ...",
-        "Zusammenfassend kann ich sagen, dass ..."
-      ]
+        "Ich möchte Ihnen ... vorstellen.",
+        "Mein Vortrag hat vier Teile.",
+        "Zum Beispiel habe ich selbst erlebt, dass ...",
+        "Das hat Vorteile, aber auch Nachteile.",
+        "In ... ist das ganz anders als hier.",
+        "Zum Schluss noch eine persönliche Meinung: ...",
+        "Das ist ein wichtiger Punkt. Ich würde sagen, ...",
+        "Wenn ich Sie richtig verstehe, fragen Sie, ob ..."
+      ],
+      "partner": {
+        "topic": "Ein Arbeitgeber, den Sie gut kennen: ein Fahrradhersteller",
+        "script": [
+          {
+            "s": "Frau Achterberg",
+            "g": "f",
+            "t": "Ich spreche über meinen Arbeitgeber. Das ist ein Fahrradhersteller in Norddeutschland. Ich arbeite dort seit fünf Jahren im Einkauf."
+          },
+          {
+            "s": "Frau Achterberg",
+            "g": "f",
+            "t": "Die Firma baut vor allem E-Bikes und Lastenräder. Wir haben ungefähr 350 Mitarbeitende, und im letzten Jahr haben wir mehr als 40.000 Räder verkauft, die meisten an Fahrradgeschäfte in Deutschland und in den Niederlanden."
+          },
+          {
+            "s": "Frau Achterberg",
+            "g": "f",
+            "t": "Was mir besonders gefällt, ist das Thema Gesundheit. Jeder Mitarbeitende kann ein Rad der Firma für den Arbeitsweg benutzen. Und wer an mindestens hundert Tagen im Jahr mit dem Rad kommt, bekommt drei zusätzliche Urlaubstage. Ich habe sie im letzten Jahr bekommen."
+          },
+          {
+            "s": "Frau Achterberg",
+            "g": "f",
+            "t": "Schwierig war allerdings die Zeit vor zwei Jahren. Wir haben aus Asien keine Bauteile bekommen, und mehrere tausend Räder standen fast fertig im Lager. Im Einkauf haben wir damals viele Überstunden gemacht und neue Lieferanten in Europa gesucht."
+          },
+          {
+            "s": "Frau Achterberg",
+            "g": "f",
+            "t": "Heute kaufen wir ungefähr die Hälfte der Teile in Europa. Das ist etwas teurer, aber viel sicherer."
+          },
+          {
+            "s": "Frau Achterberg",
+            "g": "f",
+            "t": "Insgesamt bin ich sehr gern dort. Ich finde es schön, ein Produkt zu verkaufen, das gut für die Umwelt ist."
+          }
+        ],
+        "question": "Ihre Partnerin hat über ihren Arbeitgeber gesprochen. Erklären Sie bitte, warum die Firma heute mehr Teile in Europa kauft.",
+        "modelAnswer": "Sie hat erzählt, dass die Firma vor zwei Jahren keine Bauteile aus Asien bekommen hat. Deshalb standen mehrere tausend fast fertige Räder im Lager. Danach hat der Einkauf neue Lieferanten in Europa gesucht. Heute kommt ungefähr die Hälfte der Teile aus Europa. Das ist zwar etwas teurer, aber die Lieferung ist viel sicherer."
+      }
     },
     "teil2": {
       "prompts": [
-        "Du, ich überlege, meine Stunden auf 30 pro Woche zu reduzieren. Was meinst du, ist das eine gute Idee?",
-        "Sag mal, nächste Woche habe ich mein erstes Jahresgespräch. Wie bereitest du dich auf so ein Gespräch vor?"
+        "Ab Januar soll in der Filiale jeder einmal im Monat samstags Beratungstermine übernehmen. Was hältst du davon?",
+        "Die Bank schickt dieses Jahr ein Team zum Drachenbootrennen auf dem Rhein. Hast du Lust mitzumachen?"
+      ],
+      "modelReplies": [
+        "Ehrlich gesagt bin ich davon nicht begeistert. Ich verstehe zwar, dass viele Kunden unter der Woche keine Zeit für ein Beratungsgespräch haben. Aber der Samstag ist für mich der einzige Tag, an dem ich mit meiner Familie etwas unternehmen kann. Bei der Bank meiner Schwester gibt es so eine Regel schon, und sie bekommt dafür einen freien Tag unter der Woche. So eine Lösung fände ich fair. Vielleicht kann man auch zuerst fragen, wer freiwillig samstags arbeiten möchte. Und du, würdest du samstags arbeiten?",
+        "Oh, das klingt lustig! Ich bin zwar noch nie Drachenboot gefahren, aber ich bin gern auf dem Wasser. Ich finde solche Aktionen gut, weil man Kolleginnen und Kollegen aus anderen Abteilungen kennenlernt. Im Alltag sieht man ja meistens nur das eigene Team. Vor zwei Jahren habe ich bei einem Fußballturnier der Bank mitgemacht, und seitdem verstehe ich mich super mit den Leuten aus der Kreditabteilung. Das hilft auch bei der Arbeit. Weißt du, wie oft wir vorher trainieren müssen?"
       ],
       "usefulPhrases": [
-        "Gute Frage, darüber habe ich auch schon nachgedacht.",
-        "Das kommt ganz darauf an, ob ...",
-        "Bei mir war es so: ...",
-        "Ich an deiner Stelle würde ...",
-        "Hast du schon mit ... gesprochen?",
-        "Auf jeden Fall solltest du ...",
-        "Und wie siehst du das?"
+        "Ehrlich gesagt bin ich davon nicht begeistert.",
+        "Ich verstehe zwar, dass ... Aber ...",
+        "Oh, das klingt lustig!",
+        "Ich finde solche Aktionen gut, weil ...",
+        "Seitdem verstehe ich mich super mit ...",
+        "Und du, ...?",
+        "Weißt du, wie oft ...?"
       ]
     },
     "teil3": {

@@ -1390,78 +1390,137 @@ window.DTB_TESTS.push({
     "themes": [
       {
         "key": "A",
-        "title": "Vier-Tage-Woche im Sommer",
-        "text": "Die Geschäftsleitung überlegt, von Mai bis September die Vier-Tage-Woche einzuführen: Montag bis Donnerstag je zehn Stunden, freitags frei. Was halten Sie davon?"
+        "title": "Arbeitskleidung selbst waschen",
+        "text": "Die Firma will den Wäscheservice für die Arbeitskleidung beenden. Alle sollen ihre Kleidung selbst waschen und bekommen dafür 15 Euro im Monat."
       },
       {
         "key": "B",
-        "title": "Tablets statt Papier auf der Baustelle",
-        "text": "Ab dem nächsten Jahr sollen Bautagebuch, Stundenzettel und Mängellisten nur noch digital auf Tablets geführt werden. Alle Mitarbeitenden müssen dafür eine Schulung machen."
+        "title": "Prämie für frühe Fertigstellung",
+        "text": "Teams, die einen Auftrag vor dem geplanten Termin abschließen, sollen künftig 500 Euro Prämie bekommen. Gibt es danach Reklamationen wegen Mängeln, fällt die Prämie aber weg."
       }
     ],
     "checklist": [
       "Einleitung mit Bezug zum Thema",
+      "Vorteile nennen",
+      "Nachteile nennen",
       "eigene Meinung mit Begründung",
-      "Vorteile und Nachteile mit Beispielen aus dem Arbeitsalltag",
-      "ein konkreter Vorschlag",
-      "Schluss (z. B. Frage an die Kollegen) und Gruß",
-      "Text in Absätze gegliedert"
+      "mindestens ein Beispiel aus dem Arbeitsalltag",
+      "Schluss (z. B. Vorschlag oder Frage an die Kolleginnen und Kollegen) und Gruß",
+      "eine Anredeform im ganzen Text (du/ihr oder Sie)"
     ],
     "modelAnswers": {
-      "A": "Liebe Kolleginnen und Kollegen,\n\ndie Geschäftsleitung plant, im Sommer die Vier-Tage-Woche einzuführen. Ich möchte dazu gern meine Meinung sagen.\n\nGrundsätzlich finde ich die Idee gut. Ein langes Wochenende bedeutet mehr Zeit für die Familie und mehr Erholung. Außerdem fällt an einem Tag die Fahrt zur Baustelle weg. Für Kollegen mit einem langen Arbeitsweg ist das eine echte Entlastung. Auch für die Firma kann es Vorteile haben, weil man Baustellen seltener einrichten und aufräumen muss.\n\nTrotzdem sehe ich auch Probleme. Zehn Stunden körperliche Arbeit am Tag sind sehr anstrengend, besonders bei großer Hitze im Juli und August. Wer müde ist, macht eher Fehler, und auf dem Bau kann das gefährlich werden. Außerdem wollen viele Kunden auch freitags jemanden erreichen, zum Beispiel wenn es ein dringendes Problem gibt.\n\nMein Vorschlag ist deshalb, die Vier-Tage-Woche zuerst drei Monate lang in einer Kolonne zu testen. Bei Hitze sollten wir früher anfangen, etwa um sechs Uhr, und längere Pausen machen. Für dringende Fälle könnte freitags ein kleiner Notdienst arbeiten, bei dem wir uns abwechseln.\n\nIch bin gespannt auf eure Meinungen.\n\nViele Grüße\nDaniel",
-      "B": "Hallo zusammen,\n\nab dem nächsten Jahr sollen wir Bautagebuch, Stundenzettel und Mängellisten nur noch auf Tablets führen. Ich möchte euch kurz meine Meinung dazu schreiben.\n\nIch halte diesen Schritt im Prinzip für richtig. Im Moment gehen oft Zettel verloren oder werden nass, und im Büro muss jemand alles noch einmal abtippen. Mit dem Tablet sind die Daten sofort im System. Man kann außerdem Fotos von Mängeln machen und sie direkt an die Bauleitung schicken. Das spart Zeit und verhindert Streit mit Kunden, weil man alles genau belegen kann.\n\nAllerdings mache ich mir Sorgen um einige Kolleginnen und Kollegen. Nicht alle arbeiten gern mit Technik, und manche sprechen noch nicht so gut Deutsch. Für sie muss die Schulung praktisch und langsam sein, am besten in kleinen Gruppen. Wichtig ist auch, dass die Geräte robust sind und Staub und Regen aushalten. Und es muss klar sein, wer hilft, wenn das Programm auf der Baustelle nicht funktioniert.\n\nDeshalb schlage ich vor, in jeder Kolonne eine Person als Ansprechpartner auszubilden. In den ersten Wochen sollten wir außerdem Papier als Reserve behalten.\n\nWas meint ihr dazu?\n\nViele Grüße\nSelin"
+      "A": "Hallo zusammen,\n\ndie Firma will den Wäscheservice für unsere Arbeitskleidung beenden. Dann soll jeder seine Sachen selbst waschen und bekommt dafür 15 Euro im Monat. Ich sehe das kritisch und möchte kurz erklären, warum.\n\nEin paar Vorteile gibt es schon. Bisher fehlt nach dem Wäscheservice oft eine Hose, oder die Jacke kommt in der falschen Größe zurück. Wenn ich selbst wasche, habe ich meine Sachen immer pünktlich. Und wer bei der Arbeit wenig schmutzig wird, kann von den 15 Euro sogar etwas sparen.\n\nAuf dem Bau ist die Kleidung aber oft voller Mörtel, Öl oder Staub. Nach einem Tag mit Fliesenkleber geht das kaum heraus, und die eigene Waschmaschine leidet darunter. Außerdem habe ich zwei kleine Kinder und will den Baustaub nicht in der Wohnung haben. Für Strom, Wasser und Waschmittel reichen 15 Euro auch kaum.\n\nDeshalb bin ich gegen den Plan. Wenn die Firma sparen muss, könnte der Service die Kleidung vielleicht nur alle zwei Wochen abholen.\n\nWas meint ihr dazu?\n\nGruß\nRuben, Trockenbau",
+      "B": "Hallo zusammen,\n\ndie Geschäftsleitung plant eine Prämie für Teams, die früher fertig werden. Auf den ersten Blick klingt das super, aber ich habe auch Bedenken.\n\nNatürlich freut sich jeder über 500 Euro extra. Die Prämie zeigt auch, dass die Firma gute Arbeit anerkennt. Und wenn wir schneller fertig sind, sind die Kunden zufrieden und empfehlen uns weiter. Davon profitieren am Ende alle.\n\nIch sehe aber ein großes Risiko: Wer ständig auf die Uhr schaut, arbeitet oft weniger sorgfältig. Ein Beispiel: Estrich muss lange genug trocknen, bevor der Bodenleger kommt. Wer hier Zeit sparen will, bekommt später Risse. Dann fällt nicht nur die Prämie weg, sondern es gibt richtig Ärger mit dem Kunden. Außerdem hängt der Termin oft gar nicht von uns ab, sondern vom Wetter oder von den Lieferanten.\n\nIch finde die Idee deshalb nur halb gut. Lieber wäre mir eine Prämie für Aufträge ohne Mängel. Dann zählt die Qualität und nicht nur das Tempo.\n\nWie seht ihr das?\n\nViele Grüße\nMehmet, Polier im Hochbau"
     }
   },
   "sprechen": {
     "teil1": {
       "topics": [
         {
-          "title": "Beschreiben Sie Ihren Weg in Ihren Beruf.",
-          "hints": "(z. B. Schule, Ausbildung oder Studium, erste Stelle, wichtige Erfahrungen)"
+          "title": "Stellen Sie eine Firma aus Ihrem Herkunftsland vor, die Sie gut kennen.",
+          "hints": "(z. B. Geschichte, Produkte, Bedeutung für die Region, Ruf als Arbeitgeber)",
+          "questions": [
+            "Warum kennen Sie gerade diese Firma so gut?",
+            "Gibt es in Deutschland eine vergleichbare Firma? Was ist ähnlich, was ist anders?",
+            "Würden Sie dort gern arbeiten? Begründen Sie Ihre Meinung."
+          ],
+          "modelMonologue": "Ich möchte eine Firma aus Bosnien vorstellen, die dort fast jeder kennt. Es ist eine Bäckereikette aus meiner Heimatstadt, und ich nenne sie hier einfach die Bäckerei von der Hauptstraße.\n\nZuerst zur Geschichte. Die Firma wurde in den Siebzigerjahren als kleine Familienbäckerei gegründet. Nach dem Krieg war sie fast kaputt, aber die Familie hat sie wieder aufgebaut. Heute hat sie über vierzig Filialen im ganzen Land.\n\nWas für Produkte gibt es? Natürlich Brot, aber vor allem Burek, das ist ein Teiggericht mit Fleisch oder Käse. Viele Menschen kaufen ihn morgens auf dem Weg zur Arbeit. Seit ein paar Jahren gibt es auch Kuchen und Kaffee zum Mitnehmen.\n\nFür die Region ist die Firma sehr wichtig. Sie hat ungefähr 600 Mitarbeitende, und in meiner Stadt ist sie einer der größten Arbeitgeber. Außerdem kauft sie Mehl und Milch bei Bauern aus der Umgebung.\n\nUnd wie ist der Ruf als Arbeitgeber? Gemischt, würde ich sagen. Die Bezahlung ist für Bosnien ganz in Ordnung, und die Leute bekommen ihr Gehalt immer pünktlich. Das ist dort nicht selbstverständlich. Aber die Arbeit beginnt um drei Uhr morgens, und viele junge Leute wollen das nicht mehr.\n\nAlso, für mich ist diese Bäckerei ein Stück Heimat. Wenn ich zu Besuch bin, gehe ich jedes Mal als Erstes dorthin und hole mir einen Burek."
         },
         {
-          "title": "Beschreiben Sie einen typischen Arbeitstag.",
-          "hints": "(z. B. Arbeitsbeginn, Aufgaben, Zusammenarbeit im Team, Pausen)"
+          "title": "Sprechen Sie über einen Menschen, der Sie in Ihrem Berufsleben geprägt hat.",
+          "hints": "(z. B. wie Sie die Person kennengelernt haben, was sie besonders macht, eine wichtige Situation, was Sie von ihr gelernt haben)",
+          "questions": [
+            "Warum hatte gerade diese Person so einen großen Einfluss auf Sie?",
+            "Welche Eigenschaften braucht ein gutes Vorbild im Beruf?",
+            "Haben Sie in Ihrem Herkunftsland andere Vorbilder gehabt als in Deutschland?"
+          ],
+          "modelMonologue": "Der Mensch, der mich beruflich am meisten geprägt hat, ist meine Lehrerin an der Berufsschule. Sie hat uns Deutsch und Wirtschaft unterrichtet.\n\nKennengelernt habe ich sie im ersten Ausbildungsjahr. Ich war damals erst ein Jahr in Deutschland, und mein Deutsch war noch ziemlich schwach. In der ersten Woche hat sie mich nach dem Unterricht angesprochen und gefragt, ob ich Hilfe brauche.\n\nWas macht sie besonders? Sie hat nie Mitleid gezeigt, aber immer viel erwartet. Sie hat gesagt: Du kannst das, aber du musst dafür arbeiten. Sie hat mir jede Woche zusätzliche Texte gegeben und sie korrigiert, ohne dafür Geld zu bekommen.\n\nEine wichtige Situation war vor der Zwischenprüfung. Ich wollte die Ausbildung abbrechen, weil ich dachte, ich schaffe die Theorie nie. Sie hat sich eine Stunde Zeit genommen und mit mir einen Lernplan gemacht, Tag für Tag, bis zur Prüfung. Am Ende hatte ich eine Zwei.\n\nWas habe ich von ihr gelernt? Erstens, dass man große Ziele in kleine Schritte teilen muss. Das mache ich heute noch, auch bei der Arbeit auf der Baustelle. Zweitens, dass man anderen helfen sollte, wenn man selbst Hilfe bekommen hat. Deshalb unterstütze ich jetzt neue Auszubildende in unserem Betrieb.\n\nKurz gesagt: Ohne diese Lehrerin hätte ich meinen Abschluss wahrscheinlich nicht. Ich habe ihr nach der Prüfung eine Karte geschrieben, und sie hat sich sehr gefreut."
         },
         {
-          "title": "Beschreiben Sie, wie in Ihrem Betrieb für Arbeitssicherheit gesorgt wird.",
-          "hints": "(z. B. Schutzausrüstung, Unterweisungen, Ersthelfer, Verhalten bei Unfällen)"
+          "title": "Beschreiben Sie, wie man sich in einem Land Ihrer Wahl um eine Stelle bewirbt.",
+          "hints": "(z. B. Bewerbungsunterlagen, Online-Bewerbung, Anerkennung von Abschlüssen, typische Fehler)",
+          "questions": [
+            "Welche Unterlagen sind dort am wichtigsten? Warum?",
+            "Was ist dort einfacher als in Deutschland, was ist schwieriger?",
+            "Würden Sie gern in diesem Land arbeiten? Warum (nicht)?"
+          ],
+          "modelMonologue": "Ich erzähle etwas über die Bewerbung in Kanada. Mein Bruder lebt seit sechs Jahren in Toronto, und ich habe ihm bei seinen Bewerbungen geholfen.\n\nZuerst zu den Unterlagen. In Kanada schickt man einen Lebenslauf, dort heißt er Résumé, und ein Anschreiben. Ganz wichtig: Man schickt kein Foto und schreibt auch nicht sein Alter oder seinen Familienstand hinein. Das soll vor Diskriminierung schützen. In Deutschland ist ein Foto dagegen noch sehr üblich.\n\nDann die Online-Bewerbung. Fast alle großen Firmen arbeiten mit Online-Formularen. Oft liest zuerst ein Computerprogramm die Bewerbung und sucht nach bestimmten Wörtern aus der Anzeige. Wenn diese Wörter fehlen, sieht vielleicht nie ein Mensch die Bewerbung.\n\nEin großes Thema ist die Anerkennung von Abschlüssen. Mein Bruder ist Elektriker, aber sein Abschluss aus Bosnien wurde nicht sofort anerkannt. Er musste eine Prüfung machen und zuerst als Helfer arbeiten. Das hat fast zwei Jahre gedauert.\n\nUnd typische Fehler? Viele Leute aus Europa schreiben einen zu langen Lebenslauf. In Kanada sollte er kurz sein und zeigen, was man erreicht hat, nicht nur, welche Aufgaben man hatte. Außerdem sind Referenzen wichtig, also Personen, die der Arbeitgeber anrufen kann.\n\nZusammengefasst: kein Foto, die richtigen Wörter aus der Anzeige verwenden und Geduld bei der Anerkennung. Dann hat man in Kanada gute Chancen."
         },
         {
-          "title": "Beschreiben Sie eine Weiterbildung, die Sie gemacht haben oder machen möchten.",
-          "hints": "(z. B. Inhalt, Dauer, Kosten, Nutzen für den Beruf)"
+          "title": "Stellen Sie eine Idee für ein eigenes Unternehmen vor.",
+          "hints": "(z. B. Angebot, Zielgruppe, was Sie dafür brauchen, Chancen und Risiken)",
+          "questions": [
+            "Warum möchten Sie sich gerade mit dieser Idee selbstständig machen?",
+            "Wie würden Sie Ihre ersten Kunden finden?",
+            "Was ist in Ihrem Herkunftsland bei einer Firmengründung anders als in Deutschland?"
+          ],
+          "modelMonologue": "Ich möchte Ihnen meine Idee für ein eigenes Unternehmen vorstellen: einen Reparaturservice für ältere Menschen.\n\nWas wäre das Angebot? Viele ältere Leute haben kleine Probleme in der Wohnung, die sie nicht mehr selbst lösen können. Eine Lampe muss aufgehängt werden, ein Wasserhahn tropft, oder ein Schrank muss zusammengebaut werden. Für einen großen Handwerksbetrieb sind solche Aufträge zu klein, und oft wartet man wochenlang. Ich würde genau diese kleinen Arbeiten übernehmen, schnell und zu einem festen Stundenpreis.\n\nMeine Zielgruppe sind also Seniorinnen und Senioren, die allein leben. Aber auch ihre Kinder, die weit weg wohnen und sich Sorgen machen. Sie könnten mich anrufen und einen Termin für ihre Eltern buchen.\n\nWas brauche ich dafür? Ein kleines Auto, gutes Werkzeug und eine Haftpflichtversicherung. Das kostet zusammen ungefähr 15.000 Euro. Außerdem bin ich Elektriker und habe fünf Jahre Berufserfahrung, das ist eine gute Basis.\n\nDie Chancen sehe ich darin, dass die Menschen immer älter werden. Die Nachfrage wird also eher steigen. Ein Risiko ist, dass viele ältere Menschen wenig Geld haben. Deshalb möchte ich mit Pflegediensten und Wohnungsgesellschaften zusammenarbeiten, die mir regelmäßig Aufträge geben.\n\nAlso, insgesamt glaube ich, dass diese Idee gut funktionieren kann. Und ehrlich gesagt gefällt mir der Gedanke, mit meiner Arbeit direkt Menschen zu helfen."
         }
       ],
-      "examinerQuestions": [
-        "Würden Sie Ihren Beruf jungen Leuten empfehlen? Warum oder warum nicht?",
-        "Was gefällt Ihnen an Ihrer Arbeit am besten?",
-        "Wie gehen Sie mit körperlicher Belastung bei der Arbeit um?",
-        "Wer bezahlt in Ihrem Betrieb Weiterbildungen?",
-        "Was würden Sie an Ihrem Arbeitsplatz gern ändern?"
-      ],
       "usefulPhrases": [
-        "Ich möchte heute über ... sprechen.",
-        "Nach der Schule habe ich zuerst ...",
-        "Ein typischer Tag beginnt bei mir um ...",
-        "Besonders wichtig ist bei uns ...",
-        "Ein Beispiel dafür ist ...",
-        "Im Vergleich zu meinem Heimatland ...",
-        "Zusammenfassend kann ich sagen, dass ..."
-      ]
+        "Ich habe ... gewählt, weil ich dazu viel erzählen kann.",
+        "Am Anfang möchte ich kurz erklären, ...",
+        "Ein konkretes Beispiel: ...",
+        "Daneben spielt auch ... eine große Rolle.",
+        "Das ist in Deutschland ganz anders als in ...",
+        "Zum Abschluss möchte ich noch einmal betonen, dass ...",
+        "Ich bin nicht sicher, ob ich Sie richtig verstanden habe. Meinen Sie ...?"
+      ],
+      "partner": {
+        "topic": "Ein gutes Arbeitsklima",
+        "script": [
+          {
+            "s": "Herr Haddad",
+            "g": "m",
+            "t": "Ich spreche über ein gutes Arbeitsklima. Für mich ist das Wichtigste, dass man offen über Probleme sprechen kann, ohne Angst vor dem Chef zu haben."
+          },
+          {
+            "s": "Herr Haddad",
+            "g": "m",
+            "t": "Ich arbeite in einer Druckerei mit ungefähr fünfzig Leuten. Vor zwei Jahren war die Stimmung bei uns wirklich schlecht. Es gab viele Fehler, und jeder hat dem anderen die Schuld gegeben. Drei Kollegen haben in einem halben Jahr gekündigt."
+          },
+          {
+            "s": "Herr Haddad",
+            "g": "m",
+            "t": "Dann hat unsere neue Teamleiterin etwas Einfaches eingeführt: jeden Montag fünfzehn Minuten Besprechung, alle stehen zusammen an der Maschine. Jeder darf sagen, was letzte Woche schlecht gelaufen ist. Aber es gibt eine Regel: Man spricht über das Problem, nicht über Personen."
+          },
+          {
+            "s": "Herr Haddad",
+            "g": "m",
+            "t": "Am Anfang hat fast niemand etwas gesagt. Nach ein paar Wochen haben die Leute dann gemerkt, dass niemand Ärger bekommt. Inzwischen kommen sogar Vorschläge, zum Beispiel für einen besseren Schichtplan."
+          },
+          {
+            "s": "Herr Haddad",
+            "g": "m",
+            "t": "Das Ergebnis ist deutlich. Wir haben ungefähr ein Drittel weniger Fehler als früher, und im letzten Jahr hat niemand mehr gekündigt."
+          },
+          {
+            "s": "Herr Haddad",
+            "g": "m",
+            "t": "Ein gutes Arbeitsklima kostet also nicht viel Geld. Man braucht nur Zeit und Regeln, an die sich alle halten."
+          }
+        ],
+        "question": "Ihr Partner hat über ein gutes Arbeitsklima gesprochen. Erklären Sie bitte, wie sich die Stimmung in seiner Firma verbessert hat.",
+        "modelAnswer": "Er hat erzählt, dass die neue Teamleiterin jeden Montag eine kurze Besprechung eingeführt hat. Dort kann jeder sagen, was in der letzten Woche schlecht gelaufen ist. Die Regel ist, dass man über Probleme spricht und nicht über Personen. Deshalb haben die Leute keine Angst mehr, und es gibt jetzt weniger Fehler und keine Kündigungen."
+      }
     },
     "teil2": {
       "prompts": [
-        "Du, ich überlege, ob ich nach meiner Ausbildung noch studieren soll. Was würdest du an meiner Stelle machen?",
-        "Sag mal, wie machst du das eigentlich mit deinem Rücken? Nach einem Tag auf der Baustelle bin ich total fertig."
+        "Der Chef hat gesagt, ab nächster Woche ist Alkohol auf allen Baustellen komplett verboten, auch das Feierabendbier im Container. Was hältst du davon?",
+        "Nächsten Freitag ist Richtfest bei den Reihenhäusern in der Feldstraße, und die Bauherren laden alle Handwerker ein. Kommst du mit?"
+      ],
+      "modelReplies": [
+        "Ich finde die Regel richtig, auch wenn einige Kollegen bestimmt meckern werden. Auf der Baustelle arbeiten wir mit Maschinen und auf Gerüsten, da kann schon ein Bier gefährlich sein. Und viele fahren nach Feierabend noch mit dem Auto nach Hause. Bei meiner alten Firma ist mal ein Kollege nach zwei Bier von der Leiter gefallen. Zum Glück hat er sich nur den Arm gebrochen. Ein Feierabendbier kann man ja auch später zu Hause trinken. Wie sehen das die anderen in deinem Team?",
+        "Ja, auf jeden Fall! Ich finde, das Richtfest ist ein schöner alter Brauch. Man merkt, dass die Leute unsere Arbeit schätzen, und man kann mal in Ruhe mit den Bauherren reden, ohne dass es gleich um Probleme geht. In meinem Heimatland gibt es so etwas gar nicht. Deshalb war ich beim ersten Mal sehr überrascht über den Richtspruch und den Kranz auf dem Dach. Das hat mir richtig gut gefallen. Weißt du schon, wer dieses Mal den Spruch sagt?"
       ],
       "usefulPhrases": [
-        "Gute Frage, darüber habe ich auch schon nachgedacht.",
-        "An deiner Stelle würde ich ...",
-        "Bei mir war das so: ...",
-        "Hast du schon mal überlegt, ...?",
-        "Ich kann dir nur raten, ...",
-        "Das kann ich gut verstehen.",
-        "Und wie ist das bei dir?"
+        "Ja, auf jeden Fall!",
+        "Ich finde die Regel richtig, auch wenn ...",
+        "Da kann schon ... gefährlich sein.",
+        "In meinem Heimatland gibt es so etwas gar nicht.",
+        "Das hat mir richtig gut gefallen.",
+        "Wie sehen das die anderen?",
+        "Weißt du schon, wer ...?"
       ]
     },
     "teil3": {

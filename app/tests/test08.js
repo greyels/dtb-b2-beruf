@@ -1336,7 +1336,7 @@ window.DTB_TESTS.push({
     },
     "teil2": {
       "situation": "Lesen Sie den Text. Welcher Ausdruck (a, b oder c) passt in die Lücken 52-57?",
-      "text": "Betreff: Auftragsbestätigung Nr. AB-60714\n\nSehr geehrte Frau Kessler,\n\nvielen Dank für Ihren Auftrag. Hiermit {{52}} wir Ihre Bestellung vom 14. Januar über zwölf höhenverstellbare Schreibtische und zwölf Bürostühle für Ihre neue Personalabteilung. Bitte {{53}} Sie alle Angaben in dieser Auftragsbestätigung und melden Sie sich bei Fehlern innerhalb von drei Tagen.\n\nDie Lieferung und die Montage {{54}} in der Woche vom 10. Februar. Den genauen Termin {{55}} unsere Spedition telefonisch mit Ihnen ab.\n\nDer Gesamtbetrag in Höhe von 14.880 Euro zuzüglich Mehrwertsteuer ist innerhalb von 30 Tagen nach der Lieferung zu zahlen. Bei Zahlung innerhalb von zehn Tagen {{56}} wir Ihnen 2 % Skonto. Die Entsorgung der Verpackung ist im Preis {{57}}.\n\nWir freuen uns auf die Zusammenarbeit.\n\nMit freundlichen Grüßen\nJonas Bertram\nKundenbetreuung, Büroeinrichtung Nordlicht GmbH",
+      "text": "Betreff: Auftragsbestätigung Nr. AB-60714\n\nSehr geehrte Frau Kessler,\n\nvielen Dank für Ihren Auftrag. Hiermit {{52}} wir Ihre Bestellung vom 14. Januar über zwölf Aktenschränke und zwölf Bürostühle für Ihre neue Personalabteilung. Bitte {{53}} Sie alle Angaben in dieser Auftragsbestätigung und melden Sie sich bei Fehlern innerhalb von drei Tagen.\n\nDie Lieferung und die Montage {{54}} in der Woche vom 10. Februar. Den genauen Termin {{55}} unsere Spedition telefonisch mit Ihnen ab.\n\nDer Gesamtbetrag in Höhe von 14.880 Euro zuzüglich Mehrwertsteuer ist innerhalb von 30 Tagen nach der Lieferung zu zahlen. Bei Zahlung innerhalb von zehn Tagen {{56}} wir Ihnen 2 % Skonto. Die Entsorgung der Verpackung ist im Preis {{57}}.\n\nWir freuen uns auf die Zusammenarbeit.\n\nMit freundlichen Grüßen\nJonas Bertram\nKundenbetreuung, Büroeinrichtung Nordlicht GmbH",
       "gaps": [
         {
           "nr": 52,
@@ -1407,78 +1407,138 @@ window.DTB_TESTS.push({
     "themes": [
       {
         "key": "A",
-        "title": "Vier-Tage-Woche in der Verwaltung",
-        "text": "Die Geschäftsführung überlegt, in der Verwaltung eine Vier-Tage-Woche einzuführen. Die Wochenarbeitszeit bleibt gleich, das heißt, man arbeitet an vier Tagen jeweils länger."
+        "title": "Kein Essen mehr am Schreibtisch",
+        "text": "Ab Juni soll im Büro nur noch in der Teeküche gegessen werden, am Schreibtisch sind nur noch Getränke erlaubt. Dafür wird die Teeküche größer und bekommt zwölf Sitzplätze."
       },
       {
         "key": "B",
-        "title": "Weiterbildung nur noch online",
-        "text": "Ab nächstem Jahr sollen alle Weiterbildungen nur noch online stattfinden. Seminare vor Ort und Dienstreisen zu Fortbildungen soll es nicht mehr geben."
+        "title": "Keine E-Mails nach 18 Uhr",
+        "text": "Interne E-Mails sollen zwischen 18 und 7 Uhr und am Wochenende nicht mehr zugestellt werden. Dringende Fragen müssen in dieser Zeit telefonisch geklärt werden."
       }
     ],
     "checklist": [
       "Einleitung mit Bezug zum Thema",
+      "Vorteile nennen",
+      "Nachteile nennen",
       "eigene Meinung mit Begründung",
-      "Vorteile und Nachteile nennen",
-      "Beispiele aus dem Arbeitsalltag",
-      "Vorschlag oder Wunsch formulieren",
-      "Schluss"
+      "mindestens ein Beispiel aus dem Arbeitsalltag",
+      "Schluss (z. B. Vorschlag oder Frage an die Kolleginnen und Kollegen) und Gruß",
+      "eine Anredeform im ganzen Text (du/ihr oder Sie)"
     ],
     "modelAnswers": {
-      "A": "Liebe Kolleginnen und Kollegen,\n\nich habe gelesen, dass die Geschäftsführung über eine Vier-Tage-Woche für die Verwaltung nachdenkt. Dazu möchte ich gern meine Meinung sagen.\n\nGrundsätzlich finde ich die Idee gut. Ein zusätzlicher freier Tag pro Woche ist für viele von uns sehr wertvoll. Man hat mehr Zeit für die Familie, für Hobbys oder für Termine, die man sonst in der Mittagspause erledigen muss. Außerdem spart man einen Tag Fahrtzeit und Fahrtkosten. Ich glaube, dass viele dadurch zufriedener und motivierter wären.\n\nAllerdings sehe ich auch Probleme. Wenn wir an vier Tagen fast zehn Stunden arbeiten, sind wir am Nachmittag sicher sehr müde. Bei Aufgaben wie der Lohnabrechnung kann das zu Fehlern führen. Außerdem müssen unsere Kunden und die Beschäftigten in der Produktion uns auch am fünften Tag erreichen können.\n\nDeshalb schlage ich vor, die Vier-Tage-Woche zuerst für ein halbes Jahr zu testen. Die Teams sollten selbst planen, wer an welchem Tag frei hat, damit das Büro immer besetzt ist. Nach dem Test könnten wir dann gemeinsam entscheiden.\n\nViele Grüße\nLaura Simon",
-      "B": "Liebe Kolleginnen und Kollegen,\n\ndie Geschäftsführung plant, dass alle Weiterbildungen ab nächstem Jahr nur noch online stattfinden. Ich sehe diesen Plan eher kritisch und möchte das kurz begründen.\n\nNatürlich haben Online-Kurse Vorteile. Man spart Zeit und Geld für Reisen und Hotels. Außerdem kann man viele Kurse flexibel am Abend oder in ruhigen Phasen machen. Für Themen wie neue Software oder Änderungen im Arbeitsrecht ist ein Online-Kurs oft völlig ausreichend.\n\nAber nicht alles lässt sich gut am Bildschirm lernen. In einem Seminar zur Gesprächsführung zum Beispiel muss man Rollenspiele machen und direkt eine Rückmeldung bekommen. Das funktioniert vor Ort viel besser. Außerdem ist der Austausch mit Kolleginnen und Kollegen aus anderen Firmen sehr wertvoll. Bei meinem letzten Präsenzseminar habe ich in den Pausen viele nützliche Tipps bekommen.\n\nMein Vorschlag ist deshalb eine Mischung: Fachwissen online, Kommunikation und Führung weiterhin vor Ort. So kann die Firma Kosten sparen, ohne dass die Qualität der Weiterbildung leidet.\n\nViele Grüße\nLaura Simon"
+      "A": "Liebe Kolleginnen und Kollegen,\n\ndie Geschäftsführung möchte, dass wir nicht mehr am Schreibtisch essen. Ich esse selbst oft am Platz und habe deshalb gemischte Gefühle.\n\nFür die Regel spricht einiges. Wer am Schreibtisch isst, macht eigentlich keine richtige Pause. Man liest nebenbei E-Mails und ist am Nachmittag trotzdem müde. Außerdem riecht es im Büro oft nach Essen, und Krümel in der Tastatur sind auch nicht schön. Eine gemeinsame Pause in der Küche kann auch gut für das Teamgefühl sein.\n\nAllerdings sehe ich praktische Probleme. Zwölf Plätze reichen für unsere Etage nicht, denn zwischen zwölf und eins wollen fast alle gleichzeitig essen. Und in der Woche der Lohnabrechnung esse ich oft nur schnell ein Brot, weil ich Telefondienst habe. Wenn ich dafür in die Küche gehen muss, verpasse ich Anrufe.\n\nIch halte die Regel grundsätzlich für sinnvoll. Ich wünsche mir aber Ausnahmen für einen kleinen Snack und feste Pausenzeiten pro Team, damit die Küche nicht überfüllt ist.\n\nWie sehen Sie das?\n\nViele Grüße\nPetra Hoffmann, Lohnbuchhaltung",
+      "B": "Liebe Kolleginnen und Kollegen,\n\nich habe mit Interesse gelesen, dass interne E-Mails abends und am Wochenende nicht mehr zugestellt werden sollen. Hier ist meine Meinung dazu.\n\nIch finde, das ist ein wichtiger Schritt. Viele von uns lesen abends noch schnell ihre Mails und denken dann bis zum Schlafen an die Arbeit. Ich kenne das gut: Letzten Herbst hat mir mein Teamleiter um 22 Uhr eine dringende Aufgabe geschickt, und ich habe danach kaum geschlafen. Mit der neuen Regel hätte ich die Nachricht erst am Morgen bekommen.\n\nEs gibt aber auch Nachteile. Manche Kolleginnen arbeiten wegen ihrer Kinder lieber abends. Ihre Mails können sie dann zwar schreiben, aber die anderen bekommen sie erst später. Außerdem stört ein Anruf in dringenden Fällen viel mehr als eine E-Mail, die man auch später lesen kann.\n\nTrotzdem bin ich für die Regel, weil die Erholung wichtiger ist als eine schnelle Antwort. Man sollte nur genau festlegen, was wirklich dringend ist.\n\nWas halten Sie davon?\n\nMit freundlichen Grüßen\nMarkus Lehmann, Personalabteilung"
     }
   },
   "sprechen": {
     "teil1": {
       "topics": [
         {
-          "title": "Beschreiben Sie Ihren typischen Arbeitstag.",
-          "hints": "(z. B. Arbeitszeiten, Aufgaben, Kolleginnen und Kollegen, Pausen)"
+          "title": "Erzählen Sie, welche Erfahrungen und Personen Ihre Berufswahl beeinflusst haben.",
+          "hints": "(z. B. Familie, Lehrkräfte, Nebenjobs, ein wichtiges Erlebnis)",
+          "questions": [
+            "Welcher Einfluss war für Sie am stärksten? Warum?",
+            "Haben Sie Ihre Entscheidung schon einmal bereut?",
+            "Welche Rolle spielt die Familie bei der Berufswahl in Ihrem Herkunftsland, im Vergleich zu Deutschland?"
+          ],
+          "modelMonologue": "Ich bin Tiermedizinische Fachangestellte, und zu diesem Beruf haben mich mehrere Menschen und Erlebnisse gebracht.\n\nZuerst meine Familie. Ich komme aus einem Dorf in Kasachstan, und meine Großeltern hatten Pferde, Schafe und Hühner. Als Kind war ich jeden Sommer bei ihnen und musste mithelfen. Mein Großvater hat mir gezeigt, wie man merkt, dass ein Tier krank ist. Das fand ich unglaublich spannend.\n\nDann eine Lehrerin. In der Schule hatte ich eine Biologielehrerin, die mit uns Projekte gemacht hat, zum Beispiel über Vögel in unserer Region. Sie hat gesagt, dass ich ein gutes Auge für Details habe, und hat mir empfohlen, etwas mit Tieren zu machen.\n\nWichtig war auch ein Nebenjob. Mit siebzehn habe ich in einem Tierheim geholfen, jeden Samstag. Da habe ich gemerkt: Es ist nicht nur schön, sondern auch hart. Es gibt kranke Tiere, schwierige Besitzer und viel Putzarbeit. Aber es hat mich nicht abgeschreckt.\n\nDas wichtigste Erlebnis war dann ein Notfall. Ein Hund war von einem Auto angefahren worden, und ich habe den Besitzer in die Tierarztpraxis begleitet. Ich habe gesehen, wie ruhig und schnell das Team gearbeitet hat. Danach wusste ich: Genau das möchte ich auch machen.\n\nIn Deutschland habe ich dann die Ausbildung gemacht. Heute arbeite ich in einer Praxis mit drei Tierärztinnen. Ich habe meine Entscheidung nie bereut."
         },
         {
-          "title": "Erzählen Sie von einer Weiterbildung, die Sie gemacht haben oder machen möchten.",
-          "hints": "(z. B. Thema, Dauer, online oder vor Ort, Nutzen für den Beruf)"
+          "title": "Beschreiben Sie eine Person, die Sie beruflich als Vorbild sehen.",
+          "hints": "(z. B. Position und Aufgaben der Person, ihre Stärken, ein Erlebnis mit ihr, was Sie selbst daraus machen)",
+          "questions": [
+            "Warum bewundern Sie gerade diese Stärke so sehr?",
+            "Gibt es auch Dinge, die Sie an dieser Person kritisch sehen?",
+            "Sind Vorgesetzte in Ihrem Herkunftsland anders als in Deutschland? Inwiefern?"
+          ],
+          "modelMonologue": "Mein berufliches Vorbild ist meine frühere Abteilungsleiterin in einer Versicherung in Teheran. Dort habe ich nach dem Studium vier Jahre in der Verwaltung gearbeitet.\n\nZuerst zu ihrer Position. Sie hat die Abteilung für Schadensfälle geleitet, mit ungefähr dreißig Mitarbeitenden. Sie war verantwortlich für die Planung, für das Budget und für schwierige Fälle, bei denen es um viel Geld ging.\n\nWas waren ihre Stärken? Vor allem ihre Organisation. Ihr Schreibtisch war immer leer, und sie hat nie eine Frist vergessen. Jeden Morgen hat sie in zehn Minuten mit dem Team besprochen, was an diesem Tag wichtig ist. Außerdem konnte sie sehr gut zuhören. Sie hat sich auch für unsere Ideen interessiert, nicht nur für ihre eigenen.\n\nEin Erlebnis werde ich nie vergessen. Ich hatte einen großen Fehler in einer Abrechnung gemacht, und der Kunde hat sich beschwert. Ich hatte Angst, dass ich meine Stelle verliere. Aber sie hat mit dem Kunden selbst telefoniert und die Verantwortung übernommen. Danach hat sie mir in Ruhe erklärt, wie ich so etwas in Zukunft vermeiden kann.\n\nWas mache ich selbst daraus? Ich plane meinen Tag heute genauso wie sie, mit einer kurzen Liste am Morgen. Und wenn eine neue Kollegin einen Fehler macht, versuche ich, ruhig zu bleiben und zu helfen.\n\nAlso, zusammengefasst: Sie hat mir gezeigt, dass eine gute Chefin streng mit den Aufgaben, aber freundlich mit den Menschen sein kann."
         },
         {
-          "title": "Berichten Sie, wie bei Ihnen die Urlaubsplanung funktioniert.",
-          "hints": "(z. B. Antrag, Vertretung, Absprachen im Team, Probleme)"
+          "title": "Berichten Sie, wie man in einem Land Ihrer Wahl einen Arbeitsplatz findet.",
+          "hints": "(z. B. Stellenanzeigen und Netzwerke, Unterlagen, Ablauf des Verfahrens, Tipps für Neuankömmlinge)",
+          "questions": [
+            "Was war für Sie bei der Suche in diesem Land am schwierigsten? Warum?",
+            "Wie unterscheidet sich das von Ihrem Herkunftsland?",
+            "Halten Sie Bewerbungsfotos für sinnvoll? Begründen Sie Ihre Meinung."
+          ],
+          "modelMonologue": "Ich möchte über die Arbeitssuche in Deutschland sprechen, weil ich das in den letzten zwei Jahren selbst erlebt habe.\n\nZuerst die Stellenanzeigen. Die meisten Stellen findet man auf großen Jobportalen und auf den Internetseiten der Firmen. Auch die Jobbörse der Arbeitsagentur ist nützlich. Netzwerke werden aber immer wichtiger. Ich habe zum Beispiel ein Profil in einem Business-Netzwerk, und zweimal haben mich Personalberater direkt angeschrieben.\n\nDann die Unterlagen. In Deutschland braucht man normalerweise ein Anschreiben, einen tabellarischen Lebenslauf und Zeugnisse. Arbeitszeugnisse sind hier sehr wichtig, und sie haben eine eigene Sprache. Ein Satz, der freundlich klingt, kann eigentlich eine schlechte Bewertung sein. Das wusste ich am Anfang nicht.\n\nZum Ablauf: Man schickt die Bewerbung meistens online. Oft bekommt man eine automatische Bestätigung und dann lange nichts. Bei mir hat es manchmal sechs Wochen gedauert, bis eine Antwort kam. Wenn es gut läuft, gibt es ein oder zwei Gespräche, manchmal auch einen kurzen Test.\n\nUnd meine Tipps für Neuankömmlinge? Erstens: Lassen Sie Ihre ausländischen Abschlüsse früh anerkennen, das dauert. Zweitens: Lassen Sie Ihre Unterlagen von jemandem lesen, der Deutsch als Muttersprache spricht. Drittens: Nicht aufgeben. Ich habe über vierzig Bewerbungen geschrieben, bevor ich meine Stelle als Sachbearbeiterin bekommen habe.\n\nKurz gesagt: Die Suche in Deutschland ist sehr formell und braucht Geduld, aber am Ende lohnt es sich."
         },
         {
-          "title": "Beschreiben Sie, wie Sie mit E-Mails und Telefonaten im Büro umgehen.",
-          "hints": "(z. B. Menge, Prioritäten, Erreichbarkeit, Tipps)"
+          "title": "Stellen Sie einen Gegenstand vor, der Ihnen die Arbeit erleichtert.",
+          "hints": "(z. B. Eigenschaften, Einsatz im Arbeitsalltag, Preis, Vor- und Nachteile)",
+          "questions": [
+            "Warum haben Sie sich gerade für dieses Modell oder diesen Gegenstand entschieden?",
+            "Sollten Arbeitgeber solche Dinge für alle Mitarbeitenden bezahlen? Warum (nicht)?",
+            "Ist so etwas an Arbeitsplätzen in Ihrem Herkunftsland üblich?"
+          ],
+          "modelMonologue": "Ich möchte einen Gegenstand vorstellen, den ich seit einem Jahr im Büro habe und den ich nicht mehr hergeben möchte: einen höhenverstellbaren Schreibtisch.\n\nZuerst zu den Eigenschaften. Der Tisch hat einen kleinen Elektromotor. Mit zwei Knöpfen kann ich ihn hoch- und runterfahren, so dass ich im Sitzen oder im Stehen arbeiten kann. Man kann auch zwei Höhen speichern, dann geht es ganz schnell. Die Tischplatte ist groß genug für zwei Bildschirme.\n\nWie setze ich ihn im Alltag ein? Ich arbeite morgens meistens im Stehen, vor allem wenn ich telefoniere. Da bin ich wacher und spreche auch klarer. Nach dem Mittagessen setze ich mich, und am Nachmittag stehe ich noch einmal für eine Stunde. Ich habe mir dafür eine Erinnerung im Kalender eingestellt.\n\nZum Preis: Ein guter Tisch kostet zwischen 500 und 1.000 Euro. Bei uns hat der Arbeitgeber ihn bezahlt, weil ich Probleme mit dem Rücken hatte und der Betriebsarzt das empfohlen hat.\n\nDie Vorteile sind klar. Meine Rückenschmerzen sind viel besser geworden, und ich bin am Nachmittag weniger müde. Ein Nachteil ist, dass man am Anfang schnell müde Beine bekommt. Man braucht auch gute Schuhe. Und wenn man vergisst, die Höhe zu ändern, sitzt man doch wieder den ganzen Tag.\n\nAlso, insgesamt kann ich so einen Tisch allen empfehlen, die viel am Computer arbeiten. Er ist teuer, aber die Gesundheit ist wichtiger."
         }
       ],
-      "examinerQuestions": [
-        "Was gefällt Ihnen an Ihrer Arbeit am besten?",
-        "Welche Aufgabe ist für Sie besonders schwierig, und warum?",
-        "Wer bezahlt bei Ihnen die Weiterbildung?",
-        "Wie organisieren Sie Ihre Vertretung, wenn Sie Urlaub haben?",
-        "Sind Sie nach Feierabend für Ihre Firma erreichbar?"
-      ],
       "usefulPhrases": [
-        "Ich möchte über ... sprechen.",
-        "Normalerweise beginnt mein Arbeitstag um ...",
-        "Zu meinen Aufgaben gehört vor allem ...",
-        "Was mir besonders wichtig ist: ...",
-        "Ein Beispiel dafür ist ...",
-        "Bei uns in der Firma ist es so, dass ...",
-        "Zum Schluss möchte ich noch sagen, dass ..."
-      ]
+        "Zu meinem Thema möchte ich zuerst sagen, dass ...",
+        "Ich beginne mit ... und spreche dann über ...",
+        "Ein Erlebnis dazu: ...",
+        "Nicht zu vergessen ist auch ...",
+        "Wenn ich das mit meiner Erfahrung in ... vergleiche, ...",
+        "Alles in allem ...",
+        "Das kommt darauf an. Wenn ..., dann ...",
+        "Da muss ich kurz überlegen ..."
+      ],
+      "partner": {
+        "topic": "Ein Vorstellungsgespräch in einem Land Ihrer Wahl: Japan",
+        "script": [
+          {
+            "s": "Frau Moreau",
+            "g": "f",
+            "t": "Ich spreche über Vorstellungsgespräche in Japan. Ich habe nach dem Studium zwei Jahre in Osaka gelebt und mich dort bei einer Handelsfirma beworben."
+          },
+          {
+            "s": "Frau Moreau",
+            "g": "f",
+            "t": "Das Erste, was mich überrascht hat, war die Kleidung. Fast alle Bewerber tragen einen dunklen Anzug, ein weißes Hemd oder eine weiße Bluse und schwarze Schuhe. Wer anders aussieht, fällt sofort negativ auf."
+          },
+          {
+            "s": "Frau Moreau",
+            "g": "f",
+            "t": "Auch die Regeln für den Anfang sind sehr genau. Man klopft dreimal an die Tür, wartet, bis man hereingebeten wird, und setzt sich erst, wenn man dazu aufgefordert wird. Ich habe das vorher mit einer japanischen Freundin geübt, fast eine Stunde lang."
+          },
+          {
+            "s": "Frau Moreau",
+            "g": "f",
+            "t": "Im Gespräch selbst ging es weniger um meine Fachkenntnisse. Man wollte vor allem wissen, ob ich gut ins Team passe und ob ich lange in der Firma bleiben will. In Japan wechseln viele Leute nur selten den Arbeitgeber."
+          },
+          {
+            "s": "Frau Moreau",
+            "g": "f",
+            "t": "Insgesamt hatte ich drei Gespräche, das letzte mit dem Abteilungsleiter. Das ganze Verfahren hat fast zwei Monate gedauert."
+          },
+          {
+            "s": "Frau Moreau",
+            "g": "f",
+            "t": "Am Ende habe ich die Stelle bekommen. Ich glaube, die Vorbereitung auf die Regeln hat mir sehr geholfen."
+          }
+        ],
+        "question": "Ihre Partnerin hat über Vorstellungsgespräche in Japan gesprochen. Erklären Sie bitte, worum es in ihrem Gespräch vor allem ging.",
+        "modelAnswer": "Sie hat gesagt, dass es im Gespräch nicht so sehr um ihre Fachkenntnisse ging. Die Firma wollte vor allem wissen, ob sie gut ins Team passt und ob sie lange bleiben möchte. Der Grund ist, dass Menschen in Japan nur selten den Arbeitgeber wechseln. Deshalb ist es für die Firmen wichtig, dass neue Mitarbeitende lange bleiben."
+      }
     },
     "teil2": {
       "prompts": [
-        "Du, ich habe gehört, dass du letzte Woche auf einer Fortbildung warst. Wie war es denn? Hat es sich gelohnt?",
-        "Sag mal, wie machst du das eigentlich mit deinen Überstunden? Nimmst du lieber Freizeit oder lässt du sie dir auszahlen?"
+        "Die Personalabteilung hat eine neue Regel: Neue Kolleginnen und Kollegen dürfen in der Probezeit im Juli und August keinen Urlaub mehr nehmen. Findest du das fair?",
+        "Ich habe gehört, du bist jetzt Lesepatin an einer Grundschule. Wie schaffst du das neben der Arbeit?"
+      ],
+      "modelReplies": [
+        "Na ja, ich kann die Regel teilweise verstehen. Im Sommer sind viele im Urlaub, und irgendjemand muss die Arbeit ja machen. Aber ganz fair finde ich sie nicht, denn manche Termine kann man nicht verschieben. Als ich hier angefangen habe, hatte ich zum Beispiel meine Hochzeit schon für August geplant. Zum Glück durfte ich damals noch eine Woche freinehmen. Ich fände es besser, wenn man jeden Fall einzeln anschaut. Was meinst du, sollten wir das mal beim Betriebsrat ansprechen?",
+        "Ja, seit dem Frühjahr. Ich gehe jeden Dienstagnachmittag für eine Stunde in eine Grundschule in meinem Viertel und lese mit zwei Kindern, die noch nicht so gut Deutsch können. Das klappt gut, weil ich an diesem Tag schon um sieben anfange. Mir macht das wirklich Spaß, und ich finde es wichtig, dass Kinder Freude am Lesen haben. Letzte Woche hat ein Junge zum ersten Mal ein ganzes Buch allein gelesen. Da war ich richtig stolz. Hast du auch ein Ehrenamt oder ein Hobby neben dem Job?"
       ],
       "usefulPhrases": [
-        "Ach, gut, dass du fragst!",
-        "Ehrlich gesagt, war es ...",
-        "Also, bei mir ist das so: ...",
-        "Und wie ist das bei dir?",
-        "Das kann ich gut verstehen.",
-        "Hast du schon mal überlegt, ...?",
-        "Na ja, das kommt darauf an."
+        "Na ja, ich kann das teilweise verstehen.",
+        "Aber ganz fair finde ich das nicht, denn ...",
+        "Ich fände es besser, wenn ...",
+        "Mir macht das wirklich Spaß.",
+        "Da war ich richtig stolz.",
+        "Was meinst du, sollten wir ...?",
+        "Hast du auch ...?"
       ]
     },
     "teil3": {

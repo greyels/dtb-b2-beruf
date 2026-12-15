@@ -1375,79 +1375,138 @@ window.DTB_TESTS.push({
     "themes": [
       {
         "key": "A",
-        "title": "Kein Smartphone während der Schicht",
-        "text": "Die Hotelleitung plant, dass Mitarbeitende im Service und an der Rezeption ihr Smartphone während der Arbeitszeit im Spind lassen müssen. Private Anrufe sollen nur noch in den Pausen möglich sein."
+        "title": "Trinkgeld für alle",
+        "text": "Das Trinkgeld soll nicht mehr beim Servicepersonal bleiben, sondern in eine gemeinsame Kasse gehen. Am Monatsende wird es auf alle Beschäftigten verteilt, auch auf Küche, Housekeeping und Haustechnik."
       },
       {
         "key": "B",
-        "title": "Englischkurs für alle mit Gästekontakt",
-        "text": "Die Geschäftsführung möchte, dass alle Mitarbeitenden mit Gästekontakt einmal pro Woche nach der Schicht an einem Englischkurs im Hotel teilnehmen. Der Kurs ist kostenlos, zählt aber nicht als Arbeitszeit."
+        "title": "Personalessen nicht mehr kostenlos",
+        "text": "Das Personalessen soll ab März 3,50 Euro pro Mahlzeit kosten. Dafür können die Mitarbeitenden aus denselben Gerichten wählen wie die Gäste im Restaurant."
       }
     ],
     "checklist": [
       "Einleitung mit Bezug zum Thema",
+      "Vorteile nennen",
+      "Nachteile nennen",
       "eigene Meinung mit Begründung",
-      "Vorteile und Nachteile abwägen",
       "mindestens ein Beispiel aus dem Arbeitsalltag",
-      "Vorschlag oder Kompromiss",
-      "Schluss mit Zusammenfassung"
+      "Schluss (z. B. Vorschlag oder Frage an die Kolleginnen und Kollegen) und Gruß",
+      "eine Anredeform im ganzen Text (du/ihr oder Sie)"
     ],
     "modelAnswers": {
-      "A": "Liebe Kolleginnen und Kollegen,\n\nich möchte gern etwas zu dem Plan sagen, dass wir im Service und an der Rezeption unser Smartphone im Spind lassen sollen.\n\nZuerst einmal verstehe ich die Hotelleitung gut. Wenn eine Mitarbeiterin an der Rezeption auf ihr Handy schaut, während ein Gast wartet, wirkt das unhöflich. Auch im Restaurant habe ich schon erlebt, dass Gäste sich beschwert haben, weil ein Kellner am Tisch Nachrichten gelesen hat. Für das Image unseres Hauses ist das wirklich schlecht.\n\nAndererseits sehe ich auch Probleme. Viele von uns haben Kinder oder pflegen Angehörige. Wenn die Kita anruft, weil ein Kind krank ist, müssen wir schnell erreichbar sein. Außerdem nutzen wir das Handy manchmal auch beruflich, zum Beispiel für die Dienstplan-App oder um ein Foto von einem Schaden im Zimmer zu machen.\n\nDeshalb schlage ich einen Kompromiss vor: Das Handy bleibt während der Schicht in der Tasche oder im Büro, und wir benutzen es nicht vor den Gästen. In dringenden Fällen können Angehörige aber über die Rezeption anrufen, oder wir dürfen kurz ins Büro gehen.\n\nSo bleiben wir professionell und sind trotzdem für Notfälle erreichbar. Was meint ihr dazu?\n\nViele Grüße\nMarek aus dem Restaurant",
-      "B": "Hallo zusammen,\n\nin den letzten Tagen wurde viel über den geplanten Englischkurs für alle mit Gästekontakt gesprochen. Ich möchte hier meine Meinung dazu sagen.\n\nGrundsätzlich finde ich die Idee sehr gut. Wir haben immer mehr internationale Gäste, besonders während der Messen. An der Rezeption erlebe ich oft, dass Kolleginnen und Kollegen unsicher sind, wenn ein Gast eine Frage auf Englisch stellt. Ein Kurs im Hotel ist außerdem praktisch, weil wir nicht extra in die Stadt fahren müssen. Und kostenlos ist er auch.\n\nTrotzdem habe ich ein Problem mit dem Plan: Der Kurs soll nach der Schicht stattfinden und nicht als Arbeitszeit zählen. Nach acht Stunden im Service sind viele müde. Wer Kinder hat oder einen langen Heimweg, kann oft gar nicht teilnehmen. Wenn das Hotel möchte, dass wir besser Englisch sprechen, dann ist das ja auch im Interesse der Firma.\n\nMein Vorschlag wäre deshalb, dass zumindest die Hälfte der Kurszeit als Arbeitszeit angerechnet wird. Man könnte den Kurs auch in ruhigeren Monaten intensiver anbieten, zum Beispiel im Januar.\n\nDann wären sicher viel mehr Kolleginnen und Kollegen motiviert mitzumachen.\n\nViele Grüße\nSofia von der Rezeption"
+      "A": "Liebe Kolleginnen und Kollegen,\n\ndie Hotelleitung möchte das Trinkgeld in Zukunft auf alle verteilen. Ich arbeite im Restaurant und möchte meine Sicht dazu schreiben.\n\nIch verstehe gut, warum die Idee entstanden ist. Ein Gast ist nicht nur zufrieden, weil der Service freundlich war. Das Essen kommt aus der Küche, und das Zimmer hat das Housekeeping sauber gemacht. Trotzdem bekommen diese Kolleginnen und Kollegen bisher fast nie etwas. Eine gemeinsame Kasse wäre also gerechter und könnte das Teamgefühl stärken.\n\nAuf der anderen Seite ist das Trinkgeld für uns im Service ein wichtiger Teil des Einkommens. An einem guten Samstagabend bekomme ich bis zu 60 Euro. Wenn alles geteilt wird, bleibt davon vielleicht ein Drittel. Ich fürchte, dass sich manche dann weniger Mühe geben, weil sich besonderer Einsatz nicht mehr lohnt.\n\nMein Vorschlag ist deshalb ein Kompromiss: Die Hälfte kommt in die gemeinsame Kasse, die andere Hälfte bleibt bei der Person, die bedient hat.\n\nWas halten Sie davon?\n\nMit freundlichen Grüßen\nStefan Brunner, Restaurant",
+      "B": "Liebe Kolleginnen und Kollegen,\n\nab März soll unser Personalessen 3,50 Euro kosten. Darüber haben wir in der Pause schon viel diskutiert, und ich möchte meine Meinung auch hier schreiben.\n\nZuerst das Positive: Das Essen würde besser. Im Moment gibt es fast jeden Tag Nudeln oder Eintopf. Wenn wir die Gerichte der Gäste bekommen, gibt es mehr Auswahl und auch Gemüse und Salat. Gerade wer zehn Stunden auf den Beinen ist, braucht eine gute Mahlzeit.\n\nAndererseits sind 3,50 Euro pro Tag viel Geld. Bei zwanzig Arbeitstagen sind das 70 Euro im Monat. Für Auszubildende oder Aushilfen mit kleinem Lohn ist das zu teuer. Ich fürchte, dass einige dann gar nicht mehr richtig essen und nur schnell ein Brötchen holen.\n\nIch finde, gutes Essen für die Mitarbeitenden gehört zu einem fairen Arbeitgeber. Mein Vorschlag: Das neue Essen einführen, aber zu einem kleineren Preis, zum Beispiel 1,50 Euro. Für Auszubildende sollte es kostenlos bleiben.\n\nWie sehen Sie das?\n\nViele Grüße\nAyşe Yıldız, Rezeption"
     }
   },
   "sprechen": {
     "teil1": {
       "topics": [
         {
-          "title": "Beschreiben Sie Ihren Arbeitsplatz oder einen Arbeitsplatz, den Sie gut kennen.",
-          "hints": "(z. B. Betrieb, Abteilung, Kolleginnen und Kollegen, Arbeitszeiten, Kontakt mit Gästen oder Kunden)"
+          "title": "Beschreiben Sie, wie für Sie ein angenehmes Arbeitsumfeld aussieht.",
+          "hints": "(z. B. Zusammenarbeit mit Kolleginnen und Kollegen, Führungsstil, Arbeitszeiten, Anerkennung)",
+          "questions": [
+            "Warum ist Ihnen gerade dieser Punkt besonders wichtig?",
+            "Was kann ein Betrieb tun, wenn die Stimmung im Team schlecht ist?",
+            "Wie wichtig ist ein gutes Arbeitsumfeld in Ihrem Herkunftsland im Vergleich zum Gehalt?"
+          ],
+          "modelMonologue": "Ein angenehmes Arbeitsumfeld ist für mich der Hauptgrund, warum ich lange bei einer Firma bleibe. Ich habe schon an Orten gearbeitet, wo das Gehalt gut war, aber die Stimmung schlecht, und da bin ich nach einem Jahr gegangen.\n\nAls Erstes die Zusammenarbeit. Ich mag es, wenn man sich im Team aufeinander verlassen kann. Wenn ich sage, ich übernehme eine Aufgabe, dann mache ich sie auch, und das erwarte ich von den anderen auch. Außerdem finde ich es schön, wenn man in der Pause zusammen isst und nicht jeder allein am Handy sitzt.\n\nZweitens der Führungsstil. Mir gefällt eine Chefin, die klare Ziele gibt, mich aber selbst entscheiden lässt, wie ich sie erreiche. Kontrolle jede halbe Stunde macht mich nervös und unsicher.\n\nDrittens die Arbeitszeiten. Ich verstehe, dass man nicht immer pünktlich nach Hause gehen kann. Aber der Dienstplan sollte früh feststehen, mindestens zwei Wochen vorher. Dann kann ich auch mein Privatleben planen, zum Beispiel meinen Sportkurs.\n\nUnd zuletzt die Anerkennung. Damit meine ich nicht unbedingt Geld. Manchmal reicht ein einfaches Danke, wenn man an einem stressigen Tag länger geblieben ist. In meiner letzten Firma gab es das nie, und das hat mich wirklich frustriert.\n\nAlso, kurz zusammengefasst: Verlässlichkeit, Vertrauen, planbare Zeiten und ein bisschen Wertschätzung. Mehr brauche ich eigentlich nicht."
         },
         {
-          "title": "Erzählen Sie von Ihrer Ausbildung oder Ihrem beruflichen Weg.",
-          "hints": "(z. B. Ausbildung, erste Stelle, Weiterbildungen, Wechsel, Pläne für die Zukunft)"
+          "title": "Erzählen Sie von einem beruflichen Vorbild.",
+          "hints": "(z. B. Beruf und Arbeitsweise der Person, warum Sie sie bewundern, was Sie übernommen haben)",
+          "questions": [
+            "Warum haben Sie gerade diese Person gewählt?",
+            "Kann auch eine bekannte Person aus den Medien ein berufliches Vorbild sein? Warum (nicht)?",
+            "Sind Sie selbst für jemanden ein Vorbild? Wie zeigt sich das?"
+          ],
+          "modelMonologue": "Mein berufliches Vorbild ist mein erster Küchenchef. Ich habe bei ihm in einem Hotel am Meer in Portugal gearbeitet, da war ich gerade neunzehn.\n\nZuerst zu seiner Arbeitsweise. Er war jeden Morgen der Erste in der Küche und hat alles selbst kontrolliert: die Lieferungen, die Kühlräume, die Sauberkeit. Dabei war er aber nie hektisch. Auch wenn hundertzwanzig Gäste gleichzeitig bestellt haben, hat er ruhig und klar gesprochen. Jeder wusste genau, was er zu tun hatte.\n\nWarum bewundere ich ihn? Erstens wegen seiner Geduld mit jungen Leuten. Wenn ich einen Fehler gemacht habe, hat er nicht geschrien, sondern mir gezeigt, wie es richtig geht. Zweitens, weil er nie Lebensmittel verschwendet hat. Aus Resten hat er am nächsten Tag ein Mittagessen für das Personal gekocht, und das war oft das beste Essen der Woche.\n\nWas habe ich von ihm übernommen? Vor allem die Organisation. Ich bereite meinen Arbeitsplatz immer komplett vor, bevor der Service beginnt. Er hat immer gesagt: Eine gute Vorbereitung ist schon die halbe Arbeit. Und ich versuche auch, ruhig zu bleiben, wenn es stressig wird. Das klappt nicht immer, aber immer öfter.\n\nInzwischen bin ich selbst stellvertretende Küchenchefin. Wenn ich heute neue Auszubildende anleite, denke ich oft an ihn. Ich hoffe, dass ich für sie ein bisschen so bin, wie er für mich war."
         },
         {
-          "title": "Beschreiben Sie einen typischen Arbeitstag.",
-          "hints": "(z. B. Beginn, Aufgaben, Pausen, schwierige Situationen, Ende der Schicht)"
+          "title": "Berichten Sie, wie die Arbeitssuche in einem Land Ihrer Wahl funktioniert.",
+          "hints": "(z. B. wo man offene Stellen findet, Bewerbungsweg, Bedeutung von Zeugnissen, Hilfe vom Staat)",
+          "questions": [
+            "Was finden Sie an der Arbeitssuche in diesem Land besonders gut? Warum?",
+            "Was ist für ausländische Bewerber dort besonders schwierig?",
+            "Wie unterscheidet sich das von der Arbeitssuche in Deutschland?"
+          ],
+          "modelMonologue": "Ich möchte über die Arbeitssuche in Spanien sprechen. Ich habe dort fünf Jahre gelebt und in der Hotellerie gearbeitet.\n\nZuerst: Wo findet man offene Stellen? Natürlich auf Internetportalen, das ist wie überall. Aber in der Gastronomie läuft viel über direkte Kontakte. Viele Leute gehen einfach mit ihrem Lebenslauf von Hotel zu Hotel und geben ihn an der Rezeption ab. Das funktioniert vor allem vor der Saison, also im März und April, wirklich gut.\n\nDann der Bewerbungsweg. Normalerweise schickt man einen Lebenslauf mit Foto, ein Anschreiben ist oft nicht nötig. Danach gibt es ein kurzes Gespräch, manchmal schon am nächsten Tag. In kleineren Betrieben macht man oft einen Probetag, und dann entscheidet der Chef sofort.\n\nWie wichtig sind Zeugnisse? Weniger wichtig als in Deutschland. Arbeitszeugnisse wie hier gibt es kaum. Man nennt lieber eine Person aus der letzten Firma, die man anrufen kann. Die Erfahrung zählt mehr als die Papiere.\n\nUnd die Hilfe vom Staat? Es gibt eine staatliche Arbeitsagentur, ähnlich wie hier. Dort kann man sich arbeitslos melden und auch Kurse besuchen. Viele junge Leute sagen aber, dass sie über die Agentur selten eine Stelle finden.\n\nAlso, mein Fazit: In Spanien geht vieles schneller und persönlicher als in Deutschland. Dafür sind die Verträge oft nur für eine Saison befristet."
         },
         {
-          "title": "Berichten Sie von einer Situation, in der Sie bei der Arbeit ein Problem gelöst haben.",
-          "hints": "(z. B. Beschwerde eines Gastes, Fehler in einer Lieferung, Ausfall einer Kollegin, technisches Problem)"
+          "title": "Stellen Sie eine Geschäftsidee vor, die Sie gern umsetzen würden.",
+          "hints": "(z. B. Idee und Angebot, Kundinnen und Kunden, Standort, Startkapital)",
+          "questions": [
+            "Warum glauben Sie, dass es für diese Idee genug Kunden gibt?",
+            "Was ist das größte Risiko bei dieser Idee?",
+            "Ist es in Ihrem Herkunftsland leichter oder schwerer als in Deutschland, eine Firma zu gründen? Warum?"
+          ],
+          "modelMonologue": "Meine Geschäftsidee ist ein kleines Frühstückscafé, und zwar mit Frühstück aus verschiedenen Ländern.\n\nZuerst zur Idee. Die meisten Cafés hier bieten Brötchen, Käse und Marmelade an. Ich möchte jeden Tag eine andere Küche zeigen: montags türkisches Frühstück mit Oliven und Eiern, dienstags ein englisches Frühstück, am Wochenende vielleicht mexikanisch. Dazu gibt es Kaffee von einer kleinen Rösterei aus der Region.\n\nWer wären meine Kunden? Unter der Woche Berufstätige, die vor der Arbeit schnell etwas essen oder einen Kaffee mitnehmen. Am Wochenende eher Familien und junge Leute, die lange und gemütlich frühstücken wollen. Ich könnte mir auch vorstellen, dass Firmen bei mir Frühstück für Besprechungen bestellen.\n\nDer Standort ist sehr wichtig. Ideal wäre eine Straße mit vielen Büros und einer Straßenbahnhaltestelle. Das Café muss nicht groß sein, zwanzig Plätze reichen am Anfang.\n\nUnd das Startkapital? Ich habe ausgerechnet, dass ich für die Küche, die Möbel und die ersten drei Monatsmieten ungefähr 60.000 Euro brauche. Einen Teil habe ich gespart, den Rest muss ich über einen Kredit finanzieren. Ich möchte auch mit der Bank über ein Gründerdarlehen sprechen.\n\nNatürlich ist das ein Risiko, weil es viele Cafés gibt. Aber ich glaube, mit der internationalen Idee bin ich etwas Besonderes. Ich habe schon über zehn Jahre Erfahrung in der Küche, und jetzt möchte ich endlich mein eigenes Projekt."
         }
       ],
-      "examinerQuestions": [
-        "Was gefällt Ihnen an Ihrer Arbeit am besten?",
-        "Arbeiten Sie lieber allein oder im Team? Warum?",
-        "Wie gehen Sie mit Stress in der Hochsaison um?",
-        "Welche Weiterbildung würden Sie gern machen?",
-        "Was würden Sie an Ihrem Arbeitsplatz gern ändern?",
-        "Könnten Sie sich vorstellen, als Saisonkraft zu arbeiten?"
-      ],
       "usefulPhrases": [
-        "Ich arbeite seit ... als ... bei ...",
-        "Zu meinen Aufgaben gehört es, ...",
-        "Mein Arbeitstag beginnt normalerweise um ...",
-        "Besonders gut gefällt mir, dass ...",
-        "Schwierig finde ich manchmal, wenn ...",
-        "In dieser Situation habe ich zuerst ... und dann ...",
-        "Für die Zukunft plane ich, ..."
-      ]
+        "Ich spreche heute über ...",
+        "Dazu möchte ich drei Punkte nennen.",
+        "Erstens ..., zweitens ..., und drittens ...",
+        "Das zeigt ein Beispiel aus meiner letzten Stelle: ...",
+        "Was mir dabei besonders wichtig ist, ist ...",
+        "Damit bin ich am Ende meiner Präsentation.",
+        "Das ist schwer zu sagen. Einerseits ..., andererseits ...",
+        "Ich bin da anderer Meinung, weil ..."
+      ],
+      "partner": {
+        "topic": "Ein Arbeitgeber, den Sie gut kennen: ein Möbelhaus",
+        "script": [
+          {
+            "s": "Frau Brezovar",
+            "g": "f",
+            "t": "Ich möchte über meinen Arbeitgeber sprechen. Ich arbeite seit vier Jahren in einem großen Möbelhaus am Stadtrand, in der Abteilung für Küchenplanung."
+          },
+          {
+            "s": "Frau Brezovar",
+            "g": "f",
+            "t": "Das Möbelhaus gehört zu einer Kette mit 35 Filialen in Deutschland. Bei uns arbeiten ungefähr 280 Leute, im Verkauf, im Lager, in der Auslieferung und im Restaurant."
+          },
+          {
+            "s": "Frau Brezovar",
+            "g": "f",
+            "t": "Was ich besonders gut finde: Die Firma bildet sehr viel selbst aus. Ich bin als Verkäuferin gekommen, und nach einem Jahr durfte ich einen internen Kurs zur Küchenplanerin machen. Der Kurs hat sechs Monate gedauert, in der Arbeitszeit, und die Firma hat alles bezahlt."
+          },
+          {
+            "s": "Frau Brezovar",
+            "g": "f",
+            "t": "Seitdem verdiene ich ungefähr 400 Euro mehr im Monat, und die Arbeit ist viel interessanter. Ich plane mit den Kunden am Computer ihre neue Küche, das dauert oft zwei Stunden."
+          },
+          {
+            "s": "Frau Brezovar",
+            "g": "f",
+            "t": "Weniger schön ist die Arbeit am Samstag. Da kommen die meisten Kunden, und wir dürfen nur selten freinehmen. Im Vergleich zu meiner alten Stelle im Supermarkt ist das aber immer noch besser."
+          },
+          {
+            "s": "Frau Brezovar",
+            "g": "f",
+            "t": "Insgesamt bin ich zufrieden und möchte vorerst dort bleiben."
+          }
+        ],
+        "question": "Ihre Partnerin hat über ihren Arbeitgeber gesprochen. Erklären Sie bitte, wie sie von der Verkäuferin zur Küchenplanerin geworden ist.",
+        "modelAnswer": "Sie hat erzählt, dass sie zuerst als Verkäuferin in dem Möbelhaus angefangen hat. Nach einem Jahr durfte sie einen internen Kurs machen, der sechs Monate gedauert hat. Der Kurs war in der Arbeitszeit, und die Firma hat alle Kosten übernommen. Jetzt verdient sie etwa 400 Euro mehr und findet die Arbeit viel interessanter."
+      }
     },
     "teil2": {
       "prompts": [
-        "Du hast doch letzte Woche diese Schulung zum Thema Allergene gemacht. Wie war's denn? Hat sich das gelohnt?",
-        "Ich überlege, nächsten Winter in einem Skihotel zu arbeiten. Du hast doch auch schon mal eine Saison gemacht. Was meinst du, soll ich das machen?"
+        "Ab nächstem Monat dürfen wir in der Pause nicht mehr auf der Gästeterrasse sitzen, nur noch im Personalraum. Findest du das fair?",
+        "Du hast ja an Weihnachten und an Silvester Dienst. Macht dir das eigentlich nichts aus?"
+      ],
+      "modelReplies": [
+        "Ehrlich gesagt nicht so richtig. Ich verstehe, dass die Gäste ihre Ruhe haben wollen. Aber unser Personalraum hat kein Fenster, und nach vier Stunden in der Küche brauche ich frische Luft. Im Sommer habe ich meine Pause immer in der Ecke hinter den Pflanzen gemacht, da hat uns kaum ein Gast gesehen. Vielleicht kann die Leitung uns einen kleinen Platz im Hof einrichten. Wo machst du denn deine Pause?",
+        "Ehrlich gesagt nicht so viel. Meine Familie lebt in Portugal, und für ein paar Tage im Dezember ist der Flug viel zu teuer. Ich finde die Stimmung im Hotel an den Feiertagen sogar schön, die Gäste sind meistens gut gelaunt. Letztes Jahr haben wir um Mitternacht mit den Gästen auf der Terrasse angestoßen, das war wirklich etwas Besonderes. Außerdem bekommen wir Feiertagszuschläge, und das Geld kann ich gut gebrauchen. Wie ist das bei dir, feierst du lieber zu Hause mit der Familie?"
       ],
       "usefulPhrases": [
-        "Ja, das war wirklich interessant, weil ...",
-        "Ehrlich gesagt war ich ein bisschen enttäuscht, denn ...",
-        "Am meisten habe ich über ... gelernt.",
-        "An deiner Stelle würde ich ...",
-        "Das kommt darauf an, ob ...",
-        "Ein Vorteil ist ..., ein Nachteil ist aber ...",
-        "Und wie ist das bei dir?"
+        "Ehrlich gesagt nicht so richtig.",
+        "Ich verstehe, dass ..., aber ...",
+        "Vielleicht kann die Leitung ...",
+        "Ehrlich gesagt nicht so viel.",
+        "Das war wirklich etwas Besonderes.",
+        "Wie ist das bei dir?",
+        "Wo machst du denn ...?"
       ]
     },
     "teil3": {

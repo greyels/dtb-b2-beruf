@@ -343,12 +343,31 @@ function checkTest(t) {
   const sp = t.sprechen || {};
   const p1 = sp.teil1 || {};
   if (need(Array.isArray(p1.topics) && p1.topics.length === 4, "sprechen.teil1.topics: need 4")) {
-    p1.topics.forEach((tp, i) => need(isStr(tp.title) && isStr(tp.hints), `sprechen.teil1.topics[${i}] title/hints missing`));
+    p1.topics.forEach((tp, i) => {
+      const w = `sprechen.teil1.topics[${i}]`;
+      need(isStr(tp.title) && isStr(tp.hints), `${w} title/hints missing`);
+      need(Array.isArray(tp.questions) && tp.questions.length === 3 && tp.questions.every(isStr), `${w}.questions: need 3 examiner questions`);
+      need(isStr(tp.modelMonologue), `${w}.modelMonologue missing`);
+      len(`${w}.modelMonologue`, words(tp.modelMonologue), 200, 260);
+    });
   }
-  need(Array.isArray(p1.examinerQuestions) && p1.examinerQuestions.length >= 4, "sprechen.teil1.examinerQuestions: need >= 4");
   need(Array.isArray(p1.usefulPhrases) && p1.usefulPhrases.length >= 5, "sprechen.teil1.usefulPhrases: need >= 5");
+  // Teil 1C: the partner's talk (audio), one question about an aspect of it, a model answer
+  const pa = p1.partner || {};
+  need(isStr(pa.topic), "sprechen.teil1.partner.topic missing");
+  checkScript(pa.script, "sprechen.teil1.partner.script", 3);
+  if (Array.isArray(pa.script)) {
+    need(new Set(pa.script.map((l) => l && l.s)).size === 1, "sprechen.teil1.partner.script: one speaker only");
+    len("sprechen.teil1.partner.script", scriptWords(pa.script), 150, 220);
+  }
+  need(isStr(pa.question), "sprechen.teil1.partner.question missing");
+  need(isStr(pa.modelAnswer), "sprechen.teil1.partner.modelAnswer missing");
+  len("sprechen.teil1.partner.modelAnswer", words(pa.modelAnswer), 40, 70);
   const p2 = sp.teil2 || {};
   need(Array.isArray(p2.prompts) && p2.prompts.length === 2, "sprechen.teil2.prompts: need 2");
+  need(Array.isArray(p2.modelReplies) && p2.modelReplies.length === (p2.prompts || []).length && p2.modelReplies.every(isStr),
+    "sprechen.teil2.modelReplies: need one model reply per prompt");
+  (p2.modelReplies || []).forEach((r, i) => len(`sprechen.teil2.modelReplies[${i}]`, words(r), 60, 100));
   need(Array.isArray(p2.usefulPhrases) && p2.usefulPhrases.length >= 5, "sprechen.teil2.usefulPhrases: need >= 5");
   const p3 = sp.teil3 || {};
   need(isStr(p3.situation) && isStr(p3.task), "sprechen.teil3 situation/task missing");

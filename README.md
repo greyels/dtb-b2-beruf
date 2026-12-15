@@ -30,7 +30,10 @@ Browser notes:
 - **Hören**: the browser reads the scripts with a female and a male German voice.
   Voices and speed can be changed in the settings.
 - **Sprechen**: record the answer, listen to it again, and see a live transcript
-  (Chrome/Edge). Useful phrases and a model dialogue for Teil 3.
+  (Chrome/Edge). Teil 1: in Prüfung mode two topics to choose from, examiner questions for the
+  chosen topic (read aloud), a model talk, and Teil 1C with a partner talk to listen to, a notes
+  field and a 30-second answer. Teil 2: a model reply for each prompt. Teil 3: a model dialogue.
+  Useful phrases for every part.
 - **Schreiben**: checklist and model answer for tasks 21 and 58.
 - **Feedback with ChatGPT** (no API key, no login): the button "Mit ChatGPT prüfen" under
   Schreiben 21, 58 and the Sprechen transcripts opens chatgpt.com with a prepared prompt

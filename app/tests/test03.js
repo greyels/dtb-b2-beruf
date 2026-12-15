@@ -1379,79 +1379,138 @@ window.DTB_TESTS.push({
     "themes": [
       {
         "key": "A",
-        "title": "Mehr Präsenz im Büro",
-        "text": "Die Geschäftsführung plant, dass alle Mitarbeitenden ab dem nächsten Jahr an mindestens drei festen Tagen pro Woche im Büro arbeiten. Bisher konnte jedes Team selbst entscheiden."
+        "title": "Chat statt interner E-Mails",
+        "text": "Ab Januar sollen alle internen Nachrichten nur noch über den Firmenchat laufen, E-Mails gibt es nur noch für Kunden. Dafür soll jede und jeder die Chat-App auch auf dem Smartphone installieren."
       },
       {
         "key": "B",
-        "title": "Weiterbildung nach Feierabend",
-        "text": "Die Firma möchte Online-Weiterbildungen künftig stärker fördern. Die Kurse sollen aber abends oder am Wochenende stattfinden, damit die Projektarbeit nicht leidet."
+        "title": "Großraumbüro statt Einzelbüros",
+        "text": "Beim Umbau im Sommer sollen die Zwei- und Dreierbüros zu einem großen offenen Büro werden. Für Telefonate und konzentriertes Arbeiten soll es dafür drei kleine Ruheräume geben."
       }
     ],
     "checklist": [
       "Einleitung mit Bezug zum Thema",
+      "Vorteile nennen",
+      "Nachteile nennen",
       "eigene Meinung mit Begründung",
-      "Vorteile und Nachteile nennen",
       "mindestens ein Beispiel aus dem Arbeitsalltag",
-      "Vorschlag oder Kompromiss",
-      "Schluss"
+      "Schluss (z. B. Vorschlag oder Frage an die Kolleginnen und Kollegen) und Gruß",
+      "eine Anredeform im ganzen Text (du/ihr oder Sie)"
     ],
     "modelAnswers": {
-      "A": "Liebe Kolleginnen und Kollegen,\n\nich habe gelesen, dass wir ab dem nächsten Jahr an drei festen Tagen pro Woche im Büro arbeiten sollen. Dazu möchte ich gern meine Meinung sagen.\n\nZunächst verstehe ich den Wunsch der Geschäftsführung. Wenn wir uns persönlich treffen, klären sich viele Fragen schneller. Besonders neue Kolleginnen und Kollegen lernen im Büro mehr, weil sie einfach kurz nachfragen können. Auch für spontane Ideen ist ein gemeinsamer Raum oft besser als eine Videokonferenz.\n\nTrotzdem halte ich eine feste Regel für alle Teams nicht für sinnvoll. Unsere Teams arbeiten sehr unterschiedlich. In der Entwicklung brauchen viele Kolleginnen und Kollegen lange Phasen, in denen sie konzentriert und ohne Störung programmieren. Das gelingt zu Hause oft besser als im Großraumbüro. Außerdem haben einige von uns einen langen Arbeitsweg. Drei Tage pro Woche im Büro bedeuten für sie mehrere Stunden Fahrzeit zusätzlich.\n\nMein Vorschlag wäre deshalb ein Kompromiss: Jedes Team legt einen oder zwei gemeinsame Bürotage fest, an denen alle da sind. Diese Tage nutzen wir für Besprechungen, Planung und Austausch. An den anderen Tagen kann jeder selbst entscheiden.\n\nSo bleiben wir flexibel und sehen uns trotzdem regelmäßig. Wie seht ihr das?\n\nViele Grüße\nAlex",
-      "B": "Liebe Kolleginnen und Kollegen,\n\nim Intranet stand, dass die Firma Online-Weiterbildungen stärker fördern möchte, die Kurse aber abends oder am Wochenende stattfinden sollen. Ich möchte dazu meine Meinung äußern.\n\nGrundsätzlich finde ich es sehr gut, dass die Firma mehr in Weiterbildung investiert. In der IT-Branche ändern sich Technologien sehr schnell. Wer nicht regelmäßig lernt, kann bald mit den Anforderungen der Kunden nicht mehr mithalten. Online-Kurse sind außerdem praktisch, weil man keine Reisezeit hat.\n\nDass die Kurse aber nur in der Freizeit stattfinden sollen, sehe ich kritisch. Die Weiterbildung nützt ja vor allem der Firma. Deshalb sollte sie auch zumindest teilweise Arbeitszeit sein. Viele Kolleginnen und Kollegen haben Kinder oder pflegen Angehörige. Für sie ist es kaum möglich, nach einem langen Arbeitstag noch zwei Stunden konzentriert zu lernen. Ich befürchte, dass dann gerade diese Personen weniger Chancen bekommen.\n\nIch schlage deshalb vor, dass jeder pro Monat zum Beispiel vier Stunden während der Arbeitszeit für Online-Kurse nutzen darf. Wer mehr lernen möchte, kann das zusätzlich in der Freizeit tun. Die Projektplanung kann diese Stunden von Anfang an berücksichtigen.\n\nIch bin gespannt auf eure Meinungen.\n\nViele Grüße\nSamira"
+      "A": "Hallo zusammen,\n\nab Januar sollen wir intern nur noch über den Chat kommunizieren. Mein Team nutzt den Chat schon seit einem Jahr, deshalb möchte ich meine Erfahrungen teilen.\n\nDas Positive zuerst: Kurze Fragen sind im Chat viel schneller geklärt. Statt einer langen Mail mit Anrede und Gruß schreibe ich nur eine Zeile, und oft habe ich nach zwei Minuten eine Antwort. Außerdem landen nicht mehr so viele Mails in Kopie in meinem Postfach.\n\nTrotzdem sehe ich auch Risiken. Im Chat geht Wichtiges schnell unter. Letzten Monat hat ein Kollege einen neuen Termin für eine Kundenpräsentation nur im Gruppenchat gepostet, und die Hälfte des Teams hat ihn nicht gesehen. Und die App auf dem privaten Handy gefällt mir gar nicht. Dann bekomme ich auch abends und im Urlaub Nachrichten.\n\nMeine Meinung: Chat ja, aber mit klaren Regeln. Entscheidungen sollten immer in einem festen Kanal stehen, und die App auf dem Handy muss freiwillig sein.\n\nWie seht ihr das?\n\nViele Grüße\nFelix aus der Entwicklung",
+      "B": "Hallo zusammen,\n\nnach dem Umbau sollen wir alle in einem großen offenen Büro sitzen. Ich habe früher fünf Jahre in einem Großraumbüro gearbeitet und weiß deshalb, wie das sein kann.\n\nEs gibt durchaus Vorteile. Man bekommt viel mehr mit, was in den anderen Teams passiert. Wenn ich eine Frage an das Design-Team habe, gehe ich einfach hinüber und muss keinen Termin ausmachen. Neue Kolleginnen und Kollegen lernen so auch schneller alle kennen.\n\nDer größte Nachteil ist aber der Lärm. Programmieren braucht Ruhe. In meiner alten Firma haben ständig Leute telefoniert oder sich am Nachbartisch unterhalten. Viele haben deshalb den ganzen Tag Kopfhörer getragen, und dann war die offene Kommunikation auch wieder weg. Drei Ruheräume für etwa vierzig Leute sind außerdem zu wenig.\n\nIch bin nicht grundsätzlich dagegen. Ich wünsche mir aber mehr Ruheräume und eine Zone, in der man nicht telefonieren darf. Dann kann das Konzept funktionieren.\n\nWas meint ihr? Hat jemand schon gute Erfahrungen gemacht?\n\nGrüße\nMarija aus dem Backend-Team"
     }
   },
   "sprechen": {
     "teil1": {
       "topics": [
         {
-          "title": "Beschreiben Sie Ihren beruflichen Werdegang.",
-          "hints": "(z. B. Ausbildung oder Studium, bisherige Stellen, wichtige Erfahrungen, Pläne für die Zukunft)"
+          "title": "Beschreiben Sie einen Arbeitgeber, den Sie gut kennen.",
+          "hints": "(z. B. was die Firma anbietet, Größe und Standorte, Arbeitsbedingungen, Stärken und Schwächen)",
+          "questions": [
+            "Warum haben Sie gerade diesen Arbeitgeber gewählt?",
+            "Was würden Sie in dieser Firma ändern, wenn Sie die Chefin oder der Chef wären?",
+            "Sind die Arbeitsbedingungen in Ihrem Herkunftsland ähnlich? Was ist anders?"
+          ],
+          "modelMonologue": "Ich möchte über meinen jetzigen Arbeitgeber sprechen. Das ist eine kleine Softwarefirma in Leipzig, sie heißt Quellwerk.\n\nZuerst: Was bietet die Firma an? Wir entwickeln Programme für Arztpraxen, also für Termine, Rezepte und die Abrechnung mit den Krankenkassen. Unsere Kunden sind ungefähr 1.200 Praxen in ganz Deutschland. Außerdem haben wir eine Hotline, wo die Praxen anrufen können, wenn etwas nicht funktioniert.\n\nZur Größe: Wir sind etwa sechzig Leute. Es gibt nur einen Standort, aber viele Kollegen arbeiten zwei oder drei Tage pro Woche von zu Hause. Ich selbst bin im Team für die Tests, ich prüfe also neue Versionen, bevor sie zu den Kunden gehen.\n\nDie Arbeitsbedingungen finde ich gut. Wir haben Gleitzeit, das heißt, ich kann zwischen sieben und zehn Uhr anfangen. Es gibt dreißig Urlaubstage, und die Firma bezahlt einen Teil vom Deutschlandticket.\n\nWas sind die Stärken? Ganz klar die kurzen Wege. Wenn ich eine Frage habe, gehe ich direkt zum Entwickler, und das Problem ist oft in zehn Minuten gelöst. Eine Schwäche ist das Gehalt. Große Konzerne zahlen in der IT deutlich mehr. Und manchmal ist die Planung ein bisschen chaotisch, weil eine Person mehrere Rollen hat.\n\nAlles in allem arbeite ich aber gern dort. Für den Anfang in Deutschland war das genau die richtige Firma für mich."
         },
         {
-          "title": "Beschreiben Sie einen typischen Arbeitstag.",
-          "hints": "(z. B. Aufgaben, Arbeitszeiten, Zusammenarbeit im Team, eingesetzte Programme oder Geräte)"
+          "title": "Erzählen Sie, warum Sie sich für Ihren Beruf entschieden haben.",
+          "hints": "(z. B. Interessen in der Schulzeit, Rat von anderen Menschen, Alternativen, wichtige Erfahrungen)",
+          "questions": [
+            "Welche andere Berufswahl wäre für Sie auch in Frage gekommen? Warum haben Sie sich dagegen entschieden?",
+            "Wer hatte den größten Einfluss auf Ihre Entscheidung?",
+            "Welche Berufe sind bei jungen Leuten in Ihrem Herkunftsland gerade besonders beliebt?"
+          ],
+          "modelMonologue": "Ich bin Fachinformatikerin für Systemintegration, und ich erzähle gern, wie es dazu gekommen ist.\n\nIn der Schule in Vietnam war ich eigentlich gut in Sprachen, nicht in Informatik. Aber ich habe schon mit zwölf Jahren die Computer der ganzen Familie repariert. Wenn bei meiner Tante das Internet nicht ging, hat sie mich angerufen. Das hat mir Spaß gemacht, weil man ein Problem Schritt für Schritt lösen muss.\n\nDann der Rat von anderen. Meine Eltern wollten, dass ich Lehrerin werde. Das ist in Vietnam ein sicherer und angesehener Beruf. Mein älterer Cousin hat aber gesagt: Mach etwas mit Technik, da hast du überall auf der Welt Chancen. Das hat mich nachdenklich gemacht.\n\nEs gab auch eine Alternative. Ich habe ein Jahr lang Englisch an der Universität studiert. Aber ich habe schnell gemerkt, dass ich lieber praktisch arbeite, als Texte zu analysieren.\n\nDie wichtigste Erfahrung war dann ein Praktikum bei einer Firma in Hanoi, die Netzwerke für Hotels einrichtet. Ich durfte Router konfigurieren und Kabel verlegen, und am Ende hat der Chef gesagt, dass ich Talent habe. Danach war die Entscheidung klar. Ich bin nach Deutschland gekommen und habe hier die Ausbildung gemacht.\n\nZusammenfassend kann ich sagen: Es war ein Umweg über die Sprachen, aber heute bin ich sicher, dass ich den richtigen Beruf habe. Und die Sprachen helfen mir trotzdem jeden Tag."
         },
         {
-          "title": "Berichten Sie über Ihre Erfahrungen mit dem Homeoffice.",
-          "hints": "(z. B. Vorteile, Nachteile, Ausstattung, Kommunikation mit dem Team)"
+          "title": "Beschreiben Sie, wie man sich in einem Land Ihrer Wahl auf ein Vorstellungsgespräch vorbereitet und wie es abläuft.",
+          "hints": "(z. B. Einladung, Informationen über die Firma, Fragen im Gespräch, nach dem Gespräch)",
+          "questions": [
+            "Welcher Teil des Gesprächs ist für Bewerber am wichtigsten? Warum?",
+            "Was ist in diesem Land anders als in Ihrem Herkunftsland?",
+            "Finden Sie Online-Vorstellungsgespräche gut oder sind Ihnen Gespräche vor Ort lieber? Warum?"
+          ],
+          "modelMonologue": "Ich spreche über Vorstellungsgespräche in Deutschland, vor allem in der IT-Branche, weil ich hier gerade drei Gespräche hatte.\n\nZuerst die Einladung. Sie kommt meistens per E-Mail, oft mit einem Link, über den man selbst einen Termin auswählen kann. Das erste Gespräch ist heute häufig online und dauert nur dreißig Minuten. Erst das zweite Gespräch findet dann in der Firma statt.\n\nDann die Vorbereitung. Man sollte die Internetseite der Firma gut kennen und wissen, welche Produkte sie hat. Ich schaue mir auch immer die Bewertungen von Mitarbeitern im Internet an. Außerdem überlege ich mir zwei, drei Fragen, die ich selbst stellen möchte, zum Beispiel zur Einarbeitung.\n\nIm Gespräch selbst gibt es normalerweise drei Teile. Zuerst stellt sich die Firma vor. Dann muss man über den eigenen Lebenslauf sprechen und erklären, warum man die Stelle möchte. In der IT kommt oft noch ein fachlicher Teil dazu. Einmal musste ich zum Beispiel live einen Fehler in einem kleinen Programm finden. Das war ziemlich stressig.\n\nNach dem Gespräch sagt man meistens, wann man eine Antwort bekommt, oft nach einer oder zwei Wochen. Ich schicke dann noch eine kurze E-Mail und bedanke mich für das Gespräch.\n\nMein Tipp ist also: Termine ernst nehmen, gut über die Firma informiert sein und eigene Fragen mitbringen. Pünktlichkeit ist in Deutschland natürlich auch online sehr wichtig."
         },
         {
-          "title": "Erzählen Sie von einer Weiterbildung, die Sie gemacht haben oder machen möchten.",
-          "hints": "(z. B. Thema, Dauer, Kosten, Nutzen für den Beruf)"
+          "title": "Stellen Sie eine Dienstleistung vor, die Sie regelmäßig nutzen.",
+          "hints": "(z. B. was angeboten wird, wie man sie nutzt, Kosten, Vor- und Nachteile)",
+          "questions": [
+            "Warum nutzen Sie gerade diese Dienstleistung und nicht eine andere?",
+            "Was müsste der Anbieter verbessern?",
+            "Gibt es diese Dienstleistung auch in Ihrem Herkunftsland? Wie wird sie dort genutzt?"
+          ],
+          "modelMonologue": "Ich möchte eine Dienstleistung vorstellen, die ich fast jede Woche nutze, nämlich die Paketstation.\n\nWas wird da angeboten? Eine Paketstation ist ein großer Automat mit vielen Fächern. Sie steht zum Beispiel bei einem Supermarkt oder an einem Bahnhof. Wenn ich etwas online bestelle, gebe ich nicht meine Wohnadresse an, sondern die Nummer der Station. Der Bote legt das Paket in ein Fach.\n\nWie nutzt man das? Man braucht eine App auf dem Handy. Sobald das Paket da ist, bekomme ich eine Nachricht. Dann gehe ich zur Station, scanne einen Code, und das Fach öffnet sich. Man kann dort auch Pakete abgeben, zum Beispiel wenn man etwas zurückschicken will.\n\nZu den Kosten: Für mich als Kunde ist das kostenlos. Ich bezahle nur das normale Porto, wenn ich selbst etwas verschicke.\n\nDer größte Vorteil ist, dass ich nicht zu Hause warten muss. Ich arbeite oft bis sechs, und früher lag dann immer ein Zettel im Briefkasten, und das Paket war bei einem Nachbarn, den ich nicht kenne. Jetzt hole ich es abends auf dem Heimweg ab. Die Station ist rund um die Uhr geöffnet.\n\nNachteile gibt es aber auch. Manchmal ist die Station voll, und dann landet das Paket doch in einer Filiale. Und sehr große Pakete passen nicht in die Fächer.\n\nTrotzdem finde ich die Paketstation sehr praktisch, gerade für Berufstätige. Ich kann sie nur empfehlen."
         }
       ],
-      "examinerQuestions": [
-        "Was gefällt Ihnen an Ihrer Arbeit am besten?",
-        "Wie haben Sie Ihre jetzige Stelle gefunden?",
-        "Wie sorgen Sie im Homeoffice dafür, dass Sie Arbeit und Freizeit trennen?",
-        "Welche Rolle spielen Datenschutz und IT-Sicherheit in Ihrem Arbeitsalltag?",
-        "Wer bezahlt bei Ihnen Weiterbildungen?",
-        "Was möchten Sie in fünf Jahren beruflich machen?"
-      ],
       "usefulPhrases": [
-        "Ich möchte Ihnen kurz etwas über ... erzählen.",
-        "Nach meiner Ausbildung habe ich zunächst bei ... gearbeitet.",
-        "Zu meinen Hauptaufgaben gehört es, ...",
-        "Ein großer Vorteil ist meiner Meinung nach, dass ...",
-        "Ein Nachteil ist allerdings, dass ...",
-        "Das hat mir beruflich sehr geholfen, weil ...",
-        "In Zukunft würde ich gern ..."
-      ]
+        "Mein Thema ist ... Ich habe es gewählt, weil ...",
+        "Ich gehe die Punkte der Reihe nach durch.",
+        "Zum ersten Punkt: ...",
+        "Das möchte ich an einem Beispiel zeigen: ...",
+        "Auf der einen Seite ..., auf der anderen Seite ...",
+        "Zusammenfassend kann ich sagen, dass ...",
+        "Könnten Sie die Frage bitte noch einmal wiederholen?",
+        "Wenn ich das mit meinem Herkunftsland vergleiche, ..."
+      ],
+      "partner": {
+        "topic": "Eine eigene Geschäftsidee: ein Foodtruck",
+        "script": [
+          {
+            "s": "Herr Mendoza",
+            "g": "m",
+            "t": "Meine Geschäftsidee ist ein Foodtruck mit Empanadas, das sind gefüllte Teigtaschen aus Südamerika. Meine Mutter hat sie früher in Kolumbien verkauft, und ich kenne die Rezepte seit meiner Kindheit."
+          },
+          {
+            "s": "Herr Mendoza",
+            "g": "m",
+            "t": "Warum ein Foodtruck und kein Restaurant? Ganz einfach: Ein Lokal in der Innenstadt kostet hier mindestens 3.000 Euro Miete im Monat. Ein gebrauchter Foodtruck kostet einmal ungefähr 40.000 Euro, und dann zahle ich nur noch Standgebühren."
+          },
+          {
+            "s": "Herr Mendoza",
+            "g": "m",
+            "t": "Außerdem kann ich dahin fahren, wo die Kunden sind. Mittags stehe ich in Gewerbegebieten, wo es keine Kantine gibt. Am Wochenende fahre ich zu Märkten und Festen."
+          },
+          {
+            "s": "Herr Mendoza",
+            "g": "m",
+            "t": "Ich habe das schon getestet. Letzten Sommer habe ich auf einem Stadtfest an einem Leihstand verkauft, und nach drei Stunden waren 400 Empanadas weg. Das hat mir Mut gemacht."
+          },
+          {
+            "s": "Herr Mendoza",
+            "g": "m",
+            "t": "Ein Problem sind die Genehmigungen. Man braucht für jeden Standort eine Erlaubnis von der Stadt, und das dauert manchmal Wochen. Und im Winter kommen natürlich weniger Leute."
+          },
+          {
+            "s": "Herr Mendoza",
+            "g": "m",
+            "t": "Deshalb möchte ich im Winter auch Catering für Firmenfeiern anbieten. So hätte ich das ganze Jahr Einnahmen."
+          }
+        ],
+        "question": "Ihr Partner hat über seine Geschäftsidee gesprochen. Erklären Sie bitte, warum er einen Foodtruck und kein Restaurant eröffnen möchte.",
+        "modelAnswer": "Er hat gesagt, dass ein Restaurant in der Innenstadt zu teuer ist, weil die Miete mindestens 3.000 Euro im Monat kostet. Den Foodtruck muss er nur einmal kaufen, und danach bezahlt er nur Standgebühren. Außerdem kann er mit dem Truck dorthin fahren, wo die Kunden sind, zum Beispiel mittags in Gewerbegebiete ohne Kantine."
+      }
     },
     "teil2": {
       "prompts": [
-        "Du arbeitest doch seit Kurzem zwei Tage pro Woche im Homeoffice, oder? Wie klappt das bei dir?",
-        "Ich überlege, im nächsten Jahr eine Weiterbildung zu machen. Hast du da schon mal etwas gemacht? Was würdest du mir empfehlen?"
+        "Ab nächstem Monat gibt es bei uns freitags keine Meetings mehr. Der Tag soll nur für konzentrierte Arbeit sein. Was hältst du davon?",
+        "Unser Teamevent im Herbst ist dieses Jahr ein Escape Room mit Abendessen danach. Machst du mit?"
+      ],
+      "modelReplies": [
+        "Ich finde das eine richtig gute Idee. Bei mir ist der Kalender manchmal so voll, dass ich erst am Abend zum Programmieren komme. Letzte Woche hatte ich zum Beispiel am Donnerstag sechs Termine hintereinander und habe keine einzige Zeile Code geschrieben. Ein Tag ohne Unterbrechungen hilft da bestimmt. Ich frage mich nur, was passiert, wenn ein Kunde am Freitag dringend ein Gespräch braucht. Dafür muss es wohl Ausnahmen geben. Glaubst du, dass sich wirklich alle an die Regel halten?",
+        "Klar, da bin ich dabei! Ich war noch nie in einem Escape Room, aber ich habe schon viel Gutes darüber gehört. Ich finde, so ein Spiel passt gut zu uns, weil wir ja auch bei der Arbeit ständig Rätsel lösen. Außerdem lernt man die anderen mal von einer neuen Seite kennen. Bei meinem letzten Arbeitgeber gab es nur ein Essen im Restaurant, und da saß jeder neben seinen Freunden. Im Escape Room müssen alle zusammenarbeiten. Hast du so etwas schon mal gemacht?"
       ],
       "usefulPhrases": [
-        "Ach, das läuft eigentlich ganz gut. Am Anfang war es aber ...",
-        "Ehrlich gesagt finde ich ...",
-        "Bei mir ist das ein bisschen anders: ...",
-        "Und wie ist das bei dir?",
-        "An deiner Stelle würde ich ...",
-        "Hast du schon mal überlegt, ...?",
-        "Das kann ich gut verstehen."
+        "Ich finde das eine richtig gute Idee.",
+        "Klar, da bin ich dabei!",
+        "Ich frage mich nur, ob ...",
+        "Bei meinem letzten Arbeitgeber war das so: ...",
+        "Das hat den Vorteil, dass ...",
+        "Glaubst du, dass ...?",
+        "Hast du so etwas schon mal gemacht?"
       ]
     },
     "teil3": {

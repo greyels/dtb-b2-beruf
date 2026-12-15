@@ -562,6 +562,14 @@
       getTask && chatgptButton(ctx, () => speakingPrompt(getTask(), ta.value), () => ta.value));
   }
 
+  /** A monologue text as a one-speaker script, two sentences per line, for the audio player. */
+  function monologueScript(text, s = "Beispiel", g = "f") {
+    const sentences = String(text || "").match(/[^.!?]+[.!?]+["“”„]?/g) || [String(text || "")];
+    const out = [];
+    for (let i = 0; i < sentences.length; i += 2) out.push({ s, g, t: sentences.slice(i, i + 2).join(" ").trim() });
+    return out;
+  }
+
   function phrases(list) {
     return el("details", null, el("summary", null, "Nützliche Redemittel"), el("ul", { class: "phrases" }, list.map((p) => el("li", null, p))));
   }
@@ -783,40 +791,80 @@
     sp1(ctx) {
       const p = ctx.t.sprechen.teil1;
       const st = ctx.st;
-      const sel = st.speaking.sp1topic ?? 0;
-      const topic = p.topics[sel] || p.topics[0];
-      const qList = el("ol", null, p.examinerQuestions.map((q) => el("li", null, q)));
-      const qBtn = el("button", { class: "btn", type: "button", on: { click: () => Speech.say(shuffle(p.examinerQuestions)[0], "m") } }, "Zufällige Prüferfrage vorlesen");
+      const showModel = !ctx.exam || ctx.revealed;
+      // Prüfung: two topics to choose from, as in the exam; they stay the same for this test.
+      if (ctx.exam && !Array.isArray(st.speaking.sp1pair)) { st.speaking.sp1pair = shuffle([0, 1, 2, 3]).slice(0, 2).sort(); save(); }
+      const offer = ctx.exam ? st.speaking.sp1pair : [0, 1, 2, 3];
+      const sel = offer.includes(st.speaking.sp1topic) ? st.speaking.sp1topic : offer[0];
+      const topic = p.topics[sel];
+      let qi = 0;
+      const qBtn = el("button", { class: "btn", type: "button", on: { click: (e) => {
+        Speech.say(topic.questions[qi % topic.questions.length], "m");
+        qi += 1;
+        e.target.textContent = `Nächste Prüferfrage vorlesen (${(qi % topic.questions.length) + 1}/${topic.questions.length})`;
+      } } }, `Prüferfrage vorlesen (1/${topic.questions.length})`);
+      const pa = p.partner;
+      const notes = el("textarea", { class: "write", style: "min-height:90px", placeholder: "Ihre Notizen zum Beitrag Ihrer Partnerin / Ihres Partners", lang: "de" });
+      notes.value = st.speaking.sp1cNotes || "";
+      notes.addEventListener("input", () => { st.speaking.sp1cNotes = notes.value; save(); });
+      const modelBox = (summary, body) => showModel
+        ? el("details", null, el("summary", null, summary), el("p", { class: "note" }, "Zuerst selbst versuchen, dann vergleichen."), body)
+        : el("p", { class: "note" }, "Das Beispiel sehen Sie am Ende des Tests.");
       return [
         el("div", { class: "instruction" },
-          el("p", null, "Teil 1A: Wählen Sie ein Thema und sprechen Sie ca. 2 Minuten darüber. Zeigen Sie, was Sie können."),
-          el("p", null, "Teil 1B: Danach stellt die Prüferin / der Prüfer Ihnen Fragen (ca. 2 Minuten).")),
+          el("p", null, "Der Prüfungsteil Sprechen dauert ca. 16 Minuten. Es gibt keine Vorbereitungszeit."),
+          el("p", null, ctx.exam
+            ? "Teil 1A: Sie bekommen zwei Themen. Wählen Sie eines und sprechen Sie ca. 2 Minuten darüber."
+            : "Teil 1A: Wählen Sie ein Thema und sprechen Sie ca. 2 Minuten darüber. (In der Prüfung bekommen Sie zwei Themen zur Auswahl.)"),
+          el("p", null, "Teil 1B: Danach stellt die Prüferin / der Prüfer Ihnen Fragen zu Ihrem Thema (ca. 2 Minuten)."),
+          el("p", null, "Teil 1C: Ihre Partnerin / Ihr Partner spricht über ein anderes Thema. Danach erklären Sie einen Aspekt davon (ca. 30 Sekunden).")),
         el("div", { class: "panel" },
-          el("h3", null, "Themen"),
-          el("div", { class: "topic-list" }, p.topics.map((tp, i) => el("label", { class: i === sel ? "sel" : "" },
+          el("h3", null, "Teil 1A: Themen"),
+          el("div", { class: "topic-list" }, offer.map((i) => el("label", { class: i === sel ? "sel" : "" },
             el("input", { type: "radio", name: `${ctx.t.id}-sp1`, checked: i === sel, on: { change: () => { st.speaking.sp1topic = i; save(); renderRoute(); } } }),
-            el("div", null, el("strong", null, tp.title), " ", el("span", { class: "note" }, tp.hints))))),
+            el("div", null, el("strong", null, p.topics[i].title), " ", el("span", { class: "note" }, p.topics[i].hints))))),
           el("div", { class: "actions" }, countdown("2 Minuten", 120)),
-          phrases(p.usefulPhrases)),
-        el("div", { class: "panel" }, el("h3", null, "Teil 1B: Prüferfragen"), el("div", { class: "actions" }, qBtn),
-          el("details", null, el("summary", null, "Alle Fragen anzeigen"), qList)),
+          phrases(p.usefulPhrases),
+          modelBox("Beispiel für Teil 1A", audioPlayer({ ...ctx, exam: false }, monologueScript(topic.modelMonologue), `sp1-model-${sel}`, { allowTranscript: true, transcriptOpen: true }))),
+        el("div", { class: "panel" }, el("h3", null, "Teil 1B: Prüferfragen"),
+          el("div", { class: "actions" }, qBtn, countdown("2 Minuten", 120)),
+          el("details", null, el("summary", null, "Fragen anzeigen"), el("ol", null, topic.questions.map((q) => el("li", null, q))))),
         el("div", { class: "panel" }, speakingAnswer(ctx, "sp1",
-          () => `Teil 1A: Monolog von ca. 2 Minuten zum Thema „${topic.title}“ ${topic.hints}. Danach Teil 1B: Antworten auf Prüferfragen, zum Beispiel: ${p.examinerQuestions.join(" / ")}`)),
+          () => `Teil 1A: Monolog von ca. 2 Minuten zum Thema „${topic.title}“ ${topic.hints}. Danach Teil 1B: Antworten auf Prüferfragen: ${topic.questions.join(" / ")}`)),
+        el("div", { class: "panel" },
+          el("h3", null, "Teil 1C: Erläuterung eines Aspekts"),
+          el("p", null, `Ihre Partnerin / Ihr Partner spricht über das Thema „${pa.topic}“. Hören Sie zu und machen Sie Notizen.`),
+          audioPlayer(ctx, pa.script, "sp1c", { allowTranscript: !ctx.exam, transcriptOpen: false }),
+          notes,
+          el("details", null, el("summary", null, "Frage der Prüferin / des Prüfers (erst nach dem Hören öffnen)"),
+            el("p", null, pa.question),
+            el("div", { class: "actions" },
+              el("button", { class: "btn btn-small", type: "button", on: { click: () => Speech.say(pa.question, "m") } }, "▶ Frage anhören"),
+              countdown("30 Sekunden", 30))),
+          modelBox("Beispielantwort für Teil 1C", el("div", { class: "model" }, pa.modelAnswer))),
+        el("div", { class: "panel" }, speakingAnswer(ctx, "sp1c",
+          () => `Teil 1C: Die Partnerin / der Partner hat über „${pa.topic}“ gesprochen: „${pa.script.map((l) => l.t).join(" ")}“ Frage: ${pa.question} Die lernende Person soll den Aspekt in ca. 30 Sekunden mit eigenen Worten erklären.`)),
       ];
     },
     sp2(ctx) {
       const p = ctx.t.sprechen.teil2;
+      const showModel = !ctx.exam || ctx.revealed;
       return [
         el("div", { class: "instruction" },
-          el("p", null, "Teil 2: Mit Kolleginnen und Kollegen sprechen (ca. 3 Minuten). Eine Kollegin / ein Kollege stellt Ihnen eine Frage. Antworten Sie, erzählen Sie von sich und stellen Sie auch Gegenfragen.")),
+          el("p", null, "Teil 2: Mit Kolleginnen und Kollegen sprechen (ca. 3 Minuten). Eine Kollegin / ein Kollege erzählt etwas und stellt Ihnen eine Frage. Antworten Sie, sagen Sie Ihre Meinung, erzählen Sie von sich und stellen Sie auch Gegenfragen.")),
         el("div", { class: "panel" }, p.prompts.map((q, i) => el("div", { class: "task" },
           el("div", { class: "q" }, el("span", { class: "nr" }, i + 1), el("div", null, q)),
           el("div", { class: "actions", style: "margin:6px 0 0 40px" },
             el("button", { class: "btn btn-small", type: "button", on: { click: () => Speech.say(q, i % 2 ? "m" : "f") } }, "▶ Frage anhören"),
-            countdown("90 Sekunden", 90)))),
+            countdown("90 Sekunden", 90)),
+          p.modelReplies && el("div", { style: "margin:6px 0 0 40px" }, showModel
+            ? el("details", null, el("summary", null, "Beispielantwort"),
+              el("div", { class: "model" }, p.modelReplies[i]),
+              el("div", { class: "actions" }, el("button", { class: "btn btn-small", type: "button", on: { click: () => Speech.say(p.modelReplies[i], i % 2 ? "f" : "m") } }, "▶ Beispiel anhören")))
+            : el("p", { class: "note" }, "Die Beispielantwort sehen Sie am Ende des Tests.")))),
         phrases(p.usefulPhrases)),
         el("div", { class: "panel" }, speakingAnswer(ctx, "sp2",
-          () => `Teil 2: informelles Gespräch mit Kolleginnen und Kollegen (Du-Form), ca. 1,5 Minuten pro Frage. Antworten, von sich erzählen, Gegenfragen stellen. Fragen: ${p.prompts.join(" / ")}`)),
+          () => `Teil 2: informelles Gespräch mit Kolleginnen und Kollegen (Du-Form), ca. 1,5 Minuten pro Frage. Antworten, Meinung sagen, von sich erzählen, Gegenfragen stellen. Fragen: ${p.prompts.join(" / ")}`)),
       ];
     },
     sp3(ctx) {
@@ -935,7 +983,7 @@
 
   function navBadge(t, pid) {
     const st = testState(t.id);
-    if (pid.startsWith("sp")) return [(st.speaking[pid] || "").trim() ? "✎" : "", false];
+    if (pid.startsWith("sp")) return [((st.speaking[pid] || "") + (st.speaking[pid + "c"] || "")).trim() ? "✎" : "", false];
     if (pid === "schreiben") return [(st.writing["58"] || "").trim() ? "✎" : "", false];
     const s = partScore(t, pid);
     if (revealedFor(t, pid)) return [`${s.right}/${s.total}`, true];

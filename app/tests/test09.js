@@ -1400,78 +1400,137 @@ window.DTB_TESTS.push({
     "themes": [
       {
         "key": "A",
-        "title": "Vier-Tage-Woche im Außendienst",
-        "text": "Die Geschäftsleitung plant, dass die Servicetechnikerinnen und -techniker künftig an vier Tagen je zehn Stunden arbeiten. Dafür ist der Freitag immer frei."
+        "title": "Teamwochenende statt Weihnachtsfeier",
+        "text": "Statt der Weihnachtsfeier soll es im Herbst ein Teamwochenende mit Workshop, Wanderung und Abendessen geben. Es beginnt am Freitagmittag, der Samstag zählt aber nicht als Arbeitszeit."
       },
       {
         "key": "B",
-        "title": "Prüfprotokolle nur noch digital",
-        "text": "Ab dem nächsten Quartal sollen alle Prüf- und Wartungsprotokolle nur noch auf dem Tablet ausgefüllt werden. Papierformulare wird es dann nicht mehr geben."
+        "title": "Paten für neue Kolleginnen und Kollegen",
+        "text": "Neue Servicetechnikerinnen und -techniker sollen in den ersten sechs Monaten immer mit einer erfahrenen Person zu den Kunden fahren. Die Paten bekommen dafür keine zusätzliche Zeit und müssen ihre Aufträge wie bisher schaffen."
       }
     ],
     "checklist": [
       "Einleitung mit Bezug zum Thema",
+      "Vorteile nennen",
+      "Nachteile nennen",
       "eigene Meinung mit Begründung",
-      "Vorteile und Nachteile nennen",
-      "Beispiele aus dem eigenen Arbeitsalltag",
-      "Vorschlag oder Wunsch an die Geschäftsleitung",
-      "Schluss"
+      "mindestens ein Beispiel aus dem Arbeitsalltag",
+      "Schluss (z. B. Vorschlag oder Frage an die Kolleginnen und Kollegen) und Gruß",
+      "eine Anredeform im ganzen Text (du/ihr oder Sie)"
     ],
     "modelAnswers": {
-      "A": "Liebe Kolleginnen und Kollegen,\n\nich habe gelesen, dass wir im Außendienst bald nur noch an vier Tagen arbeiten sollen, dafür aber zehn Stunden am Tag. Ich möchte dazu gern meine Meinung sagen.\n\nZuerst sehe ich einen großen Vorteil: Ein freier Freitag bedeutet ein langes Wochenende jede Woche. Man hat mehr Zeit für die Familie, für Arztbesuche oder einfach zum Erholen. Außerdem fahren wir an einem Tag weniger zu den Kunden. Das spart Zeit im Stau und Kraftstoff, was auch gut für die Umwelt ist.\n\nAllerdings habe ich auch Bedenken. Unsere Arbeit ist körperlich anstrengend. Nach acht Stunden auf dem Dach oder im Heizungskeller bin ich oft schon ziemlich müde. Bei zehn Stunden steigt meiner Meinung nach das Risiko für Fehler und Unfälle. Und was ist mit Notfällen am Freitag? Die Kunden erwarten, dass wir auch dann erreichbar sind.\n\nIch schlage deshalb vor, das Modell zuerst für sechs Monate in einem Team zu testen. Danach sollten wir gemeinsam besprechen, wie es funktioniert hat. Außerdem brauchen wir eine klare Regelung für den Bereitschaftsdienst am Freitag.\n\nIch bin gespannt auf eure Meinungen.\n\nViele Grüße\nAndrzej",
-      "B": "Hallo zusammen,\n\nin der letzten Teamsitzung haben wir erfahren, dass es ab dem nächsten Quartal keine Papierprotokolle mehr geben soll. Alle Prüfungen sollen nur noch auf dem Tablet dokumentiert werden. Ich finde diese Idee grundsätzlich gut.\n\nAus meiner Sicht hat die digitale Lösung viele Vorteile. Bisher tippt das Büro unsere handschriftlichen Protokolle noch einmal ab. Das kostet Zeit, und manchmal kann man meine Schrift nicht lesen. Mit dem Tablet sind die Daten sofort im System, und der Kunde bekommt seinen Bericht noch am selben Tag. Außerdem können wir Fotos von Schäden direkt in das Protokoll einfügen. Und natürlich sparen wir viel Papier.\n\nEs gibt aber auch Probleme, die man lösen muss. In vielen Kellern gibt es kein Netz, und im Winter funktionieren die Geräte auf dem Dach manchmal schlecht. Deshalb muss die App auch offline funktionieren. Außerdem sind nicht alle Kolleginnen und Kollegen geübt im Umgang mit Tablets.\n\nMein Vorschlag ist daher: Wir brauchen eine gute Schulung für alle und robuste Geräte mit Schutzhülle. In den ersten Wochen sollte es außerdem eine Ansprechperson geben, die bei Problemen hilft.\n\nWas meint ihr dazu?\n\nViele Grüße\nNadine"
+      "A": "Hallo zusammen,\n\nim Herbst soll es statt der Weihnachtsfeier ein Teamwochenende geben. Ich habe mich zuerst darauf gefreut, aber inzwischen sehe ich die Sache etwas kritischer.\n\nGute Seiten hat die Idee auf jeden Fall. Wir Techniker sind die meiste Zeit allein bei den Kunden und sehen die Kolleginnen und Kollegen aus dem Büro kaum. Zwei Tage zusammen helfen, sich besser kennenzulernen. Bei einer Wanderung redet man auch anders miteinander als in einer Besprechung. Danach ruft man vielleicht schneller an, wenn es ein Problem gibt.\n\nMich stört aber, dass der Samstag nicht als Arbeitszeit zählt. Das Wochenende ist für viele die einzige Zeit mit der Familie. Ich fahre zum Beispiel samstags meine Tochter zu ihren Fußballspielen. Wer nicht mitkommen kann, verpasst dann auch die Feier, die es bisher für alle gab.\n\nMein Vorschlag: Das Teamwochenende auf Donnerstag und Freitag legen und beide Tage als Arbeitszeit zählen. Dann können wirklich alle teilnehmen.\n\nWas meint ihr? Wer wäre dabei?\n\nViele Grüße\nLukas, Service Süd",
+      "B": "Hallo zusammen,\n\nab dem nächsten Jahr sollen neue Kolleginnen und Kollegen ein halbes Jahr mit einem Paten oder einer Patin unterwegs sein. Ich war selbst schon dreimal Pate, deshalb schreibe ich hier.\n\nGrundsätzlich finde ich das Programm sehr gut. In der Ausbildung lernt man die Technik, aber nicht den Alltag beim Kunden. Wie erklärt man einer älteren Kundin, warum ihre Heizung nicht anspringt? Was tut man, wenn ein Ersatzteil fehlt? So etwas lernt man nur, wenn man mitfährt. Neue Leute fühlen sich so auch schneller wohl im Team.\n\nDas Problem ist die Zeit. Wenn ich jemandem etwas erkläre, brauche ich für einen Auftrag fast doppelt so lange. Ich schaffe dann nicht mehr fünf Kunden am Tag, sondern höchstens drei. Wenn das niemand einplant, gibt es Überstunden oder Ärger mit der Disposition.\n\nIch bin also für die Paten, aber nur mit weniger Aufträgen in dieser Zeit. Sonst wird die Einarbeitung für alle zu einer Belastung.\n\nWie seht ihr das?\n\nViele Grüße\nJasmin, Kundendienst Nord"
     }
   },
   "sprechen": {
     "teil1": {
       "topics": [
         {
-          "title": "Beschreiben Sie Ihren Arbeitsplatz.",
-          "hints": "(z. B. Firma, Aufgaben, Kolleginnen und Kollegen, Arbeitszeiten)"
+          "title": "Stellen Sie einen Arbeitgeber vor, den Sie aus eigener Erfahrung kennen.",
+          "hints": "(z. B. Aufgaben des Unternehmens, Ihre Rolle dort, Arbeitsbedingungen, warum Sie ihn empfehlen oder nicht)",
+          "questions": [
+            "Warum würden Sie diesen Arbeitgeber jungen Leuten empfehlen oder nicht empfehlen?",
+            "Was müsste sich dort ändern, damit mehr Fachkräfte kommen?",
+            "Gibt es in Ihrem Herkunftsland ähnliche Unternehmen? Sind die Bedingungen dort besser oder schlechter?"
+          ],
+          "modelMonologue": "Ich möchte über die Firma sprechen, bei der ich seit fast drei Jahren als Mechatronikerin arbeite. Das ist ein Recyclingbetrieb am Stadtrand.\n\nZuerst zu den Aufgaben des Unternehmens. Wir sortieren Verpackungen, Altglas und Altmetall aus der ganzen Region. Andere Firmen machen daraus neue Produkte, zum Beispiel Kunststoffgranulat. Die Firma ist ein Familienbetrieb mit ungefähr 150 Mitarbeitenden.\n\nMeine Rolle dort: Ich bin für die Sortieranlage zuständig. Ich warte die Förderbänder, die Siebe und die Magnete und repariere Störungen. Wenn die Anlage steht, muss es schnell gehen, denn jeden Tag kommen über hundert Lkw.\n\nZu den Arbeitsbedingungen. Die Bezahlung ist nach Tarif, also nicht riesig, aber sicher und fair. Wir haben eine 39-Stunden-Woche und dreißig Tage Urlaub. In der Halle ist es oft laut und staubig, aber wir bekommen gute Schutzkleidung. Ein großer Vorteil ist, dass die Stelle sehr sicher ist. Abfall gibt es immer, auch in einer Wirtschaftskrise.\n\nWürde ich den Arbeitgeber empfehlen? Ja, auf jeden Fall, vor allem für Leute, die Sicherheit wollen und gern mit Technik arbeiten. Weniger gut finde ich, dass manche Entscheidungen sehr lange dauern. Für ein neues Werkzeug braucht man drei Unterschriften.\n\nAlso, insgesamt: ein solider Arbeitgeber mit sinnvollen Aufgaben. Gerade bei der Kreislaufwirtschaft gibt es dort in den nächsten Jahren sehr viel zu tun."
         },
         {
-          "title": "Erzählen Sie von einer Weiterbildung, die Sie gemacht haben oder machen möchten.",
-          "hints": "(z. B. Thema, Dauer, Kosten, Nutzen für den Beruf)"
+          "title": "Beschreiben Sie, wie Sie Ihren Beruf gefunden haben.",
+          "hints": "(z. B. Stärken und Interessen, Beratung, Probieren und Vergleichen, die endgültige Entscheidung)",
+          "questions": [
+            "Warum passt dieser Beruf gut zu Ihnen?",
+            "Was hätten Sie gemacht, wenn es mit diesem Beruf nicht geklappt hätte?",
+            "Ist es in Ihrem Herkunftsland leichter oder schwerer als in Deutschland, den Beruf zu wechseln?"
+          ],
+          "modelMonologue": "Ich bin Augenoptiker, und ich erzähle gern, wie ich diesen Beruf gefunden habe. Das war nämlich eher ein Zufall.\n\nZuerst zu meinen Stärken und Interessen. In der Schule in Ägypten war ich gut in Mathematik und Physik. Außerdem habe ich gern mit kleinen Dingen gearbeitet, zum Beispiel Uhren repariert. Gleichzeitig bin ich ein kommunikativer Mensch und rede gern mit Leuten. Lange wusste ich nicht, welcher Beruf beides verbindet.\n\nDann die Beratung. In Ägypten gab es in der Schule keine richtige Berufsberatung. In Deutschland war ich dann bei der Arbeitsagentur. Die Beraterin hat mit mir einen Test am Computer gemacht, und einer der Vorschläge war Augenoptiker. Ehrlich gesagt kannte ich diesen Beruf vorher gar nicht.\n\nDanach habe ich probiert und verglichen. Ich habe zwei Praktika gemacht, eine Woche bei einem Elektriker und zwei Wochen in einem Optikgeschäft. Beim Elektriker war ich viel allein auf Baustellen. Im Optikgeschäft hatte ich Kundenkontakt, technische Messungen und feine Handarbeit. Das hat einfach besser zu mir gepasst.\n\nDie endgültige Entscheidung kam, als mir der Chef vom Optikgeschäft einen Ausbildungsplatz angeboten hat. Ich habe nicht lange überlegt.\n\nHeute bin ich im dritten Berufsjahr und mache gerade Pläne für die Meisterschule. Also, kurz gesagt: Ohne den Test bei der Arbeitsagentur wäre ich wahrscheinlich nie auf diese Idee gekommen."
         },
         {
-          "title": "Beschreiben Sie, was Ihre Firma für den Umweltschutz tut.",
-          "hints": "(z. B. Energie sparen, Abfall, Dienstreisen, Ideen der Mitarbeitenden)"
+          "title": "Sprechen Sie über ein berufliches Vorbild.",
+          "hints": "(z. B. Lebensweg der Person, was sie erreicht hat, wie sie mit Problemen umgeht, Bedeutung für Sie)",
+          "questions": [
+            "Warum ist gerade diese Person für Sie ein Vorbild?",
+            "Welche Eigenschaft dieser Person hätten Sie selbst gern?",
+            "Finden Sie, dass Frauen und Männer im Beruf unterschiedliche Vorbilder brauchen? Begründen Sie Ihre Antwort."
+          ],
+          "modelMonologue": "Mein berufliches Vorbild ist die Gründerin einer kleinen Firma in Indien, bei der ich nach dem Studium gearbeitet habe. Die Firma installiert Solaranlagen auf Dächern von Schulen und Krankenhäusern.\n\nZuerst zu ihrem Lebensweg. Sie kommt aus einer armen Familie auf dem Land. Sie hatte ein Stipendium und konnte deshalb Elektrotechnik studieren. Als Frau war sie in ihrem Studiengang fast allein. Danach hat sie zehn Jahre bei einem großen Konzern gearbeitet und dann den Mut gehabt, sich selbstständig zu machen.\n\nWas hat sie erreicht? Ihre Firma hat inzwischen über achtzig Mitarbeitende, und sie hat mehr als dreihundert Schulen mit Strom versorgt. Viele Schulen hatten vorher nur ein paar Stunden am Tag Strom.\n\nWie geht sie mit Problemen um? Das finde ich am beeindruckendsten. Am Anfang wollte ihr keine Bank Geld leihen. Sie hat dann kleine Projekte mit eigenem Geld gemacht und den Banken die Ergebnisse gezeigt. Sie sagt immer: Ein Nein ist nur eine Information, kein Ende.\n\nUnd die Bedeutung für mich? Sie hat mir gezeigt, dass man mit Technik ganz konkret das Leben von Menschen verbessern kann. Deshalb arbeite ich auch heute noch im Bereich erneuerbare Energien. Und wenn ich bei einem Projekt nicht weiterkomme, denke ich an ihren Satz.\n\nAlso, kurz gesagt: Sie ist für mich ein Beispiel für Mut, Geduld und Verantwortung."
         },
         {
-          "title": "Berichten Sie von einer schwierigen Situation bei der Arbeit.",
-          "hints": "(z. B. technisches Problem, Zeitdruck, Konflikt, Lösung)"
+          "title": "Beschreiben Sie den Ablauf eines Vorstellungsgesprächs in einem Land Ihrer Wahl.",
+          "hints": "(z. B. Vorbereitung, erster Eindruck, Gesprächsthemen, was man vermeiden sollte)",
+          "questions": [
+            "Was ist dort für den ersten Eindruck besonders wichtig? Warum?",
+            "Welche Unterschiede zu einem Vorstellungsgespräch in Deutschland gibt es?",
+            "Welche Frage würden Sie selbst am Ende eines Vorstellungsgesprächs stellen?"
+          ],
+          "modelMonologue": "Ich erzähle etwas über Vorstellungsgespräche in Marokko. Ich habe dort in Casablanca bei einer Firma für Klimatechnik gearbeitet und auch selbst Gespräche mit Bewerbern geführt.\n\nZuerst die Vorbereitung. Man sollte natürlich die Firma kennen, aber noch wichtiger ist es, die Sprache richtig zu wählen. In Marokko spricht man im Geschäftsleben oft Französisch, zu Hause aber Arabisch. Im Gespräch wechselt man manchmal zwischen den Sprachen, und das muss man können.\n\nDer erste Eindruck ist sehr wichtig. Man kommt gepflegt und eher elegant, und man begrüßt jeden im Raum persönlich. Pünktlichkeit ist ehrlich gesagt nicht ganz so streng wie in Deutschland, aber als Bewerber sollte man trotzdem pünktlich sein.\n\nWelche Themen gibt es im Gespräch? Am Anfang spricht man oft ein paar Minuten über allgemeine Dinge, über die Familie oder die Heimatstadt. Das ist wichtig, um Vertrauen aufzubauen. Danach geht es um die Ausbildung und um die Erfahrung. Fachliche Tests sind eher selten.\n\nWas sollte man vermeiden? Man sollte nicht zu direkt nach dem Gehalt oder nach Urlaub fragen. Das wirkt im ersten Gespräch unhöflich. Auch Kritik am früheren Arbeitgeber kommt nicht gut an.\n\nAlso, zusammenfassend: In Marokko sind persönliche Beziehungen und Höflichkeit sehr wichtig. In Deutschland spricht man schneller über Fakten. Beides hat Vorteile, finde ich."
         }
       ],
-      "examinerQuestions": [
-        "Was gefällt Ihnen an Ihrer Arbeit besonders gut?",
-        "Wer hat die Kosten für Ihre Weiterbildung bezahlt?",
-        "Was könnte Ihre Firma noch besser machen, um Energie zu sparen?",
-        "Wie haben Ihre Kolleginnen und Kollegen in dieser Situation reagiert?",
-        "Würden Sie heute etwas anders machen?"
-      ],
       "usefulPhrases": [
-        "Ich arbeite seit ... als ... bei ...",
-        "Zu meinen Aufgaben gehört es, ...",
-        "Ein großer Vorteil dieser Weiterbildung war, dass ...",
-        "In unserer Firma achten wir besonders darauf, dass ...",
-        "Damals hatten wir das Problem, dass ...",
-        "Am Ende haben wir es gelöst, indem wir ...",
-        "Im Nachhinein würde ich ..."
-      ]
+        "Ich erzähle Ihnen heute etwas über ...",
+        "Lassen Sie mich mit ... beginnen.",
+        "Das kann ich an einem Beispiel zeigen: ...",
+        "Dazu kommt noch, dass ...",
+        "Im Gegensatz zu ... ist hier ...",
+        "Abschließend möchte ich sagen, dass ...",
+        "Ehrlich gesagt habe ich darüber noch nicht nachgedacht, aber ..."
+      ],
+      "partner": {
+        "topic": "Eine Dienstleistung, die Sie nutzen: Carsharing",
+        "script": [
+          {
+            "s": "Herr Varga",
+            "g": "m",
+            "t": "Ich möchte über eine Dienstleistung sprechen, die ich seit zwei Jahren nutze, nämlich Carsharing. Das heißt, ich habe kein eigenes Auto mehr, sondern leihe mir eins, wenn ich es brauche."
+          },
+          {
+            "s": "Herr Varga",
+            "g": "m",
+            "t": "Das funktioniert über eine App. Ich sehe auf einer Karte, wo ein freies Auto steht, reserviere es und öffne es dann mit dem Handy. In meiner Straße gibt es eine Station mit drei Autos."
+          },
+          {
+            "s": "Herr Varga",
+            "g": "m",
+            "t": "Ich bezahle pro Stunde und pro Kilometer. Benzin und Versicherung sind schon dabei. Im Durchschnitt gebe ich ungefähr 60 Euro im Monat aus."
+          },
+          {
+            "s": "Herr Varga",
+            "g": "m",
+            "t": "Mein altes Auto hat mich dagegen fast 300 Euro im Monat gekostet, mit Versicherung, Steuer, Reparaturen und Parkplatz. Und es stand meistens nur herum, weil ich mit dem Rad zur Arbeit fahre."
+          },
+          {
+            "s": "Herr Varga",
+            "g": "m",
+            "t": "Natürlich gibt es auch Nachteile. Am Freitagabend oder vor Feiertagen sind oft alle Autos weg. Dann muss ich früh reservieren. Für einen langen Urlaub ist Carsharing außerdem zu teuer, da miete ich lieber normal ein Auto."
+          },
+          {
+            "s": "Herr Varga",
+            "g": "m",
+            "t": "Aber für mich ist das die beste Lösung. Ich spare Geld und muss mich um nichts kümmern."
+          }
+        ],
+        "question": "Ihr Partner hat über Carsharing gesprochen. Erklären Sie bitte, warum Carsharing für ihn günstiger ist als ein eigenes Auto.",
+        "modelAnswer": "Er hat gesagt, dass er für Carsharing nur ungefähr 60 Euro im Monat bezahlt, weil er nur für die Stunden und Kilometer zahlt, die er wirklich fährt. Sein altes Auto hat ihn fast 300 Euro im Monat gekostet, zum Beispiel für Versicherung, Steuer und Reparaturen. Und das Auto stand meistens nur herum, weil er mit dem Rad zur Arbeit fährt."
+      }
     },
     "teil2": {
       "prompts": [
-        "Du bist doch neu bei uns im Team. Wie gefällt es dir bis jetzt, und was hast du vorher gemacht?",
-        "Ich überlege, mir ein E-Bike für den Weg zur Arbeit zu kaufen. Was meinst du, lohnt sich das?"
+        "Ab Januar muss sich bei uns im Service jeder schon am ersten Krankheitstag vom Arzt krankschreiben lassen. Findest du das in Ordnung?",
+        "Du bist ja seit ein paar Wochen aus der Elternzeit zurück. Wie klappt das mit Baby und Job?"
+      ],
+      "modelReplies": [
+        "Nein, ich halte das für keine gute Regel. Wenn ich nur einen Tag Magen-Darm habe, will ich im Bett bleiben und nicht in einem vollen Wartezimmer sitzen. Außerdem haben die Arztpraxen sowieso schon genug zu tun. Bei meinem letzten Arbeitgeber gab es die gleiche Regel. Ich habe einmal zwei Stunden beim Arzt gewartet, nur für eine Krankschreibung, und danach ging es mir schlechter als vorher. Ich finde, die Firma sollte uns mehr vertrauen. Weißt du, warum die Regel überhaupt eingeführt wird?",
+        "Danke, dass du fragst! Es klappt besser, als ich gedacht habe, aber es ist schon anstrengend. Unsere Tochter geht seit Oktober in die Krippe, und meine Frau und ich wechseln uns beim Abholen ab. Ich finde es super, dass ich hier flexibel anfangen darf. Nur die Nächte sind manchmal kurz. Letzte Woche war die Kleine krank und hat kaum geschlafen, da habe ich viel Kaffee gebraucht. Aber ich bin auch froh, wieder mit Erwachsenen über Technik zu reden. Hast du eigentlich auch Kinder?"
       ],
       "usefulPhrases": [
-        "Bis jetzt gefällt es mir richtig gut, weil ...",
-        "Vorher habe ich bei ... gearbeitet.",
-        "Am Anfang war es nicht so leicht, aber ...",
-        "Ich an deiner Stelle würde ...",
-        "Hast du schon mal überlegt, ob ...?",
-        "Das kommt darauf an, wie weit du fährst.",
-        "Und wie ist das bei dir?"
+        "Nein, ich halte das für keine gute Regel.",
+        "Außerdem ...",
+        "Ich finde, die Firma sollte ...",
+        "Danke, dass du fragst!",
+        "Es klappt besser, als ich gedacht habe.",
+        "Weißt du, warum ...?",
+        "Hast du eigentlich auch ...?"
       ]
     },
     "teil3": {
