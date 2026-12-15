@@ -1289,13 +1289,12 @@ window.DTB_TESTS.push({
         "6384720"
       ],
       "infos": [
-        "kartenterminal",
-        "19",
-        "39",
-        "oktober"
+        ["kartenterminal", "19"],
+        ["39", "oktober", "november", "abgebucht"],
+        ["korrektur", "korrigier", "rückzahl", "zurück"]
       ],
       "todo": [
-        "zurückruf",
+        "rückruf",
         "donnerstag"
       ]
     }

@@ -145,18 +145,27 @@
   }
   const isRight = (item, given) => given !== undefined && given !== null && given !== "" && String(given) === String(item.answer);
 
-  /** Phone note 42-45, checked against the keywords of the test. */
+  /**
+   * Phone note 42-45, checked against the keywords of the test.
+   * Returns the share (0..1) of each item that was found. 42, 43 and 45 are 0 or 1.
+   * 44: each entry of keywords.infos is one fact. An entry is a keyword or a list of
+   * alternative keywords; the fact counts when one of them is in the notes.
+   */
   function gradeNotes(hs, notes) {
     const has = (text, kws) => kws.filter((k) => norm(text).includes(norm(k))).length;
     const kw = hs.keywords;
     const infos = [1, 2, 3, 4].map((i) => notes["info" + i] || "").join(" ");
+    const facts = kw.infos.map((f) => (Array.isArray(f) ? f : [f]));
+    const found = facts.filter((alts) => has(infos, alts) > 0).length;
     return {
-      42: has(`${notes.name || ""} ${notes.firma || ""}`, kw.name) > 0,
-      43: kw.telefon.some((k) => digits(notes.telefon).includes(k)),
-      44: has(infos, kw.infos) >= Math.ceil(kw.infos.length / 2),
-      45: has(notes.todo, kw.todo) >= Math.ceil(kw.todo.length / 2),
+      42: has(`${notes.name || ""} ${notes.firma || ""}`, kw.name) > 0 ? 1 : 0,
+      43: kw.telefon.some((k) => digits(notes.telefon).includes(k)) ? 1 : 0,
+      44: facts.length ? found / facts.length : 0,
+      45: has(notes.todo, kw.todo) >= Math.ceil(kw.todo.length / 2) ? 1 : 0,
     };
   }
+  /** Points of a note item: the share found, rounded down to 0.5 points. */
+  const notePoints = (nr, share) => Math.floor(NOTE_POINTS[nr] * share * 2) / 2;
 
   // ------------------------------------------------------------------ state per view
 
@@ -673,7 +682,16 @@
       const graded = ctx.revealed ? gradeNotes(p, n) : null;
       const setNote = (k) => (e) => { n[k] = e.target.value; save(); updateNav(ctx.t); };
       const input = (k, ph) => el("input", { class: "line", type: "text", value: n[k] || "", placeholder: ph || "", disabled: ctx.locked, on: { input: setNote(k) } });
-      const res = (nr, label) => graded ? el("div", { class: `res scoreline ${graded[nr] ? "good" : "bad"}` }, `${nr}: ${graded[nr] ? "erkannt" : "nicht vollständig"} (${label})`) : null;
+      const nFacts = p.keywords.infos.length;
+      const res = (nr, label) => {
+        if (!graded) return null;
+        const share = graded[nr];
+        const pts = `${fmtPts(notePoints(nr, share))} von ${fmtPts(NOTE_POINTS[nr])} P.`;
+        const text = nr === 44
+          ? `${nr}: ${Math.round(share * nFacts)} von ${nFacts} Informationen erkannt, ${pts}`
+          : `${nr}: ${share === 1 ? "erkannt" : "nicht vollständig"} (${label}), ${pts}`;
+        return el("div", { class: `res scoreline ${share === 1 ? "good" : "bad"}` }, text);
+      };
       const t41 = { nr: 41, type: "mc", text: "Grund für den Anruf", options: { a: "Angebot", b: "Bestellung/Buchung", c: "Beschwerde" }, answer: p.task41.answer, explain: p.task41.explain };
       const sol = p.note;
       return [
@@ -831,7 +849,7 @@
     let answered = items.filter((it) => st.answers[it.nr] !== undefined && st.answers[it.nr] !== "").length;
     if (pid === "hs") {
       const g = gradeNotes(t.hoerenSchreiben, st.notes);
-      right += Object.values(g).filter(Boolean).length;
+      right += Object.values(g).filter((share) => share >= 0.5).length;
       total += 4;
       answered += ["name", "telefon", "info1", "todo"].filter((k) => (st.notes[k] || "").trim()).length;
     }
@@ -848,7 +866,7 @@
     }
     if (pid === "hs") {
       const g = gradeNotes(t.hoerenSchreiben, st.notes);
-      for (const [nr, pts] of Object.entries(NOTE_POINTS)) { max += pts; if (g[nr]) got += pts; }
+      for (const [nr, pts] of Object.entries(NOTE_POINTS)) { max += pts; got += notePoints(nr, g[nr]); }
     }
     return { got, max };
   }
@@ -865,7 +883,7 @@
       }
     }
     const g = gradeNotes(t.hoerenSchreiben, st.notes);
-    for (const [nr, pts] of Object.entries(NOTE_POINTS)) if (g[nr]) sum.Schreiben += pts;
+    for (const nr of Object.keys(NOTE_POINTS)) sum.Schreiben += notePoints(nr, g[nr]);
     return sum;
   }
 

@@ -1282,10 +1282,9 @@ window.DTB_TESTS.push({
         "5839270"
       ],
       "infos": [
-        "beamer",
-        "mittagessen",
-        "40",
-        "elbe"
+        ["elbe", "24", "seminar"],
+        ["beamer", "techniker"],
+        ["mittagessen", "40"]
       ],
       "todo": [
         "donnerstag",

@@ -1260,10 +1260,10 @@ window.DTB_TESTS.push({
         "483790"
       ],
       "infos": [
-        "gehrke",
-        "dreimal",
-        "insulin",
-        "frühstück"
+        ["gehrke", "14"],
+        ["7:30", "halb acht", "jeden morgen"],
+        ["dreimal", "9:30", "halb zehn"],
+        ["insulin", "frühstück"]
       ],
       "todo": [
         "rückruf",

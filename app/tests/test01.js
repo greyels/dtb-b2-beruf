@@ -1210,10 +1210,9 @@ window.DTB_TESTS.push({
         "473892"
       ],
       "infos": [
-        "kopierpapier",
-        "10",
-        "nass",
-        "20"
+        ["kopierpapier", "10", "12"],
+        ["nass", "20", "kaputt"],
+        ["foto"]
       ],
       "todo": [
         "rückruf",

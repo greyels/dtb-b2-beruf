@@ -1229,16 +1229,12 @@ window.DTB_TESTS.push({
         "421896"
       ],
       "infos": [
-        "flecken",
-        "teppich",
-        "4",
-        "7",
-        "streifen",
-        "flur",
-        "freitag"
+        ["flecken", "teppich"],
+        ["streifen", "flur", "wand"],
+        ["freitag", "reisegruppe"]
       ],
       "todo": [
-        "zurückruf",
+        "rückruf",
         "donnerstag"
       ]
     }

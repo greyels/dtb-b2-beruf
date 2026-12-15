@@ -1239,10 +1239,10 @@ window.DTB_TESTS.push({
         "7739058"
       ],
       "infos": [
-        "excel",
-        "6",
-        "14",
-        "inhouse"
+        ["excel", "fortgeschritten"],
+        ["6", "buchhaltung"],
+        ["14", "januar"],
+        ["inhouse", "laptop", "schulungsraum"]
       ],
       "todo": [
         "rückruf",

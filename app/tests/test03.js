@@ -1253,10 +1253,9 @@ window.DTB_TESTS.push({
         "4782209"
       ],
       "infos": [
-        "15",
-        "lizenz",
-        "januar",
-        "schulung"
+        ["15", "benutzerlizenz", "zusätzlich"],
+        ["freischalt", "ab 2. januar", "ab dem 2"],
+        ["schulung", "januarwoche"]
       ],
       "todo": [
         "bestätig",

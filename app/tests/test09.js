@@ -1256,13 +1256,13 @@ window.DTB_TESTS.push({
         "483729"
       ],
       "infos": [
-        "wärmepumpe",
-        "laut",
-        "e 17",
-        "rückruf"
+        ["wärmepumpe", "dienstag"],
+        ["laut", "nachbar"],
+        ["e 17", "fehler"],
+        ["rückruf", "techniker"]
       ],
       "todo": [
-        "zurückruf",
+        "rückruf",
         "16",
         "termin"
       ]

@@ -1254,10 +1254,9 @@ window.DTB_TESTS.push({
         "4893260"
       ],
       "infos": [
-        "45",
-        "17. mai",
-        "meersburg",
-        "19 uhr"
+        ["45", "bus", "betriebsausflug"],
+        ["17. mai", "8 uhr", "abfahrt", "stuttgarter"],
+        ["meersburg", "bodensee", "19 uhr", "rückfahrt"]
       ],
       "todo": [
         "bestätig",

@@ -1253,13 +1253,12 @@ window.DTB_TESTS.push({
         "77390418"
       ],
       "infos": [
-        "kaputt",
-        "rechnung",
-        "80",
-        "samstag"
+        ["kaputt", "12", "weingläser"],
+        ["rechnung", "80"],
+        ["samstag", "hochzeit"]
       ],
       "todo": [
-        "zurückruf",
+        "rückruf",
         "morgen"
       ]
     }

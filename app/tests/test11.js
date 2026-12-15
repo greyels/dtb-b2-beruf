@@ -1213,9 +1213,9 @@ window.DTB_TESTS.push({
         "77305412"
       ],
       "infos": [
-        "ferienbetreuung",
-        "mittagessen",
-        "15"
+        ["ferienbetreuung", "kinder"],
+        ["essen"],
+        ["15", "abholzeit", "abholung"]
       ],
       "todo": [
         "rückruf",

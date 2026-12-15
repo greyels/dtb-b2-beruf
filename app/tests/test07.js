@@ -1291,13 +1291,12 @@ window.DTB_TESTS.push({
         "783450"
       ],
       "infos": [
-        "800",
-        "lb 45",
-        "12",
-        "straubing"
+        ["800", "lb 45", "lagerbuchse"],
+        ["12. märz", "märz", "serienproduktion"],
+        ["straubing", "werk"]
       ],
       "todo": [
-        "zurückruf",
+        "rückruf",
         "liefertermin"
       ]
     }
