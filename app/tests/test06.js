@@ -37,8 +37,8 @@ window.DTB_TESTS.push({
         },
         {
           "key": "b",
-          "title": "Urlaub im Weihnachtsgeschäft",
-          "text": "Von Ende November bis Silvester ist in den Filialen am meisten los. Deshalb gilt im Dezember eine Urlaubssperre. Ausnahmen gibt es nur in Notfällen. Bitte sprechen Sie Ihre Urlaubswünsche für das nächste Jahr künftig früh mit Kolleginnen, Kollegen und dem Betriebsrat ab."
+          "title": "Minus in der Kasse: Wer zahlt?",
+          "text": "Am Abend fehlen zwanzig Euro in der Kasse, und tagsüber haben drei Kolleginnen daran gearbeitet. Darf die Firma den Betrag einfach vom Lohn abziehen oder mit Urlaubstagen verrechnen? Nur in wenigen Fällen, sagen Fachleute für Arbeitsrecht. Wann haften Beschäftigte für ein Minus in der Kasse?"
         },
         {
           "key": "c",
@@ -91,24 +91,12 @@ window.DTB_TESTS.push({
       "texts": [
         {
           "doc": {
-            "title": "Urlaubsplanung in den Filialen",
+            "title": "Intranet: Personalinformationen",
             "meta": [],
             "sections": [
               {
-                "heading": "",
-                "text": "Damit in allen Filialen jederzeit genug Personal im Verkauf ist, planen wir den Urlaub für das ganze Jahr im Voraus. Bitte tragen Sie Ihre Urlaubswünsche bis spätestens 31. Januar in das Personalportal ein. Ihre Filialleitung prüft alle Anträge und gibt Ihnen bis Ende Februar eine Rückmeldung. Wünsche, die später eingehen, können wir nur berücksichtigen, wenn im gewünschten Zeitraum noch genug Kolleginnen und Kollegen in der Filiale sind."
-              },
-              {
-                "heading": "Zeiten ohne Urlaub",
-                "text": "In der Adventszeit und während der Inventur in der ersten Januarwoche kann grundsätzlich kein Urlaub genommen werden. In Ausnahmefällen, zum Beispiel bei einer Hochzeit in der Familie, entscheidet die Regionalleitung. Ein solcher Antrag muss schriftlich begründet werden."
-              },
-              {
-                "heading": "Schulferien",
-                "text": "In den Sommerferien möchten viele gleichzeitig frei haben. Beschäftigte mit schulpflichtigen Kindern haben in dieser Zeit Vorrang vor Kolleginnen und Kollegen ohne Kinder im Schulalter. Sie können in den Sommerferien jedoch höchstens drei Wochen am Stück beantragen, damit möglichst viele Eltern in den Ferien Urlaub bekommen."
-              },
-              {
-                "heading": "Resturlaub",
-                "text": "Urlaub, den Sie im laufenden Jahr nicht nehmen konnten, wird ins nächste Jahr übertragen. Er muss dann aber bis zum 31. März genommen werden, sonst verfällt er. Eine Ausnahme gibt es, wenn Sie wegen einer längeren Krankheit keinen Urlaub nehmen konnten. Dann gelten die gesetzlichen Regeln. Bitte sprechen Sie in diesem Fall mit der Personalabteilung."
+                "heading": "Urlaubsplanung in den Filialen",
+                "text": "Damit in allen Filialen jederzeit ausreichend Personal im Verkauf eingesetzt werden kann, wird der Urlaub für das gesamte Jahr im Voraus geplant. Urlaubswünsche sind bis spätestens 31. Januar in das Personalportal einzutragen. Die Filialleitung prüft alle Anträge und gibt bis Ende Februar eine Rückmeldung. Später eingehende Wünsche können nur berücksichtigt werden, sofern im gewünschten Zeitraum genügend Kolleginnen und Kollegen in der Filiale anwesend sind.\n\nIm Dezember sowie während der Inventur in der ersten Januarwoche gilt eine Urlaubssperre. Ausnahmen sind nur in dringenden Notfällen möglich, etwa bei einer schweren Erkrankung naher Angehöriger. Hierüber entscheidet die Regionalleitung auf schriftlich begründeten Antrag.\n\nIn den Sommerferien möchten viele Beschäftigte gleichzeitig Urlaub nehmen. Beschäftigte mit schulpflichtigen Kindern haben in dieser Zeit Vorrang vor Kolleginnen und Kollegen ohne Kinder im Schulalter. Damit möglichst viele Eltern in den Ferien Urlaub erhalten, können in den Sommerferien jedoch höchstens drei Wochen am Stück beantragt werden.\n\nDer Jahresurlaub ist grundsätzlich im laufenden Kalenderjahr zu nehmen. Die Personalabteilung informiert alle Beschäftigten rechtzeitig schriftlich über noch offene Urlaubstage. Ist eine Übertragung ins Folgejahr aus betrieblichen oder persönlichen Gründen erforderlich, ist der übertragene Urlaub bis zum 31. März zu nehmen. Bei längerer Krankheit gelten besondere gesetzliche Regelungen; in diesem Fall berät die Personalabteilung."
               }
             ]
           },
@@ -116,44 +104,32 @@ window.DTB_TESTS.push({
             {
               "nr": 6,
               "type": "rf",
-              "text": "In Ausnahmefällen entscheidet die Filialleitung über Urlaub in der Adventszeit.",
+              "text": "Über Urlaub im Dezember entscheidet in Notfällen die Leitung der eigenen Filiale.",
               "answer": false,
-              "explain": "Im Text steht: „In Ausnahmefällen, zum Beispiel bei einer Hochzeit in der Familie, entscheidet die Regionalleitung.“ Deshalb ist die Aussage falsch."
+              "explain": "Im Text steht: Ausnahmen von der Urlaubssperre sind nur in dringenden Notfällen möglich. Hierüber entscheidet die Regionalleitung. Die Aussage ist falsch."
             },
             {
               "nr": 7,
               "type": "mc",
-              "text": "Eltern mit Kindern im Schulalter ...",
+              "text": "Beschäftigte mit Kindern im Schulalter",
               "options": {
-                "a": "dürfen in den Sommerferien so lange Urlaub nehmen, wie sie möchten.",
-                "b": "werden bei der Urlaubsplanung für die Sommerferien bevorzugt.",
+                "a": "können in den Sommerferien beliebig lange am Stück frei nehmen.",
+                "b": "werden bei der Verteilung der Sommerwochen zuerst berücksichtigt.",
                 "c": "müssen ihren Sommerurlaub bis Ende Februar beantragen."
               },
               "answer": "b",
-              "explain": "Im Text steht: Beschäftigte mit schulpflichtigen Kindern haben in den Sommerferien Vorrang. Sie dürfen aber höchstens drei Wochen am Stück nehmen, deshalb ist a falsch."
+              "explain": "Im Text steht: Beschäftigte mit schulpflichtigen Kindern haben in den Sommerferien Vorrang. Sie dürfen aber höchstens drei Wochen am Stück nehmen, und Ende Februar ist nur die Frist für die Rückmeldung. Deshalb ist b richtig."
             }
           ]
         },
         {
           "doc": {
-            "title": "Einkaufen als Mitarbeiterin oder Mitarbeiter",
+            "title": "Merkblatt für neue Beschäftigte",
             "meta": [],
             "sections": [
               {
-                "heading": "",
-                "text": "Als Beschäftigte unseres Unternehmens erhalten Sie in allen Filialen 15 Prozent Rabatt auf Ihre Einkäufe. Der Rabatt gilt nicht für Ware, die bereits reduziert ist, und nicht für Gutscheine. Zeigen Sie an der Kasse bitte immer Ihren Mitarbeiterausweis vor. Auch Ihre Ehepartnerin oder Ihr Ehepartner kann mit einer eigenen Karte zu denselben Bedingungen einkaufen. Diese Karte beantragen Sie formlos in der Personalabteilung."
-              },
-              {
-                "heading": "Wann darf ich einkaufen?",
-                "text": "Private Einkäufe sind nur vor Arbeitsbeginn, in der Pause oder nach Feierabend erlaubt. Kundinnen und Kunden haben immer Vorrang: Wenn an der Kasse viel los ist, warten Sie bitte, bis die Schlange kürzer ist. Wenn Sie während Ihrer Schicht einen Artikel entdecken, den Sie kaufen möchten, können Sie ihn mit einem Zettel mit Ihrem Namen bei der Schichtleitung zurücklegen lassen."
-              },
-              {
-                "heading": "Wer darf kassieren?",
-                "text": "Sie dürfen Ihre eigenen Einkäufe und die Einkäufe von Familienmitgliedern nicht selbst kassieren. Bitten Sie dafür eine Kollegin oder einen Kollegen. Diese Regel schützt Sie vor Missverständnissen."
-              },
-              {
-                "heading": "Kassenbon und Kontrollen",
-                "text": "Bewahren Sie den Kassenbon auf, solange Sie die gekaufte Ware im Personalraum oder in Ihrem Spind lagern. Die Filialleitung darf stichprobenartig Taschen kontrollieren. Die Kontrolle findet immer in Anwesenheit einer zweiten Person statt, auf Wunsch auch mit einem Mitglied des Betriebsrats. Wenn Sie Fragen zu diesen Regeln haben, wenden Sie sich gern an den Betriebsrat Ihrer Region."
+                "heading": "Personaleinkauf",
+                "text": "Beschäftigte unseres Unternehmens erhalten in allen Filialen einen Rabatt von 15 Prozent auf ihre Einkäufe. Ausgenommen sind bereits reduzierte Artikel sowie Gutscheine. Der Rabatt gilt nur für haushaltsübliche Mengen; ein Weiterverkauf der Ware ist nicht gestattet. An der Kasse ist der Mitarbeiterausweis unaufgefordert vorzuzeigen. Ehe- und Lebenspartner können mit einer eigenen Karte zu denselben Bedingungen einkaufen. Die Karte ist formlos in der Personalabteilung zu beantragen.\n\nPrivate Einkäufe sind ausschließlich vor Arbeitsbeginn, während der Pausen oder nach Dienstschluss gestattet. Kundinnen und Kunden haben dabei stets Vorrang; bei langen Warteschlangen an der Kasse ist der eigene Einkauf zurückzustellen. Artikel, die während der Arbeitszeit entdeckt werden, können mit einem Namenszettel versehen bei der Schichtleitung hinterlegt werden.\n\nDas Kassieren eigener Einkäufe sowie der Einkäufe von Familienangehörigen ist untersagt. Hierfür ist eine Kollegin oder ein Kollege hinzuzuziehen. Diese Regelung dient dem Schutz aller Beteiligten vor Missverständnissen.\n\nSolange gekaufte Ware im Personalraum oder im Spind aufbewahrt wird, ist der Kassenbon aufzuheben. Die Filialleitung ist berechtigt, stichprobenartig Taschenkontrollen durchzuführen. Diese finden stets in Anwesenheit einer zweiten Person statt, auf Wunsch auch im Beisein eines Mitglieds des Betriebsrats. Bei Fragen zu diesen Regelungen steht der Betriebsrat der Region zur Verfügung."
               }
             ]
           },
@@ -161,21 +137,21 @@ window.DTB_TESTS.push({
             {
               "nr": 8,
               "type": "rf",
-              "text": "Mitarbeitende bekommen auch auf Sonderangebote zusätzlich 15 Prozent Rabatt.",
+              "text": "Bei Artikeln im Sonderangebot wird der Personalrabatt noch zusätzlich abgezogen.",
               "answer": false,
-              "explain": "Im Text steht: Der Rabatt gilt nicht für Ware, die bereits reduziert ist. Die Aussage ist falsch."
+              "explain": "Im Text steht: Ausgenommen sind bereits reduzierte Artikel. Auf Sonderangebote gibt es also keinen Personalrabatt. Die Aussage ist falsch."
             },
             {
               "nr": 9,
               "type": "mc",
-              "text": "Wenn Mitarbeitende während ihrer Schicht etwas kaufen möchten, ...",
+              "text": "Beschäftigte, die während ihrer Schicht etwas kaufen möchten,",
               "options": {
-                "a": "können sie die Ware bei der Schichtleitung zurücklegen lassen.",
-                "b": "können sie die Ware in einer ruhigen Minute selbst kassieren.",
-                "c": "müssen sie den Einkauf vorher beim Betriebsrat anmelden."
+                "a": "können die Ware bis nach Dienstschluss für sich zur Seite legen lassen.",
+                "b": "dürfen den Einkauf in einer ruhigen Minute selbst kassieren.",
+                "c": "müssen den Einkauf vorher beim Betriebsrat anmelden."
               },
               "answer": "a",
-              "explain": "Im Text steht: Man kann den Artikel mit einem Zettel mit dem eigenen Namen bei der Schichtleitung zurücklegen lassen. Selbst kassieren ist verboten."
+              "explain": "Im Text steht: Artikel, die während der Arbeitszeit entdeckt werden, können mit einem Namenszettel bei der Schichtleitung hinterlegt werden. Eigene Einkäufe selbst zu kassieren ist untersagt. Deshalb ist a richtig."
             }
           ]
         }
@@ -431,62 +407,62 @@ window.DTB_TESTS.push({
           "title": "Gespräch 1",
           "script": [
             {
-              "s": "Frau Petersen",
+              "s": "Frau Sievers",
               "g": "f",
-              "t": "Mehmet, hast du kurz eine Minute? Es geht um die Inventur am Samstag."
+              "t": "Emre, hast du kurz eine Minute? Herr Ott und ich wollten mit dir über die Inventur am Samstag sprechen."
             },
             {
-              "s": "Mehmet",
+              "s": "Emre",
               "g": "m",
               "t": "Ja, klar. Den Aushang hab ich schon gesehen. Nach Ladenschluss, oder?"
             },
             {
-              "s": "Frau Petersen",
-              "g": "f",
-              "t": "Genau, ab acht Uhr abends. Herr Ott und ich leiten das. Wir zählen dieses Jahr alles an einem Abend, also wird es spät. Ich wollte fragen, ob du beim Zählen dabei sein kannst. Du kennst die Elektroabteilung am besten."
+              "s": "Herr Ott",
+              "g": "m",
+              "t": "Genau, ab acht Uhr abends. Frau Sievers und ich leiten das. Wir zählen dieses Jahr alles an einem Abend, also wird es spät. Wir wollten fragen, ob du beim Zählen dabei sein kannst. Du kennst die Elektroabteilung am besten."
             },
             {
-              "s": "Mehmet",
+              "s": "Emre",
               "g": "m",
               "t": "Hm. Grundsätzlich ja. Aber am Montag hab ich meine Abschlussprüfung, und am Sonntag will ich eigentlich den ganzen Tag lernen. Wenn ich bis zwei Uhr nachts zähle, bin ich am Sonntag zu nichts zu gebrauchen."
             },
             {
-              "s": "Frau Petersen",
+              "s": "Frau Sievers",
               "g": "f",
               "t": "Oh, die Prüfung, natürlich. Das hab ich ganz vergessen. Wie wäre es so: Du kommst um acht und zählst die Elektroabteilung. Das dauert vielleicht drei Stunden. Um elf kannst du gehen, den Rest machen die anderen."
             },
             {
-              "s": "Mehmet",
+              "s": "Emre",
               "g": "m",
               "t": "Das klingt gut, das schaffe ich. Wie ist das eigentlich mit der Bezahlung?"
             },
             {
-              "s": "Frau Petersen",
-              "g": "f",
+              "s": "Herr Ott",
+              "g": "m",
               "t": "Die Stunden werden ganz normal bezahlt, plus fünfzig Prozent Zuschlag, weil es Samstagabend ist."
             },
             {
-              "s": "Mehmet",
+              "s": "Emre",
               "g": "m",
               "t": "Und gibt es dafür vielleicht auch einen freien Tag?"
             },
             {
-              "s": "Frau Petersen",
-              "g": "f",
+              "s": "Herr Ott",
+              "g": "m",
               "t": "Nein, das nicht, die Stunden werden ja bezahlt. Aber es gibt etwas Neues: Wer nach Mitternacht fertig wird, fährt mit dem Taxi nach Hause, und das zahlt die Firma. Letztes Jahr sind einige Kolleginnen nachts allein zur Bushaltestelle gelaufen. Das wollen wir nicht mehr."
             },
             {
-              "s": "Mehmet",
+              "s": "Emre",
               "g": "m",
               "t": "Das finde ich gut. Mich betrifft das dann ja nicht, ich gehe ja um elf. Ach so, soll ich was zu essen mitbringen?"
             },
             {
-              "s": "Frau Petersen",
+              "s": "Frau Sievers",
               "g": "f",
               "t": "Nein, wir bestellen Pizza für alle. Und viel Erfolg am Montag!"
             },
             {
-              "s": "Mehmet",
+              "s": "Emre",
               "g": "m",
               "t": "Danke! Den werde ich brauchen."
             }
@@ -495,9 +471,9 @@ window.DTB_TESTS.push({
             {
               "nr": 22,
               "type": "rf",
-              "text": "Frau Petersen fragt Mehmet, ob er die Inventur leiten kann.",
+              "text": "Frau Sievers fragt Emre, ob er die Inventur leiten kann.",
               "answer": false,
-              "explain": "Die Inventur leiten Frau Petersen und Herr Ott. Mehmet soll nur beim Zählen helfen. Die Aussage ist falsch."
+              "explain": "Herr Ott sagt: Frau Sievers und ich leiten das. Emre soll nur beim Zählen helfen. Die Aussage ist falsch."
             },
             {
               "nr": 23,
@@ -509,7 +485,7 @@ window.DTB_TESTS.push({
                 "c": "müssen ihr Essen für den Abend selbst mitbringen."
               },
               "answer": "b",
-              "explain": "Frau Petersen sagt: Wer nach Mitternacht fertig wird, fährt mit dem Taxi nach Hause, und das zahlt die Firma. Einen freien Tag gibt es nicht, und Pizza wird bestellt. Deshalb ist b richtig."
+              "explain": "Herr Ott sagt: Wer nach Mitternacht fertig wird, fährt mit dem Taxi nach Hause, und das zahlt die Firma. Einen freien Tag gibt es nicht, und Pizza wird bestellt. Deshalb ist b richtig."
             }
           ]
         },

@@ -91,29 +91,17 @@ window.DTB_TESTS.push({
       "texts": [
         {
           "doc": {
-            "title": "Fortbildung und Bildungsurlaub",
+            "title": "Leitfaden für neue pädagogische Fachkräfte",
             "meta": [
               [
                 "Träger",
                 "Kinderwelt Elbufer gGmbH"
-              ],
-              [
-                "Bereich",
-                "Personal"
               ]
             ],
             "sections": [
               {
-                "heading": "Fortbildungstage",
-                "text": "Gut ausgebildete Fachkräfte sind uns wichtig. Deshalb haben alle pädagogischen Mitarbeitenden in Vollzeit Anspruch auf drei bezahlte Fortbildungstage pro Kalenderjahr. Teilzeitkräfte erhalten die Fortbildungstage im Verhältnis zu ihrer Arbeitszeit, bei einer halben Stelle also anderthalb Tage. Nicht genutzte Tage können nicht ins nächste Jahr übertragen werden. Interne Fortbildungen, die der Träger selbst organisiert, zählen nicht zu diesen Tagen."
-              },
-              {
-                "heading": "Antrag und Kosten",
-                "text": "Bitte stellen Sie den Antrag auf Teilnahme spätestens sechs Wochen vor Beginn der Fortbildung. Das Formular finden Sie im Intranet. Es geht zuerst an Ihre Einrichtungsleitung, die prüft, ob der Dienstplan Ihre Abwesenheit erlaubt. Danach entscheidet die Personalabteilung. Der Träger übernimmt Kursgebühren bis zu 450 Euro pro Jahr sowie die Fahrtkosten mit öffentlichen Verkehrsmitteln. Ist eine Fortbildung teurer, schließen Sie bitte vor der Anmeldung eine schriftliche Vereinbarung mit der Personalabteilung. Darin wird festgelegt, welchen Teil der Kosten Sie selbst tragen oder wie lange Sie nach der Fortbildung bei uns beschäftigt bleiben."
-              },
-              {
-                "heading": "Bildungsurlaub",
-                "text": "Zusätzlich können Sie nach dem Bildungsurlaubsgesetz des Landes bis zu fünf Tage Bildungsurlaub im Jahr nehmen, zum Beispiel für Sprachkurse oder Kurse zur politischen Bildung. Die Kursgebühren tragen Sie in diesem Fall selbst, Ihr Gehalt wird aber weitergezahlt. Bitte beantragen Sie Bildungsurlaub mindestens acht Wochen vorher und legen Sie eine Bescheinigung bei, dass der Kurs anerkannt ist."
+                "heading": "Verfügungszeit für Vorbereitung und Dokumentation",
+                "text": "Neben der Arbeit in der Gruppe gehören auch die Planung von Angeboten, die Beobachtung und Dokumentation sowie Gespräche mit Eltern zu den Aufgaben pädagogischer Fachkräfte. Auch die Vorbereitung von Festen gehört dazu. Für diese Tätigkeiten ist bei einer Vollzeitstelle eine sogenannte Verfügungszeit von vier Stunden pro Woche vorgesehen. Bei Teilzeitbeschäftigten wird sie entsprechend dem Stellenumfang verringert.\n\nDie Verfügungszeit wird von der Einrichtungsleitung im Dienstplan festgelegt und ist außerhalb der Gruppe zu verbringen. Sie kann in der Kita oder nach Absprache mit der Leitung auch zu Hause genutzt werden, sofern dabei keine personenbezogenen Daten von Kindern bearbeitet werden. Entwicklungsberichte und Beobachtungsbögen sind daher ausschließlich in der Einrichtung zu erstellen und dort im verschlossenen Schrank aufzubewahren.\n\nIm Falle eines personellen Engpasses, beispielsweise bei mehreren Krankmeldungen am selben Tag, kann die Leitung die Verfügungszeit kurzfristig streichen, damit die Aufsicht über die Kinder gewährleistet ist. Ausgefallene Stunden sind innerhalb von vier Wochen nachzuholen; einen neuen Termin trägt die Leitung im Dienstplan ein.\n\nBitte vermerken Sie im Dienstplan kurz, wofür Sie die Verfügungszeit genutzt haben. Diese Angaben dienen nicht der Kontrolle, sondern helfen der Leitung, den Bedarf des Teams besser zu planen."
               }
             ]
           },
@@ -121,27 +109,27 @@ window.DTB_TESTS.push({
             {
               "nr": 6,
               "type": "rf",
-              "text": "Über den Antrag auf eine Fortbildung entscheidet am Ende die Einrichtungsleitung.",
+              "text": "Entwicklungsberichte dürfen nach Absprache mit der Leitung auch zu Hause geschrieben werden.",
               "answer": false,
-              "explain": "Im Text steht: Die Einrichtungsleitung prüft nur den Dienstplan. „Danach entscheidet die Personalabteilung.“ Deshalb ist die Aussage falsch."
+              "explain": "Im Text steht: Entwicklungsberichte und Beobachtungsbögen „sind daher ausschließlich in der Einrichtung zu erstellen“. Zu Hause darf man nur arbeiten, wenn keine Daten von Kindern bearbeitet werden. Die Aussage ist falsch."
             },
             {
               "nr": 7,
               "type": "mc",
-              "text": "Wenn eine Fortbildung mehr als 450 Euro kostet, ...",
+              "text": "Die Verfügungszeit ...",
               "options": {
-                "a": "muss man vor der Anmeldung eine schriftliche Vereinbarung treffen.",
-                "b": "kann man dafür Bildungsurlaub beantragen.",
-                "c": "übernimmt der Träger nur die Fahrtkosten."
+                "a": "kann ausfallen, wenn zu wenig Personal da ist; die Stunden bekommt man dann in den nächsten vier Wochen zurück.",
+                "b": "beträgt auch bei Teilzeitkräften vier Stunden pro Woche.",
+                "c": "ist für Gespräche mit Eltern nicht vorgesehen."
               },
               "answer": "a",
-              "explain": "Im Text steht: „Ist eine Fortbildung teurer, schließen Sie bitte vor der Anmeldung eine schriftliche Vereinbarung mit der Personalabteilung.“ Deshalb ist a richtig."
+              "explain": "Im Text steht: Bei einem personellen Engpass kann die Leitung die Verfügungszeit streichen. „Ausgefallene Stunden sind innerhalb von vier Wochen nachzuholen.“ Deshalb ist a richtig."
             }
           ]
         },
         {
           "doc": {
-            "title": "Krankmeldung, Diensttausch und Überstunden",
+            "title": "Aus dem Handbuch für Kita-Teams",
             "meta": [
               [
                 "Gültig für",
@@ -150,16 +138,8 @@ window.DTB_TESTS.push({
             ],
             "sections": [
               {
-                "heading": "Krankmeldung",
-                "text": "Wenn Sie krank sind, rufen Sie bitte so früh wie möglich, spätestens um 7:00 Uhr, in Ihrer Kita an. Ist dort noch niemand erreichbar, sprechen Sie auf den Anrufbeantworter der Leitung. Eine E-Mail oder eine Nachricht im Gruppenchat reicht nicht aus, weil sie am Morgen oft nicht rechtzeitig gelesen wird und der Frühdienst dann nicht umgeplant werden kann. Ab dem dritten Krankheitstag brauchen wir eine ärztliche Arbeitsunfähigkeitsbescheinigung. Die Arztpraxis übermittelt sie elektronisch an Ihre Krankenkasse, dort rufen wir sie ab."
-              },
-              {
-                "heading": "Dienste tauschen",
-                "text": "Sie möchten einen Dienst mit einer Kollegin oder einem Kollegen tauschen? Das ist grundsätzlich möglich, wenn beide einverstanden sind und die Gruppe weiterhin mit genug Fachkräften besetzt ist. Tragen Sie den Tausch spätestens zwei Tage vorher in das Tauschbuch im Büro ein. Er gilt erst, wenn die Leitung ihn dort mit ihrer Unterschrift bestätigt hat."
-              },
-              {
-                "heading": "Überstunden",
-                "text": "Mehrarbeit wird auf Ihrem Arbeitszeitkonto gesammelt. Sie soll in der Regel innerhalb von drei Monaten durch Freizeit ausgeglichen werden. Mehr als 30 Plusstunden sind nur in Ausnahmefällen und nach Absprache mit der Leitung erlaubt. Eine Auszahlung von Überstunden ist nicht vorgesehen. Ihren aktuellen Stand sehen Sie jederzeit im Mitarbeiterportal. Wenn Ihre Plusstunden über längere Zeit steigen, sprechen Sie bitte frühzeitig mit Ihrer Leitung, damit Sie gemeinsam eine Lösung finden."
+                "heading": "Gabe von Medikamenten in der Kita",
+                "text": "Kranke Kinder gehören grundsätzlich nicht in die Kita. Bei chronischen Erkrankungen wie Asthma oder Diabetes sowie bei schweren Allergien kann es jedoch notwendig sein, dass ein Kind während der Betreuungszeit Medikamente erhält. Die Fachkräfte sind dazu nicht verpflichtet; sie übernehmen diese Aufgabe freiwillig und in Abstimmung mit der Einrichtungsleitung.\n\nVoraussetzung ist eine schriftliche Vereinbarung mit den Eltern sowie eine ärztliche Anweisung, aus der Name des Medikaments, Dosierung und Uhrzeit hervorgehen. Die Formulare stehen im Intranet zur Verfügung. Mündliche Absprachen beim Bringen oder Abholen sind nicht ausreichend, auch wenn die Eltern dem Team gut bekannt sind.\n\nMedikamente sind in der Originalverpackung und mit dem Namen des Kindes versehen abzugeben. Sie sind für Kinder unerreichbar aufzubewahren, bei Bedarf im Kühlschrank des Personalraums. Jede Gabe ist mit Datum, Uhrzeit und Unterschrift im Medikamentenbogen zu dokumentieren. Abgelaufene Medikamente werden den Eltern zurückgegeben. Im Notfall ist sofort der Rettungsdienst zu verständigen; erst danach werden die Eltern informiert.\n\nFiebersenkende Mittel und andere rezeptfreie Medikamente werden in unseren Kitas nicht gegeben, auch wenn die Eltern dies ausdrücklich wünschen. Bei Fieber werden die Eltern gebeten, ihr Kind möglichst schnell abzuholen."
               }
             ]
           },
@@ -167,21 +147,21 @@ window.DTB_TESTS.push({
             {
               "nr": 8,
               "type": "rf",
-              "text": "Man kann sich auch per E-Mail bei der Kita krankmelden.",
+              "text": "Wenn das Team die Eltern gut kennt, genügt ein kurzer Hinweis beim Bringen des Kindes.",
               "answer": false,
-              "explain": "Im Text steht: „Eine E-Mail oder eine Nachricht im Gruppenchat reicht nicht aus.“ Man muss anrufen. Die Aussage ist falsch."
+              "explain": "Im Text steht: „Mündliche Absprachen beim Bringen oder Abholen sind nicht ausreichend, auch wenn die Eltern dem Team gut bekannt sind.“ Man braucht eine schriftliche Vereinbarung und eine ärztliche Anweisung. Die Aussage ist falsch."
             },
             {
               "nr": 9,
               "type": "mc",
-              "text": "Wenn Sie einen Dienst mit einer Kollegin tauschen möchten, ...",
+              "text": "Die pädagogischen Fachkräfte ...",
               "options": {
-                "a": "muss die Leitung den Eintrag im Tauschbuch unterschreiben.",
-                "b": "müssen Sie den Tausch eine Woche vorher beantragen.",
-                "c": "genügt eine Absprache mit der Kollegin."
+                "a": "müssen Kindern keine Medikamente geben, wenn sie das nicht möchten.",
+                "b": "dürfen Fiebersaft geben, wenn die Eltern es wünschen.",
+                "c": "informieren in einem Notfall zuerst die Eltern."
               },
               "answer": "a",
-              "explain": "Im Text steht: Der Tausch „gilt erst, wenn die Leitung ihn dort mit ihrer Unterschrift bestätigt hat“. Die Frist ist zwei Tage, nicht eine Woche. Deshalb ist a richtig."
+              "explain": "Im Text steht: „Die Fachkräfte sind dazu nicht verpflichtet; sie übernehmen diese Aufgabe freiwillig.“ Fiebersenkende Mittel gibt es nicht, und im Notfall ruft man zuerst den Rettungsdienst. Deshalb ist a richtig."
             }
           ]
         }
@@ -459,7 +439,12 @@ window.DTB_TESTS.push({
             {
               "s": "Frau Siebert",
               "g": "f",
-              "t": "In der Igelgruppe, bei den Drei- bis Vierjährigen. Deine Kollegin dort ist Marion. Sie ist seit fünfzehn Jahren bei uns und begleitet dich die ersten Wochen. Am Anfang schaust du vor allem zu und lernst die Kinder kennen. Mehr erwarten wir nicht."
+              "t": "In der Igelgruppe, bei den Drei- bis Vierjährigen. Ah, da kommt ja gerade Marion. Marion, das ist Jannik. Er fängt am Montag bei dir in der Gruppe an."
+            },
+            {
+              "s": "Marion",
+              "g": "f",
+              "t": "Hallo Jannik, schön, dich kennenzulernen! Ich bin schon fünfzehn Jahre hier und begleite dich die ersten Wochen. Am Anfang schaust du vor allem zu und lernst die Kinder kennen. Mehr erwarten wir nicht."
             },
             {
               "s": "Jannik",
@@ -467,9 +452,14 @@ window.DTB_TESTS.push({
               "t": "Das ist gut. Im Praktikum hatte ich nur Schulkinder."
             },
             {
+              "s": "Marion",
+              "g": "f",
+              "t": "Dann wirst du merken, dass es bei den Kleinen ganz anders ist. Die brauchen viel mehr Hilfe, beim Anziehen, beim Essen, eigentlich bei allem."
+            },
+            {
               "s": "Frau Siebert",
               "g": "f",
-              "t": "Dann wirst du merken, dass es hier ganz anders ist. Ach, und noch was Wichtiges. Deine Unterlagen sind fast vollständig. Den Vertrag hast du ja schon unterschrieben, und das Führungszeugnis hat der Träger auch schon bekommen. Aber der Nachweis über die Masernimpfung fehlt noch."
+              "t": "Ach, und noch was Wichtiges, Jannik. Deine Unterlagen sind fast vollständig. Den Vertrag hast du ja schon unterschrieben, und das Führungszeugnis hat der Träger auch schon bekommen. Aber der Nachweis über die Masernimpfung fehlt noch."
             },
             {
               "s": "Jannik",
@@ -484,31 +474,26 @@ window.DTB_TESTS.push({
             {
               "s": "Jannik",
               "g": "m",
-              "t": "Klar, ich leg ihn mir heute Abend schon zu meinen Sachen."
+              "t": "Klar, ich leg ihn mir heute Abend schon zu meinen Sachen. Muss ich sonst noch was mitbringen?"
+            },
+            {
+              "s": "Marion",
+              "g": "f",
+              "t": "Hausschuhe. Und Kleidung, die schmutzig werden darf. Wir sind jeden Tag draußen, auch bei Regen."
             },
             {
               "s": "Frau Siebert",
               "g": "f",
-              "t": "Prima. Am Mittwochnachmittag ist übrigens Teamsitzung, da stellst du dich kurz vor. Und am Freitag setzen wir beide uns noch mal zusammen und schauen, wie die Woche war."
-            },
-            {
-              "s": "Jannik",
-              "g": "m",
-              "t": "Das klingt gut. Muss ich sonst noch was mitbringen?"
-            },
-            {
-              "s": "Frau Siebert",
-              "g": "f",
-              "t": "Hausschuhe. Und Kleidung, die schmutzig werden darf."
+              "t": "Und am Freitag setzen wir drei uns noch mal zusammen und schauen, wie die Woche war."
             }
           ],
           "tasks": [
             {
               "nr": 22,
               "type": "rf",
-              "text": "Frau Siebert bespricht mit Jannik, wie seine Anfangszeit in der Kita abläuft.",
-              "answer": true,
-              "explain": "Frau Siebert sagt: Ich möchte kurz mit dir durchgehen, wie deine erste Woche aussieht. Dann erklärt sie Arbeitszeiten, Gruppe und Termine. Die Aussage ist richtig."
+              "text": "Frau Siebert führt mit Jannik ein Vorstellungsgespräch für eine Stelle in der Kita.",
+              "answer": false,
+              "explain": "Jannik hat seinen Vertrag schon unterschrieben. Frau Siebert und Marion besprechen mit ihm, wie seine erste Woche aussieht. Die Aussage ist falsch."
             },
             {
               "nr": 23,
@@ -626,7 +611,7 @@ window.DTB_TESTS.push({
             {
               "s": "Herr Kaiser",
               "g": "m",
-              "t": "Guten Tag, Frau Kunz. Mein Name ist Daniel Kaiser, ich bin Erzieher in der Kita Sonnenwiese. Ich möchte mich für den Kurs „Erste Hilfe am Kind“ anmelden. Den am 8. November."
+              "t": "Guten Tag, Frau Kunz. Mein Name ist Daniel Kaiser, ich bin Erzieher in der Kita Lindenhof. Ich möchte mich für den Kurs „Erste Hilfe am Kind“ anmelden. Den am 8. November."
             },
             {
               "s": "Frau Kunz",

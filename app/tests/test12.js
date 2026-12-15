@@ -91,20 +91,12 @@ window.DTB_TESTS.push({
       "texts": [
         {
           "doc": {
-            "title": "Dienstplanung und Diensttausch im Fahrdienst",
+            "title": "Informationsblatt für neue Beschäftigte",
             "meta": [],
             "sections": [
               {
-                "heading": "Dienstpläne und Wunschtage",
-                "text": "Die Dienstpläne für den Fahrdienst werden jeweils vier Wochen im Voraus im Mitarbeiterportal veröffentlicht. Wenn Sie an bestimmten Tagen frei haben möchten, tragen Sie Ihre Wünsche bis zum 10. des Vormonats im Portal ein. Pro Monat können Sie bis zu drei Wunschtage angeben. Wir bemühen uns, möglichst viele Wünsche zu erfüllen, eine Garantie gibt es aber nicht. Freie Tage an Weihnachten und Silvester werden im Wechsel vergeben: Wer im letzten Jahr frei hatte, ist in diesem Jahr zuerst im Dienst."
-              },
-              {
-                "heading": "Diensttausch",
-                "text": "Sie können einzelne Dienste mit Kolleginnen und Kollegen tauschen. Voraussetzung ist, dass beide die nötige Linienkenntnis für die betroffenen Linien haben. Der Tausch muss spätestens 48 Stunden vor Dienstbeginn über das Portal beantragt werden; beide Beteiligten bestätigen ihn dort. Absprachen am Telefon oder Zettel am Schwarzen Brett sind nicht gültig. Das System prüft außerdem, ob die gesetzliche Ruhezeit von elf Stunden eingehalten wird. Ist das nicht der Fall, wird der Tausch automatisch abgelehnt."
-              },
-              {
-                "heading": "Kurzfristige Krankmeldung",
-                "text": "Wenn Sie kurzfristig krank werden, rufen Sie bitte spätestens eine Stunde vor Dienstbeginn in der Leitstelle an. Eine E-Mail oder eine Nachricht im Portal reicht nicht, weil diese nachts und am Wochenende nicht sofort gelesen werden. Suchen Sie bitte nicht selbst nach einem Ersatz, das übernimmt die Leitstelle. Ab dem dritten Krankheitstag brauchen wir eine ärztliche Bescheinigung."
+                "heading": "Der Personalfahrausweis",
+                "text": "Alle Beschäftigten erhalten mit Beginn des Arbeitsverhältnisses einen Personalfahrausweis. Er berechtigt zur kostenlosen Nutzung aller Busse und Bahnen im Verbundgebiet, und zwar auch in der Freizeit und am Wochenende. Für Züge des Fernverkehrs gilt der Ausweis nicht.\n\nDer Ausweis ist personengebunden und nur zusammen mit einem amtlichen Lichtbildausweis gültig. Eine Weitergabe an Familienangehörige oder Bekannte ist untersagt und kann arbeitsrechtliche Folgen haben. Ehe- und Lebenspartner sowie Kinder unter 18 Jahren können jedoch auf Antrag einen eigenen Familienfahrausweis zu einem ermäßigten Preis erhalten. Der Antrag ist im Personalbüro zu stellen; eine Geburts- oder Heiratsurkunde ist beizufügen.\n\nEin Verlust ist umgehend dem Personalbüro zu melden, damit der Ausweis gesperrt werden kann. Für einen Ersatzausweis wird eine Gebühr von 15 Euro erhoben. Wurde der Ausweis gestohlen, entfällt die Gebühr, sofern eine Anzeige bei der Polizei vorgelegt wird. Beschädigte Ausweise werden gegen Rückgabe des alten Ausweises kostenlos ersetzt.\n\nEndet das Arbeitsverhältnis, ist der Ausweis spätestens am letzten Arbeitstag zurückzugeben. Beschäftigte, die in den Ruhestand gehen, erhalten auf Wunsch einen Ausweis für Rentnerinnen und Rentner, der ebenfalls im gesamten Verbundgebiet gilt. Weitere Auskünfte erteilt das Personalbüro im Betriebshof Nord."
               }
             ]
           },
@@ -112,44 +104,32 @@ window.DTB_TESTS.push({
             {
               "nr": 6,
               "type": "rf",
-              "text": "Ein Diensttausch ist nur gültig, wenn er über das Mitarbeiterportal beantragt wurde.",
+              "text": "Auch auf dem Weg ins Kino oder zum Einkaufen müssen die Beschäftigten im Nahverkehr kein Ticket kaufen.",
               "answer": true,
-              "explain": "Im Text steht: Der Tausch „muss … über das Portal beantragt werden“, Absprachen am Telefon oder Zettel „sind nicht gültig“. Die Aussage ist richtig."
+              "explain": "Im Text steht: Der Ausweis „berechtigt zur kostenlosen Nutzung aller Busse und Bahnen im Verbundgebiet, und zwar auch in der Freizeit“. Die Aussage ist richtig."
             },
             {
               "nr": 7,
               "type": "mc",
-              "text": "Wer kurzfristig krank wird, …",
+              "text": "Wer seinen Personalfahrausweis nicht mehr hat, ...",
               "options": {
-                "a": "schreibt der Disposition eine E-Mail.",
-                "b": "meldet sich spätestens eine Stunde vor Dienstbeginn telefonisch in der Leitstelle.",
-                "c": "sucht selbst eine Kollegin oder einen Kollegen, die oder der den Dienst übernimmt."
+                "a": "bekommt sofort kostenlos einen neuen Ausweis.",
+                "b": "zahlt für den Ersatz nichts, wenn er nach einem Diebstahl eine Bestätigung der Polizei vorlegt.",
+                "c": "muss den Verlust bei der Polizei melden."
               },
               "answer": "b",
-              "explain": "Im Text steht: „rufen Sie bitte spätestens eine Stunde vor Dienstbeginn in der Leitstelle an“. Eine E-Mail reicht nicht, und einen Ersatz sucht die Leitstelle."
+              "explain": "Im Text steht: Ein Ersatzausweis kostet 15 Euro. „Wurde der Ausweis gestohlen, entfällt die Gebühr, sofern eine Anzeige bei der Polizei vorgelegt wird.“ Den Verlust meldet man im Personalbüro. Deshalb ist b richtig."
             }
           ]
         },
         {
           "doc": {
-            "title": "Ihr persönliches Weiterbildungsbudget",
+            "title": "Dienstanweisung für das Fahrpersonal",
             "meta": [],
             "sections": [
               {
-                "heading": "Was ist das Budget?",
-                "text": "Lernen hört im Beruf nicht auf. Deshalb steht allen festangestellten Beschäftigten ab dem zweiten Jahr im Unternehmen ein persönliches Weiterbildungsbudget von 600 Euro pro Kalenderjahr zur Verfügung. Zusätzlich können Sie bis zu drei Bildungstage im Jahr nehmen, an denen Sie für die Weiterbildung bezahlt freigestellt werden. Das Budget gilt für Kurse, Seminare und Online-Lehrgänge, die mit Ihrer Tätigkeit oder Ihrer Entwicklung im Unternehmen zu tun haben, zum Beispiel Sprachkurse, EDV-Schulungen oder Kurse zur Kommunikation."
-              },
-              {
-                "heading": "Antrag",
-                "text": "Den Antrag stellen Sie mindestens sechs Wochen vor Kursbeginn bei der Personalentwicklung. Nennen Sie darin den Anbieter, die Kosten und die Termine. Ihre Teamleitung muss den Antrag vorher unterschreiben. Bitte buchen Sie den Kurs erst, wenn Sie die schriftliche Zusage haben. Kostet ein Kurs mehr als 600 Euro, kann die Personalentwicklung den Rest übernehmen, wenn die Weiterbildung für das Unternehmen besonders wichtig ist."
-              },
-              {
-                "heading": "Pflichtschulungen",
-                "text": "Gesetzlich vorgeschriebene Schulungen, etwa die regelmäßige Weiterbildung für Berufskraftfahrer oder die jährliche Unterweisung zum Arbeitsschutz, werden nicht aus Ihrem Budget bezahlt. Diese Pflichtschulungen organisiert und finanziert das Unternehmen vollständig. Sie finden während der Arbeitszeit statt."
-              },
-              {
-                "heading": "Was passiert mit nicht genutztem Geld?",
-                "text": "Geld, das Sie bis zum 31. Dezember nicht nutzen, verfällt. Eine Auszahlung ist nicht möglich. Es gibt nur eine Ausnahme: Beginnt ein Kurs im Januar und wurde er vor dem 1. Dezember genehmigt, darf er noch aus dem Budget des alten Jahres bezahlt werden."
+                "heading": "Alkohol, Drogen und Medikamente",
+                "text": "Für das Fahrpersonal gilt während des Dienstes ein absolutes Alkoholverbot. Der Dienst darf daher nur mit 0,0 Promille angetreten werden. Da Alkohol im Körper nur langsam abgebaut wird, ist auch der Konsum am Vorabend zu berücksichtigen, insbesondere vor einem Frühdienst. Dasselbe gilt für Drogen jeder Art.\n\nAuch Medikamente können die Fahrtüchtigkeit beeinträchtigen, zum Beispiel bestimmte Mittel gegen Allergien, Schlafstörungen oder starke Schmerzen. Beschäftigte, die solche Medikamente einnehmen müssen, sind verpflichtet, vor Dienstbeginn mit dem betriebsärztlichen Dienst zu klären, ob sie fahren dürfen. Die Diagnose wird der Dienststelle dabei nicht mitgeteilt; die Betriebsärztin oder der Betriebsarzt gibt lediglich an, ob Bedenken gegen einen Einsatz bestehen. Eine Liste mit typischen Beispielen hängt in jedem Betriebshof aus.\n\nFühlt sich jemand vor oder während des Dienstes nicht fahrtüchtig, ist umgehend die Leitstelle zu informieren, die eine Ablösung organisiert. Eine solche Meldung gilt nicht als Pflichtverletzung und hat keine negativen Folgen.\n\nBei einem begründeten Verdacht kann die Leitung einen Atemalkoholtest anbieten. Die Teilnahme ist freiwillig; bis zur Klärung wird die betroffene Person jedoch nicht im Fahrdienst eingesetzt. Wer Probleme mit Alkohol oder anderen Suchtmitteln hat, kann sich vertraulich an die betriebliche Suchtberatung wenden. Die Beratung unterliegt der Schweigepflicht."
               }
             ]
           },
@@ -157,21 +137,21 @@ window.DTB_TESTS.push({
             {
               "nr": 8,
               "type": "rf",
-              "text": "Im ersten Jahr im Unternehmen können neue Beschäftigte das Weiterbildungsbudget noch nicht nutzen.",
+              "text": "Welche Krankheit man hat, erfährt der Arbeitgeber bei der Untersuchung durch den Betriebsarzt nicht.",
               "answer": true,
-              "explain": "Im Text steht: Das Budget steht den Beschäftigten „ab dem zweiten Jahr im Unternehmen“ zur Verfügung. Deshalb ist die Aussage richtig."
+              "explain": "Im Text steht: „Die Diagnose wird der Dienststelle dabei nicht mitgeteilt.“ Der Betriebsarzt sagt nur, ob es Bedenken gegen einen Einsatz gibt. Die Aussage ist richtig."
             },
             {
               "nr": 9,
               "type": "mc",
-              "text": "Budget, das man im Kalenderjahr nicht ausgibt, …",
+              "text": "Fahrerinnen und Fahrer, die sich nicht fit genug zum Fahren fühlen, ...",
               "options": {
-                "a": "wird am Jahresende ausgezahlt.",
-                "b": "verfällt, außer in einem besonderen Fall.",
-                "c": "kann man immer für Kurse im nächsten Jahr verwenden."
+                "a": "suchen sich selbst eine Ablösung.",
+                "b": "werden ersetzt, ohne dass man ihnen das als Fehlverhalten vorwirft.",
+                "c": "müssen vor dem Dienst einen Atemalkoholtest machen."
               },
               "answer": "b",
-              "explain": "Im Text steht: Nicht genutztes Geld „verfällt“, eine Auszahlung ist nicht möglich. Die einzige Ausnahme ist ein Kurs im Januar, der vor dem 1. Dezember genehmigt wurde."
+              "explain": "Im Text steht: Die Leitstelle organisiert eine Ablösung, und die Meldung „gilt nicht als Pflichtverletzung und hat keine negativen Folgen“. Der Atemalkoholtest ist freiwillig und nur bei Verdacht. Deshalb ist b richtig."
             }
           ]
         }
@@ -429,12 +409,17 @@ window.DTB_TESTS.push({
             {
               "s": "Frau Kowalski",
               "g": "f",
-              "t": "Ah, Mehmet, gut, dass ich Sie sehe. Haben Sie kurz Zeit? Es geht um die Linie sieben."
+              "t": "Ah, Mehmet, gut, dass ich Sie sehe. Haben Sie kurz Zeit? Es geht um die Linie sieben. Das ist übrigens Herr Kuhn, unser Fahrlehrer."
+            },
+            {
+              "s": "Herr Kuhn",
+              "g": "m",
+              "t": "Hallo. Wir zwei sehen uns wahrscheinlich bald im Bus."
             },
             {
               "s": "Mehmet",
               "g": "m",
-              "t": "Ja, klar. Ist was passiert?"
+              "t": "Guten Tag. Ist was passiert?"
             },
             {
               "s": "Frau Kowalski",
@@ -447,9 +432,9 @@ window.DTB_TESTS.push({
               "t": "Durchs Gewerbegebiet? Da sind die Straßen aber ziemlich eng. Und überall stehen Lkw."
             },
             {
-              "s": "Frau Kowalski",
-              "g": "f",
-              "t": "Genau deshalb spreche ich Sie an. Da gibt es eine sehr enge Kurve an der Einfahrt zum Logistikzentrum, und zwei neue Haltestellen. Jeder, der auf der Sieben fährt, muss die Strecke vorher einmal mit einem Fahrlehrer abfahren. Ohne Fahrgäste."
+              "s": "Herr Kuhn",
+              "g": "m",
+              "t": "Genau deshalb bin ich hier. Da gibt es eine sehr enge Kurve an der Einfahrt zum Logistikzentrum, und zwei neue Haltestellen. Jeder, der auf der Sieben fährt, muss die Strecke vorher einmal mit mir abfahren. Ohne Fahrgäste."
             },
             {
               "s": "Mehmet",
@@ -487,14 +472,14 @@ window.DTB_TESTS.push({
               "t": "Und wenn ich am Donnerstag krank bin?"
             },
             {
-              "s": "Frau Kowalski",
-              "g": "f",
-              "t": "Dann melden Sie sich einfach bei mir, und ich suche einen neuen Termin. Darum müssen Sie sich nicht kümmern."
+              "s": "Herr Kuhn",
+              "g": "m",
+              "t": "Dann melden Sie sich einfach bei Frau Kowalski, und wir suchen zusammen einen neuen Termin. Darum müssen Sie sich nicht kümmern."
             },
             {
               "s": "Mehmet",
               "g": "m",
-              "t": "Alles klar. Dann bis Donnerstag."
+              "t": "Alles klar. Dann bis Donnerstag, Herr Kuhn."
             }
           ],
           "tasks": [
@@ -515,7 +500,7 @@ window.DTB_TESTS.push({
                 "c": "lernt die geänderte Strecke vor dem ersten Einsatz kennen."
               },
               "answer": "c",
-              "explain": "Mehmet fährt am Donnerstag die Umleitung mit einem Fahrlehrer ab, bevor er dort mit Fahrgästen fährt. Die Samstage betreffen nur die Linie drei, und einen neuen Termin sucht Frau Kowalski. Deshalb ist c richtig."
+              "explain": "Mehmet fährt am Donnerstag die Umleitung mit dem Fahrlehrer Herrn Kuhn ab, bevor er dort mit Fahrgästen fährt. Die Samstage betreffen nur die Linie drei, und einen neuen Termin suchen Frau Kowalski und Herr Kuhn. Deshalb ist c richtig."
             }
           ]
         },
@@ -530,7 +515,7 @@ window.DTB_TESTS.push({
             {
               "s": "Frau Ritter",
               "g": "f",
-              "t": "Guten Tag, hier ist Monika Ritter. Ich bin heute Morgen in der Straßenbahn kontrolliert worden und musste sechzig Euro Strafe zahlen, weil ich kein Ticket dabeihatte. Dabei habe ich ein Abo! Die Karte lag nur zu Hause, ich hatte heute eine andere Tasche."
+              "t": "Guten Tag, hier ist Monika Ritter. Ich bin heute Morgen in der Straßenbahn kontrolliert worden und soll jetzt sechzig Euro Strafe zahlen, weil ich kein Ticket dabeihatte. Dabei habe ich ein Abo! Die Karte lag nur zu Hause, ich hatte heute eine andere Tasche."
             },
             {
               "s": "Herr Albers",

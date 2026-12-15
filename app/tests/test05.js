@@ -91,29 +91,12 @@ window.DTB_TESTS.push({
       "texts": [
         {
           "doc": {
-            "title": "Arbeitszeit, Arbeitszeitkonto und Schlechtwetter",
-            "meta": [
-              [
-                "Für",
-                "gewerbliche Mitarbeitende"
-              ],
-              [
-                "Herausgeber",
-                "Personalbüro Hollmann & Söhne"
-              ]
-            ],
+            "title": "Personalinformation für gewerbliche Beschäftigte",
+            "meta": [],
             "sections": [
               {
-                "heading": "Regelarbeitszeit",
-                "text": "Bei Hollmann & Söhne beträgt die regelmäßige Arbeitszeit 40 Stunden pro Woche. Von April bis Oktober arbeiten wir auf den Baustellen von Montag bis Donnerstag jeweils neun Stunden und freitags vier Stunden. In den Wintermonaten ist die tägliche Arbeitszeit kürzer, weil es morgens länger dunkel ist. Die genauen Zeiten legt die Bauleitung für jede Baustelle fest. Pausen zählen nicht zur Arbeitszeit: Die Frühstückspause dauert 15 Minuten, die Mittagspause 30 Minuten. Die Fahrt vom Betriebshof zur Baustelle zählt als Arbeitszeit, wenn Sie mit dem Firmenwagen fahren und Kollegen oder Material mitnehmen."
-              },
-              {
-                "heading": "Arbeitszeitkonto",
-                "text": "Alle gewerblichen Mitarbeitenden haben ein Arbeitszeitkonto. Überstunden aus dem Sommer werden dort gutgeschrieben und können im Winter, wenn weniger Arbeit anfällt, abgebaut werden. Auf dem Konto dürfen höchstens 150 Plusstunden stehen. Stunden, die darüber hinausgehen, werden mit der nächsten Lohnabrechnung ausgezahlt. Minusstunden sind nur bis zu 30 Stunden erlaubt. Ihren aktuellen Kontostand sehen Sie jederzeit in der Zeiterfassungs-App."
-              },
-              {
-                "heading": "Schlechtwetter",
-                "text": "Bei starkem Regen, Frost oder Sturm kann die Arbeit auf der Baustelle unterbrochen werden. Darüber entscheidet ausschließlich die Bauleitung, nicht der Polier und auch nicht die einzelnen Mitarbeitenden. Wer nach Hause geschickt wird, bekommt die ausgefallenen Stunden zunächst vom Arbeitszeitkonto abgezogen. Ist das Konto leer, beantragt die Firma bei der Agentur für Arbeit Saison-Kurzarbeitergeld. Sie selbst müssen dafür keinen Antrag stellen. Sie erhalten das Geld wie gewohnt mit Ihrem Lohn."
+                "heading": "Arbeitszeit, Arbeitszeitkonto und Schlechtwetter",
+                "text": "Die regelmäßige Arbeitszeit beträgt im Jahresdurchschnitt 40 Stunden pro Woche. Von April bis Oktober wird auf den Baustellen montags bis donnerstags jeweils neun Stunden und freitags sechs Stunden gearbeitet. In den Wintermonaten verkürzt sich die tägliche Arbeitszeit wegen der Dunkelheit; die genauen Zeiten werden von der Bauleitung für jede Baustelle festgelegt. Die Frühstückspause von 15 Minuten und die Mittagspause von 30 Minuten zählen nicht zur Arbeitszeit.\n\nFür alle gewerblichen Beschäftigten wird ein Arbeitszeitkonto geführt. Mehrstunden aus den Sommermonaten werden dort gutgeschrieben und können in auftragsschwachen Zeiten abgebaut werden. Das Guthaben ist auf 150 Stunden begrenzt. Darüber hinausgehende Stunden werden mit der nächsten Lohnabrechnung ausgezahlt. Ein Minus ist bis zu 30 Stunden zulässig. Der aktuelle Kontostand kann jederzeit in der Zeiterfassungs-App eingesehen werden.\n\nBei starkem Regen, Frost oder Sturm kann die Arbeit auf der Baustelle unterbrochen werden. Die Entscheidung darüber trifft ausschließlich die Bauleitung, nicht der Polier und auch nicht die einzelnen Beschäftigten. Ausgefallene Stunden werden zunächst mit dem Guthaben auf dem Arbeitszeitkonto verrechnet.\n\nIst das Guthaben aufgebraucht, kommt in der Schlechtwetterzeit vom 1. Dezember bis zum 31. März das Saison-Kurzarbeitergeld der Agentur für Arbeit in Betracht. Die Anzeige des Arbeitsausfalls und die Beantragung der Leistung übernimmt das Unternehmen. Die Auszahlung an die Beschäftigten erfolgt wie gewohnt mit der monatlichen Lohnabrechnung."
               }
             ]
           },
@@ -121,49 +104,32 @@ window.DTB_TESTS.push({
             {
               "nr": 6,
               "type": "rf",
-              "text": "Mitarbeitende müssen sich nicht selbst um das Saison-Kurzarbeitergeld kümmern.",
+              "text": "Um das Geld von der Agentur für Arbeit müssen sich die Beschäftigten nicht selbst kümmern.",
               "answer": true,
-              "explain": "Im Text steht: „Ist das Konto leer, beantragt die Firma ... Saison-Kurzarbeitergeld. Sie selbst müssen dafür keinen Antrag stellen.“ Die Aussage ist also richtig."
+              "explain": "Im Text steht: Die Anzeige des Arbeitsausfalls und die Beantragung der Leistung übernimmt das Unternehmen. Das Geld kommt mit der Lohnabrechnung. Die Aussage ist also richtig."
             },
             {
               "nr": 7,
               "type": "mc",
-              "text": "Was passiert, wenn ein Mitarbeiter mehr als 150 Plusstunden hat?",
+              "text": "Plusstunden, die über die Grenze von 150 Stunden hinausgehen,",
               "options": {
-                "a": "Die zusätzlichen Stunden werden mit dem nächsten Lohn bezahlt.",
-                "b": "Die zusätzlichen Stunden verfallen am Ende des Jahres.",
-                "c": "Die zusätzlichen Stunden werden automatisch im Winter abgebaut."
+                "a": "bekommt man im folgenden Monat bezahlt.",
+                "b": "werden in den Wintermonaten abgebaut.",
+                "c": "werden bei Schlechtwetter zuerst verrechnet."
               },
               "answer": "a",
-              "explain": "Im Text steht: „Stunden, die darüber hinausgehen, werden mit der nächsten Lohnabrechnung ausgezahlt.“ Deshalb ist a richtig."
+              "explain": "Im Text steht: Darüber hinausgehende Stunden werden mit der nächsten Lohnabrechnung ausgezahlt. Nur das Guthaben bis 150 Stunden bleibt auf dem Konto und wird später abgebaut oder bei Schlechtwetter verrechnet. Deshalb ist a richtig."
             }
           ]
         },
         {
           "doc": {
-            "title": "Werkzeug, Maschinen und Firmenfahrzeuge",
-            "meta": [
-              [
-                "Für",
-                "alle Mitarbeitenden auf den Baustellen"
-              ],
-              [
-                "Ansprechpartner",
-                "Lager und Personalbüro"
-              ]
-            ],
+            "title": "Aus der Betriebsordnung",
+            "meta": [],
             "sections": [
               {
-                "heading": "Werkzeugausgabe",
-                "text": "Ihr persönliches Handwerkzeug wie Hammer, Zollstock und Wasserwaage erhalten Sie am ersten Arbeitstag im Lager. Sie unterschreiben eine Liste und sind ab dann für diese Werkzeuge verantwortlich. Lassen Sie Ihr Werkzeug nach Feierabend nicht offen auf der Baustelle liegen, sondern schließen Sie es im Baucontainer ein. Wenn etwas kaputtgeht, tauschen wir es kostenlos um. Bringen Sie dazu einfach das defekte Teil ins Lager mit. Bei Verlust müssen Sie das Werkzeug allerdings selbst ersetzen, es sei denn, es wurde nachweislich von der Baustelle gestohlen."
-              },
-              {
-                "heading": "Elektrowerkzeuge und Maschinen",
-                "text": "Größere Maschinen wie Kreissägen, Bohrhämmer oder Rüttelplatten bleiben Eigentum des Lagers. Sie werden für jede Baustelle über die Bauleitung bestellt und am Ende der Baustelle wieder abgegeben. Bitte melden Sie Schäden sofort und benutzen Sie keine Maschine, deren Prüfplakette abgelaufen ist. Solche Maschinen müssen ins Lager zurück, auch wenn sie noch funktionieren."
-              },
-              {
-                "heading": "Firmenfahrzeuge",
-                "text": "Für die Fahrt zur Baustelle stehen Transporter zur Verfügung. Fahren darf nur, wer im Personalbüro einen gültigen Führerschein vorgelegt hat. Das Personalbüro kontrolliert den Führerschein zweimal im Jahr. Private Fahrten sind nicht erlaubt. Eine Ausnahme gibt es: Wer am nächsten Morgen direkt zur Baustelle fährt, darf den Wagen nach Absprache mit der Bauleitung über Nacht mit nach Hause nehmen. Tanken Sie bitte nur mit der Tankkarte des Fahrzeugs. Schäden am Fahrzeug melden Sie noch am selben Tag im Lager."
+                "heading": "Werkzeug, Maschinen und Firmenfahrzeuge",
+                "text": "Persönliches Handwerkzeug wie Hammer, Zollstock und Wasserwaage wird am ersten Arbeitstag im Lager gegen Unterschrift ausgegeben. Ab diesem Zeitpunkt sind die Beschäftigten für einen sorgfältigen Umgang verantwortlich. Nach Feierabend ist das Werkzeug im Baucontainer einzuschließen. Defekte Teile werden im Lager kostenlos umgetauscht. Bei Verlust wird im Einzelfall geprüft, ob eine Beteiligung an den Kosten verlangt wird. Dies kommt vor allem in Betracht, wenn Werkzeug grob fahrlässig unbeaufsichtigt liegen gelassen wurde.\n\nGrößere Maschinen wie Kreissägen, Bohrhämmer oder Rüttelplatten bleiben im Bestand des Lagers. Sie werden für jede Baustelle über die Bauleitung angefordert und nach Abschluss der Arbeiten zurückgegeben. Schäden sind unverzüglich zu melden. Maschinen mit abgelaufener Prüfplakette dürfen nicht benutzt werden und sind ins Lager zurückzubringen, auch wenn sie noch funktionieren.\n\nFür die Fahrten zu den Baustellen stehen Transporter zur Verfügung. Das Führen eines Firmenfahrzeugs ist nur gestattet, wenn zuvor im Personalbüro ein gültiger Führerschein vorgelegt wurde; die Kontrolle wird zweimal jährlich wiederholt. Privatfahrten sind untersagt. Eine Ausnahme gilt für Beschäftigte, die am nächsten Morgen direkt zur Baustelle fahren: Nach Absprache mit der Bauleitung darf das Fahrzeug über Nacht mit nach Hause genommen werden. Getankt wird ausschließlich mit der Tankkarte des Fahrzeugs."
               }
             ]
           },
@@ -171,21 +137,21 @@ window.DTB_TESTS.push({
             {
               "nr": 8,
               "type": "rf",
-              "text": "Wenn ein Werkzeug verloren geht, bekommt man kostenlos ein neues.",
+              "text": "Verlorenes Werkzeug wird vom Lager in jedem Fall kostenlos ersetzt.",
               "answer": false,
-              "explain": "Kostenlos umgetauscht wird nur kaputtes Werkzeug. Im Text steht: „Bei Verlust müssen Sie das Werkzeug allerdings selbst ersetzen.“ Die Aussage ist also falsch."
+              "explain": "Im Text steht: Bei Verlust wird im Einzelfall geprüft, ob eine Beteiligung an den Kosten verlangt wird. Kostenlos umgetauscht werden nur defekte Teile. Die Aussage ist falsch."
             },
             {
               "nr": 9,
               "type": "mc",
-              "text": "Einen Transporter darf man über Nacht mit nach Hause nehmen, wenn man",
+              "text": "Beschäftigte dürfen einen Transporter über Nacht mit nach Hause nehmen, wenn sie",
               "options": {
-                "a": "am nächsten Morgen direkt zur Baustelle fährt und die Bauleitung zustimmt.",
-                "b": "vorher im Personalbüro einen Antrag gestellt hat.",
-                "c": "ihn am Wochenende für eine private Fahrt braucht."
+                "a": "am nächsten Tag nicht erst zum Betriebshof kommen müssen und die Bauleitung zustimmt.",
+                "b": "dafür vorher einen Antrag im Personalbüro gestellt haben.",
+                "c": "das Fahrzeug am Wochenende für eine private Fahrt brauchen."
               },
               "answer": "a",
-              "explain": "Im Text steht: „Wer am nächsten Morgen direkt zur Baustelle fährt, darf den Wagen nach Absprache mit der Bauleitung über Nacht mit nach Hause nehmen.“ Private Fahrten sind verboten. Deshalb ist a richtig."
+              "explain": "Im Text steht: Wer am nächsten Morgen direkt zur Baustelle fährt, darf das Fahrzeug nach Absprache mit der Bauleitung über Nacht mit nach Hause nehmen. Privatfahrten sind untersagt. Deshalb ist a richtig."
             }
           ]
         }
@@ -447,7 +413,7 @@ window.DTB_TESTS.push({
             {
               "s": "Frau Kessler",
               "g": "f",
-              "t": "Morgen, Elias. Hast du kurz eine Minute? Bevor die anderen kommen."
+              "t": "Morgen, Elias. Morgen, Hakan. Habt ihr kurz eine Minute? Bevor die anderen kommen."
             },
             {
               "s": "Elias",
@@ -457,27 +423,27 @@ window.DTB_TESTS.push({
             {
               "s": "Frau Kessler",
               "g": "f",
-              "t": "Gestern Abend hat mich die Nachbarin von gegenüber angerufen, Frau Hübner. Sie hat sich beschwert, und zwar wegen Lärm am frühen Morgen."
+              "t": "Gestern Abend hat mich die Nachbarin von gegenüber angerufen, Frau Hübner. Sie hat sich beschwert, und sie war richtig wütend."
             },
             {
-              "s": "Elias",
+              "s": "Hakan",
               "g": "m",
-              "t": "Wegen uns? Wir fangen doch erst um sieben an."
+              "t": "Wegen des Drecks auf der Straße? Den haben wir doch gestern Nachmittag weggekehrt."
             },
             {
               "s": "Frau Kessler",
               "g": "f",
-              "t": "Offiziell schon. Aber gestern lief um Viertel nach sechs schon die Kreissäge, und das Radio im Container war auch ziemlich laut. Frau Hübner arbeitet nachts im Krankenhaus und schläft morgens. Sie war richtig wütend."
+              "t": "Nein, darum geht es nicht. Gestern früh standen zwei von unseren Transportern direkt vor ihrer Garage. Frau Hübner arbeitet im Krankenhaus und musste zum Frühdienst. Sie kam mit ihrem Auto nicht raus und hat ein Taxi genommen. Trotzdem war sie eine halbe Stunde zu spät."
             },
             {
-              "s": "Elias",
+              "s": "Hakan",
               "g": "m",
-              "t": "Oh. Die Säge war Hakan, glaube ich. Der wollte früher fertig werden."
+              "t": "Oh. Einer davon war meiner. Der Parkplatz an der Turnhalle war voll, und ich wollte nur schnell das Werkzeug ausladen. Dass da eine Garage ist, hab ich gar nicht gesehen."
             },
             {
               "s": "Frau Kessler",
               "g": "f",
-              "t": "Ich will jetzt niemanden beschuldigen. Wir haben alle nicht darauf geachtet. Aber hier im Wohngebiet dürfen laute Maschinen erst ab sieben laufen. Das steht auch in unserer Genehmigung. Und wenn sich die Nachbarn beim Ordnungsamt melden, wird es teuer."
+              "t": "Ich will jetzt niemanden beschuldigen. Wir haben alle nicht darauf geachtet. Aber vor Garagen und Einfahrten darf niemand parken, auch nicht kurz. Und wenn die Nachbarn das Ordnungsamt rufen, wird der Wagen abgeschleppt. Das wird teuer."
             },
             {
               "s": "Elias",
@@ -487,7 +453,7 @@ window.DTB_TESTS.push({
             {
               "s": "Frau Kessler",
               "g": "f",
-              "t": "Du bist ja diese Woche immer der Erste hier und schließt den Container auf. Bitte achte darauf, dass vor sieben nichts Lautes läuft. Keine Säge, kein Kompressor, und das Radio bleibt aus. Vorher könnt ihr Material vorbereiten oder das Gerüst kontrollieren."
+              "t": "Du bist ja diese Woche immer der Erste hier und schließt den Container auf. Bitte achte darauf, wo die Leute morgens ihre Autos abstellen. Ausladen geht nur auf dem Grundstück, und danach fahren alle zum Parkplatz an der Turnhalle. Wenn der voll ist, nehmt ihr den am Sportplatz."
             },
             {
               "s": "Elias",
@@ -497,17 +463,22 @@ window.DTB_TESTS.push({
             {
               "s": "Frau Kessler",
               "g": "f",
-              "t": "Nein, das mache ich selbst, heute Nachmittag. Ich bringe ihr auch den Zeitplan mit, damit sie weiß, wann es besonders laut wird. Und die Kreissäge stellen wir ab morgen auf die andere Seite vom Haus. Das organisiere ich mit Hakan."
+              "t": "Nein, das mache ich selbst, heute Nachmittag. Das Taxi bezahlen wir ihr natürlich. Und ich gebe ihr meine Handynummer, dann kann sie mich direkt anrufen, wenn wieder etwas ist."
             },
             {
-              "s": "Elias",
+              "s": "Hakan",
               "g": "m",
-              "t": "Gut. Dann sag ich den anderen gleich Bescheid, wenn sie kommen."
+              "t": "Und wenn wir zwei Warnbaken vor ihre Garage stellen? Dann sieht jeder sofort, dass man da nicht halten darf."
             },
             {
               "s": "Frau Kessler",
               "g": "f",
-              "t": "Danke, Elias."
+              "t": "Gute Idee, Hakan. Die Baken liegen hinten im Container. Stell sie bitte gleich auf."
+            },
+            {
+              "s": "Elias",
+              "g": "m",
+              "t": "Gut. Dann sag ich den anderen Bescheid, wenn sie kommen."
             }
           ],
           "tasks": [
@@ -516,7 +487,7 @@ window.DTB_TESTS.push({
               "type": "rf",
               "text": "Frau Kessler spricht mit Elias über eine Beschwerde wegen Schmutz vor der Baustelle.",
               "answer": false,
-              "explain": "Die Nachbarin hat sich nicht über Schmutz beschwert, sondern über Lärm am frühen Morgen: Kreissäge und Radio vor sieben Uhr. Die Aussage ist falsch."
+              "explain": "Die Nachbarin hat sich nicht über Schmutz beschwert, sondern über zwei Transporter der Firma vor ihrer Garage. Den Dreck auf der Straße haben die Männer schon weggekehrt. Die Aussage ist falsch."
             },
             {
               "nr": 23,
@@ -524,11 +495,11 @@ window.DTB_TESTS.push({
               "text": "Elias ...",
               "options": {
                 "a": "entschuldigt sich heute Nachmittag bei der Nachbarin.",
-                "b": "sorgt dafür, dass es morgens auf der Baustelle noch ruhig bleibt.",
-                "c": "stellt die Kreissäge auf die andere Seite des Hauses."
+                "b": "passt in Zukunft auf, dass die Kollegen richtig parken.",
+                "c": "stellt Warnbaken vor die Garage der Nachbarin."
               },
               "answer": "b",
-              "explain": "Frau Kessler sagt: Bitte achte darauf, dass vor sieben nichts Lautes läuft. Zur Nachbarin geht sie selbst, und die Säge organisiert sie mit Hakan. Deshalb ist b richtig."
+              "explain": "Frau Kessler sagt zu Elias: Bitte achte darauf, wo die Leute morgens ihre Autos abstellen. Zur Nachbarin geht sie selbst, und die Warnbaken stellt Hakan auf. Deshalb ist b richtig."
             }
           ]
         },

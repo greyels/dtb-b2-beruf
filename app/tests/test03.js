@@ -3,7 +3,7 @@ window.DTB_TESTS.push({
   "id": "mt03",
   "title": "Modelltest 3",
   "sector": "IT und Software",
-  "summary": "Ein Modelltest aus IT und Software: Einarbeitung neuer Mitarbeitender, KI-Werkzeuge im Job, Datenschutz nach einem Laptopdiebstahl, barrierefreie Apps, mobiles Arbeiten und Probleme nach einem Update.",
+  "summary": "Ein Modelltest aus IT und Software: Einarbeitung neuer Mitarbeitender, KI-Werkzeuge im Job, Datenschutz nach einem Laptopdiebstahl, eine überlastete Ticket-App, mobiles Arbeiten und Probleme nach einem Update.",
   "lesen": {
     "teil1": {
       "situation": "Sie lesen im Intranet Ihrer Firma kurze Hinweise auf Artikel und Angebote. Sie möchten Ihre Kolleginnen und Kollegen darüber informieren. Entscheiden Sie, welcher Text a-h zu welcher Person 1-5 passt.",
@@ -91,24 +91,12 @@ window.DTB_TESTS.push({
       "texts": [
         {
           "doc": {
-            "title": "Arbeitszeit und Zeiterfassung",
+            "title": "Willkommensmappe: Ihr Start bei Datenwerk",
             "meta": [],
             "sections": [
               {
-                "heading": "Gleitzeit",
-                "text": "Bei der Datenwerk Solutions GmbH arbeiten Sie im Gleitzeitmodell. Die Kernarbeitszeit liegt montags bis donnerstags zwischen 10 und 15 Uhr, freitags zwischen 10 und 13 Uhr. In dieser Zeit sollen alle Mitarbeitenden erreichbar sein, entweder im Büro oder im Homeoffice. Wann Sie Ihren Arbeitstag außerhalb der Kernzeit beginnen und beenden, entscheiden Sie selbst. Bitte beachten Sie jedoch, dass die Arbeitszeit nicht vor 6 Uhr beginnen und nicht nach 21 Uhr enden darf."
-              },
-              {
-                "heading": "Zeiterfassung",
-                "text": "Ihre Arbeitszeit erfassen Sie täglich im System „TimeTrack“. Das gilt auch für Tage, an denen Sie zu Hause oder unterwegs arbeiten. Pausen werden automatisch abgezogen: Bei mehr als sechs Stunden Arbeit sind es 30 Minuten, bei mehr als neun Stunden 45 Minuten."
-              },
-              {
-                "heading": "Gleitzeitkonto und Überstunden",
-                "text": "Auf Ihrem Gleitzeitkonto dürfen sich höchstens 40 Plusstunden und 10 Minusstunden ansammeln. Stunden, die über diese Grenze hinausgehen, verfallen am Monatsende, es sei denn, Ihre Teamleitung hat die Mehrarbeit vorher schriftlich angeordnet. In diesem Fall werden die Stunden auf ein separates Überstundenkonto gebucht. Diese Überstunden können Sie sich entweder auszahlen lassen oder innerhalb von sechs Monaten in Freizeit ausgleichen."
-              },
-              {
-                "heading": "Gleittage",
-                "text": "Plusstunden auf dem Gleitzeitkonto können Sie in Absprache mit Ihrem Team auch als ganze freie Tage nehmen. Pro Quartal sind bis zu vier solcher Gleittage möglich. Einen Gleittag beantragen Sie wie Urlaub über das Self-Service-Portal, und zwar mindestens drei Arbeitstage im Voraus.\n\nBei Fragen zur Zeiterfassung wenden Sie sich bitte an Frau Brückner in der Personalabteilung (Durchwahl 214)."
+                "heading": "Arbeitszeit und Zeiterfassung",
+                "text": "Bei der Datenwerk Solutions GmbH gilt ein Gleitzeitmodell. Die Kernarbeitszeit, in der alle Beschäftigten erreichbar sein müssen, liegt montags bis donnerstags zwischen 10 und 15 Uhr. Freitags endet sie bereits um 13 Uhr. Diese Regelung gilt sowohl für die Arbeit im Büro als auch im Homeoffice. Außerhalb der Kernzeit können Beginn und Ende des Arbeitstages frei gewählt werden, sofern die Arbeitszeit nicht vor 6 Uhr beginnt und nicht nach 21 Uhr endet.\n\nDie Arbeitszeit ist täglich im System „TimeTrack“ zu erfassen, auch bei mobiler Arbeit oder auf Dienstreisen. Pausen werden automatisch abgezogen: bei mehr als sechs Stunden Arbeit 30 Minuten, bei mehr als neun Stunden 45 Minuten.\n\nAuf dem Gleitzeitkonto dürfen höchstens 40 Plusstunden und 10 Minusstunden angesammelt werden. Stunden oberhalb dieser Grenze verfallen zum Monatsende, es sei denn, die Mehrarbeit wurde von der Teamleitung vorab schriftlich angeordnet. In diesem Fall werden sie einem gesonderten Überstundenkonto gutgeschrieben. Überstunden auf diesem Konto können auf Antrag ausgezahlt oder innerhalb von sechs Monaten durch Freizeit ausgeglichen werden.\n\nEin Guthaben auf dem Gleitzeitkonto kann nach Abstimmung im Team auch in Form ganzer freier Tage abgebaut werden. Pro Quartal sind bis zu vier solcher Gleittage möglich. Sie sind wie Urlaub im Self-Service-Portal zu beantragen, und zwar mindestens drei Arbeitstage im Voraus."
               }
             ]
           },
@@ -116,44 +104,32 @@ window.DTB_TESTS.push({
             {
               "nr": 6,
               "type": "rf",
-              "text": "Freitags müssen alle Mitarbeitenden bis 15 Uhr erreichbar sein.",
+              "text": "An Freitagen gilt dieselbe Kernarbeitszeit wie an den anderen Arbeitstagen.",
               "answer": false,
-              "explain": "Im Text steht: Die Kernarbeitszeit liegt „freitags zwischen 10 und 13 Uhr“. Deshalb ist die Aussage falsch."
+              "explain": "Im Text steht: Die Kernarbeitszeit liegt montags bis donnerstags zwischen 10 und 15 Uhr. Freitags endet sie bereits um 13 Uhr. Die Aussage ist falsch."
             },
             {
               "nr": 7,
               "type": "mc",
-              "text": "Stunden über der Grenze von 40 Plusstunden ...",
+              "text": "Plusstunden über der Höchstgrenze des Gleitzeitkontos",
               "options": {
-                "a": "bleiben nur erhalten, wenn die Mehrarbeit vorher schriftlich angeordnet wurde.",
-                "b": "werden am Monatsende automatisch ausgezahlt.",
-                "c": "können als zusätzliche Gleittage genommen werden."
+                "a": "gehen nicht verloren, wenn die Teamleitung die Extraarbeit vorher schriftlich verlangt hat.",
+                "b": "werden zum Monatsende ausgezahlt.",
+                "c": "werden automatisch auf dem Gleitzeitkonto gesammelt und später als Gleittage genommen."
               },
               "answer": "a",
-              "explain": "Im Text steht: Die Stunden „verfallen am Monatsende, es sei denn, Ihre Teamleitung hat die Mehrarbeit vorher schriftlich angeordnet“. Deshalb ist a richtig."
+              "explain": "Im Text steht: Stunden oberhalb dieser Grenze verfallen zum Monatsende, es sei denn, die Mehrarbeit wurde von der Teamleitung vorab schriftlich angeordnet. Ausgezahlt werden nur Stunden vom Überstundenkonto, und nur auf Antrag. Deshalb ist a richtig."
             }
           ]
         },
         {
           "doc": {
-            "title": "Weiterbildung bei Datenwerk",
+            "title": "Aus dem Handbuch für Beschäftigte",
             "meta": [],
             "sections": [
               {
-                "heading": "Ihr Budget",
-                "text": "Jede Mitarbeiterin und jeder Mitarbeiter hat pro Kalenderjahr ein persönliches Weiterbildungsbudget von 1.500 Euro und bis zu fünf Weiterbildungstage. Das Budget kann für Seminare, Online-Kurse, Fachkonferenzen und Zertifizierungsprüfungen genutzt werden. Fachbücher und Software-Lizenzen für den privaten Gebrauch gehören nicht dazu. Nicht genutztes Budget kann nicht ins nächste Jahr übertragen werden."
-              },
-              {
-                "heading": "So beantragen Sie eine Weiterbildung",
-                "text": "Bevor Sie sich für eine Maßnahme anmelden, besprechen Sie diese bitte mit Ihrer Teamleitung. Anschließend stellen Sie den Antrag im Self-Service-Portal. Die Personalabteilung prüft den Antrag innerhalb von zehn Arbeitstagen. Erst nach der Genehmigung dürfen Sie sich verbindlich anmelden. Kosten für Kurse, die ohne Genehmigung gebucht wurden, werden nicht erstattet. Die Kursgebühr zahlt die Firma direkt an den Anbieter. Reise- und Übernachtungskosten rechnen Sie nach der Veranstaltung über die normale Reisekostenabrechnung ab."
-              },
-              {
-                "heading": "Rückzahlung",
-                "text": "Kostet eine Weiterbildung mehr als 1.000 Euro, schließen wir mit Ihnen eine Rückzahlungsvereinbarung ab. Wenn Sie das Unternehmen innerhalb von zwölf Monaten nach Abschluss der Maßnahme auf eigenen Wunsch verlassen, müssen Sie einen Teil der Kosten zurückzahlen. Der Betrag wird mit jedem Monat kleiner, den Sie nach der Weiterbildung bei uns bleiben."
-              },
-              {
-                "heading": "Nach der Weiterbildung",
-                "text": "Wir freuen uns, wenn Sie Ihr neues Wissen weitergeben, zum Beispiel in unserer monatlichen „Lernrunde“ am Donnerstagnachmittag. Eine Pflicht dazu besteht aber nicht. Ihre Teilnahmebescheinigung laden Sie bitte im Portal hoch, damit sie in Ihre Personalakte aufgenommen wird."
+                "heading": "Weiterbildung",
+                "text": "Allen Beschäftigten steht pro Kalenderjahr ein persönliches Weiterbildungsbudget von 1.500 Euro sowie bis zu fünf Weiterbildungstage zur Verfügung. Das Budget kann für Seminare, Online-Kurse, Fachkonferenzen und Zertifizierungsprüfungen verwendet werden. Fachbücher und Software-Lizenzen für den privaten Gebrauch sind davon ausgenommen. Nicht genutzte Beträge verfallen am Jahresende und können nicht übertragen werden.\n\nVor der Anmeldung zu einer Maßnahme ist diese mit der Teamleitung abzustimmen. Anschließend ist der Antrag im Self-Service-Portal zu stellen; die Personalabteilung prüft ihn innerhalb von zehn Arbeitstagen. Eine verbindliche Anmeldung ist erst nach der Genehmigung zulässig. Kosten für Kurse, die ohne Genehmigung gebucht wurden, werden nicht übernommen. Die Kursgebühr wird vom Unternehmen direkt an den Anbieter überwiesen. Reise- und Übernachtungskosten sind nach der Veranstaltung über die reguläre Reisekostenabrechnung geltend zu machen.\n\nÜbersteigen die Kosten einer Maßnahme 1.000 Euro, wird vorab eine Rückzahlungsvereinbarung geschlossen. Scheiden Beschäftigte innerhalb von zwölf Monaten nach Abschluss der Weiterbildung auf eigenen Wunsch aus, sind die Kosten anteilig zu erstatten. Der Betrag verringert sich mit jedem vollen Monat der Betriebszugehörigkeit nach der Maßnahme.\n\nDie Weitergabe des erworbenen Wissens, etwa in der monatlichen „Lernrunde“, ist ausdrücklich erwünscht, jedoch nicht verpflichtend. Teilnahmebescheinigungen sind im Portal hochzuladen, damit sie in die Personalakte aufgenommen werden können."
               }
             ]
           },
@@ -161,21 +137,21 @@ window.DTB_TESTS.push({
             {
               "nr": 8,
               "type": "rf",
-              "text": "Wer nach einer Weiterbildung für über 1.000 Euro innerhalb eines Jahres selbst kündigt, muss einen Teil des Geldes zurückzahlen.",
+              "text": "Wer nach einem Kurs für 1.200 Euro im folgenden halben Jahr selbst kündigt, muss einen Teil der Kosten übernehmen.",
               "answer": true,
-              "explain": "Im Text steht: Bei Kosten über 1.000 Euro „müssen Sie einen Teil der Kosten zurückzahlen“, wenn Sie das Unternehmen innerhalb von zwölf Monaten auf eigenen Wunsch verlassen. Deshalb ist die Aussage richtig."
+              "explain": "Im Text steht: Bei Kosten über 1.000 Euro gibt es eine Rückzahlungsvereinbarung. Wer innerhalb von zwölf Monaten auf eigenen Wunsch ausscheidet, muss die Kosten anteilig erstatten. Die Aussage ist also richtig."
             },
             {
               "nr": 9,
               "type": "mc",
-              "text": "Wer an einer Weiterbildung teilnehmen möchte, ...",
+              "text": "Beschäftigte, die an einem Kurs teilnehmen möchten,",
               "options": {
-                "a": "darf sich erst nach der Genehmigung verbindlich anmelden.",
-                "b": "kann nicht genutztes Budget auch im nächsten Jahr verwenden.",
-                "c": "bezahlt die Kursgebühr zuerst selbst und bekommt sie später zurück."
+                "a": "dürfen ihn erst fest buchen, wenn der Antrag bewilligt ist.",
+                "b": "können nicht genutztes Budget ins nächste Jahr mitnehmen.",
+                "c": "zahlen die Kursgebühr zunächst selbst und reichen danach die Rechnung ein."
               },
               "answer": "a",
-              "explain": "Im Text steht: „Erst nach der Genehmigung dürfen Sie sich verbindlich anmelden.“ Die Kursgebühr zahlt die Firma direkt, und Restbudget verfällt. Deshalb ist a richtig."
+              "explain": "Im Text steht: Eine verbindliche Anmeldung ist erst nach der Genehmigung zulässig. Restbudget verfällt am Jahresende, und die Kursgebühr überweist das Unternehmen direkt. Deshalb ist a richtig."
             }
           ]
         }
@@ -446,7 +422,7 @@ window.DTB_TESTS.push({
             {
               "s": "Carola",
               "g": "f",
-              "t": "Na ja, ein kleines. Du hast ja die erste Augustwoche beantragt, also vom vierten bis zum achten. Und genau in dieser Woche möchte die Firma Weller den Workshop bei sich in Leipzig haben. Wir sollen ihren Leuten das neue Bezahlmodul erklären."
+              "t": "Na ja, ein kleines. Du hast ja die erste Augustwoche beantragt, also vom vierten bis zum achten. Und genau in dieser Woche möchte die Firma Weller den Workshop bei sich in Chemnitz haben. Wir sollen ihren Leuten das neue Bezahlmodul erklären."
             },
             {
               "s": "Jan",
@@ -513,11 +489,11 @@ window.DTB_TESTS.push({
               "text": "Jan ...",
               "options": {
                 "a": "fährt voraussichtlich später an die Ostsee als geplant.",
-                "b": "bekommt nach dem Workshop eine ganze Woche frei.",
+                "b": "bekommt für den Workshop zwei zusätzliche Urlaubstage.",
                 "c": "gibt seine Aufgaben beim Workshop an Mehmet ab."
               },
               "answer": "a",
-              "explain": "Jan sagt: Ich glaube, die Woche später ist okay. Mehmet hat keine Zeit, und nach dem Workshop bekommt Jan nur einen Tag frei. Deshalb ist a richtig."
+              "explain": "Carola fragt, ob Jan eine Woche später fahren kann, und Jan sagt: Ich glaube, die Woche später ist okay. Nach dem Workshop baut er nur einen Tag Überstunden ab, und Mehmet übernimmt den Workshop nicht. Deshalb ist a richtig."
             }
           ]
         },
@@ -525,9 +501,9 @@ window.DTB_TESTS.push({
           "title": "Gespräch 2",
           "script": [
             {
-              "s": "Frau Demir",
+              "s": "Frau Winkler",
               "g": "f",
-              "t": "Praxisnet Support, Sie sprechen mit Ayla Demir. Was kann ich für Sie tun?"
+              "t": "Praxisnet Support, Sie sprechen mit Ayla Winkler. Was kann ich für Sie tun?"
             },
             {
               "s": "Herr Becker",
@@ -535,7 +511,7 @@ window.DTB_TESTS.push({
               "t": "Guten Morgen, Becker hier, von der Physiotherapie Becker in Lüneburg. Bei uns ist heute Nacht eingebrochen worden. Die Polizei ist gerade da. Und es fehlt der Laptop vom Empfang. Auf dem ist Ihr Programm, mit allen Terminen und Patientendaten."
             },
             {
-              "s": "Frau Demir",
+              "s": "Frau Winkler",
               "g": "f",
               "t": "Oh nein, das tut mir sehr leid. Gut, dass Sie sofort anrufen. Zuerst die gute Nachricht: Die Patientendaten liegen nicht auf dem Laptop selbst, sondern verschlüsselt auf unserem Server. Wer den Laptop hat, kommt ohne Ihr Passwort nicht ins Programm."
             },
@@ -545,7 +521,7 @@ window.DTB_TESTS.push({
               "t": "Na ja, das Passwort ... ehrlich gesagt klebte das auf einem Zettel unter der Tastatur."
             },
             {
-              "s": "Frau Demir",
+              "s": "Frau Winkler",
               "g": "f",
               "t": "Hm, okay. Dann machen wir das jetzt sofort. Ich sehe hier in Ihrem Konto drei Geräte. Welches ist der Laptop am Empfang?"
             },
@@ -555,7 +531,7 @@ window.DTB_TESTS.push({
               "t": "Der heißt, glaube ich, Empfang eins."
             },
             {
-              "s": "Frau Demir",
+              "s": "Frau Winkler",
               "g": "f",
               "t": "Genau. Den sperre ich jetzt ... So, erledigt. Ab sofort kann sich von diesem Gerät niemand mehr anmelden, auch nicht mit dem richtigen Passwort."
             },
@@ -565,7 +541,7 @@ window.DTB_TESTS.push({
               "t": "Puh, da bin ich erleichtert. Und was muss ich jetzt noch tun?"
             },
             {
-              "s": "Frau Demir",
+              "s": "Frau Winkler",
               "g": "f",
               "t": "Ändern Sie bitte heute noch alle Passwörter in der Praxis. Und sprechen Sie mit Ihrem Datenschutzbeauftragten. Es kann sein, dass Sie den Vorfall bei der Datenschutzbehörde melden müssen."
             },
@@ -575,14 +551,14 @@ window.DTB_TESTS.push({
               "t": "Und wie arbeiten wir heute am Empfang? Die ersten Patienten kommen um acht."
             },
             {
-              "s": "Frau Demir",
+              "s": "Frau Winkler",
               "g": "f",
               "t": "Sie können sich an jedem anderen Computer anmelden. Wenn Sie einen neuen Laptop haben, rufen Sie einfach an, dann richten wir ihn zusammen ein. Ich schicke Ihnen eine Bestätigung über die Sperrung per Mail. Die brauchen Sie vielleicht für die Polizei oder die Versicherung."
             },
             {
               "s": "Herr Becker",
               "g": "m",
-              "t": "Sehr gut. Vielen Dank, Frau Demir."
+              "t": "Sehr gut. Vielen Dank, Frau Winkler."
             }
           ],
           "tasks": [
@@ -596,14 +572,14 @@ window.DTB_TESTS.push({
             {
               "nr": 25,
               "type": "mc",
-              "text": "Frau Demir ...",
+              "text": "Frau Winkler ...",
               "options": {
                 "a": "sorgt dafür, dass man mit dem verschwundenen Gerät nicht mehr ins Programm kommt.",
                 "b": "meldet den Vorfall bei der Datenschutzbehörde.",
                 "c": "schickt der Praxis heute noch einen neuen Laptop."
               },
               "answer": "a",
-              "explain": "Frau Demir sperrt den Laptop im Konto der Praxis. Die Meldung an die Behörde ist vielleicht Sache der Praxis, und einen neuen Laptop kauft Herr Becker selbst. Deshalb ist a richtig."
+              "explain": "Frau Winkler sperrt den Laptop im Konto der Praxis. Die Meldung an die Behörde ist vielleicht Sache der Praxis, und einen neuen Laptop schickt Frau Winkler nicht, sie hilft nur beim Einrichten. Deshalb ist a richtig."
             }
           ]
         },
@@ -613,7 +589,7 @@ window.DTB_TESTS.push({
             {
               "s": "Ines",
               "g": "f",
-              "t": "Lukas, hast du kurz Zeit? Ich komme gerade aus einem Gespräch mit der Sparkasse Nordheide, wegen ihrer Banking-App."
+              "t": "Lukas, hast du kurz Zeit? Kerstin und ich kommen gerade aus einem Gespräch mit dem Kulturhaus Elbtal, wegen ihrer Ticket-App."
             },
             {
               "s": "Lukas",
@@ -621,9 +597,9 @@ window.DTB_TESTS.push({
               "t": "Die haben wir doch vor zwei Jahren gebaut. Gibt es Probleme?"
             },
             {
-              "s": "Ines",
+              "s": "Kerstin",
               "g": "f",
-              "t": "Nicht direkt. Aber es gibt ja jetzt das Gesetz zur Barrierefreiheit. Apps von Banken müssen auch für Menschen mit Behinderungen gut nutzbar sein, zum Beispiel für Leute, die schlecht oder gar nicht sehen. Die Sparkasse möchte, dass wir ihre App daraufhin überprüfen und anpassen."
+              "t": "Leider ja. Letzte Woche hat der Vorverkauf für die Weihnachtsshow begonnen. Um zehn Uhr wollten fast zehntausend Leute gleichzeitig Karten kaufen, und die App ist sofort abgestürzt. Erst nach zwei Stunden lief sie wieder. Das Kulturhaus möchte, dass wir die App so verbessern, dass so etwas nicht noch einmal passiert."
             },
             {
               "s": "Lukas",
@@ -631,14 +607,19 @@ window.DTB_TESTS.push({
               "t": "Also keine neue App, sondern die alte verbessern?"
             },
             {
+              "s": "Kerstin",
+              "g": "f",
+              "t": "Genau. Eine neue App wäre dem Kunden viel zu teuer. Das hat er ganz klar gesagt."
+            },
+            {
               "s": "Ines",
               "g": "f",
-              "t": "Genau. Eine neue App wäre viel zu teuer. Und ich hätte gern, dass du das übernimmst. Du kennst den Code am besten."
+              "t": "Und ich hätte gern, dass du das übernimmst. Du kennst den Code am besten."
             },
             {
               "s": "Lukas",
               "g": "m",
-              "t": "Hm. Ehrlich gesagt weiß ich darüber nicht viel. Ich weiß nur, dass es Programme gibt, die den Bildschirm vorlesen."
+              "t": "Hm. Ehrlich gesagt weiß ich darüber nicht viel. Die App selbst kenne ich gut, aber wie man die Server für so viele Leute gleichzeitig einrichtet, habe ich nie gelernt."
             },
             {
               "s": "Ines",
@@ -653,17 +634,22 @@ window.DTB_TESTS.push({
             {
               "s": "Ines",
               "g": "f",
-              "t": "Ja, zuerst du, mit so einem Vorleseprogramm. Und im Februar kommt eine Testerin, die selbst blind ist. Sie arbeitet für einen Verein und prüft Apps professionell. Den Termin organisiere ich."
+              "t": "Ja, zuerst du, mit kleineren Tests. Und im Februar macht eine externe Firma einen großen Lasttest. Die simuliert dann zwanzigtausend Leute, die alle in derselben Minute Karten kaufen wollen."
+            },
+            {
+              "s": "Kerstin",
+              "g": "f",
+              "t": "Den Termin mit der Firma organisiere ich. Ich bin ja sowieso die Ansprechpartnerin für das Kulturhaus."
             },
             {
               "s": "Lukas",
               "g": "m",
-              "t": "Das finde ich gut. Viele Probleme sehen wir ja gar nicht. Bis wann muss alles fertig sein?"
+              "t": "Das finde ich gut. Allein merken wir ja gar nicht, wo die Schwachstellen sind. Bis wann muss alles fertig sein?"
             },
             {
-              "s": "Ines",
+              "s": "Kerstin",
               "g": "f",
-              "t": "Die Sparkasse möchte bis Ende März eine Liste mit allen Problemen und einen Zeitplan. Die Änderungen selbst machen wir dann im Sommer."
+              "t": "Das Kulturhaus möchte bis Ende März eine Liste mit allen Problemen und einen Zeitplan. Die Änderungen selbst machen wir dann im Sommer, vor dem Vorverkauf für die neue Saison."
             },
             {
               "s": "Lukas",
@@ -677,19 +663,19 @@ window.DTB_TESTS.push({
               "type": "rf",
               "text": "Ines bittet Lukas, für einen Kunden eine neue App zu entwickeln.",
               "answer": false,
-              "explain": "Es geht um eine App, die es schon gibt. Ines sagt: Eine neue App wäre viel zu teuer. Lukas soll die alte App für Menschen mit Behinderungen verbessern. Die Aussage ist falsch."
+              "explain": "Es geht um eine App, die es schon gibt. Kerstin sagt: Eine neue App wäre dem Kunden viel zu teuer. Lukas soll die alte App so verbessern, dass sie viele Nutzer gleichzeitig aushält. Die Aussage ist falsch."
             },
             {
               "nr": 27,
               "type": "mc",
               "text": "Lukas ...",
               "options": {
-                "a": "testet die App zuerst zusammen mit einer blinden Testerin.",
+                "a": "testet die App zuerst zusammen mit einer externen Firma.",
                 "b": "bereitet sich mit einem Kurs auf die neue Aufgabe vor.",
                 "c": "baut die App bis Ende März komplett um."
               },
               "answer": "b",
-              "explain": "Ines sagt: Deshalb machst du zuerst eine Schulung. Die Testerin kommt erst im Februar, und bis März gibt es nur eine Liste und einen Zeitplan. Deshalb ist b richtig."
+              "explain": "Ines sagt: Deshalb machst du zuerst eine Schulung. Der Lasttest mit der externen Firma ist erst im Februar, und bis März gibt es nur eine Liste und einen Zeitplan. Deshalb ist b richtig."
             }
           ]
         }

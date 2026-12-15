@@ -27,8 +27,9 @@ Browser notes:
   Einzelhandel, Industrie, Büro, Energie, Banken, Bildung, Verkehr).
 - **Explanations**: every closed task has a short German explanation that points to the
   evidence in the text or the audio script.
-- **Hören**: the browser reads the scripts with a female and a male German voice.
-  Voices and speed can be changed in the settings.
+- **Hören**: the browser reads the scripts with German voices. Each speaker has an own voice:
+  the chosen female and male voice for the first woman and man, other voices (or the same
+  voice with another pitch) for more speakers. Voices and speed can be changed in the settings.
 - **Sprechen**: record the answer, listen to it again, and see a live transcript
   (Chrome/Edge). Teil 1: in Prüfung mode two topics to choose from, examiner questions for the
   chosen topic (read aloud), a model talk, and Teil 1C with a partner talk to listen to, a notes

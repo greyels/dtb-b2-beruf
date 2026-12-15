@@ -91,20 +91,12 @@ window.DTB_TESTS.push({
       "texts": [
         {
           "doc": {
-            "title": "Persönliche Schutzausrüstung",
+            "title": "Willkommensmappe für neue Mitarbeitende",
             "meta": [],
             "sections": [
               {
-                "heading": "Sicherheitsschuhe und Arbeitskleidung",
-                "text": "Die richtige Schutzausrüstung schützt Sie vor Verletzungen. Deshalb gelten bei uns klare Regeln, die für alle verbindlich sind, auch für Besucher und Fremdfirmen. In allen Lagerbereichen und auf dem Hof müssen Sicherheitsschuhe getragen werden. Das gilt auch für Beschäftigte aus der Verwaltung, wenn sie die Halle nur kurz betreten. Neue Mitarbeitende erhalten in der ersten Woche ein Paar Schuhe aus unserem Sortiment, außerdem zwei Warnwesten und eine Arbeitsjacke. Die Kleidung bleibt Eigentum der Firma und wird bei Bedarf kostenlos ersetzt. Wer lieber Schuhe eines anderen Herstellers tragen möchte, kann diese selbst kaufen. Voraussetzung ist, dass die Schuhe der Schutzklasse S3 entsprechen. Gegen Vorlage der Rechnung erstattet die Firma einmal im Jahr bis zu 80 Euro."
-              },
-              {
-                "heading": "Gehörschutz und Handschuhe",
-                "text": "In der Kommissionierzone mit den Förderbändern ist es zeitweise sehr laut. Dort ist Gehörschutz vorgeschrieben, sobald die Anlage läuft. Einweg-Ohrstöpsel liegen an jedem Eingang der Zone bereit. Wer häufig in diesem Bereich arbeitet, kann beim Betriebsarzt einen angepassten Gehörschutz bestellen. Die Wartezeit beträgt etwa vier Wochen. Beim Öffnen von Kartons mit dem Cuttermesser sind Schnittschutzhandschuhe Pflicht. Sie erhalten sie in der Materialausgabe gegen Unterschrift."
-              },
-              {
-                "heading": "Kontrollen",
-                "text": "Bitte nehmen Sie diese Regeln ernst, denn sie dienen Ihrer eigenen Sicherheit. Die Schichtleitungen kontrollieren regelmäßig. Wer ohne Schutzausrüstung angetroffen wird, wird zunächst mündlich ermahnt. Im Wiederholungsfall folgt ein Gespräch mit der Personalabteilung. Wenn Ihre Ausrüstung beschädigt ist, melden Sie das bitte sofort Ihrer Schichtleitung."
+                "heading": "Persönliche Schutzausrüstung",
+                "text": "Die Vorschriften zur persönlichen Schutzausrüstung gelten für alle Personen, die sich in den Lagerbereichen oder auf dem Hof aufhalten. Dies gilt auch für Beschäftigte aus der Verwaltung, selbst wenn sie die Halle nur kurz betreten, sowie für Besucher und Fremdfirmen. Das Tragen von Sportschuhen oder Schuhen ohne Schutzkappe ist dort grundsätzlich untersagt.\n\nNeue Mitarbeitende werden in der ersten Woche mit einem Paar Sicherheitsschuhe aus unserem Sortiment, zwei Warnwesten und einer Arbeitsjacke ausgestattet. Die Ausrüstung bleibt Eigentum des Unternehmens und wird bei Verschleiß kostenlos ersetzt. Wird ein anderes Schuhmodell bevorzugt, ist die Beschaffung auf eigene Rechnung gestattet, sofern die Schuhe der Schutzklasse S3 entsprechen. Gegen Vorlage des Kaufbelegs beteiligt sich das Unternehmen einmal jährlich mit bis zu 80 Euro an den Kosten.\n\nIn der Kommissionierzone mit den Förderbändern ist das Tragen von Gehörschutz vorgeschrieben, solange die Anlage in Betrieb ist. An den Zugängen zur Zone stehen Spender mit Einweg-Ohrstöpseln bereit. Für Beschäftigte, die überwiegend in diesem Bereich eingesetzt sind, kann über den Betriebsarzt ein individuell angepasster Gehörschutz angefertigt werden; die Lieferzeit beträgt etwa vier Wochen. Beim Öffnen von Kartons mit dem Cuttermesser sind Schnittschutzhandschuhe zu tragen. Diese sind in der Materialausgabe gegen Unterschrift erhältlich.\n\nDie Einhaltung dieser Regeln wird von den Schichtleitungen regelmäßig überprüft. Wer ohne vorgeschriebene Ausrüstung angetroffen wird, erhält zunächst eine mündliche Ermahnung. Beschädigte Ausrüstung ist umgehend der Schichtleitung zu melden."
               }
             ]
           },
@@ -112,40 +104,32 @@ window.DTB_TESTS.push({
             {
               "nr": 6,
               "type": "rf",
-              "text": "Mitarbeitende dürfen auch selbst gekaufte Sicherheitsschuhe tragen.",
+              "text": "Beschäftigte können bei der Arbeit auch Sicherheitsschuhe tragen, die sie selbst bezahlt haben.",
               "answer": true,
-              "explain": "Im Text steht: Wer lieber Schuhe eines anderen Herstellers tragen möchte, kann diese selbst kaufen, wenn sie der Schutzklasse S3 entsprechen. Die Aussage ist also richtig."
+              "explain": "Im Text steht: Wird ein anderes Schuhmodell bevorzugt, ist die Beschaffung auf eigene Rechnung gestattet, sofern die Schuhe der Schutzklasse S3 entsprechen. Die Aussage ist also richtig."
             },
             {
               "nr": 7,
               "type": "mc",
-              "text": "Einen angepassten Gehörschutz",
+              "text": "Einen individuell angepassten Gehörschutz",
               "options": {
-                "a": "kann man über den Betriebsarzt bekommen.",
+                "a": "bekommen Beschäftigte, die meistens an den Förderbändern arbeiten.",
                 "b": "erhält man in der Materialausgabe gegen Unterschrift.",
-                "c": "findet man an jedem Eingang der Kommissionierzone."
+                "c": "findet man an den Zugängen zur Kommissionierzone."
               },
               "answer": "a",
-              "explain": "Im Text steht: Wer häufig in diesem Bereich arbeitet, kann beim Betriebsarzt einen angepassten Gehörschutz bestellen. An den Eingängen liegen nur Einweg-Ohrstöpsel, in der Materialausgabe gibt es Handschuhe."
+              "explain": "Im Text steht: Für Beschäftigte, die überwiegend in diesem Bereich eingesetzt sind, kann über den Betriebsarzt ein angepasster Gehörschutz angefertigt werden. An den Zugängen gibt es nur Einweg-Ohrstöpsel, in der Materialausgabe gibt es Handschuhe. Deshalb ist a richtig."
             }
           ]
         },
         {
           "doc": {
-            "title": "Weiterbildung",
+            "title": "Informationen für neue Kolleginnen und Kollegen",
             "meta": [],
             "sections": [
               {
-                "heading": "Interne Schulungen",
-                "text": "Wir möchten, dass sich unsere Mitarbeitenden fachlich weiterentwickeln. Deshalb bieten wir jedes Jahr ein internes Schulungsprogramm an, zum Beispiel Kurse zu Gefahrgut, zur Ladungssicherung und zu unserem Lagerverwaltungssystem. Die internen Schulungen finden während der Arbeitszeit statt und sind für Sie kostenlos. Das aktuelle Programm hängt am Schwarzen Brett neben der Kantine und steht im Intranet. Die Anmeldung erfolgt über Ihre Schichtleitung. Bitte melden Sie sich spätestens zwei Wochen vor dem Termin an, da die Plätze begrenzt sind."
-              },
-              {
-                "heading": "Staplerschein",
-                "text": "Wer einen Gabelstapler fahren möchte, braucht eine Ausbildung nach den Vorschriften der Berufsgenossenschaft. Der Kurs dauert drei Tage und wird von einem externen Anbieter auf unserem Gelände durchgeführt. Die Firma übernimmt die Kosten vollständig. Wenn Sie allerdings innerhalb von zwölf Monaten nach dem Kurs selbst kündigen, müssen Sie die Hälfte der Kursgebühr zurückzahlen. Diese Regelung steht in einer Vereinbarung, die Sie vor Kursbeginn unterschreiben. Nach dem Kurs bekommen Sie zuerst eine Einweisung auf unseren eigenen Geräten. Erst danach dürfen Sie allein fahren."
-              },
-              {
-                "heading": "Externe Weiterbildungen",
-                "text": "Für längere Weiterbildungen, etwa zum Fachwirt für Logistik, können Sie einen Zuschuss beantragen. Sprechen Sie zuerst mit Ihrer Abteilungsleitung. Den schriftlichen Antrag reichen Sie dann bis spätestens 30. September für das folgende Jahr bei der Personalentwicklung ein. Über die Anträge entscheidet eine Kommission, in der auch der Betriebsrat vertreten ist. Der Zuschuss beträgt bis zu 50 Prozent der Kursgebühren. Findet die Weiterbildung während der Arbeitszeit statt, können Sie zusätzlich bis zu fünf Tage Freistellung pro Jahr beantragen."
+                "heading": "Fort- und Weiterbildung",
+                "text": "Die fachliche Weiterentwicklung unserer Beschäftigten ist uns ein wichtiges Anliegen. Jedes Jahr wird daher ein internes Schulungsprogramm angeboten, unter anderem zu Gefahrgut, zur Lagerverwaltungssoftware und zur Kommunikation im Team. Die internen Schulungen finden während der Arbeitszeit statt und sind für die Teilnehmenden kostenfrei. Das aktuelle Programm wird zweimal im Jahr im Intranet sowie am Schwarzen Brett neben der Kantine veröffentlicht. Die Anmeldung erfolgt über die zuständige Schichtleitung und ist spätestens zwei Wochen vor dem Termin vorzunehmen, da die Zahl der Plätze begrenzt ist.\n\nFür längere berufsbegleitende Weiterbildungen, etwa zur Fachwirtin oder zum Fachwirt für Logistik, gewährt das Unternehmen einen Zuschuss von bis zu 50 Prozent der Lehrgangsgebühren. Vor der Antragstellung ist ein Gespräch mit der Abteilungsleitung zu führen, in dem geklärt wird, ob die Maßnahme zu den Aufgaben am Arbeitsplatz passt. Der schriftliche Antrag ist anschließend bis zum 30. September für das folgende Jahr bei der Personalentwicklung einzureichen.\n\nÜber die Vergabe der Zuschüsse entscheidet eine Kommission, der auch ein Mitglied des Betriebsrats angehört. Findet eine geförderte Weiterbildung teilweise während der Arbeitszeit statt, kann zusätzlich eine bezahlte Freistellung von bis zu fünf Arbeitstagen pro Jahr beantragt werden. Nach Abschluss jeder Maßnahme ist der Personalentwicklung eine Teilnahmebescheinigung vorzulegen."
               }
             ]
           },
@@ -153,21 +137,21 @@ window.DTB_TESTS.push({
             {
               "nr": 8,
               "type": "rf",
-              "text": "Wer kurz nach dem Staplerkurs selbst kündigt, muss die gesamten Kosten zurückzahlen.",
+              "text": "Für eine interne Schulung meldet man sich direkt bei der Personalentwicklung an.",
               "answer": false,
-              "explain": "Im Text steht: Wer innerhalb von zwölf Monaten selbst kündigt, muss die Hälfte der Kursgebühr zurückzahlen, nicht die gesamten Kosten. Die Aussage ist falsch."
+              "explain": "Im Text steht: Die Anmeldung zu den internen Schulungen erfolgt über die zuständige Schichtleitung. Bei der Personalentwicklung reicht man nur den Antrag auf einen Zuschuss für eine längere Weiterbildung ein. Die Aussage ist falsch."
             },
             {
               "nr": 9,
               "type": "mc",
-              "text": "Wer eine externe Weiterbildung machen möchte,",
+              "text": "Beschäftigte, die einen Zuschuss für eine längere Weiterbildung möchten,",
               "options": {
-                "a": "schickt den Antrag direkt an den Betriebsrat.",
-                "b": "sollte zuerst mit der Abteilungsleitung sprechen.",
-                "c": "muss sie vollständig selbst bezahlen."
+                "a": "reichen ihren Antrag beim Betriebsrat ein.",
+                "b": "klären zuerst mit ihrer Führungskraft, ob der Kurs zu ihrer Stelle passt.",
+                "c": "bekommen die gesamten Lehrgangsgebühren bezahlt."
               },
               "answer": "b",
-              "explain": "Im Text steht: Sprechen Sie zuerst mit Ihrer Abteilungsleitung. Der Antrag geht an die Personalentwicklung, und es gibt einen Zuschuss."
+              "explain": "Im Text steht: Vor der Antragstellung ist ein Gespräch mit der Abteilungsleitung zu führen. Der Antrag geht an die Personalentwicklung, und der Zuschuss beträgt höchstens 50 Prozent. Deshalb ist b richtig."
             }
           ]
         }
@@ -464,7 +448,7 @@ window.DTB_TESTS.push({
             {
               "s": "Nadine",
               "g": "f",
-              "t": "Das ist kein Problem. Ich schreib ihm vor der Schulung auf, wo was hinkommt, und leg den Zettel ins Fach an Rampe drei. Und in der Mittagspause erklär ich's ihm noch mal kurz."
+              "t": "Das ist kein Problem. Ich schreib ihm vor der Schulung auf, wo was hinkommt, und leg den Zettel ins Fach an Rampe drei. Und in der Mittagspause ruf ich ihn noch kurz an und erklär's ihm."
             },
             {
               "s": "Herr Wolf",
@@ -505,7 +489,7 @@ window.DTB_TESTS.push({
                 "c": "bereitet die Arbeit für einen Kollegen vor."
               },
               "answer": "c",
-              "explain": "Nadine schreibt für Mehmet auf, wo die Ware hinkommt, und erklärt es ihm in der Mittagspause. Die Schulung ist Pflicht, und danach muss sie zur Kita. Deshalb ist c richtig."
+              "explain": "Nadine schreibt für Mehmet auf, wo die Ware hinkommt, und ruft ihn in der Mittagspause an, um es ihm zu erklären. Die Schulung ist Pflicht, und danach muss sie zur Kita. Deshalb ist c richtig."
             }
           ]
         },
@@ -621,27 +605,27 @@ window.DTB_TESTS.push({
             {
               "s": "Lisa",
               "g": "f",
-              "t": "Tom, hast du kurz Zeit? Ich muss mit dir über gestern Nachmittag sprechen."
+              "t": "Tom, hast du kurz Zeit? Ich muss mit dir über gestern Nachmittag sprechen. Jasmin, komm doch bitte auch kurz dazu."
+            },
+            {
+              "s": "Jasmin",
+              "g": "f",
+              "t": "Ja, klar. Es geht um die Sache in Gang vier, oder?"
             },
             {
               "s": "Tom",
               "g": "m",
-              "t": "Gestern? Was war denn gestern?"
+              "t": "Ach so, das. Ja, ich hab dich zu spät gesehen, Jasmin. Aber es ist ja nichts passiert."
+            },
+            {
+              "s": "Jasmin",
+              "g": "f",
+              "t": "Na ja, das war wirklich knapp. Du bist mit dem Stapler um die Ecke gekommen, und ich stand mit dem Hubwagen mitten im Gang. Ich hab mich richtig erschrocken."
             },
             {
               "s": "Lisa",
               "g": "f",
-              "t": "Du bist mit dem Stapler durch Gang vier gefahren, und da war gerade Jasmin mit dem Hubwagen unterwegs. Das war ziemlich knapp. Sie hat sich richtig erschrocken."
-            },
-            {
-              "s": "Tom",
-              "g": "m",
-              "t": "Ach, das meinst du. Ja, ich hab sie zu spät gesehen. Aber es ist ja nichts passiert."
-            },
-            {
-              "s": "Lisa",
-              "g": "f",
-              "t": "Zum Glück. Aber genau deshalb spreche ich dich an. Gang vier ist für Stapler gesperrt, das weißt du doch. Das steht seit Jahren so in der Betriebsanweisung, und am Eingang hängt auch ein Schild."
+              "t": "Genau deshalb sprechen wir jetzt darüber. Gang vier ist für Stapler gesperrt, Tom, das weißt du doch. Das steht seit Jahren so in der Betriebsanweisung, und am Eingang hängt auch ein Schild."
             },
             {
               "s": "Tom",
@@ -656,7 +640,17 @@ window.DTB_TESTS.push({
             {
               "s": "Tom",
               "g": "m",
-              "t": "Okay, okay, ich hab's verstanden. Ab jetzt fahr ich außen rum. Muss ich jetzt irgendwas unterschreiben?"
+              "t": "Okay, okay, ich hab's verstanden. Ab jetzt fahr ich außen rum. Und, Jasmin, tut mir echt leid."
+            },
+            {
+              "s": "Jasmin",
+              "g": "f",
+              "t": "Schon gut. Ich pass in Zukunft auch besser auf, wenn ich aus dem Gang rauskomme."
+            },
+            {
+              "s": "Tom",
+              "g": "m",
+              "t": "Muss ich jetzt irgendwas unterschreiben?"
             },
             {
               "s": "Lisa",
@@ -669,19 +663,19 @@ window.DTB_TESTS.push({
               "t": "Ich soll das vor allen erzählen? Na ja, das ist mir ein bisschen peinlich."
             },
             {
+              "s": "Jasmin",
+              "g": "f",
+              "t": "Ach, Tom, die meisten fahren doch genauso. Wenn du das erzählst, hören die anderen bestimmt besser zu als bei einem Aushang."
+            },
+            {
               "s": "Lisa",
               "g": "f",
-              "t": "Du musst nicht lange reden. Zwei, drei Sätze reichen. Ehrlich gesagt bringt das mehr als jeder Aushang."
+              "t": "Genau. Zwei, drei Sätze reichen."
             },
             {
               "s": "Tom",
               "g": "m",
               "t": "Na gut. Dann mach ich das am Freitag."
-            },
-            {
-              "s": "Lisa",
-              "g": "f",
-              "t": "Danke, Tom. Und sag Jasmin vielleicht auch noch kurz was."
             }
           ],
           "tasks": [
@@ -702,7 +696,7 @@ window.DTB_TESTS.push({
                 "c": "soll einen neuen Aushang für Gang vier machen."
               },
               "answer": "a",
-              "explain": "Lisa möchte, dass Tom in der Teambesprechung erzählt, was passiert ist. Unterschreiben muss er nichts, und Lisa sagt, ein Aushang bringt weniger. Deshalb ist a richtig."
+              "explain": "Lisa möchte, dass Tom in der Teambesprechung erzählt, was passiert ist. Unterschreiben muss er nichts, und Jasmin sagt, die anderen hören dann besser zu als bei einem Aushang. Deshalb ist a richtig."
             }
           ]
         }

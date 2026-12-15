@@ -91,24 +91,12 @@ window.DTB_TESTS.push({
       "texts": [
         {
           "doc": {
-            "title": "Fort- und Weiterbildung im Kreisklinikum Talbach",
+            "title": "Aus dem Mitarbeiterhandbuch",
             "meta": [],
             "sections": [
               {
-                "heading": "Pflichtschulungen",
-                "text": "Für alle Beschäftigten in der Pflege gibt es jedes Jahr Pflichtschulungen, zum Beispiel zu Hygiene, Brandschutz und Reanimation. Die Termine finden Sie im Fortbildungskalender im Intranet. Bitte melden Sie sich über Ihre Stationsleitung an, damit die Teilnahme im Dienstplan berücksichtigt werden kann. Die Zeit für Pflichtschulungen gilt als Arbeitszeit. Findet eine Schulung an einem freien Tag statt, werden die Stunden Ihrem Arbeitszeitkonto gutgeschrieben."
-              },
-              {
-                "heading": "Interne Fortbildungen",
-                "text": "Darüber hinaus bietet unsere hauseigene Akademie zahlreiche freiwillige Kurse an, etwa zu Wundversorgung, Gesprächen mit Angehörigen oder Palliativpflege. Das aktuelle Programm erscheint zweimal im Jahr und liegt auch auf allen Stationen aus. Diese Kurse sind für Mitarbeitende kostenlos. Pro Jahr stehen jeder Vollzeitkraft fünf Fortbildungstage zur Verfügung; bei Teilzeit gilt ein entsprechender Anteil."
-              },
-              {
-                "heading": "Externe Fortbildungen",
-                "text": "Möchten Sie eine Veranstaltung außerhalb des Klinikums besuchen, stellen Sie bitte mindestens sechs Wochen vorher einen Antrag. Das Formular geben Sie bei Ihrer Stationsleitung ab. Sie leitet es mit ihrer Stellungnahme an die Pflegedirektion weiter. Ob und in welcher Höhe sich das Klinikum an den Kosten beteiligt, wird im Einzelfall entschieden. Bei teuren Weiterbildungen kann eine Rückzahlungsvereinbarung nötig sein: Wenn Sie das Klinikum kurz nach dem Abschluss verlassen, zahlen Sie einen Teil der Kosten zurück."
-              },
-              {
-                "heading": "Nachweis",
-                "text": "Bitte reichen Sie nach jeder Fortbildung die Teilnahmebescheinigung bei der Akademie ein. Nur so können wir Ihre Fortbildungsstunden vollständig erfassen und bei Bedarf bestätigen."
+                "heading": "Fortbildungen im Kreisklinikum",
+                "text": "Für alle Beschäftigten im Pflegedienst sind jährlich Pflichtschulungen zu Hygiene, Brandschutz und Reanimation vorgesehen. Die Termine werden im Fortbildungskalender im Intranet veröffentlicht. Die Anmeldung erfolgt über die Stationsleitung, damit die Teilnahme bei der Dienstplanung berücksichtigt werden kann. Fällt ein Termin auf einen dienstfreien Tag, werden die Stunden dem Arbeitszeitkonto gutgeschrieben.\n\nDarüber hinaus bietet die hauseigene Akademie freiwillige Kurse an, etwa zur Wundversorgung, zur Palliativpflege oder zu Gesprächen mit Angehörigen. Diese Kurse sind für Mitarbeitende kostenlos. Pro Kalenderjahr stehen Vollzeitbeschäftigten fünf Fortbildungstage zur Verfügung; für Teilzeitkräfte gilt ein entsprechender Anteil.\n\nFür Veranstaltungen außerhalb des Hauses ist ein schriftlicher Antrag erforderlich. Das Formular ist bei der Stationsleitung abzugeben, die es mit ihrer Stellungnahme an die Pflegedirektion weiterleitet. Anträge für das zweite Halbjahr müssen bis zum 31. März vorliegen, Anträge für das erste Halbjahr bis zum 30. September des Vorjahres. Ob und in welcher Höhe sich das Klinikum an den Kosten beteiligt, wird im Einzelfall entschieden. Bei kostenintensiven Weiterbildungen kann eine Rückzahlungsvereinbarung erforderlich sein.\n\nNach jeder Fortbildung, ob intern oder extern, ist die Teilnahmebescheinigung bei der Akademie einzureichen. Nur so können die Fortbildungsstunden vollständig erfasst und bei Bedarf, zum Beispiel für die Praxisanleitung, bestätigt werden."
               }
             ]
           },
@@ -116,44 +104,32 @@ window.DTB_TESTS.push({
             {
               "nr": 6,
               "type": "rf",
-              "text": "Wer an einem freien Tag an einer Pflichtschulung teilnimmt, bekommt die Stunden gutgeschrieben.",
+              "text": "Auch eine Pflichtschulung an einem dienstfreien Tag zählt als Arbeitszeit.",
               "answer": true,
-              "explain": "Im Text steht: „Findet eine Schulung an einem freien Tag statt, werden die Stunden Ihrem Arbeitszeitkonto gutgeschrieben.“ Die Aussage ist richtig."
+              "explain": "Im Text steht: Fällt ein Termin auf einen dienstfreien Tag, werden die Stunden dem Arbeitszeitkonto gutgeschrieben. Die Aussage ist also richtig."
             },
             {
               "nr": 7,
               "type": "mc",
-              "text": "Für eine externe Fortbildung ...",
+              "text": "Ein Antrag auf eine externe Fortbildung",
               "options": {
-                "a": "meldet man sich direkt bei der Akademie an.",
-                "b": "muss man den Antrag rechtzeitig über die Stationsleitung stellen.",
-                "c": "übernimmt das Klinikum immer die gesamten Kosten."
+                "a": "ist direkt bei der hauseigenen Akademie einzureichen.",
+                "b": "geht zuerst an die Leitung der eigenen Station.",
+                "c": "führt immer dazu, dass das Klinikum die Kosten übernimmt."
               },
               "answer": "b",
-              "explain": "Der Antrag muss „mindestens sechs Wochen vorher“ gestellt und bei der Stationsleitung abgegeben werden. Über die Kosten wird „im Einzelfall“ entschieden, also ist c falsch."
+              "explain": "Im Text steht: Das Formular ist bei der Stationsleitung abzugeben, die es an die Pflegedirektion weiterleitet. Bei der Akademie reicht man nur die Teilnahmebescheinigung ein, und über die Kosten wird im Einzelfall entschieden. Deshalb ist b richtig."
             }
           ]
         },
         {
           "doc": {
-            "title": "Krankmeldung - so gehen Sie vor",
+            "title": "Intranet: Personal und Organisation",
             "meta": [],
             "sections": [
               {
-                "heading": "Wenn Sie krank sind",
-                "text": "Sind Sie krank und können nicht zum Dienst kommen, rufen Sie bitte so früh wie möglich, spätestens aber eine Stunde vor Dienstbeginn, auf Ihrer Station an. Wenn niemand abnimmt, versuchen Sie es bitte nach einigen Minuten noch einmal. Nachts und am Wochenende erreichen Sie die diensthabende Pflegekoordination unter der Nummer 2200. Eine Nachricht per SMS oder Messenger reicht nicht aus, denn die Station muss sofort reagieren und eine Vertretung finden können. Sagen Sie bitte auch, wie lange Sie voraussichtlich fehlen werden. Über Ihre Diagnose müssen Sie keine Auskunft geben."
-              },
-              {
-                "heading": "Ärztliche Bescheinigung",
-                "text": "Dauert die Arbeitsunfähigkeit länger als drei Kalendertage, müssen Sie spätestens am vierten Tag eine Ärztin oder einen Arzt aufsuchen. Die Krankschreibung wird elektronisch an Ihre Krankenkasse übermittelt, und die Personalabteilung ruft sie dort ab. Einen Papierausdruck müssen Sie deshalb nicht mehr abgeben. Wird die Krankschreibung verlängert, informieren Sie Ihre Station bitte selbst über das neue voraussichtliche Ende."
-              },
-              {
-                "heading": "Krank während des Dienstes",
-                "text": "Fühlen Sie sich während der Arbeit krank, sprechen Sie zuerst mit der Schichtleitung. Sie organisiert eine Vertretung und trägt Ihre Abmeldung in das Zeiterfassungssystem ein. Bitte gehen Sie nicht ohne Absprache nach Hause."
-              },
-              {
-                "heading": "Nach der Rückkehr",
-                "text": "Waren Sie innerhalb von zwölf Monaten länger als sechs Wochen arbeitsunfähig, bietet Ihnen das Klinikum ein Gespräch zum betrieblichen Eingliederungsmanagement an. Darin überlegen wir gemeinsam mit Ihnen, wie wir Ihren Arbeitsplatz so gestalten können, dass Sie gesund bleiben. Die Teilnahme ist freiwillig."
+                "heading": "Krankmeldung und Arbeitsunfähigkeit",
+                "text": "Im Falle einer Erkrankung ist die eigene Station so früh wie möglich, spätestens jedoch eine Stunde vor Dienstbeginn, telefonisch zu informieren. Nachts sowie an Wochenenden und Feiertagen ist die diensthabende Pflegekoordination unter der Durchwahl 2200 zu erreichen. Meldungen per SMS oder über Messenger-Dienste werden nicht akzeptiert, da die Station kurzfristig für Ersatz sorgen muss. Anzugeben ist die voraussichtliche Dauer der Abwesenheit; Angaben zur Diagnose sind nicht erforderlich.\n\nDauert die Arbeitsunfähigkeit länger als drei Kalendertage, ist sie spätestens am darauffolgenden Arbeitstag ärztlich feststellen zu lassen. Bei gesetzlich Versicherten übermittelt die Praxis die Daten elektronisch an die Krankenkasse, wo sie von der Personalabteilung abgerufen werden. Die Abgabe eines Papierausdrucks ist in diesem Fall nicht mehr notwendig. Wird die Krankschreibung verlängert, ist die Station über das neue voraussichtliche Ende zu informieren.\n\nWer während des Dienstes erkrankt, hat sich vor dem Verlassen der Station bei der Schichtleitung abzumelden. Diese organisiert eine Vertretung und trägt die Abmeldung in das Zeiterfassungssystem ein.\n\nWaren Beschäftigte innerhalb von zwölf Monaten insgesamt länger als sechs Wochen arbeitsunfähig, wird ihnen ein Gespräch zum betrieblichen Eingliederungsmanagement angeboten. Ziel ist es, gemeinsam Wege zu finden, wie der Arbeitsplatz gesundheitsgerecht gestaltet werden kann. Die Teilnahme ist freiwillig."
               }
             ]
           },
@@ -161,21 +137,21 @@ window.DTB_TESTS.push({
             {
               "nr": 8,
               "type": "rf",
-              "text": "Eine Krankmeldung per SMS an die Station ist ausreichend.",
+              "text": "Man kann sich auch mit einer kurzen Textnachricht an die Station krankmelden.",
               "answer": false,
-              "explain": "Im Text steht: „Eine Nachricht per SMS oder Messenger reicht nicht aus.“ Man muss anrufen. Die Aussage ist falsch."
+              "explain": "Im Text steht: Meldungen per SMS oder über Messenger-Dienste werden nicht akzeptiert. Man muss die Station anrufen. Die Aussage ist falsch."
             },
             {
               "nr": 9,
               "type": "mc",
-              "text": "Wer sich während des Dienstes krank fühlt, ...",
+              "text": "Beschäftigte, die sich im Laufe einer Schicht krank fühlen,",
               "options": {
-                "a": "spricht zuerst mit der Schichtleitung.",
-                "b": "meldet sich in der Personalabteilung ab.",
-                "c": "darf sofort nach Hause gehen."
+                "a": "dürfen erst gehen, wenn die verantwortliche Person ihrer Schicht Bescheid weiß.",
+                "b": "tragen ihre Abmeldung selbst in das Zeiterfassungssystem ein.",
+                "c": "rufen die Pflegekoordination unter der Durchwahl 2200 an."
               },
               "answer": "a",
-              "explain": "Im Text steht: „sprechen Sie zuerst mit der Schichtleitung“. Man soll „nicht ohne Absprache nach Hause“ gehen, also ist c falsch."
+              "explain": "Im Text steht: Wer während des Dienstes erkrankt, hat sich vor dem Verlassen der Station bei der Schichtleitung abzumelden. Die Schichtleitung trägt die Abmeldung ein, und die Nummer 2200 gilt nachts und am Wochenende. Deshalb ist a richtig."
             }
           ]
         }
@@ -433,7 +409,7 @@ window.DTB_TESTS.push({
             {
               "s": "Frau Brückner",
               "g": "f",
-              "t": "Mateo, haben Sie fünf Minuten? Ich hätte eine Frage an Sie, und Sie dürfen ruhig Nein sagen."
+              "t": "Mateo, haben Sie fünf Minuten? Frau Lorenz und ich hätten eine Frage an Sie, und Sie dürfen ruhig Nein sagen."
             },
             {
               "s": "Mateo",
@@ -443,15 +419,15 @@ window.DTB_TESTS.push({
             {
               "s": "Frau Brückner",
               "g": "f",
-              "t": "Frau Lorenz geht im Frühjahr in Rente. Sie war ja seit Jahren unsere Hygienebeauftragte auf der Station. Ich suche jemanden, der das übernimmt. Und ich habe sofort an Sie gedacht."
+              "t": "Frau Lorenz geht ja im Frühjahr in Rente. Sie ist seit Jahren unsere Hygienebeauftragte auf der Station. Ich suche jemanden, der das übernimmt. Und ich habe sofort an Sie gedacht."
             },
             {
               "s": "Mateo",
               "g": "m",
-              "t": "An mich? Oh. Ehrlich gesagt weiß ich gar nicht genau, was Frau Lorenz da alles gemacht hat."
+              "t": "An mich? Oh. Ehrlich gesagt weiß ich gar nicht genau, was Sie da alles machen, Frau Lorenz."
             },
             {
-              "s": "Frau Brückner",
+              "s": "Frau Lorenz",
               "g": "f",
               "t": "Also, Sie sind dann für das Team die erste Person bei allen Fragen zur Hygiene. Zum Beispiel, wenn ein Patient einen Keim hat und isoliert werden muss. Einmal im Monat beobachten Sie die Händedesinfektion und schreiben die Ergebnisse auf. Und alle drei Monate treffen Sie sich mit der Hygienefachkraft der Klinik."
             },
@@ -481,9 +457,9 @@ window.DTB_TESTS.push({
               "t": "Hm. Zwei Stunden, das ist fair. Und wann würde ich anfangen?"
             },
             {
-              "s": "Frau Brückner",
+              "s": "Frau Lorenz",
               "g": "f",
-              "t": "Nach dem Kurs. Bis dahin macht Frau Lorenz noch alles. Sie können sie aber vorher ein paarmal begleiten, dann sehen Sie, wie es läuft."
+              "t": "Nach dem Kurs. Bis dahin mache ich noch alles. Aber Sie können mich vorher ein paarmal begleiten, dann sehen Sie, wie es läuft. Ich zeige Ihnen gern alles."
             },
             {
               "s": "Mateo",
@@ -514,7 +490,7 @@ window.DTB_TESTS.push({
                 "c": "kontrolliert ab sofort jeden Tag die Händedesinfektion."
               },
               "answer": "b",
-              "explain": "Frau Brückner sagt: Sie sind dann für das Team die erste Person bei allen Fragen zur Hygiene. Der Kurs zählt als Arbeitszeit, und die Kontrolle ist einmal im Monat. Deshalb ist b richtig."
+              "explain": "Frau Lorenz sagt: Sie sind dann für das Team die erste Person bei allen Fragen zur Hygiene. Der Kurs zählt als Arbeitszeit, und die Kontrolle ist einmal im Monat. Deshalb ist b richtig."
             }
           ]
         },
@@ -660,7 +636,7 @@ window.DTB_TESTS.push({
             {
               "s": "Frau Petersen",
               "g": "f",
-              "t": "Den Beitrag der Stadt, der hängt vom Einkommen ab. Das Mittagessen übernimmt die Klinik. Und noch was: Wenn Sie den Bogen bis Ende Januar abgeben, sind Sie bei der ersten Verteilung dabei."
+              "t": "Sie zahlen den normalen Beitrag der Stadt. Der hängt vom Einkommen ab. Das Mittagessen übernimmt die Klinik. Und noch was: Wenn Sie den Bogen bis Ende Januar abgeben, sind Sie bei der ersten Verteilung dabei."
             },
             {
               "s": "Herr Okafor",

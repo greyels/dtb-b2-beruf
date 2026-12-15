@@ -3,7 +3,7 @@ window.DTB_TESTS.push({
   "id": "mt08",
   "title": "Modelltest 8",
   "sector": "Büro, Verwaltung und Personal",
-  "summary": "Ein Modelltest aus Büro, Verwaltung und Personal: die E-Rechnung, eine Datenschutzpanne, Reisekosten, Gleitzeit und Zeiterfassung, Familie und Beruf, die digitale Personalakte und berufliche Weiterbildung.",
+  "summary": "Ein Modelltest aus Büro, Verwaltung und Personal: die E-Rechnung, eine Datenschutzpanne, Reisekosten, Zeiterfassung, private Internetnutzung am Arbeitsplatz, Familie und Beruf, die digitale Personalakte und berufliche Weiterbildung.",
   "lesen": {
     "teil1": {
       "situation": "Sie arbeiten in der Personalabteilung eines Unternehmens und lesen in einem Fachportal kurze Texte. Verschiedene Kolleginnen und Kollegen bitten Sie um Lesetipps. Entscheiden Sie, welcher Text a-h zu welcher Person 1-5 passt. Drei Texte passen nicht.",
@@ -91,29 +91,12 @@ window.DTB_TESTS.push({
       "texts": [
         {
           "doc": {
-            "title": "Gleitzeit und Zeiterfassung",
-            "meta": [
-              [
-                "Bereich",
-                "Personal"
-              ],
-              [
-                "Stand",
-                "Januar"
-              ]
-            ],
+            "title": "Intranet: IT und Arbeitsplatz",
+            "meta": [],
             "sections": [
               {
-                "heading": "",
-                "text": "Bei der Hellwig Immobilienverwaltung arbeiten alle Beschäftigten in der Verwaltung mit Gleitzeit. Sie können Beginn und Ende Ihres Arbeitstages innerhalb der Rahmenzeit von 6:30 bis 19:30 Uhr selbst bestimmen. Während der Kernzeit von 9:30 bis 14:30 Uhr, am Freitag bis 12:00 Uhr, müssen Sie aber anwesend sein. Wenn Sie in der Kernzeit einen privaten Termin haben, zum Beispiel beim Arzt, sprechen Sie das bitte vorher mit Ihrer Teamleitung ab."
-              },
-              {
-                "heading": "Zeiterfassung",
-                "text": "Ihre Arbeitszeit erfassen Sie mit Ihrem Mitarbeiterausweis am Terminal im Eingangsbereich. Wenn Sie mobil arbeiten, buchen Sie Ihre Zeiten in der Zeiterfassungs-App. Bei einer Arbeitszeit von mehr als sechs Stunden zieht das System automatisch 30 Minuten Pause ab. Sie müssen die Pause also nicht extra buchen. Längere Pausen müssen Sie allerdings selbst eintragen. Bitte prüfen Sie Ihre Zeiten einmal pro Woche in der App. Vergessene Buchungen können Sie dort selbst korrigieren."
-              },
-              {
-                "heading": "Gleitzeitkonto",
-                "text": "Auf Ihrem Gleitzeitkonto dürfen Sie höchstens 40 Plusstunden und 10 Minusstunden haben. Wenn Sie die Grenze von 40 Stunden erreichen, informieren Sie bitte Ihre Vorgesetzte oder Ihren Vorgesetzten, damit Sie gemeinsam einen Ausgleich planen. Minusstunden gleichen Sie bitte innerhalb von drei Monaten aus. Plusstunden können Sie auch als ganze Gleittage nehmen, maximal zwei Tage pro Monat. Gleittage beantragen Sie mindestens drei Arbeitstage vorher im Personalportal, genau wie normalen Urlaub. Bei Fragen hilft Ihnen Frau Szymański aus der Personalabteilung, Durchwahl 214."
+                "heading": "Private Nutzung von Internet, E-Mail und Telefon",
+                "text": "Die IT-Ausstattung der Hellwig Immobilienverwaltung wird den Beschäftigten für dienstliche Zwecke zur Verfügung gestellt. Eine private Nutzung des Internets ist in geringem Umfang gestattet, sofern sie außerhalb der Arbeitszeit, also etwa in den Pausen, erfolgt. Das Herunterladen von Programmen, Musik oder Filmen ist grundsätzlich untersagt. Soziale Netzwerke dürfen ebenfalls nur in den Pausen genutzt werden.\n\nDas dienstliche E-Mail-Postfach darf nicht für private Zwecke verwendet werden. Private Nachrichten sind über ein eigenes Postfach zu versenden, das ausschließlich im Browser aufgerufen werden darf. Anhänge aus privaten Postfächern sind nicht auf den Rechnern der Firma zu speichern, da sie Schadsoftware enthalten können.\n\nKurze private Telefongespräche über das Diensttelefon sind auch während der Arbeitszeit gestattet, sofern sie dringend sind, zum Beispiel bei der Erkrankung eines Familienmitglieds. Gespräche ins Ausland sowie zu kostenpflichtigen Sondernummern sind nur mit Zustimmung der Teamleitung zulässig. Das eigene Mobiltelefon darf genutzt werden, solange Kundengespräche und Besprechungen dadurch nicht gestört werden.\n\nIm Falle eines begründeten Verdachts auf Missbrauch können die Nutzungsdaten ausgewertet werden. Dies geschieht ausschließlich gemeinsam mit dem Betriebsrat und der oder dem Datenschutzbeauftragten. Eine laufende Kontrolle einzelner Beschäftigter findet nicht statt. Fragen zur Nutzung beantwortet die IT-Abteilung unter der Durchwahl 300."
               }
             ]
           },
@@ -121,53 +104,32 @@ window.DTB_TESTS.push({
             {
               "nr": 6,
               "type": "rf",
-              "text": "Vergessene Zeitbuchungen muss man der Personalabteilung melden, damit sie korrigiert werden.",
+              "text": "Private E-Mails dürfen über die dienstliche Adresse verschickt werden, wenn das in der Pause passiert.",
               "answer": false,
-              "explain": "Im Text steht: „Vergessene Buchungen können Sie dort selbst korrigieren.“ Man macht das also selbst in der App. Deshalb ist die Aussage falsch."
+              "explain": "Im Text steht: „Das dienstliche E-Mail-Postfach darf nicht für private Zwecke verwendet werden.“ Die Regel mit der Pause gilt nur für das Internet. Die Aussage ist also falsch."
             },
             {
               "nr": 7,
               "type": "mc",
-              "text": "Gleittage",
+              "text": "Private Anrufe mit dem Telefon am Arbeitsplatz ...",
               "options": {
-                "a": "darf man nur am Freitag nehmen.",
-                "b": "muss man einige Tage vorher im Personalportal beantragen.",
-                "c": "kann man ohne Antrag nehmen, wenn man genug Plusstunden hat."
+                "a": "sind ins Ausland in keinem Fall erlaubt.",
+                "b": "sind in Ordnung, wenn sie nicht warten können und nicht lange dauern.",
+                "c": "dürfen nur in den Pausen geführt werden."
               },
               "answer": "b",
-              "explain": "Im Text steht: \"Gleittage beantragen Sie mindestens drei Arbeitstage vorher im Personalportal.\" Deshalb ist b richtig."
+              "explain": "Im Text steht: „Kurze private Telefongespräche über das Diensttelefon sind auch während der Arbeitszeit gestattet, sofern sie dringend sind.“ Ins Ausland darf man mit Zustimmung der Teamleitung telefonieren. Deshalb ist b richtig."
             }
           ]
         },
         {
           "doc": {
-            "title": "Was tun bei Krankheit?",
-            "meta": [
-              [
-                "Bereich",
-                "Personal"
-              ],
-              [
-                "Stand",
-                "Januar"
-              ]
-            ],
+            "title": "Hinweise der Personalabteilung",
+            "meta": [],
             "sections": [
               {
-                "heading": "Krankmeldung",
-                "text": "Wenn Sie krank sind und nicht arbeiten können, informieren Sie bitte am ersten Tag bis spätestens 9 Uhr Ihre Teamleitung, telefonisch oder per E-Mail. Eine Nachricht an Kolleginnen oder Kollegen reicht nicht aus. Sagen Sie auch, wie lange Sie voraussichtlich fehlen werden und ob dringende Termine verschoben werden müssen. Wenn Ihr Kind krank ist und Sie deshalb zu Hause bleiben müssen, gelten besondere Regeln. Informieren Sie sich dazu bitte in der Personalabteilung."
-              },
-              {
-                "heading": "Ärztliche Bescheinigung",
-                "text": "Ab dem dritten Krankheitstag brauchen Sie eine Arbeitsunfähigkeitsbescheinigung von Ihrer Ärztin oder Ihrem Arzt. Die Bescheinigung müssen Sie nicht selbst bei uns abgeben: Die Arztpraxis meldet sie elektronisch an Ihre Krankenkasse, und unsere Personalabteilung ruft die Daten dort ab. Wichtig ist nur, dass Sie wirklich zum Arzt gehen. Die gleichen Regeln gelten übrigens auch, wenn Sie an einem Tag eigentlich mobil arbeiten wollten."
-              },
-              {
-                "heading": "Krank im Urlaub",
-                "text": "Wenn Sie während Ihres Urlaubs krank werden, verlieren Sie Ihre Urlaubstage nicht. Die Krankheitstage werden nicht als Urlaub gezählt, wenn Sie uns eine ärztliche Bescheinigung schicken. Das gilt auch dann, wenn Sie nur einen einzigen Tag krank sind. Der Urlaub verlängert sich aber nicht automatisch: Die Tage werden Ihrem Konto gutgeschrieben, und Sie können sie später nehmen."
-              },
-              {
-                "heading": "Nach längerer Krankheit",
-                "text": "Wer innerhalb von zwölf Monaten länger als sechs Wochen krank war, bekommt von uns ein Gespräch zur Wiedereingliederung angeboten. Die Teilnahme ist freiwillig."
+                "heading": "Krankheit im Urlaub und Rückkehr nach längerer Krankheit",
+                "text": "Erkranken Beschäftigte während ihres Urlaubs, werden die Tage der Arbeitsunfähigkeit nicht auf den Jahresurlaub angerechnet. Voraussetzung ist, dass die Erkrankung durch eine ärztliche Bescheinigung nachgewiesen wird. Eine solche Bescheinigung ist in diesem Fall bereits ab dem ersten Krankheitstag erforderlich. Die Erkrankung ist außerdem unverzüglich der Teamleitung mitzuteilen, auch wenn man sich im Ausland aufhält.\n\nDer Urlaub verlängert sich durch die Krankheit nicht automatisch. Wer wieder arbeitsfähig ist, kehrt zum ursprünglich geplanten Termin an den Arbeitsplatz zurück. Die nicht verbrauchten Urlaubstage werden dem Urlaubskonto gutgeschrieben und können zu einem späteren Zeitpunkt neu beantragt werden. Der neue Zeitraum ist wie üblich mit der Teamleitung abzustimmen.\n\nSind Beschäftigte innerhalb von zwölf Monaten länger als sechs Wochen arbeitsunfähig, ob ohne Unterbrechung oder in mehreren Zeiträumen, bietet die Personalabteilung ein betriebliches Eingliederungsmanagement an. In vertraulichen Gesprächen wird gemeinsam überlegt, wie die Arbeit erleichtert werden kann, beispielsweise durch veränderte Arbeitszeiten oder eine andere Ausstattung des Arbeitsplatzes.\n\nOb sie dieses Angebot annehmen, entscheiden die Beschäftigten selbst. Auf Wunsch kann eine Vertrauensperson, etwa ein Mitglied des Betriebsrats, an den Gesprächen teilnehmen. Alle Informationen werden getrennt von der Personalakte aufbewahrt und nur mit Zustimmung der betroffenen Person weitergegeben."
               }
             ]
           },
@@ -175,21 +137,21 @@ window.DTB_TESTS.push({
             {
               "nr": 8,
               "type": "rf",
-              "text": "Nach einer langen Krankheit kann man selbst entscheiden, ob man an einem Gespräch zur Wiedereingliederung teilnimmt.",
+              "text": "Beschäftigte, die lange krank waren, sind nicht verpflichtet, an Gesprächen über ihre Situation am Arbeitsplatz teilzunehmen.",
               "answer": true,
-              "explain": "Im Text steht: Wer länger als sechs Wochen krank war, bekommt ein Gespräch angeboten. „Die Teilnahme ist freiwillig.“ Deshalb ist die Aussage richtig."
+              "explain": "Im Text steht: „Ob sie dieses Angebot annehmen, entscheiden die Beschäftigten selbst.“ Die Gespräche sind also freiwillig. Die Aussage ist richtig."
             },
             {
               "nr": 9,
               "type": "mc",
-              "text": "Wenn man im Urlaub krank wird,",
+              "text": "Wer im Urlaub krank wird, ...",
               "options": {
-                "a": "zählen die Krankheitstage mit ärztlicher Bescheinigung nicht als Urlaub.",
-                "b": "muss man nur die Kolleginnen und Kollegen informieren.",
-                "c": "bekommt man die Tage nur zurück, wenn man mehr als drei Tage krank war."
+                "a": "verliert für diese Tage keinen Urlaub, wenn er ein Attest hat.",
+                "b": "darf entsprechend länger im Urlaub bleiben.",
+                "c": "braucht erst ab dem dritten Tag eine ärztliche Bescheinigung."
               },
               "answer": "a",
-              "explain": "Im Text steht: \"Die Krankheitstage werden nicht als Urlaub gezählt, wenn Sie uns eine ärztliche Bescheinigung schicken. Das gilt auch dann, wenn Sie nur einen einzigen Tag krank sind.\" Deshalb ist a richtig."
+              "explain": "Im Text steht: Die Tage der Arbeitsunfähigkeit werden nicht auf den Jahresurlaub angerechnet, wenn eine ärztliche Bescheinigung vorliegt, und zwar ab dem ersten Tag. Der Urlaub verlängert sich aber nicht automatisch. Deshalb ist a richtig."
             }
           ]
         }
@@ -462,7 +424,12 @@ window.DTB_TESTS.push({
             {
               "s": "Frau Kampmann",
               "g": "f",
-              "t": "Oh. Also bei jemandem außerhalb der Firma. Was steht genau in der Liste?"
+              "t": "Oh. Also bei jemandem außerhalb der Firma. Gut, dass du sofort zu mir kommst. Herr Sommer, unser Datenschutzbeauftragter, sitzt gleich nebenan. Den hole ich sofort dazu. Herr Sommer, haben Sie kurz Zeit?"
+            },
+            {
+              "s": "Herr Sommer",
+              "g": "m",
+              "t": "Ja, natürlich. Ich hab schon ein bisschen mitgehört. Was steht denn genau in der Liste?"
             },
             {
               "s": "Leon",
@@ -470,9 +437,9 @@ window.DTB_TESTS.push({
               "t": "Namen, Personalnummern, die Überstunden und die Krankheitstage von allen in der Produktion. Ungefähr achtzig Leute."
             },
             {
-              "s": "Frau Kampmann",
-              "g": "f",
-              "t": "Okay. Gut, dass du sofort zu mir kommst, das ist das Wichtigste. So einen Fall müssen wir wahrscheinlich innerhalb von zweiundsiebzig Stunden melden. Ich rufe gleich Herrn Sommer an, unseren Datenschutzbeauftragten. Der entscheidet, was weiter passiert."
+              "s": "Herr Sommer",
+              "g": "m",
+              "t": "Hm, Krankheitstage sind besonders sensible Daten. So einen Fall müssen wir wahrscheinlich innerhalb von zweiundsiebzig Stunden bei der Behörde melden. Das kläre ich heute noch."
             },
             {
               "s": "Leon",
@@ -480,9 +447,9 @@ window.DTB_TESTS.push({
               "t": "Soll ich dem Herrn Lang schreiben, dass er die Mail löschen soll?"
             },
             {
-              "s": "Frau Kampmann",
-              "g": "f",
-              "t": "Nein, bitte nicht. Das macht Herr Sommer, der weiß, wie man das richtig formuliert. Du schreibst mir bitte genau auf, was passiert ist: Uhrzeit, Empfänger, welcher Anhang. Am besten gleich."
+              "s": "Herr Sommer",
+              "g": "m",
+              "t": "Nein, bitte nicht. Das mache ich, ich weiß, wie man das richtig formuliert. Schreiben Sie mir bitte genau auf, was passiert ist: Uhrzeit, Empfänger, welcher Anhang. Am besten gleich."
             },
             {
               "s": "Leon",
@@ -492,17 +459,17 @@ window.DTB_TESTS.push({
             {
               "s": "Frau Kampmann",
               "g": "f",
-              "t": "Ich weiß. Das kann jedem passieren, wenn es schnell gehen muss. Eine neue Schulung brauchst du deshalb nicht. Aber schalte bitte in deinem Mailprogramm die automatischen Vorschläge aus. Und Listen mit Personaldaten schicken wir intern sowieso nur über den gesicherten Ordner, nicht per Mail. Das steht schon lange so in unserer Richtlinie."
+              "t": "Ich weiß. Das kann jedem passieren, wenn es schnell gehen muss. Eine neue Schulung brauchst du deshalb nicht. Aber schalte bitte in deinem Mailprogramm die automatischen Vorschläge aus."
+            },
+            {
+              "s": "Herr Sommer",
+              "g": "m",
+              "t": "Und Listen mit Personaldaten schicken wir intern sowieso nur über den gesicherten Ordner, nicht per Mail. Das steht schon lange so in unserer Richtlinie."
             },
             {
               "s": "Leon",
               "g": "m",
               "t": "Stimmt, das hätte ich machen sollen."
-            },
-            {
-              "s": "Frau Kampmann",
-              "g": "f",
-              "t": "Gut. Jetzt schreib die Notiz, und ich telefoniere mit Herrn Sommer."
             }
           ],
           "tasks": [
@@ -511,7 +478,7 @@ window.DTB_TESTS.push({
               "type": "rf",
               "text": "Frau Kampmann informiert Leon über neue Regeln zum Datenschutz.",
               "answer": false,
-              "explain": "Leon meldet einen eigenen Fehler: Er hat eine Liste mit Personaldaten an die falsche Adresse geschickt. Die Regeln sind nicht neu, sie stehen schon lange in der Richtlinie. Die Aussage ist falsch."
+              "explain": "Leon meldet einen eigenen Fehler: Er hat eine Liste mit Personaldaten an die falsche Adresse geschickt. Die Regeln sind nicht neu, Herr Sommer sagt: Das steht schon lange so in unserer Richtlinie. Die Aussage ist falsch."
             },
             {
               "nr": 23,
@@ -523,7 +490,7 @@ window.DTB_TESTS.push({
                 "c": "gibt den Vorfall sofort an den zuständigen Kollegen weiter."
               },
               "answer": "c",
-              "explain": "Frau Kampmann sagt: Ich rufe gleich Herrn Sommer an, unseren Datenschutzbeauftragten. Er schreibt auch dem Empfänger, und eine neue Schulung braucht Leon nicht. Deshalb ist c richtig."
+              "explain": "Frau Kampmann holt sofort Herrn Sommer dazu, den Datenschutzbeauftragten. Er schreibt auch dem Empfänger, und eine neue Schulung braucht Leon nicht. Deshalb ist c richtig."
             }
           ]
         },

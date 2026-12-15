@@ -91,29 +91,12 @@ window.DTB_TESTS.push({
       "texts": [
         {
           "doc": {
-            "title": "Dienstplan, Schichttausch und Zeiterfassung",
-            "meta": [
-              [
-                "Für",
-                "alle neuen Mitarbeitenden"
-              ],
-              [
-                "Von",
-                "Personalabteilung"
-              ]
-            ],
+            "title": "Informationen der Personalabteilung",
+            "meta": [],
             "sections": [
               {
-                "heading": "Dienstplan",
-                "text": "Der Dienstplan für den kommenden Monat hängt spätestens am 20. des Vormonats im Personalraum aus. Sie finden ihn außerdem in der Mitarbeiter-App. Änderungen nach dem Aushang teilen wir Ihnen immer persönlich mit. Wünsche für freie Tage tragen Sie bitte bis zum 10. des Vormonats in das Wunschbuch Ihrer Abteilungsleitung ein. Wir versuchen, alle Wünsche zu berücksichtigen. Garantieren können wir es aber nicht - besonders nicht in den Messewochen im März und im Oktober."
-              },
-              {
-                "heading": "Schichttausch",
-                "text": "Sie möchten eine Schicht mit einer Kollegin oder einem Kollegen tauschen? Das ist grundsätzlich möglich. Beide müssen den Tausch aber in der App bestätigen, und die Abteilungsleitung muss ihn freigeben. Ein Tausch, der nur mündlich abgesprochen wurde, gilt nicht. Achten Sie außerdem darauf, dass zwischen zwei Schichten mindestens elf Stunden Ruhezeit liegen."
-              },
-              {
-                "heading": "Zeiterfassung",
-                "text": "Ihre Arbeitszeit erfassen Sie mit Ihrem Mitarbeiterausweis am Terminal neben dem Personaleingang. Bitte stempeln Sie erst ein, wenn Sie umgezogen sind, und stempeln Sie aus, bevor Sie sich umziehen. Die Zeit für das Umziehen bekommen Sie trotzdem bezahlt: Pro Schicht werden Ihnen pauschal zehn Minuten gutgeschrieben. Haben Sie vergessen zu stempeln, melden Sie das bitte noch am selben Tag Ihrer Abteilungsleitung. Überstunden werden auf Ihrem Arbeitszeitkonto gesammelt. In Absprache können Sie diese Stunden in ruhigeren Monaten als freie Tage nehmen. Eine Auszahlung ist nur in Ausnahmefällen möglich."
+                "heading": "Dienstplan, Schichttausch und Zeiterfassung",
+                "text": "Der Dienstplan für den kommenden Monat wird spätestens am 20. des Vormonats im Personalraum ausgehängt und ist zusätzlich in der Mitarbeiter-App einsehbar. Änderungen nach dem Aushang werden den Betroffenen persönlich mitgeteilt. Wünsche für freie Tage sind bis zum 10. des Vormonats in das Wunschbuch der jeweiligen Abteilungsleitung einzutragen. Sie werden nach Möglichkeit berücksichtigt. Ein Anspruch auf Erfüllung besteht jedoch nicht, insbesondere nicht während der Messewochen im März und im Oktober.\n\nEin Tausch von Schichten unter Kolleginnen und Kollegen ist grundsätzlich gestattet. Er ist von beiden Beteiligten in der App zu bestätigen und muss von der Abteilungsleitung freigegeben werden. Nur mündlich vereinbarte Tauschgeschäfte sind nicht gültig. Darüber hinaus ist die gesetzliche Ruhezeit zwischen zwei Schichten einzuhalten; in der Regel beträgt sie elf Stunden.\n\nDie Arbeitszeit wird mit dem Mitarbeiterausweis am Terminal neben dem Personaleingang erfasst. Eingestempelt wird erst nach dem Umkleiden, ausgestempelt vor dem Umkleiden. Für das An- und Ablegen der Dienstkleidung werden pro Schicht pauschal zehn Minuten auf dem Arbeitszeitkonto gutgeschrieben. Vergessene Buchungen sind noch am selben Tag der Abteilungsleitung zu melden. Überstunden werden auf dem Arbeitszeitkonto gesammelt und können in Absprache in ruhigeren Monaten als freie Tage genommen werden. Eine Auszahlung ist nur in Ausnahmefällen möglich."
               }
             ]
           },
@@ -121,49 +104,32 @@ window.DTB_TESTS.push({
             {
               "nr": 6,
               "type": "rf",
-              "text": "Wer seine Wünsche für freie Tage rechtzeitig einträgt, bekommt diese Tage garantiert frei.",
+              "text": "Freie Tage, die man bis zum 10. des Vormonats wünscht, bekommt man auf jeden Fall.",
               "answer": false,
-              "explain": "Im Text steht: „Wir versuchen, alle Wünsche zu berücksichtigen. Garantieren können wir es aber nicht.“ Deshalb ist die Aussage falsch."
+              "explain": "Im Text steht: Die Wünsche werden nach Möglichkeit berücksichtigt. Ein Anspruch auf Erfüllung besteht jedoch nicht. Die Aussage ist falsch."
             },
             {
               "nr": 7,
               "type": "mc",
-              "text": "Was gilt für die Zeiterfassung?",
+              "text": "Die Zeit zum Umziehen",
               "options": {
-                "a": "Man stempelt ein, bevor man sich umzieht.",
-                "b": "Überstunden werden in der Regel ausbezahlt.",
-                "c": "Die Zeit für das Umziehen wird pauschal angerechnet."
+                "a": "ist mit dem Mitarbeiterausweis am Terminal zu erfassen.",
+                "b": "wird nur in Ausnahmefällen bezahlt.",
+                "c": "wird für jede Schicht mit einer festen Minutenzahl angerechnet."
               },
               "answer": "c",
-              "explain": "Im Text steht: „Pro Schicht werden Ihnen pauschal zehn Minuten gutgeschrieben.“ Man stempelt erst nach dem Umziehen ein, und Überstunden werden nur in Ausnahmefällen ausbezahlt."
+              "explain": "Im Text steht: Für das An- und Ablegen der Dienstkleidung werden pro Schicht pauschal zehn Minuten gutgeschrieben. Man stempelt erst nach dem Umziehen ein, und nur die Auszahlung von Überstunden ist eine Ausnahme. Deshalb ist c richtig."
             }
           ]
         },
         {
           "doc": {
-            "title": "Sicher arbeiten in Küche und Service",
-            "meta": [
-              [
-                "Für",
-                "Küche, Restaurant, Bar"
-              ],
-              [
-                "Von",
-                "Sicherheitsbeauftragte"
-              ]
-            ],
+            "title": "Merkblatt Arbeitssicherheit",
+            "meta": [],
             "sections": [
               {
-                "heading": "Erste Hilfe",
-                "text": "Die meisten Unfälle in unserem Haus passieren in der Küche: Schnittwunden und Verbrennungen. In jeder Küche und an jeder Bar hängt ein Erste-Hilfe-Kasten. Darin finden Sie blaue Pflaster. Man sieht sie leichter, wenn sie in Lebensmittel fallen. Wer etwas aus einem Kasten benutzt hat, sagt bitte der Küchenchefin Bescheid, damit sie fehlendes Material nachbestellt. Bei Verbrennungen kühlen Sie die Stelle sofort etwa zehn Minuten lang mit lauwarmem, nicht eiskaltem Wasser."
-              },
-              {
-                "heading": "Ersthelfer",
-                "text": "In jeder Schicht ist mindestens eine ausgebildete Ersthelferin oder ein Ersthelfer im Dienst. Wer das ist, sehen Sie im Dienstplan an einem roten Kreuz neben dem Namen. Möchten Sie selbst Ersthelfer werden? Der Kurs dauert einen Tag und findet während der Arbeitszeit statt. Die Kosten übernimmt die Berufsgenossenschaft. Anmeldung bei der Personalabteilung."
-              },
-              {
-                "heading": "Unfälle melden",
-                "text": "Jeder Unfall muss im Verbandbuch eingetragen werden, auch wenn er klein erscheint. Das Verbandbuch liegt im Büro der Küchenchefin. Der Eintrag ist wichtig, weil sich manche Verletzungen erst später als ernst herausstellen. Nur wenn der Unfall dokumentiert ist, übernimmt die Berufsgenossenschaft die Kosten. Muss eine Verletzung ärztlich behandelt werden, gehen Sie bitte zu einem Durchgangsarzt. Die nächste Praxis ist in der Bahnhofstraße 12. Wer nach einem Unfall mehr als drei Tage nicht arbeiten kann, braucht eine Krankmeldung. Die Personalabteilung meldet den Unfall dann an die Berufsgenossenschaft."
+                "heading": "Erste Hilfe und Unfallmeldung in Küche und Service",
+                "text": "Die meisten Arbeitsunfälle in unserem Haus ereignen sich in der Küche, vor allem Schnittwunden und Verbrennungen. In jeder Küche und an jeder Bar befindet sich ein Erste-Hilfe-Kasten mit blauen Pflastern, die in Lebensmitteln leichter zu erkennen sind. Die Entnahme von Material ist der Küchenchefin mitzuteilen, damit fehlende Teile nachbestellt werden können. Verbrennungen sind sofort etwa zehn Minuten lang mit handwarmem, nicht mit eiskaltem Wasser zu kühlen.\n\nIn jeder Schicht ist mindestens eine ausgebildete Ersthelferin oder ein ausgebildeter Ersthelfer im Dienst. Diese Personen sind im Dienstplan mit einem roten Kreuz gekennzeichnet. Interessierte können sich ebenfalls zur Ersthelferin oder zum Ersthelfer ausbilden lassen. Der eintägige Lehrgang findet während der Arbeitszeit statt; die Kosten trägt die Berufsgenossenschaft. Anmeldungen nimmt die Personalabteilung entgegen.\n\nJede Verletzung ist im Verbandbuch im Büro der Küchenchefin festzuhalten, unabhängig davon, wie geringfügig sie zunächst erscheint. Manche Verletzungen stellen sich erst später als ernst heraus, und nur bei einem dokumentierten Unfall ist der Versicherungsschutz der Berufsgenossenschaft sicher nachzuweisen. Ist eine ärztliche Behandlung erforderlich, ist eine Durchgangsärztin oder ein Durchgangsarzt aufzusuchen; die nächste Praxis befindet sich in der Bahnhofstraße 12. Führt ein Unfall zu einer Arbeitsunfähigkeit von mehr als drei Tagen, wird er von der Personalabteilung an die Berufsgenossenschaft gemeldet."
               }
             ]
           },
@@ -171,21 +137,21 @@ window.DTB_TESTS.push({
             {
               "nr": 8,
               "type": "rf",
-              "text": "Kleine Verletzungen muss man nicht im Verbandbuch eintragen.",
+              "text": "Eine leichte Schnittwunde, die man selbst versorgt hat, braucht nicht dokumentiert zu werden.",
               "answer": false,
-              "explain": "Im Text steht: „Jeder Unfall muss im Verbandbuch eingetragen werden, auch wenn er klein erscheint.“ Die Aussage ist falsch."
+              "explain": "Im Text steht: Jede Verletzung ist im Verbandbuch festzuhalten, unabhängig davon, wie geringfügig sie zunächst erscheint. Die Aussage ist falsch."
             },
             {
               "nr": 9,
               "type": "mc",
-              "text": "Was erfährt man über die Ausbildung zum Ersthelfer?",
+              "text": "Beschäftigte, die Ersthelferin oder Ersthelfer werden möchten,",
               "options": {
-                "a": "Man muss den Kurs in der Freizeit machen.",
-                "b": "Die Mitarbeitenden zahlen einen Teil der Kosten.",
-                "c": "Man meldet sich bei der Personalabteilung an."
+                "a": "besuchen den Lehrgang an einem freien Tag.",
+                "b": "tragen einen Teil der Kosten für den Kurs selbst.",
+                "c": "wenden sich mit ihrem Wunsch an die Personalabteilung."
               },
               "answer": "c",
-              "explain": "Im Text steht: „Anmeldung bei der Personalabteilung.“ Der Kurs ist während der Arbeitszeit, und die Berufsgenossenschaft zahlt die Kosten."
+              "explain": "Im Text steht: Anmeldungen nimmt die Personalabteilung entgegen. Der Lehrgang findet während der Arbeitszeit statt, und die Kosten trägt die Berufsgenossenschaft. Deshalb ist c richtig."
             }
           ]
         }
@@ -441,85 +407,90 @@ window.DTB_TESTS.push({
           "title": "Gespräch 1",
           "script": [
             {
-              "s": "Frau Petersen",
+              "s": "Frau Weidner",
               "g": "f",
-              "t": "Lukas, hast du kurz Zeit? Morgen bist du ja zum ersten Mal allein im Frühdienst. Ich möchte mit dir noch mal die Kühlräume durchgehen."
+              "t": "Nils, hast du kurz Zeit? Morgen bist du ja zum ersten Mal allein im Frühdienst. Dario und ich möchten mit dir noch mal die Kühlräume durchgehen."
             },
             {
-              "s": "Lukas",
+              "s": "Nils",
               "g": "m",
               "t": "Klar. Die Temperaturen schreibe ich morgens in die Liste an der Tür, oder?"
             },
             {
-              "s": "Frau Petersen",
-              "g": "f",
+              "s": "Dario",
+              "g": "m",
               "t": "Genau, gleich wenn du kommst, und dann noch mal um zwei. Im Kühlraum für Fleisch und Fisch dürfen es höchstens zwei Grad sein, im Raum für Gemüse und Milchprodukte sieben Grad."
             },
             {
-              "s": "Lukas",
+              "s": "Nils",
               "g": "m",
               "t": "Und wenn das Thermometer mal drei Grad zeigt? Soll ich dann trotzdem zwei schreiben, damit es keinen Ärger gibt?"
             },
             {
-              "s": "Frau Petersen",
+              "s": "Frau Weidner",
               "g": "f",
               "t": "Nein, auf keinen Fall. Du schreibst immer genau das, was du abliest. Wenn bei einer Kontrolle vom Amt etwas nicht stimmt, haben wir ein echtes Problem. Ein zu hoher Wert ist kein Drama, wenn wir richtig reagieren."
             },
             {
-              "s": "Lukas",
+              "s": "Nils",
               "g": "m",
               "t": "Okay. Und wie reagiere ich richtig?"
             },
             {
-              "s": "Frau Petersen",
-              "g": "f",
+              "s": "Dario",
+              "g": "m",
               "t": "Zuerst schaust du, ob die Tür richtig zu ist. Das ist meistens der Grund. Nach einer halben Stunde misst du noch mal. Wenn es dann immer noch zu warm ist, bringst du das Fleisch und den Fisch in den Kühlraum zwei. Da ist immer Platz."
             },
             {
-              "s": "Lukas",
+              "s": "Nils",
               "g": "m",
-              "t": "Und dann rufe ich den Sous-Chef an?"
+              "t": "Und dann rufe ich dich an, Dario?"
             },
             {
-              "s": "Frau Petersen",
+              "s": "Dario",
+              "g": "m",
+              "t": "Nein, ich hab morgen frei. Du rufst die Haustechnik an, die Nummer hängt neben der Liste."
+            },
+            {
+              "s": "Frau Weidner",
               "g": "f",
-              "t": "Nein, Moritz ist morgen nicht da. Du rufst die Haustechnik an, die Nummer hängt neben der Liste. Wegwerfen musst du nichts. Ob etwas in den Müll muss, entscheide ich, wenn ich um zehn komme."
+              "t": "Und wegwerfen musst du nichts. Ob etwas in den Müll muss, entscheide ich, wenn ich um zehn komme."
             },
             {
-              "s": "Lukas",
+              "s": "Nils",
               "g": "m",
               "t": "Alles klar. Und was ist mit den Lieferungen? Die kommen doch auch am Morgen."
             },
             {
-              "s": "Frau Petersen",
+              "s": "Frau Weidner",
               "g": "f",
               "t": "Gut, dass du fragst. Bei Fleisch misst du bei der Annahme immer die Temperatur. Und wenn die Ware zu warm ist, nimmst du sie nicht an."
             },
             {
-              "s": "Lukas",
+              "s": "Nils",
               "g": "m",
-              "t": "Verstanden. Danke, Frau Petersen."
+              "t": "Verstanden. Danke, Frau Weidner. Und danke, Dario."
             }
           ],
           "tasks": [
             {
               "nr": 22,
               "type": "rf",
-              "text": "Frau Petersen erklärt Lukas, was er bei der Kontrolle der Kühlräume beachten muss.",
+              "text": "Nils wird darauf vorbereitet, morgen früh ohne Kollegen in der Küche zu arbeiten.",
               "answer": true,
-              "explain": "Frau Petersen geht mit Lukas vor seinem ersten Frühdienst allein die Kühlräume durch: Temperaturen eintragen, richtig reagieren, Lieferungen prüfen. Die Aussage ist richtig."
+              "explain": "Frau Weidner sagt: Morgen bist du zum ersten Mal allein im Frühdienst. Sie und Dario erklären ihm die Kontrolle der Kühlräume und der Lieferungen. Die Aussage ist richtig."
             },
             {
               "nr": 23,
               "type": "mc",
-              "text": "Wenn der Kühlraum zu warm bleibt, soll Lukas ...",
+              "text": "Wenn der Kühlraum zu warm bleibt, soll Nils ...",
               "options": {
                 "a": "die Ware in einem anderen Raum lagern.",
                 "b": "das Fleisch sofort wegwerfen.",
                 "c": "einen niedrigeren Wert in die Liste schreiben."
               },
               "answer": "a",
-              "explain": "Frau Petersen sagt: Wenn es immer noch zu warm ist, bringst du das Fleisch und den Fisch in den Kühlraum zwei. Wegwerfen muss er nichts, und er soll genau das aufschreiben, was er abliest. Deshalb ist a richtig."
+              "explain": "Dario sagt: Wenn es immer noch zu warm ist, bringst du das Fleisch und den Fisch in den Kühlraum zwei. Wegwerfen muss Nils nichts, und er soll genau das aufschreiben, was er abliest. Deshalb ist a richtig."
             }
           ]
         },

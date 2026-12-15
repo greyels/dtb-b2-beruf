@@ -87,37 +87,16 @@ window.DTB_TESTS.push({
       }
     },
     "teil2": {
-      "situation": "Sie sind neu bei der Nordhafen Bank AG und lesen im Intranet Informationen für neue Mitarbeitende. Lesen Sie die Texte und die Aufgaben 6-9. Ist die Aussage richtig oder falsch und welche Antwort (a, b oder c) passt am besten?",
+      "situation": "Sie sind neu bei der Kronsberg Bank AG und lesen im Intranet Informationen für neue Mitarbeitende. Lesen Sie die Texte und die Aufgaben 6-9. Ist die Aussage richtig oder falsch und welche Antwort (a, b oder c) passt am besten?",
       "texts": [
         {
           "doc": {
-            "title": "Mobiles Arbeiten bei der Nordhafen Bank",
-            "meta": [
-              [
-                "Bereich",
-                "Personal und Organisation"
-              ],
-              [
-                "Stand",
-                "Oktober 2026"
-              ]
-            ],
+            "title": "Intranet: Regelungen für Beschäftigte",
+            "meta": [],
             "sections": [
               {
-                "heading": "Wer darf mobil arbeiten?",
-                "text": "Alle Beschäftigten, deren Tätigkeit es erlaubt, können bis zu zwei Tage pro Woche mobil arbeiten. Das gilt grundsätzlich erst nach dem Ende der sechsmonatigen Probezeit. In den ersten Monaten ist es uns wichtig, dass Sie Ihr Team, die Abläufe und die Ansprechpartner im Haus persönlich kennenlernen. Ausnahmen während der Probezeit sind nur in besonderen Fällen möglich und müssen von der Bereichsleitung genehmigt werden."
-              },
-              {
-                "heading": "Planung im Team",
-                "text": "Damit in jeder Abteilung genug Kolleginnen und Kollegen vor Ort sind, tragen Sie Ihre mobilen Arbeitstage bis Donnerstag der Vorwoche in den Teamkalender ein. Einen gesonderten Antrag brauchen Sie dafür nicht. Ihre Führungskraft kann aber Tage ablehnen, wenn zum Beispiel wichtige Besprechungen oder Kundentermine anstehen. Kurzfristige Änderungen sprechen Sie bitte direkt mit Ihrer Führungskraft ab. Während der Kernzeit von 9 bis 15 Uhr müssen Sie telefonisch und per Chat erreichbar sein."
-              },
-              {
-                "heading": "Datenschutz und Sicherheit",
-                "text": "Bitte arbeiten Sie ausschließlich mit dem Laptop der Bank und melden Sie sich immer über die gesicherte Verbindung an. Öffentliche WLAN-Netze, etwa in Cafés oder Zügen, sind nicht erlaubt. Unterlagen mit Kundendaten dürfen zu Hause nicht ausgedruckt werden, auch nicht, wenn Sie sie später vernichten."
-              },
-              {
-                "heading": "Ausstattung",
-                "text": "Laptop und Headset erhalten Sie am ersten Arbeitstag. Einen zweiten Bildschirm können Sie beim IT-Service kostenlos ausleihen. Kosten für Internet und Strom werden nicht erstattet. Einen Bürostuhl stellt die Bank für zu Hause nicht zur Verfügung. Die Betriebsärztin berät Sie aber gern, wie Sie Ihren Arbeitsplatz zu Hause richtig einrichten."
+                "heading": "Mobiles Arbeiten",
+                "text": "Beschäftigte der Kronsberg Bank können an bis zu zwei Tagen pro Woche mobil arbeiten, sofern ihre Tätigkeit dies zulässt. Diese Möglichkeit besteht grundsätzlich erst nach Ablauf der sechsmonatigen Probezeit, da neue Kolleginnen und Kollegen ihr Team und die Abläufe zunächst vor Ort kennenlernen sollen. Ausnahmen sind nur in besonderen Fällen möglich und von der Bereichsleitung zu genehmigen.\n\nFür die einzelnen Tage ist kein förmlicher Antrag erforderlich. Die geplanten mobilen Arbeitstage sind jedoch bis Donnerstag der Vorwoche in den Teamkalender einzutragen, damit in jeder Abteilung genügend Personal anwesend ist. Die Führungskraft ist berechtigt, einzelne Tage abzulehnen, etwa im Falle wichtiger Besprechungen oder Kundentermine. Kurzfristige Änderungen sind direkt mit ihr abzusprechen. Während der Kernzeit von 9 bis 15 Uhr ist die Erreichbarkeit per Telefon und Chat sicherzustellen.\n\nGearbeitet wird ausschließlich mit dem Laptop der Bank über die gesicherte Verbindung. Die Nutzung öffentlicher WLAN-Netze, etwa in Cafés oder Zügen, ist untersagt. Unterlagen mit Kundendaten dürfen außerhalb der Bank nicht ausgedruckt werden, auch wenn sie anschließend vernichtet werden.\n\nLaptop und Headset werden am ersten Arbeitstag ausgegeben; ein zweiter Bildschirm kann beim IT-Service kostenlos ausgeliehen werden. Kosten für Strom und Internet werden nicht erstattet. Zur Einrichtung eines gesunden Arbeitsplatzes zu Hause berät die Betriebsärztin."
               }
             ]
           },
@@ -125,49 +104,32 @@ window.DTB_TESTS.push({
             {
               "nr": 6,
               "type": "rf",
-              "text": "Neue Mitarbeitende können in der Probezeit normalerweise nicht mobil arbeiten.",
+              "text": "Im ersten halben Jahr arbeiten neue Beschäftigte in der Regel nur in der Bank.",
               "answer": true,
-              "explain": "Im Text steht: Mobiles Arbeiten gilt „grundsätzlich erst nach dem Ende der sechsmonatigen Probezeit“. Ausnahmen gibt es nur in besonderen Fällen. Die Aussage ist also richtig."
+              "explain": "Im Text steht: Mobiles Arbeiten ist „grundsätzlich erst nach Ablauf der sechsmonatigen Probezeit“ möglich. Ausnahmen gibt es nur in besonderen Fällen. Die Aussage ist richtig."
             },
             {
               "nr": 7,
               "type": "mc",
-              "text": "Wer mobil arbeiten möchte,",
+              "text": "Beschäftigte, die von zu Hause arbeiten möchten, ...",
               "options": {
-                "a": "darf Kundenunterlagen ausdrucken, wenn er sie danach vernichtet.",
-                "b": "trägt seine Tage rechtzeitig in den Teamkalender ein.",
-                "c": "muss jeden Monat einen Antrag bei der Bereichsleitung stellen."
+                "a": "müssen für jeden Tag einen Antrag bei der Führungskraft stellen.",
+                "b": "geben ihre Tage frühzeitig im gemeinsamen Kalender der Abteilung an.",
+                "c": "brauchen dafür die Genehmigung der Bereichsleitung."
               },
               "answer": "b",
-              "explain": "Im Text steht: „tragen Sie Ihre mobilen Arbeitstage bis Donnerstag der Vorwoche in den Teamkalender ein. Einen gesonderten Antrag brauchen Sie dafür nicht.“ Ausdrucken ist ausdrücklich verboten."
+              "explain": "Im Text steht: Die mobilen Arbeitstage „sind jedoch bis Donnerstag der Vorwoche in den Teamkalender einzutragen“. Ein Antrag ist nicht nötig, die Bereichsleitung entscheidet nur über Ausnahmen in der Probezeit. Deshalb ist b richtig."
             }
           ]
         },
         {
           "doc": {
-            "title": "Pflichtschulungen und Weiterbildung",
-            "meta": [
-              [
-                "Bereich",
-                "Personalentwicklung"
-              ],
-              [
-                "Kontakt",
-                "akademie@nordhafenbank.example"
-              ]
-            ],
+            "title": "Aus dem Verhaltenskodex",
+            "meta": [],
             "sections": [
               {
-                "heading": "Pflichtschulungen",
-                "text": "Als Bank sind wir gesetzlich verpflichtet, alle Beschäftigten regelmäßig zu schulen. Dazu gehören die Themen Geldwäscheprävention, Datenschutz und Informationssicherheit. Die drei E-Learnings müssen Sie innerhalb der ersten acht Wochen nach Ihrem Eintritt abschließen und danach einmal im Jahr wiederholen. Wer die Frist nicht einhält, erhält eine Erinnerung, und die Führungskraft wird informiert. Die Zeit, die Sie dafür brauchen, gilt selbstverständlich als Arbeitszeit. Nach jedem bestandenen Abschlusstest wird Ihre Teilnahmebescheinigung automatisch im Lernportal gespeichert. Sie müssen sie also nicht an die Personalabteilung weiterleiten."
-              },
-              {
-                "heading": "Ihr persönliches Weiterbildungsbudget",
-                "text": "Nach der Probezeit steht jeder und jedem Beschäftigten ein Budget von 1.500 Euro pro Kalenderjahr für externe Weiterbildungen zur Verfügung. Das können Fachseminare sein, aber auch Sprachkurse, zum Beispiel Englisch für Finanzberufe. Interne Seminare unserer Akademie werden nicht von diesem Budget abgezogen. Den Antrag stellen Sie über Ihre Führungskraft, und zwar spätestens sechs Wochen vor Kursbeginn. Bitte beachten Sie: Wenn ein Kurs mehr als 1.000 Euro kostet und Sie die Bank innerhalb von zwölf Monaten nach dem Kursende auf eigenen Wunsch verlassen, müssen Sie einen Teil der Kosten zurückzahlen. Die genaue Höhe richtet sich nach der Zahl der Monate, die noch fehlen."
-              },
-              {
-                "heading": "Fragen?",
-                "text": "Das Team der Personalentwicklung berät Sie gern bei der Auswahl passender Angebote. Einmal im Monat gibt es außerdem eine offene Sprechstunde, für die Sie sich nicht anmelden müssen. Die aktuellen Termine finden Sie im Lernportal unter „Beratung“."
+                "heading": "Geschenke und Einladungen",
+                "text": "Beschäftigte der Kronsberg Bank dürfen sich bei ihren Entscheidungen nicht von persönlichen Vorteilen beeinflussen lassen. Geschenke von Kundinnen und Kunden oder Geschäftspartnern sind daher nur in engen Grenzen anzunehmen. Kleine Aufmerksamkeiten bis zu einem Wert von 25 Euro, etwa eine Schachtel Pralinen zu Weihnachten, sind gestattet. Geldgeschenke und Gutscheine sind dagegen unabhängig von ihrem Wert abzulehnen.\n\nGeschenke mit einem höheren Wert sind der Compliance-Abteilung innerhalb von drei Arbeitstagen über das Formular im Intranet zu melden. Sie entscheidet, ob das Geschenk zurückgegeben, an eine soziale Einrichtung weitergegeben oder ausnahmsweise behalten werden darf. Ist eine Rückgabe aus Gründen der Höflichkeit nicht möglich, wird das Geschenk bis zur Entscheidung bei der Compliance-Abteilung aufbewahrt.\n\nFür Einladungen zu Geschäftsessen oder Veranstaltungen gilt Folgendes: Die Teilnahme ist zulässig, sofern ein dienstlicher Anlass besteht und die Kosten angemessen sind. Einladungen, die Begleitpersonen oder Übernachtungen einschließen, sind vor der Zusage von der Führungskraft zu genehmigen. Während laufender Kreditverhandlungen dürfen von den betreffenden Kunden keine Einladungen angenommen werden.\n\nIn Zweifelsfällen berät die Compliance-Abteilung vertraulich. Die Regeln gelten auch für Geschenke, die an die private Adresse geschickt werden. Verstöße gegen diese Regeln können arbeitsrechtliche Folgen haben."
               }
             ]
           },
@@ -175,21 +137,21 @@ window.DTB_TESTS.push({
             {
               "nr": 8,
               "type": "rf",
-              "text": "Die drei Pflicht-E-Learnings macht man nicht nur am Anfang, sondern danach auch jedes Jahr wieder.",
+              "text": "Auch ein kleines Trinkgeld in bar dürfen Beschäftigte nicht annehmen.",
               "answer": true,
-              "explain": "Im Text steht: Die E-Learnings müssen Sie in den ersten acht Wochen abschließen „und danach einmal im Jahr wiederholen“. Deshalb ist die Aussage richtig."
+              "explain": "Im Text steht: „Geldgeschenke und Gutscheine sind dagegen unabhängig von ihrem Wert abzulehnen.“ Die Grenze von 25 Euro gilt nur für kleine Aufmerksamkeiten. Die Aussage ist richtig."
             },
             {
               "nr": 9,
               "type": "mc",
-              "text": "Für das Weiterbildungsbudget gilt:",
+              "text": "Einladungen zu einem Geschäftsessen ...",
               "options": {
-                "a": "Man kann es schon während der Probezeit nutzen.",
-                "b": "Bei teuren Kursen muss man unter Umständen Geld zurückzahlen.",
-                "c": "Man muss einen Kurs spätestens zwei Wochen vor Beginn beantragen."
+                "a": "müssen immer vorher von der Führungskraft genehmigt werden.",
+                "b": "sind in Ordnung, wenn es einen beruflichen Grund gibt und das Essen nicht übertrieben teuer ist.",
+                "c": "sind der Compliance-Abteilung innerhalb von drei Arbeitstagen zu melden."
               },
               "answer": "b",
-              "explain": "Im Text steht: Kostet ein Kurs mehr als 1.000 Euro und verlässt man die Bank innerhalb von zwölf Monaten, „müssen Sie einen Teil der Kosten zurückzahlen“. Das Budget gilt erst nach der Probezeit, die Frist ist sechs Wochen."
+              "explain": "Im Text steht: Die Teilnahme ist zulässig, „sofern ein dienstlicher Anlass besteht und die Kosten angemessen sind“. Eine Genehmigung braucht man nur bei Begleitpersonen oder Übernachtungen, die Meldung gilt für Geschenke. Deshalb ist b richtig."
             }
           ]
         }
@@ -575,9 +537,14 @@ window.DTB_TESTS.push({
               "t": "Echt? Das wusste ich gar nicht. Und für meine normale Brille gibt es auch was?"
             },
             {
+              "s": "Dana",
+              "g": "f",
+              "t": "Entschuldigt, dass ich mich einmische, ich sitze ja direkt daneben. Nein, Murat, nur für die Bildschirmbrille. Die normale musst du selbst bezahlen. Ich hab das letzten Herbst genauso gemacht."
+            },
+            {
               "s": "Lea",
               "g": "f",
-              "t": "Nein, nur für die Bildschirmbrille. Die normale musst du selbst bezahlen. Aber ehrlich, die Bildschirmbrille hat bei mir viel verändert. Keine Kopfschmerzen mehr."
+              "t": "Und ehrlich, die Bildschirmbrille hat bei mir viel verändert. Keine Kopfschmerzen mehr."
             },
             {
               "s": "Murat",
@@ -585,7 +552,7 @@ window.DTB_TESTS.push({
               "t": "Und wie komme ich an einen Termin? Muss ich in der Personalabteilung anrufen?"
             },
             {
-              "s": "Lea",
+              "s": "Dana",
               "g": "f",
               "t": "Nein, das geht über das Gesundheitsportal im Intranet. Da siehst du die freien Zeiten und buchst einfach selbst. Der Betriebsarzt ist jeden Donnerstag im Haus."
             },
@@ -602,10 +569,10 @@ window.DTB_TESTS.push({
             {
               "s": "Murat",
               "g": "m",
-              "t": "Gut, dann schau ich gleich in der Mittagspause rein. Danke, Lea."
+              "t": "Gut, dann schau ich gleich in der Mittagspause rein. Danke, ihr beiden."
             },
             {
-              "s": "Lea",
+              "s": "Dana",
               "g": "f",
               "t": "Gern. Und mach zwischendurch mal Pause und schau aus dem Fenster."
             }
@@ -614,9 +581,9 @@ window.DTB_TESTS.push({
             {
               "nr": 24,
               "type": "rf",
-              "text": "Lea erzählt Murat von einem Angebot der Krankenkasse.",
-              "answer": false,
-              "explain": "Lea spricht von einem Angebot der Firma: Untersuchung beim Betriebsarzt, und die Firma bezahlt die Bildschirmbrille. Die Krankenkasse zahlt fast nichts dazu. Die Aussage ist falsch."
+              "text": "Lea macht Murat auf eine Leistung seines Arbeitgebers aufmerksam.",
+              "answer": true,
+              "explain": "Lea sagt: Du weißt schon, dass die Firma da hilft? Die Firma bietet eine Untersuchung beim Betriebsarzt an und bezahlt die Bildschirmbrille. Die Aussage ist richtig."
             },
             {
               "nr": 25,
@@ -628,7 +595,7 @@ window.DTB_TESTS.push({
                 "c": "vereinbart den Termin selbst online im Firmennetz."
               },
               "answer": "c",
-              "explain": "Lea sagt: Das geht über das Gesundheitsportal im Intranet, da buchst du einfach selbst. Anrufen muss Murat nicht, und eine Überweisung braucht er nicht. Deshalb ist c richtig."
+              "explain": "Dana sagt: Das geht über das Gesundheitsportal im Intranet, da buchst du einfach selbst. Anrufen muss Murat nicht, und eine Überweisung braucht er nicht. Deshalb ist c richtig."
             }
           ]
         },

@@ -79,7 +79,7 @@ or 20 % above the target.
 |---|---|
 | Lesen T1: each person line | 8-14 |
 | Lesen T1: each text a-h | 35-50 |
-| Lesen T2: each text | 160-220 |
+| Lesen T2: each text | 180-250 |
 | Lesen T3: each question post | 30-45 |
 | Lesen T3: each answer post | 30-50 |
 | Lesen T4: Protokoll (text of the TOPs, without the header) | 460-540 |
@@ -157,9 +157,11 @@ only for the *type* of task. All content stays original.
   describe the purpose of the call. Each message has one role-swap distractor (caller,
   listener and a third person swapped) and, if possible, one "already done vs still to do"
   distractor. Paraphrase the correct option.
-- **Voices:** the app picks a voice by `g` only, so two speakers of the same gender sound the
-  same. For now, a dialogue has one male and one female speaker. Use 3 or more speakers only
-  after the app gives each speaker an own voice (see "Planned format changes").
+- **Voices:** the app gives each speaker name (`s`) its own voice, chosen by `g`. The first
+  woman and the first man use the voices set in the settings; further speakers of the same gender
+  get another German voice or, if there is none, the same voice with another pitch. So a speaker
+  name must always have the same `g` (the validator checks this), and two people must not share
+  a name. In Hören Teil 1, one dialogue per test has 3 speakers, two of them of the same gender.
 
 ### Hören und Schreiben (41-45)
 
@@ -216,10 +218,6 @@ only for the *type* of task. All content stays original.
   questions ("Kunden: Wie informieren? Was anbieten?", "Lieferant: Was fordern?") and most
   tests have a "Langfristig: ...?" point. Do not give the solution in the points. The model
   dialogue has 14-20 lines and 350-450 words (about 4 minutes).
-
-### Planned format changes (not yet supported by the app or the validator)
-
-- Hören: an own voice per speaker name, so that dialogues can have 3-5 speakers.
 
 ---
 

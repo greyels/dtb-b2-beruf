@@ -89,6 +89,13 @@ function checkTest(t) {
       need(l && (l.g === "m" || l.g === "f"), `${where} line ${i + 1}: g must be "m" or "f"`);
       need(l && isStr(l.t), `${where} line ${i + 1}: text "t" missing`);
     });
+    // The app gives each speaker name an own voice, chosen by gender: one name, one gender.
+    const gOf = new Map();
+    script.forEach((l) => {
+      if (!l || !isStr(l.s)) return;
+      if (gOf.has(l.s) && gOf.get(l.s) !== l.g) err(`${where}: speaker "${l.s}" has both g "m" and "f"`);
+      gOf.set(l.s, l.g);
+    });
   }
 
   function checkDoc(doc, where) {
@@ -167,11 +174,15 @@ function checkTest(t) {
   if (need(Array.isArray(t2.texts) && t2.texts.length === 2, "lesen.teil2.texts: need 2")) {
     t2.texts.forEach((x, i) => {
       checkDoc(x.doc, `lesen.teil2.texts[${i}]`);
-      len(`lesen.teil2 text ${i + 1}`, docWords(x.doc), 160, 220);
+      // Real exam: one continuous text under one topic heading, no subheadings.
+      const secs = (x.doc && x.doc.sections) || [];
+      need(secs.length === 1 && isStr(secs[0].heading), `lesen.teil2.texts[${i}]: need exactly 1 section with a heading (no subheadings)`);
+      len(`lesen.teil2 text ${i + 1}`, docWords(x.doc), 180, 250);
       const base = 6 + i * 2;
       if (need(Array.isArray(x.tasks) && x.tasks.length === 2, `lesen.teil2.texts[${i}].tasks: need 2`)) {
         checkTask(x.tasks[0], base, "rf", "lesen.teil2");
         checkTask(x.tasks[1], base + 1, "mc", "lesen.teil2");
+        need(!/\?\s*$/.test((x.tasks[1] && x.tasks[1].text) || ""), `lesen.teil2 nr ${base + 1}: the stem must be a sentence beginning, not a question`);
       }
     });
   }

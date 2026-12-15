@@ -67,7 +67,7 @@ window.DTB_TESTS.push({
         },
         {
           "key": "h",
-          "title": "Stadtwerke Konstanz: Wir sind für Sie da",
+          "title": "Stadtwerke Talheim: Wir sind für Sie da",
           "text": "Ab Januar ist unser Störungsdienst auch nachts erreichbar. Dafür schaffen wir zwei neue Stellen für Elektronikerinnen und Elektroniker. Bei einem Stromausfall erreichen Sie uns rund um die Uhr unter derselben Nummer. Für Fragen zu Ihrer Rechnung bleibt die Hotline wie bisher werktags besetzt."
         }
       ],
@@ -87,24 +87,16 @@ window.DTB_TESTS.push({
       }
     },
     "teil2": {
-      "situation": "Sie haben eine neue Stelle bei den Stadtwerken Lindenau und lesen im Intranet Informationen für neue Mitarbeitende. Lesen Sie die Texte und die Aufgaben 6-9. Ist die Aussage richtig oder falsch, und welche Antwort (a, b oder c) passt am besten?",
+      "situation": "Sie haben eine neue Stelle bei den Stadtwerken Wiesenau und lesen im Intranet Informationen für neue Mitarbeitende. Lesen Sie die Texte und die Aufgaben 6-9. Ist die Aussage richtig oder falsch, und welche Antwort (a, b oder c) passt am besten?",
       "texts": [
         {
           "doc": {
-            "title": "Rufbereitschaft im Netzbetrieb",
+            "title": "Unterlagen für den Einstieg im Netzbetrieb",
             "meta": [],
             "sections": [
               {
-                "heading": "Wer ist dabei?",
-                "text": "Unsere Strom- und Wassernetze müssen rund um die Uhr funktionieren. Deshalb gibt es in den Teams Netzbetrieb und Anlagentechnik eine Rufbereitschaft. Alle Technikerinnen und Techniker dieser Teams sind daran beteiligt. In den ersten drei Monaten werden Sie aber noch nicht allein eingeteilt. In dieser Zeit begleiten Sie eine erfahrene Kollegin oder einen erfahrenen Kollegen bei den Einsätzen und lernen die Anlagen kennen."
-              },
-              {
-                "heading": "Ablauf",
-                "text": "Eine Bereitschaftswoche beginnt immer montags um 7 Uhr und endet am folgenden Montag um 7 Uhr. Während dieser Zeit müssen Sie telefonisch erreichbar sein und innerhalb von 30 Minuten am Einsatzort ankommen können. Ein Bereitschaftsfahrzeug mit Werkzeug steht Ihnen zur Verfügung. Den Plan für das ganze Jahr finden Sie in der Dienstplan-App. Bitte achten Sie darauf, dass Ihr Diensthandy immer geladen ist. Alkohol ist während der gesamten Bereitschaftszeit verboten, auch wenn Sie gerade zu Hause sind."
-              },
-              {
-                "heading": "Tausch und Vergütung",
-                "text": "Sie können Bereitschaftswochen oder einzelne Tage mit Kolleginnen und Kollegen aus Ihrem Team tauschen. Eine Genehmigung durch die Teamleitung ist dafür nicht nötig. Tragen Sie den Tausch aber spätestens zwei Tage vorher in die Dienstplan-App ein. Die Leitstelle sieht die Änderung dort automatisch, ein Anruf ist also nicht erforderlich. Für jeden Tag Rufbereitschaft erhalten Sie eine Pauschale von 25 Euro. Die Zeit eines Einsatzes, einschließlich der Fahrt, gilt als Arbeitszeit und wird mit einem Zuschlag von 30 Prozent bezahlt."
+                "heading": "Rufbereitschaft in Netzbetrieb und Anlagentechnik",
+                "text": "Da die Strom- und Wassernetze der Stadtwerke Wiesenau rund um die Uhr funktionieren müssen, wird in den Teams Netzbetrieb und Anlagentechnik eine Rufbereitschaft organisiert. Grundsätzlich sind alle Technikerinnen und Techniker dieser Teams daran beteiligt. Eine Einteilung ohne Begleitung erfolgt jedoch erst nach Ablauf der ersten drei Monate. Bis dahin werden neue Kolleginnen und Kollegen bei Einsätzen von erfahrenem Personal mitgenommen, damit sie die Anlagen kennenlernen.\n\nEine Bereitschaftswoche beginnt montags um 7 Uhr und endet am darauffolgenden Montag zur gleichen Zeit. In diesem Zeitraum ist die telefonische Erreichbarkeit sicherzustellen; der Einsatzort muss innerhalb von 30 Minuten erreicht werden können. Der Konsum von Alkohol ist während der gesamten Bereitschaft untersagt, auch wenn kein Einsatz erfolgt.\n\nBereitschaftsdienste können mit Kolleginnen und Kollegen aus dem eigenen Team getauscht werden. Eine Genehmigung durch die Teamleitung ist hierfür nicht erforderlich. Der Tausch ist jedoch spätestens zwei Tage im Voraus in die Dienstplan-App einzutragen, damit die Leitstelle im Störungsfall die richtige Person erreicht. Eine zusätzliche telefonische Meldung an die Leitstelle ist nicht notwendig.\n\nFür jeden Tag der Rufbereitschaft wird eine Pauschale von 25 Euro gezahlt. Die Dauer eines Einsatzes einschließlich der Fahrtzeit gilt als Arbeitszeit und wird mit einem Zuschlag von 30 Prozent vergütet."
               }
             ]
           },
@@ -112,40 +104,32 @@ window.DTB_TESTS.push({
             {
               "nr": 6,
               "type": "rf",
-              "text": "Neue Mitarbeitende haben in den ersten drei Monaten keine Rufbereitschaft allein.",
+              "text": "In ihrem ersten Vierteljahr sind neue Technikerinnen und Techniker bei Einsätzen nicht allein unterwegs.",
               "answer": true,
-              "explain": "Im Text steht: In den ersten drei Monaten werden Sie noch nicht allein eingeteilt, sondern begleiten eine erfahrene Kollegin oder einen erfahrenen Kollegen. Die Aussage ist also richtig."
+              "explain": "Im Text steht: Eine Einteilung ohne Begleitung erfolgt erst nach den ersten drei Monaten. Bis dahin werden neue Kolleginnen und Kollegen von erfahrenem Personal mitgenommen. Die Aussage ist richtig."
             },
             {
               "nr": 7,
               "type": "mc",
-              "text": "Wenn Sie Ihre Rufbereitschaft mit einem Kollegen tauschen möchten,",
+              "text": "Wer einen Bereitschaftsdienst tauschen möchte, ...",
               "options": {
-                "a": "müssen Sie den Tausch rechtzeitig in der App eintragen.",
-                "b": "brauchen Sie dafür die Zustimmung der Teamleitung.",
-                "c": "müssen Sie die Leitstelle anrufen."
+                "a": "hält die Änderung spätestens 48 Stunden vorher digital fest.",
+                "b": "braucht dafür die Genehmigung der Teamleitung.",
+                "c": "meldet den Tausch zusätzlich telefonisch bei der Leitstelle."
               },
               "answer": "a",
-              "explain": "Im Text steht: Tragen Sie den Tausch spätestens zwei Tage vorher in die Dienstplan-App ein. Eine Genehmigung der Teamleitung und ein Anruf bei der Leitstelle sind nicht nötig."
+              "explain": "Im Text steht: Der Tausch ist „spätestens zwei Tage im Voraus in die Dienstplan-App einzutragen“. Eine Genehmigung der Teamleitung und ein Anruf bei der Leitstelle sind nicht nötig. Deshalb ist a richtig."
             }
           ]
         },
         {
           "doc": {
-            "title": "Nutzung der Elektro-Poolfahrzeuge",
+            "title": "Betriebsanweisung für das technische Personal",
             "meta": [],
             "sections": [
               {
-                "heading": "Buchung",
-                "text": "Für Dienstfahrten stehen auf dem Hof in der Mühlenstraße acht Elektrofahrzeuge zur Verfügung. Sie buchen ein Fahrzeug über das Buchungssystem im Intranet, frühestens zwei Wochen vor der Fahrt. Bitte buchen Sie nur die Zeit, die Sie wirklich brauchen, und stornieren Sie nicht genutzte Buchungen sofort. Die Fahrzeuge dürfen nur für dienstliche Fahrten genutzt werden. Eine Ausnahme gilt nur für Kolleginnen und Kollegen in der Rufbereitschaft: Sie dürfen mit dem Fahrzeug nach Hause fahren. Ist kein Fahrzeug frei, können Sie für kurze Fahrten in der Stadt eines der vier Diensträder nutzen."
-              },
-              {
-                "heading": "Laden",
-                "text": "In jedem Fahrzeug liegt eine Ladekarte, mit der Sie an öffentlichen Ladesäulen kostenlos laden können. Nach jeder Fahrt schließen Sie das Fahrzeug an eine freie Ladesäule im Hof an, egal wie voll der Akku noch ist. Sie müssen nicht warten, bis das Fahrzeug vollständig geladen ist. Den Schlüssel werfen Sie danach in den Schlüsseltresor am Eingang, denn die Fuhrparkverwaltung ist ab 16 Uhr nicht mehr besetzt. Bei Fahrten über 150 Kilometer planen Sie bitte einen Ladestopp unterwegs ein und prüfen Sie vorher in der App, wo Ladesäulen auf Ihrer Strecke liegen."
-              },
-              {
-                "heading": "Fahrtenbuch und Schäden",
-                "text": "Das Fahrtenbuch wird digital über die App geführt. Tragen Sie bitte Start, Ziel und Zweck der Fahrt ein. Schäden oder Probleme melden Sie sofort an die Fuhrparkverwaltung, auch kleine Kratzer. Zweimal im Jahr müssen alle Fahrerinnen und Fahrer ihren Führerschein dort vorzeigen."
+                "heading": "Zutritt zu Betriebsanlagen und Alleinarbeit",
+                "text": "Umspannstationen, Pumpwerke und Wasserbehälter der Stadtwerke Wiesenau dürfen nur von Beschäftigten betreten werden, die eine Zutrittsberechtigung besitzen. Diese wird von der zuständigen Teamleitung beantragt und nach einer Sicherheitsunterweisung freigeschaltet. Bis zur Freischaltung sind die Anlagen ausschließlich in Begleitung berechtigter Kolleginnen oder Kollegen zu betreten.\n\nDer Zutritt erfolgt mit dem persönlichen Mitarbeiterausweis, der nicht an andere Personen weitergegeben werden darf. Für einige ältere Anlagen werden zusätzlich Schlüssel ausgegeben. Diese sind im Schlüsselbuch der Leitstelle zu quittieren und nach Abschluss der Arbeiten am selben Tag zurückzugeben. Ein Verlust ist der Leitstelle unverzüglich zu melden.\n\nArbeiten, bei denen eine Person allein in einer Anlage tätig ist, sind vor Beginn bei der Leitstelle anzumelden. Dabei ist ein Notsignalgerät mitzuführen, das automatisch Alarm auslöst, sobald sich die Person längere Zeit nicht bewegt. Arbeiten an unter Spannung stehenden Teilen sowie das Einsteigen in Schächte und Behälter sind als Alleinarbeit grundsätzlich untersagt; hierfür ist stets eine zweite Person erforderlich.\n\nNach dem Ende der Arbeiten meldet man sich bei der Leitstelle wieder ab. Erfolgt keine Abmeldung, versucht die Leitstelle, die Person telefonisch zu erreichen, und schickt im Zweifel ein Team zur Anlage."
               }
             ]
           },
@@ -153,21 +137,21 @@ window.DTB_TESTS.push({
             {
               "nr": 8,
               "type": "rf",
-              "text": "Die Poolfahrzeuge dürfen am Wochenende auch privat genutzt werden.",
+              "text": "Neue Beschäftigte dürfen die Anlagen erst betreten, wenn ihre Zutrittsberechtigung freigeschaltet ist.",
               "answer": false,
-              "explain": "Im Text steht: Die Fahrzeuge dürfen nur für dienstliche Fahrten genutzt werden. Nur bei Rufbereitschaft darf man damit nach Hause fahren. Die Aussage ist also falsch."
+              "explain": "Im Text steht: Bis zur Freischaltung sind die Anlagen „ausschließlich in Begleitung berechtigter Kolleginnen oder Kollegen zu betreten“. Mit Begleitung ist es also schon vorher möglich. Die Aussage ist falsch."
             },
             {
               "nr": 9,
               "type": "mc",
-              "text": "Nach einer Fahrt müssen Sie",
+              "text": "Wer allein in einer Anlage arbeitet, ...",
               "options": {
-                "a": "warten, bis der Akku voll geladen ist.",
-                "b": "das Fahrzeug auf jeden Fall an eine Ladesäule anschließen.",
-                "c": "den Schlüssel bei der Fuhrparkverwaltung abgeben."
+                "a": "darf auch in Schächte einsteigen, wenn er ein Notsignalgerät dabeihat.",
+                "b": "hat einen kleinen Sender bei sich, der Hilfe ruft, wenn er sich nicht mehr rührt.",
+                "c": "muss sich erst nach dem Ende der Arbeiten bei der Leitstelle melden."
               },
               "answer": "b",
-              "explain": "Im Text steht: Nach jeder Fahrt schließen Sie das Fahrzeug an eine Ladesäule an, egal wie voll der Akku noch ist. Warten muss man nicht, und der Schlüssel kommt in den Tresor."
+              "explain": "Im Text steht: Man muss ein Notsignalgerät mitführen, das Alarm auslöst, wenn sich die Person längere Zeit nicht bewegt. In Schächte steigt man nie allein, und anmelden muss man sich vor Beginn. Deshalb ist b richtig."
             }
           ]
         }
@@ -507,7 +491,7 @@ window.DTB_TESTS.push({
               "text": "Malte ...",
               "options": {
                 "a": "verschiebt seinen Urlaub um zwei Wochen.",
-                "b": "sieht sich zuerst seine eigenen Sicherheitssachen an.",
+                "b": "überprüft zuerst seine eigene Schutzausrüstung.",
                 "c": "meldet sich selbst für den Kurs in Bremerhaven an."
               },
               "answer": "b",
@@ -541,15 +525,20 @@ window.DTB_TESTS.push({
             {
               "s": "Jana",
               "g": "f",
-              "t": "Nein, das bleibt, wie es ist. Zwei Tage pro Woche, wie bisher. Es geht wirklich nur um die Plätze hier im Büro."
+              "t": "Nein, das bleibt, wie es ist. Zwei Tage pro Woche, wie bisher. Es geht wirklich nur um die Plätze hier im Büro. Ah, Birte, du warst doch in der Projektgruppe dazu, oder?"
+            },
+            {
+              "s": "Birte",
+              "g": "f",
+              "t": "Ja, war ich. Paul, du schaust so skeptisch. Was ist los?"
             },
             {
               "s": "Paul",
               "g": "m",
-              "t": "Und meine Sachen? Ich hab den ganzen Schrank voll mit Ordnern."
+              "t": "Na ja, ich hab den ganzen Schrank voll mit Ordnern. Wo sollen die denn hin?"
             },
             {
-              "s": "Jana",
+              "s": "Birte",
               "g": "f",
               "t": "Jeder bekommt ein Schließfach. Und die Ordner sollen ins Archiv oder eingescannt werden. Dafür gibt es im Februar extra einen Aufräumtag."
             },
@@ -559,9 +548,14 @@ window.DTB_TESTS.push({
               "t": "Na toll. Und wie ist das mit den Plätzen mit zwei Monitoren? Die brauche ich für die Netzplanung. Auf einem Bildschirm kann ich mit den Karten nicht arbeiten."
             },
             {
+              "s": "Birte",
+              "g": "f",
+              "t": "Davon gibt es nur sechs. Wir haben lange diskutiert, aber die sind nicht für ein bestimmtes Team reserviert. Die kann jeder buchen."
+            },
+            {
               "s": "Jana",
               "g": "f",
-              "t": "Davon gibt es nur sechs. Die sind nicht für ein bestimmtes Team reserviert, die kann jeder buchen. Und dienstags und donnerstags, wenn die meisten da sind, sind die bestimmt schnell weg. Also trag dich am besten schon in der Woche vorher ein."
+              "t": "Und dienstags und donnerstags, wenn die meisten da sind, sind die bestimmt schnell weg. Also trag dich am besten schon in der Woche vorher ein."
             },
             {
               "s": "Paul",
@@ -569,7 +563,7 @@ window.DTB_TESTS.push({
               "t": "Das heißt, ich muss jetzt eine Woche im Voraus planen, wo ich sitze."
             },
             {
-              "s": "Jana",
+              "s": "Birte",
               "g": "f",
               "t": "Na ja, so schlimm ist es nicht. Man kann bis zu zwei Wochen vorher buchen. Und wenn man doch nicht kommt, gibt man den Platz einfach wieder frei."
             },
@@ -597,7 +591,7 @@ window.DTB_TESTS.push({
                 "c": "sind für das Team der Netzplanung reserviert."
               },
               "answer": "a",
-              "explain": "Jana sagt: Trag dich am besten schon in der Woche vorher ein, die Plätze sind schnell weg. Sie sind für kein bestimmtes Team reserviert. Deshalb ist a richtig."
+              "explain": "Jana sagt: Trag dich am besten schon in der Woche vorher ein, die Plätze sind schnell weg. Birte sagt, sie sind für kein bestimmtes Team reserviert. Deshalb ist a richtig."
             }
           ]
         },

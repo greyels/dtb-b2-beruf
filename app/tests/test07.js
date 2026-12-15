@@ -87,37 +87,16 @@ window.DTB_TESTS.push({
       }
     },
     "teil2": {
-      "situation": "Sie haben eine neue Stelle bei der Rehbach Präzisionsteile GmbH. Sie lesen zwei Informationsblätter für neue Mitarbeitende. Entscheiden Sie bei den Aufgaben 6 und 8, ob die Aussage richtig oder falsch ist. Wählen Sie bei den Aufgaben 7 und 9 die richtige Lösung a, b oder c.",
+      "situation": "Sie haben eine neue Stelle bei der Rehbach Präzisionsteile GmbH. Sie lesen zwei Texte aus den Unterlagen für neue Mitarbeitende. Entscheiden Sie bei den Aufgaben 6 und 8, ob die Aussage richtig oder falsch ist. Wählen Sie bei den Aufgaben 7 und 9 die richtige Lösung a, b oder c.",
       "texts": [
         {
           "doc": {
-            "title": "Persönliche Schutzausrüstung (PSA) in der Fertigung",
-            "meta": [
-              [
-                "Von",
-                "Fachkraft für Arbeitssicherheit"
-              ],
-              [
-                "Für",
-                "Neue Mitarbeitende in der Produktion"
-              ]
-            ],
+            "title": "Aus dem Sicherheitshandbuch der Fertigung",
+            "meta": [],
             "sections": [
               {
-                "heading": "Warum PSA?",
-                "text": "In unserer Fertigung arbeiten Sie mit Drehmaschinen, Fräszentren und Pressen. Damit Sie gesund bleiben, ist das Tragen der persönlichen Schutzausrüstung, kurz PSA, in allen Produktionshallen Pflicht. Welche Ausrüstung Sie an Ihrem Arbeitsplatz brauchen, steht in der Gefährdungsbeurteilung. Ihre Schichtleitung erklärt sie Ihnen am ersten Arbeitstag. In der ersten Woche erhalten alle neuen Mitarbeitenden außerdem eine Sicherheitsunterweisung von etwa zwei Stunden."
-              },
-              {
-                "heading": "Sicherheitsschuhe und Arbeitskleidung",
-                "text": "Sicherheitsschuhe der Klasse S3 sind in allen Hallen vorgeschrieben. Die Firma übernimmt die Kosten für ein Paar pro Jahr bis zu einem Betrag von 120 Euro. Sie bestellen die Schuhe über das Materiallager. Wenn Sie ein teureres Modell möchten, zahlen Sie nur die Differenz. Arbeitskleidung erhalten Sie fünfmal, die Reinigung übernimmt ein externer Wäscheservice. Bitte nehmen Sie die Kleidung nicht zum Waschen mit nach Hause."
-              },
-              {
-                "heading": "Gehörschutz und Schutzbrille",
-                "text": "In den blau markierten Bereichen besteht Gehörschutzpflicht, auch wenn Sie den Bereich nur kurz durchqueren oder die Maschinen gerade stillstehen. Ohrstöpsel finden Sie in Spendern an jedem Halleneingang. Wer dauerhaft in lauten Bereichen arbeitet, kann beim Betriebsarzt einen angepassten Gehörschutz anfertigen lassen. Eine Schutzbrille tragen Sie an allen Maschinen, an denen Späne entstehen können. Brillenträger erhalten auf Antrag eine Schutzbrille mit ihrer Sehstärke."
-              },
-              {
-                "heading": "Bei Schäden",
-                "text": "Beschädigte Ausrüstung tauschen Sie bitte sofort im Lager um. Ein Schaden an der Ausrüstung ist kein Grund für eine Abmahnung. Wer aber ohne PSA arbeitet, muss mit einer Abmahnung rechnen."
+                "heading": "Sicheres Arbeiten an Werkzeugmaschinen",
+                "text": "An allen Dreh-, Fräs- und Schleifmaschinen ist eine Schutzbrille zu tragen, da bei der Bearbeitung von Metall Späne und Funken entstehen können. Dies gilt auch dann, wenn lediglich Messungen durchgeführt oder Werkstücke gewechselt werden. Für Beschäftigte, die auf eine Sehhilfe angewiesen sind, wird nach Vorlage einer augenärztlichen Verordnung eine Schutzbrille mit entsprechenden Gläsern angefertigt. Die Kosten hierfür trägt vollständig das Unternehmen.\n\nBeim Transport von Blechen sowie beim Entgraten ist das Tragen von Schutzhandschuhen vorgeschrieben. An Maschinen mit rotierenden Teilen, etwa an Bohr- oder Drehmaschinen, ist das Tragen von Handschuhen dagegen untersagt, da diese von der Spindel erfasst werden können. Aus demselben Grund sind Ringe, Uhren und Armbänder vor Arbeitsbeginn abzulegen. Lange Haare sind unter einer Mütze oder einem Haarnetz zu tragen.\n\nDie Arbeitskleidung wird von der Firma gestellt und von einem externen Dienstleister gereinigt. Sie ist eng anliegend zu tragen; offene Jacken und weite Ärmel sind an den Maschinen nicht gestattet. Beschädigte Kleidung oder Schutzausrüstung wird im Materiallager kostenlos ersetzt, sofern der Schaden zuvor der Schichtleitung gemeldet wurde.\n\nVor dem ersten Einsatz an einer Maschine erhalten neue Mitarbeitende eine Unterweisung; die Teilnahme daran ist schriftlich zu bestätigen. Wer gegen die Schutzvorschriften verstößt, wird zunächst von der Schichtleitung auf die Regeln hingewiesen. Im Wiederholungsfall kann eine Abmahnung erteilt werden."
               }
             ]
           },
@@ -125,57 +104,32 @@ window.DTB_TESTS.push({
             {
               "nr": 6,
               "type": "rf",
-              "text": "Neue Mitarbeitende müssen ihre Sicherheitsschuhe selbst bezahlen.",
+              "text": "Wer an einer Bohrmaschine arbeitet, muss Schutzhandschuhe tragen.",
               "answer": false,
-              "explain": "Im Text steht: Die Firma übernimmt die Kosten für ein Paar pro Jahr bis 120 Euro. Nur bei einem teureren Modell zahlt man die Differenz. Die Aussage ist also falsch."
+              "explain": "Im Text steht: An Maschinen mit rotierenden Teilen, etwa an Bohrmaschinen, ist das Tragen von Handschuhen „untersagt“. Handschuhe sind nur beim Transport von Blechen und beim Entgraten Pflicht. Die Aussage ist also falsch."
             },
             {
               "nr": 7,
               "type": "mc",
-              "text": "Was gilt für den Gehörschutz?",
+              "text": "Mitarbeitende mit Brille ...",
               "options": {
-                "a": "Man muss ihn vor Arbeitsbeginn beim Betriebsarzt abholen.",
-                "b": "In blau markierten Bereichen muss man ihn immer tragen, auch beim kurzen Durchgehen.",
-                "c": "Man muss ihn nur tragen, wenn die Maschinen laufen."
+                "a": "zahlen für eine Schutzbrille mit Sehstärke einen Teil der Kosten selbst.",
+                "b": "bekommen eine Schutzbrille mit passenden Gläsern, wenn sie ein Rezept vom Augenarzt abgeben.",
+                "c": "dürfen beim Messen und beim Wechseln von Werkstücken ihre normale Brille tragen."
               },
               "answer": "b",
-              "explain": "Im Text steht: Gehörschutzpflicht gilt, auch wenn Sie den Bereich nur kurz durchqueren oder die Maschinen stillstehen. Ohrstöpsel gibt es an den Halleneingängen. Deshalb ist b richtig."
+              "explain": "Im Text steht: Nach Vorlage einer augenärztlichen Verordnung wird eine Schutzbrille mit entsprechenden Gläsern angefertigt, die Kosten trägt das Unternehmen. Die Schutzbrille gilt auch beim Messen. Deshalb ist b richtig."
             }
           ]
         },
         {
           "doc": {
-            "title": "Urlaub und Betriebsruhe",
-            "meta": [
-              [
-                "Von",
-                "Personalabteilung"
-              ],
-              [
-                "Stand",
-                "Januar"
-              ]
-            ],
+            "title": "Betriebliche Regelungen im Überblick",
+            "meta": [],
             "sections": [
               {
-                "heading": "Urlaubsanspruch",
-                "text": "Alle Vollzeitbeschäftigten haben Anspruch auf 30 Arbeitstage Urlaub im Jahr. Bei Teilzeit richtet sich die Zahl der Urlaubstage nach der Zahl Ihrer Arbeitstage pro Woche. Im ersten Jahr erhalten Sie für jeden vollen Monat ein Zwölftel des Jahresurlaubs."
-              },
-              {
                 "heading": "Betriebsruhe im Sommer",
-                "text": "Jedes Jahr steht die Produktion in den ersten zwei Augustwochen still. In dieser Zeit werden die Anlagen gewartet und modernisiert. Für die Betriebsruhe sind zehn Ihrer Urlaubstage bereits fest eingeplant. Eine Ausnahme gilt nur für die Beschäftigten der Instandhaltung: Sie arbeiten während der Betriebsruhe und nehmen ihren Urlaub zu einem anderen Zeitpunkt."
-              },
-              {
-                "heading": "Urlaubsplanung",
-                "text": "Ihre Urlaubswünsche für das folgende Jahr tragen Sie bitte bis zum 15. November in das Personalportal ein. Die Schichtteams stimmen die Wünsche untereinander ab. Wenn sich Wünsche überschneiden, haben Beschäftigte mit schulpflichtigen Kindern in den Schulferien Vorrang. Kurzfristigen Urlaub beantragen Sie mindestens eine Woche vorher bei Ihrer Schichtleitung."
-              },
-              {
-                "heading": "Resturlaub",
-                "text": "Resturlaub aus dem Vorjahr muss bis zum 31. März genommen werden. Ist das aus betrieblichen Gründen nicht möglich, zum Beispiel wegen eines großen Auftrags, kann die Abteilungsleitung eine Verlängerung bis zum 30. Juni genehmigen. Eine Auszahlung von Urlaub ist nur möglich, wenn das Arbeitsverhältnis endet."
-              },
-              {
-                "heading": "Krankheit im Urlaub",
-                "text": "Wenn Sie während Ihres Urlaubs krank werden, melden Sie sich bitte sofort bei Ihrer Schichtleitung und schicken Sie eine ärztliche Bescheinigung. Die Krankheitstage werden dann nicht auf Ihren Urlaub angerechnet."
+                "text": "Die Produktion der Rehbach Präzisionsteile GmbH ruht jedes Jahr in den ersten beiden Augustwochen. In diesem Zeitraum werden die Anlagen gewartet und Umbauten durchgeführt, die im laufenden Betrieb nicht möglich sind. Die genauen Termine werden im Herbst des Vorjahres zwischen Geschäftsleitung und Betriebsrat vereinbart und anschließend im Intranet veröffentlicht.\n\nFür die Betriebsruhe sind zehn Tage des Jahresurlaubs zu verwenden. Diese Tage müssen nicht gesondert beantragt werden, da sie von der Personalabteilung automatisch im Urlaubskonto eingetragen werden. Über die übrigen Urlaubstage können die Beschäftigten in Abstimmung mit ihrem Schichtteam frei verfügen. Anträge für das folgende Jahr sind bis zum 15. November im Personalportal einzureichen.\n\nBeschäftigte, die im Eintrittsjahr noch keinen ausreichenden Urlaubsanspruch erworben haben, können die fehlenden Tage durch Plusstunden aus ihrem Arbeitszeitkonto ausgleichen. Ist dies nicht möglich, wird ihnen nach Absprache eine Tätigkeit in der Instandhaltung angeboten. Unbezahlter Urlaub ist in diesem Fall nicht vorgesehen.\n\nVon der Betriebsruhe ausgenommen sind die Beschäftigten der Instandhaltung sowie des Werkschutzes. Sie nehmen ihren Urlaub zu einem anderen Zeitpunkt, der mit der Abteilungsleitung abzustimmen ist. Im Falle eines dringenden Kundenauftrags kann die Geschäftsleitung mit Zustimmung des Betriebsrats einzelne Bereiche auch während der Betriebsruhe arbeiten lassen."
               }
             ]
           },
@@ -183,21 +137,21 @@ window.DTB_TESTS.push({
             {
               "nr": 8,
               "type": "rf",
-              "text": "Ein Teil des Jahresurlaubs ist durch die Betriebsruhe im Sommer schon festgelegt.",
+              "text": "Die meisten Beschäftigten können zwei Wochen ihres Urlaubs nicht frei planen.",
               "answer": true,
-              "explain": "Im Text steht: Für die Betriebsruhe sind zehn Ihrer Urlaubstage bereits fest eingeplant. Die Aussage ist richtig."
+              "explain": "Im Text steht: „Für die Betriebsruhe sind zehn Tage des Jahresurlaubs zu verwenden.“ Nur über die übrigen Tage kann man frei verfügen. Die Aussage ist richtig."
             },
             {
               "nr": 9,
               "type": "mc",
-              "text": "Was passiert mit Resturlaub aus dem Vorjahr?",
+              "text": "Neue Beschäftigte, die im ersten Jahr noch nicht genug Urlaubstage haben, ...",
               "options": {
-                "a": "Er verfällt in jedem Fall am 31. März.",
-                "b": "Er kann in Ausnahmefällen bis Ende Juni genommen werden.",
-                "c": "Er wird ausgezahlt, wenn man ihn bis März nicht genommen hat."
+                "a": "nehmen während der Betriebsruhe unbezahlten Urlaub.",
+                "b": "können für diese Zeit ihre Überstunden einsetzen.",
+                "c": "müssen in dieser Zeit in der Instandhaltung arbeiten."
               },
               "answer": "b",
-              "explain": "Im Text steht: Bei betrieblichen Gründen kann die Abteilungsleitung eine Verlängerung bis zum 30. Juni genehmigen. Eine Auszahlung gibt es nur, wenn das Arbeitsverhältnis endet. Deshalb ist b richtig."
+              "explain": "Im Text steht: Sie „können die fehlenden Tage durch Plusstunden aus ihrem Arbeitszeitkonto ausgleichen“. Die Instandhaltung wird nur angeboten, unbezahlter Urlaub ist nicht vorgesehen. Deshalb ist b richtig."
             }
           ]
         }
@@ -484,22 +438,12 @@ window.DTB_TESTS.push({
             {
               "s": "Mehmet",
               "g": "m",
-              "t": "Hm, eigentlich geht das. Morgens ist mir sowieso zu früh. Aber ich hab auch eine Bitte. Am vierzehnten bin ich für die Samstagsschicht eingeteilt, diese Sonderschicht wegen dem großen Auftrag. Und an dem Tag heiratet mein Cousin."
+              "t": "Hm, eigentlich geht das. Aber ich hab auch eine Bitte. Am vierzehnten bin ich für die Samstagsschicht eingeteilt, diese Sonderschicht wegen des großen Auftrags. Und an dem Tag heiratet mein Cousin."
             },
             {
               "s": "Jana",
               "g": "f",
-              "t": "Und du willst, dass ich die übernehme?"
-            },
-            {
-              "s": "Mehmet",
-              "g": "m",
-              "t": "Wenn das geht ... Dann hätten wir beide was davon."
-            },
-            {
-              "s": "Jana",
-              "g": "f",
-              "t": "Lass mich kurz überlegen. Am vierzehnten ... ja, da hab ich nichts vor. Und die Samstage werden ja extra bezahlt. Okay, abgemacht."
+              "t": "Und du willst, dass ich die übernehme? Lass mich kurz überlegen ... Am vierzehnten hab ich nichts vor. Und die Samstage werden ja extra bezahlt. Okay, abgemacht."
             },
             {
               "s": "Mehmet",
@@ -509,27 +453,37 @@ window.DTB_TESTS.push({
             {
               "s": "Jana",
               "g": "f",
-              "t": "Ja, Herr Grabowski muss jeden Tausch genehmigen, wegen der Qualifikationen an den Anlagen. Ich fülle heute das Tauschformular aus, und du unterschreibst auch. Dann gebe ich es ihm vor der Pause."
+              "t": "Ja, Herr Grabowski muss jeden Tausch genehmigen, wegen der Qualifikationen an den Anlagen. Ach, da kommt er ja gerade. Herr Grabowski, haben Sie kurz Zeit?"
             },
             {
-              "s": "Mehmet",
+              "s": "Herr Grabowski",
               "g": "m",
-              "t": "Glaubst du, er sagt ja?"
+              "t": "Für Sie beide immer. Worum geht's?"
             },
             {
               "s": "Jana",
               "g": "f",
-              "t": "Bestimmt. Wir können ja beide an der Linie zwei arbeiten. Das ist für ihn das Wichtigste."
+              "t": "Mehmet und ich möchten tauschen. Nächsten Donnerstag mache ich seine Frühschicht und er meine Spätschicht. Und am vierzehnten übernehme ich seine Samstagsschicht."
+            },
+            {
+              "s": "Herr Grabowski",
+              "g": "m",
+              "t": "Hm, Donnerstag spät ... Sie können ja beide an der Linie zwei arbeiten, das ist für mich das Wichtigste. Von mir aus ist das in Ordnung."
             },
             {
               "s": "Mehmet",
               "g": "m",
-              "t": "Gut. Und viel Spaß beim Theater!"
+              "t": "Und wie machen wir das offiziell?"
+            },
+            {
+              "s": "Herr Grabowski",
+              "g": "m",
+              "t": "Wie immer: Sie füllen das Tauschformular aus, und beide unterschreiben. Legen Sie es mir bis Freitag ins Fach. Dann trage ich die Änderung in den Plan ein."
             },
             {
               "s": "Jana",
               "g": "f",
-              "t": "Danke! Ich erzähl dir dann, wie es war."
+              "t": "Mach ich heute noch. Vielen Dank, Herr Grabowski!"
             }
           ],
           "tasks": [
@@ -547,10 +501,10 @@ window.DTB_TESTS.push({
               "options": {
                 "a": "übernimmt dafür Mehmets Frühschicht am Freitag.",
                 "b": "springt dafür an einem Wochenende für Mehmet ein.",
-                "c": "bittet Herrn Grabowski, den Schichtplan selbst zu ändern."
+                "c": "bespricht den Tausch erst später mit Herrn Grabowski."
               },
               "answer": "b",
-              "explain": "Mehmet möchte, dass Jana seine Samstagsschicht am vierzehnten übernimmt, und Jana sagt: Okay, abgemacht. Herrn Grabowski gibt sie nur das Tauschformular. Deshalb ist b richtig."
+              "explain": "Mehmet möchte, dass Jana seine Samstagsschicht am vierzehnten übernimmt, und Jana sagt: Okay, abgemacht. Mit Herrn Grabowski spricht sie gleich, weil er gerade vorbeikommt. Deshalb ist b richtig."
             }
           ]
         },
