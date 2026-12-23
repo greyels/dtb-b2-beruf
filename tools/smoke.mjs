@@ -36,6 +36,11 @@ const dom = await JSDOM.fromFile(indexFile, {
       cancel() {}, pause() {}, resume() {}, addEventListener() {},
     };
     window.SpeechSynthesisUtterance = function (t) { this.text = t; };
+    window.TextEncoder = TextEncoder;
+    // jsdom cannot play media: a recorded line "ends" after 5 ms.
+    window.HTMLMediaElement.prototype.play = function () { setTimeout(() => this.onended && this.onended(), 5); return Promise.resolve(); };
+    window.HTMLMediaElement.prototype.pause = function () {};
+    window.HTMLMediaElement.prototype.load = function () {};
     window.HTMLDialogElement.prototype.showModal = function () { this.open = true; };
     window.HTMLDialogElement.prototype.close = function () { this.open = false; };
     window.scrollTo = () => {};

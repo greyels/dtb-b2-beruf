@@ -59,7 +59,7 @@
     try { return JSON.parse(localStorage.getItem(STORE_KEY)) || {}; } catch { return {}; }
   }
   let store = loadStore();
-  store.settings = Object.assign({ mode: "practice", theme: "auto", voiceF: "", voiceM: "", rate: 0.95 }, store.settings || {});
+  store.settings = Object.assign({ mode: "practice", theme: "auto", voiceF: "", voiceM: "", rate: 0.95, recorded: true }, store.settings || {});
   store.tests = store.tests || {};
 
   let saveTimer = null;
@@ -76,7 +76,7 @@
     return s;
   }
 
-  Speech.configure({ voiceF: store.settings.voiceF, voiceM: store.settings.voiceM, rate: Number(store.settings.rate) || 0.95 });
+  Speech.configure({ voiceF: store.settings.voiceF, voiceM: store.settings.voiceM, rate: Number(store.settings.rate) || 0.95, recorded: store.settings.recorded !== false });
 
   // ------------------------------------------------------------------ exam structure
 
@@ -341,7 +341,7 @@
     });
 
     if (used()) { btnPlay.disabled = true; status.textContent = "Im Prüfungsmodus nur einmal hörbar. Schon gehört."; }
-    if (!Speech.available || Speech.voices().length === 0) {
+    if (!Speech.canSpeak(script)) {
       box.append(el("div", { class: "warnbox" }, "Keine deutsche Stimme gefunden. Bitte Chrome oder Edge verwenden oder eine deutsche Stimme im Betriebssystem installieren. Sie können das Transkript lesen."));
       btnText.hidden = false;
     }
@@ -1221,7 +1221,7 @@
   function fillVoiceSelect(sel, current, g) {
     const vs = Speech.voices();
     sel.replaceChildren(el("option", { value: "", text: "Automatisch" }),
-      vs.map((v) => el("option", { value: v.name, selected: v.name === current, text: `${v.name} (${v.lang})` })));
+      vs.map((v) => el("option", { value: v.name, selected: v.name === current, text: `${Speech.isNatural(v) ? "★ " : ""}${v.name} (${v.lang})` })));
     if (!vs.length) sel.append(el("option", { value: "", text: "Keine deutsche Stimme gefunden", disabled: true }));
     sel.dataset.g = g;
   }
@@ -1243,6 +1243,7 @@
     fillVoiceSelect($("#set-voice-f"), store.settings.voiceF, "f");
     fillVoiceSelect($("#set-voice-m"), store.settings.voiceM, "m");
     $("#set-rate").value = store.settings.rate;
+    $("#set-recorded").checked = store.settings.recorded !== false;
     $("#set-rate-out").textContent = Number(store.settings.rate).toFixed(2);
     dlg.showModal();
   }
@@ -1276,7 +1277,8 @@
       store.settings.voiceF = $("#set-voice-f").value;
       store.settings.voiceM = $("#set-voice-m").value;
       store.settings.rate = Number($("#set-rate").value);
-      Speech.configure({ voiceF: store.settings.voiceF, voiceM: store.settings.voiceM, rate: store.settings.rate });
+      store.settings.recorded = $("#set-recorded").checked;
+      Speech.configure({ voiceF: store.settings.voiceF, voiceM: store.settings.voiceM, rate: store.settings.rate, recorded: store.settings.recorded });
       save(true);
     });
     Speech.onVoices(() => { if (view.pid && view.pid.startsWith("hoeren")) renderRoute(); });

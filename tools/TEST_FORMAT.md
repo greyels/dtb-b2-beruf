@@ -43,6 +43,7 @@ The file must pass with **0 errors**. Fix warnings when they are about length or
   `g` selects a male or female voice. A monologue (phone message, presentation) is one speaker,
   split into several lines of 1-3 sentences each. Write spoken German: short sentences, fillers
   like "also", "na ja", "genau", repairs, but no stage directions in `t`.
+  After a change to a script, record the changed lines again: see "Audio" in the README.
 
 ---
 
