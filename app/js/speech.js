@@ -6,21 +6,49 @@
  * line by line. Each speaker name gets its own voice: the first woman and the first man use the
  * chosen voices, further speakers of the same gender use other German voices of that gender. When
  * there are not enough voices, a voice is reused with another pitch and a slightly other rate.
+ *
+ * Voice quality: the voice list is sorted by quality. Natural, neural and premium voices come
+ * first, then Google voices, then other voices. de-DE comes before de-AT and de-CH. The joke and
+ * retro voices of macOS (Grandma, Rocko ...) come last.
+ *
+ * What the voice reads differs a little from the transcript (speechText): phone numbers are read
+ * in groups and dates like "am 9." are written out as ordinals ("am neunten").
+ *
+ * A line is read in chunks of whole sentences (chunks). Chrome stops online voices after about
+ * 15 seconds of one utterance, and short utterances also make pause and resume reliable: pause
+ * cancels the speech and resume starts the current chunk again.
  */
 window.Speech = (() => {
   const synth = window.speechSynthesis || null;
   const available = !!synth && typeof window.SpeechSynthesisUtterance === "function";
-  const FEMALE_HINT = /(anna|katja|hedda|petra|marlene|vicki|helena|ingrid|amala|seraphina|katharina|louisa|maja|elke|female|weiblich|google deutsch)/i;
-  const MALE_HINT = /(stefan|conrad|markus|yannick|hans|killian|florian|ralf|jonas|bernd|christoph|kasper|male|männlich)/i;
+  const FEMALE_HINT = /(anna|katja|hedda|petra|marlene|vicki|helena|ingrid|amala|seraphina|katharina|louisa|maja|elke|leni|kerstin|ramona|\beva\b|\bflo\b|grandma|sandy|shelley|female|weiblich|google deutsch)/i;
+  const MALE_HINT = /(stefan|conrad|markus|yannick|hans|killian|florian|ralf|jonas|bernd|christoph|kasper|martin|\bjan\b|thorsten|karlsson|eddy|grandpa|reed|rocko|\bmale|männlich)/i;
+  // Voices that sound natural: Edge "Online (Natural)", Safari "Premium" / "Enhanced" / "Erweitert", cloud voices.
+  const NATURAL_HINT = /(natural|neural|premium|enhanced|erweitert|wavenet|studio|journey)/i;
+  // macOS joke and retro (Eloquence) voices: robotic, use them only when nothing else exists.
+  const NOVELTY_HINT = /\b(eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley|bahh|bells|boing|bubbles|cellos|jester|organ|superstar|trinoids|whisper|wobble|zarvox)\b/i;
 
   let voices = [];
   let config = { voiceF: "", voiceM: "", rate: 0.95 };
   const listeners = new Set();
 
+  /** Higher is better. Used to sort the voice list and to pick voices automatically. */
+  function quality(v) {
+    let q = 0;
+    if (NATURAL_HINT.test(v.name)) q += 40;
+    else if (/google/i.test(v.name)) q += 25;
+    if (NOVELTY_HINT.test(v.name)) q -= 50;
+    if (/^de[-_]de$/i.test(v.lang)) q += 10;
+    if (v.localService === false) q += 3;
+    if (/multilingual/i.test(v.name)) q -= 2;
+    return q;
+  }
+  const isNatural = (v) => quality(v) >= 35;
+
   function loadVoices() {
     if (!available) return;
     voices = synth.getVoices().filter((v) => /^de([-_]|$)/i.test(v.lang));
-    voices.sort((a, b) => Number(b.localService === false) - Number(a.localService === false) || a.name.localeCompare(b.name));
+    voices.sort((a, b) => quality(b) - quality(a) || a.name.localeCompare(b.name));
     listeners.forEach((fn) => fn(voices));
   }
   if (available) {
@@ -29,30 +57,35 @@ window.Speech = (() => {
     if (!synth.addEventListener) synth.onvoiceschanged = loadVoices;
   }
 
-  function guess(g) {
+  /** Voices whose name suggests gender g, best first. */
+  function ofGender(g) {
     const hint = g === "m" ? MALE_HINT : FEMALE_HINT;
     const other = g === "m" ? FEMALE_HINT : MALE_HINT;
-    return voices.find((v) => hint.test(v.name) && !other.test(v.name)) || null;
+    return voices.filter((v) => hint.test(v.name) && !other.test(v.name));
   }
 
   function voiceFor(g) {
     const wanted = g === "m" ? config.voiceM : config.voiceF;
     const byName = wanted && voices.find((v) => v.name === wanted);
-    return byName || guess(g) || voices[0] || null;
+    return byName || ofGender(g)[0] || voices[0] || null;
   }
 
-  /** Voices for one gender: the chosen one first, then other German voices whose name suggests that gender. */
+  /**
+   * Voices for one gender: the chosen one first, then other German voices of that gender.
+   * When the chosen voice is a natural one, only other natural voices follow: a robotic second
+   * voice next to a natural one sounds worse than the same natural voice with another pitch.
+   */
   function voicesFor(g) {
-    const hint = g === "m" ? MALE_HINT : FEMALE_HINT;
-    const other = g === "m" ? FEMALE_HINT : MALE_HINT;
     const first = voiceFor(g);
-    const rest = voices.filter((v) => v !== first && hint.test(v.name) && !other.test(v.name));
+    let rest = ofGender(g).filter((v) => v !== first);
+    if (first && isNatural(first) && rest.some(isNatural)) rest = rest.filter(isNatural);
+    else if (first && isNatural(first)) rest = [];
     return first ? [first, ...rest] : rest;
   }
 
   // Pitch and rate changes for a reused voice (2nd, 3rd ... use of the same voice in one script).
-  const PITCH_SHIFT = [0, -0.18, 0.18, -0.3, 0.3];
-  const RATE_FACTOR = [1, 0.94, 1.06, 0.9, 1.1];
+  const PITCH_SHIFT = [0, -0.12, 0.12, -0.22, 0.22];
+  const RATE_FACTOR = [1, 0.96, 1.04, 0.93, 1.07];
 
   /**
    * Number the speakers of a script per gender in order of appearance: { "Frau Lenz|f": 0, "Frau Roth|f": 1, ... }.
@@ -69,8 +102,67 @@ window.Speech = (() => {
     return cast;
   }
 
-  function utterance(line, slot = 0) {
-    const u = new SpeechSynthesisUtterance(line.t);
+  // ------------------------------------------------------------------ text for the voice
+
+  const DIGIT = ["null", "eins", "zwei", "drei", "vier", "fünf", "sechs", "sieben", "acht", "neun"];
+  const ORDINAL = [null, "erst", "zweit", "dritt", "viert", "fünft", "sechst", "siebt", "acht", "neunt", "zehnt",
+    "elft", "zwölft", "dreizehnt", "vierzehnt", "fünfzehnt", "sechzehnt", "siebzehnt", "achtzehnt", "neunzehnt", "zwanzigst",
+    "einundzwanzigst", "zweiundzwanzigst", "dreiundzwanzigst", "vierundzwanzigst", "fünfundzwanzigst", "sechsundzwanzigst",
+    "siebenundzwanzigst", "achtundzwanzigst", "neunundzwanzigst", "dreißigst", "einunddreißigst"];
+  const MONTH = /^(Januar|Jänner|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember)\b/;
+  const spell = (digits) => digits.split("").map((d) => DIGIT[+d]).join(" ");
+
+  /**
+   * The text the voice reads for one transcript line. The transcript itself does not change.
+   * - Phone numbers "0228 41 77 30": the area code digit by digit, then the groups with a short
+   *   pause ("null zwei zwei acht, 41, 77, 30"). A group with a leading zero is spelled too.
+   * - Days "am 9." / "vom 3. bis zum 17." / "der 4. oder der 5.": written out as ordinals, so every
+   *   voice reads "am neunten" and not "am neun".
+   */
+  function speechText(text) {
+    let t = String(text || "");
+    t = t.replace(/\b0\d{2,5}(?: \d{2,4}){1,4}\b/g, (m) => {
+      const [area, ...groups] = m.split(" ");
+      return [spell(area), ...groups.map((x) => (x.startsWith("0") ? spell(x) : x))].join(", ");
+    });
+    // The period stays when it also ends the sentence ("am 18. Unser ..."): not before a month,
+    // a lowercase word or a comma ("am 1. Januar", "vom 3. bis", "am 21., um halb neun").
+    t = t.replace(/\b(am|vom|zum|dem|den|der)\s+([1-9]|[12]\d|3[01])\.(?=([\s,;:!?)]|$)\s*(\S*))/gi, (m, word, n, _sep, next) =>
+      `${word} ${ORDINAL[+n]}${/^der$/i.test(word) ? "e" : "en"}` + (MONTH.test(next) || /^[a-zäöüß,;:!?)]/.test(next) ? "" : "."));
+    return t;
+  }
+
+  const MAX_CHUNK = 180;
+
+  /** Split one line into chunks of whole sentences, each at most about MAX_CHUNK characters. */
+  function chunks(text) {
+    // A sentence ends at . ! ? or … before a capital letter or a quote. "Linie 2. Uns" is not split:
+    // after a digit the period can be part of a date ("am 1. Januar").
+    const sentences = text.split(/(?<=[^\d\s][.!?…]|[!?…])\s+(?=[A-ZÄÖÜ„"»])/).filter((s) => s.trim());
+    const parts = [];
+    sentences.forEach((s) => {
+      // A very long sentence is split at commas, so no utterance gets near Chrome's 15-second limit.
+      while (s.length > MAX_CHUNK + 40) {
+        const cut = s.lastIndexOf(", ", MAX_CHUNK);
+        if (cut < 40) break;
+        parts.push(s.slice(0, cut + 1));
+        s = s.slice(cut + 2);
+      }
+      parts.push(s);
+    });
+    const out = [];
+    parts.forEach((p) => {
+      const last = out.length - 1;
+      if (last >= 0 && out[last].length + 1 + p.length <= MAX_CHUNK) out[last] += " " + p;
+      else out.push(p);
+    });
+    return out.length ? out : [text];
+  }
+
+  // ------------------------------------------------------------------ playback
+
+  function utterance(line, slot = 0, text = line.t) {
+    const u = new SpeechSynthesisUtterance(text);
     const g = line.g === "m" ? "m" : "f";
     const pool = voicesFor(g);
     const v = pool.length ? pool[slot % pool.length] : null;
@@ -89,6 +181,8 @@ window.Speech = (() => {
     let lines = [];
     let cast = new Map();
     let index = 0;
+    let part = 0;
+    let parts = [];
     let state = "idle";
     let current = null;
     let gapTimer = null;
@@ -96,24 +190,35 @@ window.Speech = (() => {
 
     const setState = (s) => { state = s; onState && onState(s, index, lines.length); };
 
-    function speakFrom(i, myToken) {
+    /** Speak chunk p of line i, then the next chunk or the next line. */
+    function speakAt(i, p, myToken) {
       if (myToken !== token) return;
       if (i >= lines.length) { index = lines.length; current = null; setState("ended"); return; }
-      index = i;
-      onLine && onLine(i);
       const l = lines[i];
-      current = utterance(l, cast.get(`${l.s || ""}|${l.g === "m" ? "m" : "f"}`) || 0);
+      if (i !== index || p === 0) parts = chunks(speechText(l.t));
+      index = i;
+      part = p;
+      if (p === 0) onLine && onLine(i);
+      current = utterance(l, cast.get(`${l.s || ""}|${l.g === "m" ? "m" : "f"}`) || 0, parts[p]);
       current.onend = () => {
         if (myToken !== token) return;
+        if (p + 1 < parts.length) { speakAt(i, p + 1, myToken); return; }
         const nextSpeakerChanges = lines[i + 1] && lines[i + 1].s !== lines[i].s;
-        gapTimer = setTimeout(() => speakFrom(i + 1, myToken), nextSpeakerChanges ? 450 : 150);
+        gapTimer = setTimeout(() => speakAt(i + 1, 0, myToken), nextSpeakerChanges ? 450 : 150);
       };
       current.onerror = (e) => {
         if (myToken !== token || e.error === "interrupted" || e.error === "canceled") return;
         setState("error");
       };
       synth.speak(current);
-      setState("playing");
+      if (state !== "playing") setState("playing");
+    }
+
+    /** Start at line i, chunk p, after a short wait: Safari drops an utterance spoken right after cancel(). */
+    function startAt(i, p) {
+      token++;
+      const myToken = token;
+      setTimeout(() => speakAt(i, p, myToken), 60);
     }
 
     return {
@@ -124,19 +229,20 @@ window.Speech = (() => {
         this.stop(true);
         lines = script || [];
         cast = castFor(lines);
-        token++;
-        const myToken = token;
-        setTimeout(() => speakFrom(from, myToken), 60);
+        index = -1;
+        startAt(from, 0);
       },
+      // synth.pause() does not work with online voices in Chrome and not at all on Android.
+      // Pause cancels the speech instead, and resume reads the current chunk (a sentence or two) again.
       pause() {
         if (state !== "playing") return;
-        synth.pause();
+        this.stop(true);
         setState("paused");
       },
       resume() {
         if (state !== "paused") return;
-        synth.resume();
         setState("playing");
+        startAt(index, part);
       },
       stop(silent) {
         token++;
@@ -152,7 +258,7 @@ window.Speech = (() => {
   function say(text, g = "f") {
     if (!available) return;
     synth.cancel();
-    synth.speak(utterance({ s: "", g, t: text }));
+    synth.speak(utterance({ s: "", g, t: text }, 0, speechText(text)));
   }
 
   return {
@@ -161,7 +267,10 @@ window.Speech = (() => {
     onVoices: (fn) => { listeners.add(fn); return () => listeners.delete(fn); },
     configure: (c) => { config = { ...config, ...c }; },
     voiceFor,
+    isNatural,
     castFor,
+    speechText,
+    chunks,
     createPlayer,
     say,
     stopAll: () => { if (available) synth.cancel(); },

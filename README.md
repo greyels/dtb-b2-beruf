@@ -30,6 +30,11 @@ Browser notes:
 - **Hören**: the browser reads the scripts with German voices. Each speaker has an own voice:
   the chosen female and male voice for the first woman and man, other voices (or the same
   voice with another pitch) for more speakers. Voices and speed can be changed in the settings.
+  "Automatisch" picks the most natural voice: natural, neural and premium voices first (marked
+  with ★), de-DE before de-AT and de-CH, the robotic macOS joke voices last. Edge has the best
+  German voices. Long lines are read in chunks of whole sentences, because Chrome stops online
+  voices after about 15 seconds. Phone numbers are read in groups and dates like "am 9." as
+  "am neunten" (only the voice changes, not the transcript).
 - **Sprechen**: record the answer, listen to it again, and see a live transcript
   (Chrome/Edge). Teil 1: in Prüfung mode two topics to choose from, examiner questions for the
   chosen topic (read aloud), a model talk, and Teil 1C with a partner talk to listen to, a notes

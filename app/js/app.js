@@ -1221,7 +1221,7 @@
   function fillVoiceSelect(sel, current, g) {
     const vs = Speech.voices();
     sel.replaceChildren(el("option", { value: "", text: "Automatisch" }),
-      vs.map((v) => el("option", { value: v.name, selected: v.name === current, text: `${v.name} (${v.lang})` })));
+      vs.map((v) => el("option", { value: v.name, selected: v.name === current, text: `${Speech.isNatural(v) ? "★ " : ""}${v.name} (${v.lang})` })));
     if (!vs.length) sel.append(el("option", { value: "", text: "Keine deutsche Stimme gefunden", disabled: true }));
     sel.dataset.g = g;
   }
