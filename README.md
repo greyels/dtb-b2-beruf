@@ -27,14 +27,15 @@ Browser notes:
   Einzelhandel, Industrie, Büro, Energie, Banken, Bildung, Verkehr).
 - **Explanations**: every closed task has a short German explanation that points to the
   evidence in the text or the audio script.
-- **Hören**: the browser reads the scripts with German voices. Each speaker has an own voice:
-  the chosen female and male voice for the first woman and man, other voices (or the same
-  voice with another pitch) for more speakers. Voices and speed can be changed in the settings.
-  "Automatisch" picks the most natural voice: natural, neural and premium voices first (marked
-  with ★), de-DE before de-AT and de-CH, the robotic macOS joke voices last. Edge has the best
-  German voices. Long lines are read in chunks of whole sentences, because Chrome stops online
-  voices after about 15 seconds. Phone numbers are read in groups and dates like "am 9." as
-  "am neunten" (only the voice changes, not the transcript).
+- **Hören**: the scripts are recorded with Microsoft neural voices (edge-tts, see "Audio" below),
+  so they sound natural on every device. The first woman and the first man of a script speak
+  de-DE (Tanja, Christoph). A second speaker of the same gender speaks Austrian German (Ingrid,
+  Jonas). Speed can be changed in the settings. When a line has no recording, or the recordings
+  are switched off in the settings, the browser voices read the script. Then each speaker also
+  has an own voice, "Automatisch" picks the most natural voice (natural, neural and premium
+  voices first, marked with ★; de-DE before de-AT and de-CH; the robotic macOS joke voices last),
+  long lines are read in chunks of whole sentences (Chrome stops online voices after about
+  15 seconds), phone numbers are read in groups and dates like "am 9." as "am neunten".
 - **Sprechen**: record the answer, listen to it again, and see a live transcript
   (Chrome/Edge). Teil 1: in Prüfung mode two topics to choose from, examiner questions for the
   chosen topic (read aloud), a model talk, and Teil 1C with a partner talk to listen to, a notes
@@ -85,12 +86,15 @@ The learner compares them with the checklist and the model answer.
 app/                     the website (this folder is deployed)
   index.html, styles.css
   js/app.js              routing, rendering, scoring, settings
-  js/speech.js           browser text-to-speech for Hören
+  js/speech.js           Hören playback: recorded files, or browser text-to-speech
+  audio/                 recorded lines (<key>.mp3) and their list (index.js), made by gen-audio.py
   tests/testNN.js        one model test per file (window.DTB_TESTS.push({...}))
 tools/
   TEST_FORMAT.md         data format of a test
   validate.mjs           checks test files (counts, numbering, answer keys, lengths)
   smoke.mjs              renders every part of every test in jsdom and reports JS errors
+  gen-audio.py           records the script lines with edge-tts into app/audio/
+  audio-jobs.mjs         lists voice, spoken text and file key of every line (used by gen-audio.py)
   shuffle-keys.mjs       reorders a/b/c options and matching labels so answer keys differ
                          between tests (already applied; run it only on a newly added test)
   package.json           pinned dev tools (jsdom, wrangler) and deploy scripts
@@ -129,9 +133,27 @@ npm run cf:create      # once: create the Pages project
 npm run cf:deploy      # validate tests, then upload app/
 ```
 
+## Audio
+
+The Hören scripts are recorded with [edge-tts](https://github.com/rany2/edge-tts), which uses
+the online "Read aloud" service of Microsoft Edge. No account or key is needed. The text of the
+lines is sent to Microsoft. Each line becomes `app/audio/<key>.mp3`. The key is a hash of the
+voice and the spoken text, so an edited line needs a new file. Until it has one, its script is
+read by the browser voices.
+
+```bash
+# from the repository root, after a script was added or changed
+uv run --with edge-tts==7.4.2 python tools/gen-audio.py --prune
+```
+
+It renders only lines without a file, deletes files that no line uses (`--prune`) and rewrites
+`app/audio/index.js`. `node tools/validate.mjs` reports how many lines have a recording.
+Note: edge-tts 7.4.2 offers only two de-DE voices (Tanja, Christoph). Other de-DE names such as
+Katja or Conrad are accepted, but the service reads them with Tanja or Christoph.
+
 ## Add a test
 
 Write `app/tests/test13.js` following `tools/TEST_FORMAT.md`, then run
-`node tools/validate.mjs` until it reports 0 errors. Run `node tools/shuffle-keys.mjs
+`node tools/validate.mjs` until it reports 0 errors. Record its audio (see "Audio"). Run `node tools/shuffle-keys.mjs
 app/tests/test13.js` so its answer keys do not repeat the pattern of other tests.
 The app loads `test01.js` ... `test20.js` automatically.

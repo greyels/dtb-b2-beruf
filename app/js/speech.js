@@ -29,7 +29,7 @@ window.Speech = (() => {
   const NOVELTY_HINT = /\b(eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley|bahh|bells|boing|bubbles|cellos|jester|organ|superstar|trinoids|whisper|wobble|zarvox)\b/i;
 
   let voices = [];
-  let config = { voiceF: "", voiceM: "", rate: 0.95 };
+  let config = { voiceF: "", voiceM: "", rate: 0.95, recorded: true };
   const listeners = new Set();
 
   /** Higher is better. Used to sort the voice list and to pick voices automatically. */
@@ -177,7 +177,7 @@ window.Speech = (() => {
     return u;
   }
 
-  function createPlayer({ onLine, onState } = {}) {
+  function createTtsPlayer({ onLine, onState } = {}) {
     let lines = [];
     let cast = new Map();
     let index = 0;
@@ -254,6 +254,163 @@ window.Speech = (() => {
     };
   }
 
+  // ------------------------------------------------------------------ recorded audio
+
+  /**
+   * Recorded audio: tools/gen-audio.py renders every script line with Microsoft neural voices
+   * (edge-tts) into app/audio/<key>.mp3 and lists the keys in app/audio/index.js
+   * (window.DTB_AUDIO). The key is a hash of the voice and the spoken text, so an edited line has
+   * no file any more. A script plays from files only when every line has one; otherwise the
+   * browser voices read it.
+   *
+   * Voices: the first woman and the first man of a script speak de-DE. A second speaker of the
+   * same gender speaks Austrian German (the closest to de-DE), a third one Swiss German.
+   */
+  const RECORDED_VOICES = {
+    f: ["de-DE-TanjaNeural", "de-AT-IngridNeural", "de-CH-LeniNeural"],
+    m: ["de-DE-ChristophNeural", "de-AT-JonasNeural", "de-CH-JanNeural"],
+  };
+  const AUDIO_DIR = "audio/";
+  const recordedKeys = () => window.DTB_AUDIO || null;
+
+  /** 64-bit FNV-1a (two 32-bit halves) over the UTF-8 bytes, as 16 hex digits. */
+  function hash64(str) {
+    const bytes = new TextEncoder().encode(str);
+    let a = 0x811c9dc5, b = 0x9747b28c;
+    for (const x of bytes) {
+      a = Math.imul(a ^ x, 16777619) >>> 0;
+      b = Math.imul(b ^ x, 16777619) >>> 0;
+    }
+    return a.toString(16).padStart(8, "0") + b.toString(16).padStart(8, "0");
+  }
+
+  const recordedVoice = (line, slot) => {
+    const pool = RECORDED_VOICES[line.g === "m" ? "m" : "f"];
+    return pool[Math.min(slot, pool.length - 1)];
+  };
+
+  /** File jobs for one script: [{ key, voice, text }] in line order. */
+  function recordingJobs(script) {
+    const cast = castFor(script);
+    return (script || []).map((l) => {
+      const voice = recordedVoice(l, cast.get(`${l.s || ""}|${l.g === "m" ? "m" : "f"}`) || 0);
+      const text = speechText(l.t);
+      return { key: hash64(`${voice}|${text}`), voice, text };
+    });
+  }
+
+  function hasRecording(script) {
+    const keys = recordedKeys();
+    if (!keys || !script || !script.length || typeof Audio !== "function" || typeof TextEncoder !== "function") return false;
+    return recordingJobs(script).every((j) => keys.has(j.key));
+  }
+
+  /** Plays a script from the recorded files. onFail(i) is called when the file of line i cannot play. */
+  function createFilePlayer({ onLine, onState, onFail } = {}) {
+    let lines = [];
+    let files = [];
+    let index = 0;
+    let state = "idle";
+    let audio = null;
+    let next = null;
+    let gapTimer = null;
+    let token = 0;
+
+    const setState = (s) => { state = s; onState && onState(s, index, lines.length); };
+    const load = (i) => {
+      const a = new Audio(AUDIO_DIR + files[i].key + ".mp3");
+      a.preload = "auto";
+      return a;
+    };
+
+    function playAt(i, myToken) {
+      if (myToken !== token) return;
+      if (i >= lines.length) { index = lines.length; audio = null; setState("ended"); return; }
+      index = i;
+      onLine && onLine(i);
+      audio = next && next.i === i ? next.a : load(i);
+      next = i + 1 < lines.length ? { i: i + 1, a: load(i + 1) } : null;
+      audio.playbackRate = config.rate;
+      audio.onended = () => {
+        if (myToken !== token) return;
+        const nextSpeakerChanges = lines[i + 1] && lines[i + 1].s !== lines[i].s;
+        gapTimer = setTimeout(() => playAt(i + 1, myToken), nextSpeakerChanges ? 450 : 150);
+      };
+      const fail = () => { if (myToken === token) { token++; onFail ? onFail(i) : setState("error"); } };
+      audio.onerror = fail;
+      const p = audio.play();
+      if (p && p.catch) p.catch((e) => { if (!e || e.name !== "AbortError") fail(); });
+      if (state !== "playing") setState("playing");
+    }
+
+    return {
+      get state() { return state; },
+      get index() { return index; },
+      play(script, from = 0) {
+        this.stop(true);
+        lines = script || [];
+        files = recordingJobs(lines);
+        next = null;
+        token++;
+        playAt(from, token);
+      },
+      pause() {
+        if (state !== "playing") return;
+        clearTimeout(gapTimer);
+        if (audio) audio.pause();
+        setState("paused");
+      },
+      resume() {
+        if (state !== "paused") return;
+        setState("playing");
+        // Paused in the gap between two lines: the current line has ended, go on with the next.
+        if (audio && audio.ended) audio.onended();
+        else if (audio) audio.play().catch(() => {});
+      },
+      stop(silent) {
+        token++;
+        clearTimeout(gapTimer);
+        if (audio) { audio.onended = audio.onerror = null; audio.pause(); }
+        audio = null;
+        if (!silent) setState("stopped");
+      },
+    };
+  }
+
+  /**
+   * The player for the Hören parts: recorded files when the script has them (and they are not
+   * switched off), the browser voices otherwise. When a file fails, the browser voices go on
+   * from that line.
+   */
+  const players = new Set();
+
+  function createPlayer({ onLine, onState } = {}) {
+    const tts = createTtsPlayer({ onLine, onState });
+    let active = tts;
+    let script = [];
+    const file = createFilePlayer({
+      onLine, onState,
+      onFail: (i) => { active = tts; tts.play(script, i); },
+    });
+    const player = {
+      get state() { return active.state; },
+      get index() { return active.index; },
+      get recorded() { return active === file; },
+      play(s, from = 0) {
+        file.stop(true);
+        tts.stop(true);
+        script = s || [];
+        active = config.recorded !== false && hasRecording(script) ? file : tts;
+        active.play(script, from);
+      },
+      pause() { active.pause(); },
+      resume() { active.resume(); },
+      stop(silent) { active.stop(silent); },
+    };
+    players.add(player);
+    return player;
+  }
+
   /** Speak a single short text (e.g. one examiner question). */
   function say(text, g = "f") {
     if (!available) return;
@@ -268,11 +425,18 @@ window.Speech = (() => {
     configure: (c) => { config = { ...config, ...c }; },
     voiceFor,
     isNatural,
+    hasRecording,
+    recordingJobs,
+    canSpeak: (script) => (available && voices.length > 0) || (config.recorded !== false && hasRecording(script)),
     castFor,
     speechText,
     chunks,
     createPlayer,
     say,
-    stopAll: () => { if (available) synth.cancel(); },
+    stopAll: () => {
+      players.forEach((p) => p.stop(true));
+      players.clear();
+      if (available) synth.cancel();
+    },
   };
 })();

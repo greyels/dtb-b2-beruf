@@ -9,6 +9,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import vm from "node:vm";
+import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
@@ -436,4 +437,16 @@ for (const file of files) {
   console.log(`  => ${errors.length} errors, ${warnings.length} warnings`);
   if (errors.length) failed = true;
 }
+// Recorded audio (tools/gen-audio.py): only a warning, the app reads lines without a file with the browser voices.
+try {
+  const jobs = JSON.parse(execFileSync(process.execPath, [path.join(here, "audio-jobs.mjs")], { stdio: ["ignore", "pipe", "ignore"] }).toString());
+  const indexFile = path.join(here, "..", "app", "audio", "index.js");
+  const listed = new Set(fs.existsSync(indexFile) ? fs.readFileSync(indexFile, "utf8").match(/[0-9a-f]{16}/g) || [] : []);
+  const missing = jobs.filter((j) => !listed.has(j.key)).length;
+  console.log(`\naudio: ${jobs.length - missing} of ${jobs.length} lines recorded`);
+  if (missing) console.log(`  warn:  ${missing} lines have no recording, so their scripts use the browser voices. Run: uv run --with edge-tts==7.4.2 python tools/gen-audio.py --prune`);
+} catch (e) {
+  console.log(`\naudio: check skipped (${e.message.split("\n")[0]})`);
+}
+
 process.exit(failed ? 1 : 0);

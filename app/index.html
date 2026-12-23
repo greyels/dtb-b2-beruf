@@ -56,11 +56,13 @@
 
       <section>
         <h3>Hören: Stimmen</h3>
-        <p class="hint">Die Hörtexte liest die Sprachausgabe Ihres Browsers vor. Die Qualität hängt vom Gerät ab.
-          ★ = natürliche Stimme. „Automatisch“ nimmt die beste Stimme.
-          Die natürlichsten deutschen Stimmen hat Microsoft Edge (Katja, Conrad, Amala, Killian).
-          Auf iPhone und Mac klingen die Stimmen „Anna (Premium)“ oder „Petra (Premium)“ gut:
-          Laden Sie sie unter Einstellungen &gt; Bedienungshilfen &gt; Gesprochene Inhalte &gt; Stimmen &gt; Deutsch.</p>
+        <label class="check"><input type="checkbox" id="set-recorded"> Aufnahmen mit natürlichen Stimmen verwenden (empfohlen)</label>
+        <p class="hint">Die Hörtexte sind mit natürlichen Microsoft-Stimmen aufgenommen. Ohne Haken (oder wenn eine
+          Aufnahme fehlt) liest die Sprachausgabe Ihres Browsers vor. Für die Browser-Stimmen gilt:
+          ★ = natürliche Stimme, „Automatisch“ nimmt die beste. Microsoft Edge hat natürliche deutsche Stimmen
+          („Online (Natural)“). Auf iPhone und Mac klingen „Anna (Premium)“ oder „Petra (Premium)“ gut:
+          Laden Sie sie unter Einstellungen &gt; Bedienungshilfen &gt; Gesprochene Inhalte &gt; Stimmen &gt; Deutsch.
+          Das Sprechtempo gilt für beide.</p>
         <label class="field">Weibliche Stimme
           <select id="set-voice-f"></select>
         </label>
@@ -86,6 +88,7 @@
     </form>
   </dialog>
 
+  <script src="audio/index.js"></script>
   <script src="js/speech.js"></script>
   <script src="js/app.js"></script>
 </body>
